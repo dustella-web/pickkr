@@ -1,8 +1,8 @@
 {
-  "snapshot_id": "2026-W48",
+  "snapshot_id": "2026-W49",
   "channel": "lottedfs",
   "status": "PENDING_REVIEW",
-  "collected_at": "2026-11-22T23:10:01.280Z",
+  "collected_at": "2026-11-29T23:39:18.586Z",
   "published_at": null,
   "items": [
     {
@@ -167,22 +167,22 @@
     },
     {
       "rank": 6,
-      "rank_delta": 0,
-      "source_product_id": "20000729163",
-      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000729163&prdOptNo=20000903400",
-      "image_url": "https://static.lottedfs.com/prod/prd-img/00/34/90/00/00/02/20000903400_2.jpg/dims/resize/400x400",
+      "rank_delta": 12,
+      "source_product_id": "20000503177",
+      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000503177&prdOptNo=20000569889",
+      "image_url": "https://static.lottedfs.com/prod/prd-img/89/98/56/00/00/02/20000569889_6.jpg/dims/resize/400x400",
       "currency": "USD",
-      "price": 376,
+      "price": 50,
       "sale_price": null,
       "brand": {
-        "ko": "에스티로더",
+        "ko": "라로슈포제",
         "en": "",
         "ja": "",
         "zh-CN": "",
         "zh-TW": ""
       },
       "name": {
-        "ko": "Advanced Night Repair 어드밴스드 나이트 리페어 싱크로나이즈드 멀티-리커버리 콤플렉스 듀오 100ml x 2",
+        "ko": "시카플라스트 밤 B5 100ml 듀오",
         "en": "",
         "ja": "",
         "zh-CN": "",
@@ -199,22 +199,22 @@
     },
     {
       "rank": 7,
-      "rank_delta": 11,
-      "source_product_id": "20000503177",
-      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000503177&prdOptNo=20000569889",
-      "image_url": "https://static.lottedfs.com/prod/prd-img/89/98/56/00/00/02/20000569889_6.jpg/dims/resize/400x400",
+      "rank_delta": -1,
+      "source_product_id": "20000729163",
+      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000729163&prdOptNo=20000903400",
+      "image_url": "https://static.lottedfs.com/prod/prd-img/00/34/90/00/00/02/20000903400_2.jpg/dims/resize/400x400",
       "currency": "USD",
-      "price": 50,
+      "price": 376,
       "sale_price": null,
       "brand": {
-        "ko": "라로슈포제",
+        "ko": "에스티로더",
         "en": "",
         "ja": "",
         "zh-CN": "",
         "zh-TW": ""
       },
       "name": {
-        "ko": "시카플라스트 밤 B5 100ml 듀오",
+        "ko": "Advanced Night Repair 어드밴스드 나이트 리페어 싱크로나이즈드 멀티-리커버리 콤플렉스 듀오 100ml x 2",
         "en": "",
         "ja": "",
         "zh-CN": "",
@@ -295,22 +295,22 @@
     },
     {
       "rank": 10,
-      "rank_delta": -2,
-      "source_product_id": "20000810648",
-      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000810648&prdOptNo=20001028991",
-      "image_url": "https://static.lottedfs.com/prod/prd-img/91/89/02/01/00/02/20001028991_4.jpg/dims/resize/400x400",
+      "rank_delta": 1,
+      "source_product_id": "20001007172",
+      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20001007172&prdOptNo=20001367893",
+      "image_url": "https://static.lottedfs.com/prod/prd-img/93/78/36/01/00/02/20001367893_5.jpg/dims/resize/400x400",
       "currency": "USD",
-      "price": 29,
-      "sale_price": null,
+      "price": 4,
+      "sale_price": 2.23,
       "brand": {
-        "ko": "알엠케이",
+        "ko": "프레티",
         "en": "",
         "ja": "",
         "zh-CN": "",
         "zh-TW": ""
       },
       "name": {
-        "ko": "RMK W TREATMENT OIL",
+        "ko": "[2개 이상 47%] 프레티 EGF+ 리페어 인텐시브 아이크림 20ml",
         "en": "",
         "ja": "",
         "zh-CN": "",
@@ -327,22 +327,22 @@
     },
     {
       "rank": 11,
-      "rank_delta": 0,
-      "source_product_id": "20001007172",
-      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20001007172&prdOptNo=20001367893",
-      "image_url": "https://static.lottedfs.com/prod/prd-img/93/78/36/01/00/02/20001367893_5.jpg/dims/resize/400x400",
+      "rank_delta": 5,
+      "source_product_id": "20000917094",
+      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000917094&prdOptNo=20001209208",
+      "image_url": "https://static.lottedfs.com/prod/prd-img/08/92/20/01/00/02/20001209208_2.jpg/dims/resize/400x400",
       "currency": "USD",
-      "price": 4,
-      "sale_price": 2.23,
+      "price": 23,
+      "sale_price": 11.96,
       "brand": {
-        "ko": "프레티",
+        "ko": "웰라쥬",
         "en": "",
         "ja": "",
         "zh-CN": "",
         "zh-TW": ""
       },
       "name": {
-        "ko": "[2개 이상 47%] 프레티 EGF+ 리페어 인텐시브 아이크림 20ml",
+        "ko": "웰라쥬 리얼 히알루로닉 블루 앰플리필 기획 세트",
         "en": "",
         "ja": "",
         "zh-CN": "",
@@ -391,71 +391,7 @@
     },
     {
       "rank": 13,
-      "rank_delta": -3,
-      "source_product_id": "20001029080",
-      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20001029080&prdOptNo=20001406766",
-      "image_url": "https://static.lottedfs.com/prod/prd-img/66/67/40/01/00/02/20001406766_4.webp/dims/resize/400x400",
-      "currency": "USD",
-      "price": 9,
-      "sale_price": 4.82,
-      "brand": {
-        "ko": "바닐라코",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
-      },
-      "name": {
-        "ko": "클린잇제로 오리지널 클렌징밤 트래블 키트-3ML*16",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
-      },
-      "category": "beauty",
-      "editorial_summary": {
-        "ko": "",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
-      }
-    },
-    {
-      "rank": 14,
       "rank_delta": 2,
-      "source_product_id": "20000917094",
-      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000917094&prdOptNo=20001209208",
-      "image_url": "https://static.lottedfs.com/prod/prd-img/08/92/20/01/00/02/20001209208_2.jpg/dims/resize/400x400",
-      "currency": "USD",
-      "price": 23,
-      "sale_price": 11.96,
-      "brand": {
-        "ko": "웰라쥬",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
-      },
-      "name": {
-        "ko": "웰라쥬 리얼 히알루로닉 블루 앰플리필 기획 세트",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
-      },
-      "category": "beauty",
-      "editorial_summary": {
-        "ko": "",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
-      }
-    },
-    {
-      "rank": 15,
-      "rank_delta": 0,
       "source_product_id": "20001028218",
       "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20001028218&prdOptNo=20001404966",
       "image_url": "https://static.lottedfs.com/prod/prd-img/66/49/40/01/00/02/20001404966_3.webp/dims/resize/400x400",
@@ -486,40 +422,8 @@
       }
     },
     {
-      "rank": 16,
-      "rank_delta": -2,
-      "source_product_id": "20000938137",
-      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000938137&prdOptNo=20001241718",
-      "image_url": "https://static.lottedfs.com/prod/prd-img/18/17/24/01/00/02/20001241718_2.jpg/dims/resize/400x400",
-      "currency": "USD",
-      "price": 2,
-      "sale_price": 1.11,
-      "brand": {
-        "ko": "프레티",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
-      },
-      "name": {
-        "ko": "[2개 이상 47%] 프레티 V라인 솔루션 패치 1매입",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
-      },
-      "category": "beauty",
-      "editorial_summary": {
-        "ko": "",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
-      }
-    },
-    {
-      "rank": 17,
-      "rank_delta": 3,
+      "rank": 14,
+      "rank_delta": 6,
       "source_product_id": "20001028277",
       "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20001028277&prdOptNo=20001405091",
       "image_url": "https://static.lottedfs.com/prod/prd-img/91/50/40/01/00/02/20001405091_1.webp/dims/resize/400x400",
@@ -550,14 +454,46 @@
       }
     },
     {
-      "rank": 18,
-      "rank_delta": -1,
+      "rank": 15,
+      "rank_delta": -5,
+      "source_product_id": "20001029080",
+      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20001029080&prdOptNo=20001406766",
+      "image_url": "https://static.lottedfs.com/prod/prd-img/66/67/40/01/00/02/20001406766_4.webp/dims/resize/400x400",
+      "currency": "USD",
+      "price": 9,
+      "sale_price": 5.11,
+      "brand": {
+        "ko": "바닐라코",
+        "en": "",
+        "ja": "",
+        "zh-CN": "",
+        "zh-TW": ""
+      },
+      "name": {
+        "ko": "클린잇제로 오리지널 클렌징밤 트래블 키트-3ML*16",
+        "en": "",
+        "ja": "",
+        "zh-CN": "",
+        "zh-TW": ""
+      },
+      "category": "beauty",
+      "editorial_summary": {
+        "ko": "",
+        "en": "",
+        "ja": "",
+        "zh-CN": "",
+        "zh-TW": ""
+      }
+    },
+    {
+      "rank": 16,
+      "rank_delta": 1,
       "source_product_id": "20000841552",
       "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000841552&prdOptNo=20001085242",
       "image_url": "https://static.lottedfs.com/prod/prd-img/42/52/08/01/00/02/20001085242_3.webp/dims/resize/400x400",
       "currency": "USD",
       "price": 25,
-      "sale_price": 12.42,
+      "sale_price": 13.5,
       "brand": {
         "ko": "바이오더마",
         "en": "",
@@ -582,14 +518,14 @@
       }
     },
     {
-      "rank": 19,
-      "rank_delta": null,
-      "source_product_id": "20000969202",
-      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000969202&prdOptNo=20001297084",
-      "image_url": "https://static.lottedfs.com/prod/prd-img/84/70/29/01/00/02/20001297084_2.jpg/dims/resize/400x400",
+      "rank": 17,
+      "rank_delta": -3,
+      "source_product_id": "20000938137",
+      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000938137&prdOptNo=20001241718",
+      "image_url": "https://static.lottedfs.com/prod/prd-img/18/17/24/01/00/02/20001241718_2.jpg/dims/resize/400x400",
       "currency": "USD",
-      "price": 7,
-      "sale_price": 3.91,
+      "price": 2,
+      "sale_price": 1.11,
       "brand": {
         "ko": "프레티",
         "en": "",
@@ -598,7 +534,71 @@
         "zh-TW": ""
       },
       "name": {
-        "ko": "[2개 이상 47%] 프레티 EGF+리페어 부스터 세럼 30ml",
+        "ko": "[2개 이상 47%] 프레티 V라인 솔루션 패치 1매입",
+        "en": "",
+        "ja": "",
+        "zh-CN": "",
+        "zh-TW": ""
+      },
+      "category": "beauty",
+      "editorial_summary": {
+        "ko": "",
+        "en": "",
+        "ja": "",
+        "zh-CN": "",
+        "zh-TW": ""
+      }
+    },
+    {
+      "rank": 18,
+      "rank_delta": 1,
+      "source_product_id": "10001386386",
+      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=10001386386&prdOptNo=10001386386",
+      "image_url": "https://static.lottedfs.com/prod/prd-img/86/63/38/01/00/01/10001386386_1.webp/dims/resize/400x400",
+      "currency": "USD",
+      "price": 60,
+      "sale_price": null,
+      "brand": {
+        "ko": "키엘",
+        "en": "",
+        "ja": "",
+        "zh-CN": "",
+        "zh-TW": ""
+      },
+      "name": {
+        "ko": "키엘 울트라 훼이셜 크림",
+        "en": "",
+        "ja": "",
+        "zh-CN": "",
+        "zh-TW": ""
+      },
+      "category": "beauty",
+      "editorial_summary": {
+        "ko": "",
+        "en": "",
+        "ja": "",
+        "zh-CN": "",
+        "zh-TW": ""
+      }
+    },
+    {
+      "rank": 19,
+      "rank_delta": null,
+      "source_product_id": "20001067907",
+      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20001067907&prdOptNo=20001482676",
+      "image_url": "https://static.lottedfs.com/prod/prd-img/76/26/48/01/00/02/20001482676_1.webp/dims/resize/400x400",
+      "currency": "USD",
+      "price": 53,
+      "sale_price": null,
+      "brand": {
+        "ko": "헤라",
+        "en": "",
+        "ja": "",
+        "zh-CN": "",
+        "zh-TW": ""
+      },
+      "name": {
+        "ko": "UV프로텍터 톤업 피치 듀오",
         "en": "",
         "ja": "",
         "zh-CN": "",
@@ -615,22 +615,22 @@
     },
     {
       "rank": 20,
-      "rank_delta": -1,
-      "source_product_id": "10001386386",
-      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=10001386386&prdOptNo=10001386386",
-      "image_url": "https://static.lottedfs.com/prod/prd-img/86/63/38/01/00/01/10001386386_1.webp/dims/resize/400x400",
+      "rank_delta": null,
+      "source_product_id": "20000969202",
+      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000969202&prdOptNo=20001297084",
+      "image_url": "https://static.lottedfs.com/prod/prd-img/84/70/29/01/00/02/20001297084_2.jpg/dims/resize/400x400",
       "currency": "USD",
-      "price": 60,
-      "sale_price": null,
+      "price": 7,
+      "sale_price": 3.91,
       "brand": {
-        "ko": "키엘",
+        "ko": "프레티",
         "en": "",
         "ja": "",
         "zh-CN": "",
         "zh-TW": ""
       },
       "name": {
-        "ko": "키엘 울트라 훼이셜 크림",
+        "ko": "[2개 이상 47%] 프레티 EGF+리페어 부스터 세럼 30ml",
         "en": "",
         "ja": "",
         "zh-CN": "",
