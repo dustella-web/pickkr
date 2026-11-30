@@ -1,9 +1,12 @@
 import type { PublicLocale } from '@/lib/i18n/messages';
 import { EXTRA_GUIDE_ARTICLES } from './guides-extra';
+import type { GuideSource } from './guide-sources';
 
 export interface GuideArticle {
   slug: string;
   publishedAt: string;
+  updatedAt?: string;
+  sources?: GuideSource[];
   category: string;
   readingMinutes: number;
   title: Record<PublicLocale, string>;

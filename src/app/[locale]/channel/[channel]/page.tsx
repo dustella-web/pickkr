@@ -11,6 +11,7 @@ import {
   INSIGHT_CATEGORY_LABELS,
 } from '@/lib/content/channel-insights';
 import { getChannelEditorial } from '@/lib/content/channel-editorial';
+import { RANKING_SOURCES_LABEL, RANKING_SOURCES_SECTION } from '@/lib/content/legal-pages';
 import {
   getGuideBySlug,
   getGuideCoverImage,
@@ -129,6 +130,13 @@ export default async function ChannelTop20Page({
           <p className="mt-2.5 text-sm leading-6 text-[#4b4c4f] md:text-base">
             {editorialCopy.intro}
           </p>
+          <Link
+            href={`/${locale}/legal/about#${RANKING_SOURCES_SECTION}`}
+            prefetch={false}
+            className="mt-3 inline-block text-sm font-semibold text-(--color-ink-deep) underline underline-offset-4 hover:text-(--color-charcoal)"
+          >
+            {RANKING_SOURCES_LABEL[locale]}
+          </Link>
         </div>
         {snapshot && (
           <span className="rounded-full border border-[#dee3e9] px-4 py-1.5 text-xs font-bold tabular-nums text-[#5d6c7b]">

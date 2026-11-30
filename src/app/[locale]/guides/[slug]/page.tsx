@@ -26,22 +26,26 @@ const RELATED_HEADING: Record<PublicLocale, string> = {
   'zh-TW': '相關韓國美妝購物攻略推薦',
 };
 
-const EDITORIAL_BYLINE: Record<PublicLocale, { authorLabel: string; note: string }> = {
+const EDITORIAL_BYLINE: Record<PublicLocale, { authorLabel: string; sources: string; updated: string }> = {
   en: {
     authorLabel: 'By PickKR Editorial Team',
-    note: 'Independently researched & cross-checked against Korean storefront snapshots and traveler regulations.',
+    sources: 'Official sources',
+    updated: 'Updated',
   },
   ja: {
     authorLabel: '執筆・監修: PickKR Editorial Team',
-    note: '韓国主要ストアの週間ランキングおよび最新の免税・渡航ルールをもとに独自調査・検証しています。',
+    sources: '公式情報',
+    updated: '更新日',
   },
   'zh-CN': {
     authorLabel: '撰稿与核验：PickKR Editorial Team',
-    note: '由 PickKR 编辑团队基于韩国官方渠道榜单快照与现行退税、航空携带规范独立整理核对。',
+    sources: '官方资料',
+    updated: '更新于',
   },
   'zh-TW': {
     authorLabel: '撰稿與校對：PickKR Editorial Team',
-    note: '由 PickKR 編輯團隊依據韓國官方通路熱銷快照與最新退稅、機場隨身規範獨立查核編寫。',
+    sources: '官方資料',
+    updated: '更新於',
   },
 };
 
@@ -92,7 +96,7 @@ export default async function GuideDetailPage({
     description: article.summary[locale],
     image: coverImage,
     datePublished: article.publishedAt,
-    dateModified: article.publishedAt,
+    dateModified: article.updatedAt ?? article.publishedAt,
     inLanguage: locale,
     mainEntityOfPage: `${baseUrl}/${locale}/guides/${slug}`,
     author: {
@@ -144,7 +148,12 @@ export default async function GuideDetailPage({
             <span className="font-bold text-[#4b4c4f]">
               {getLocalizedCategory(article.category, locale)}
             </span>
-            <span className="text-[#8595a4]">· {article.publishedAt}</span>
+            <span className="text-(--color-steel)">· <time dateTime={article.publishedAt}>{article.publishedAt}</time></span>
+            {article.updatedAt && (
+              <span className="text-(--color-steel)">
+                · {EDITORIAL_BYLINE[locale].updated} <time dateTime={article.updatedAt}>{article.updatedAt}</time>
+              </span>
+            )}
             <span className="text-[#8595a4]">
               · {formatReadingTime(article.readingMinutes, locale)}
             </span>
@@ -159,7 +168,6 @@ export default async function GuideDetailPage({
 
           <div className="mt-6 rounded-[20px] border border-[#dee3e9] bg-[#f1f4f7] px-5 py-4 text-xs leading-5 text-[#4b4c4f]">
             <p className="font-bold text-[#0a1317]">{EDITORIAL_BYLINE[locale].authorLabel}</p>
-            <p className="mt-1">{EDITORIAL_BYLINE[locale].note}</p>
           </div>
 
           <div className="mt-8 space-y-8 border-t border-[#dee3e9] pt-8">
@@ -170,6 +178,21 @@ export default async function GuideDetailPage({
               </section>
             ))}
           </div>
+
+          {article.sources && (
+            <section className="mt-8 space-y-3 rounded-2xl bg-(--color-surface-soft) p-4 md:p-6">
+              <h2 className="text-lg font-bold text-(--color-ink-deep)">{EDITORIAL_BYLINE[locale].sources}</h2>
+              <ul className="space-y-2 text-sm">
+                {article.sources.map((source) => (
+                  <li key={source.href}>
+                    <a href={source.href} className="font-semibold underline underline-offset-4 hover:text-(--color-charcoal)">
+                      {source.label[locale]}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
 
           <div className="mt-10 flex flex-wrap items-center gap-3 border-t border-[#dee3e9] pt-8">
             <Link

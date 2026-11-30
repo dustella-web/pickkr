@@ -62,7 +62,7 @@ const MESSAGES: Record<Locale, UiMessages> = {
   },
   en: {
     siteTitle: 'PickKR',
-    siteSubtitle: 'Korea Travel Beauty Guide & Weekly Top 20 Best Sellers',
+    siteSubtitle: 'Korean Beauty Shopping Guides & Store Top 20 Lists',
     allSummary: 'Overview',
     viewTop20: 'View Full Top 20 →',
     weeklyUpdate: 'Weekly Update',
@@ -108,7 +108,7 @@ const MESSAGES: Record<Locale, UiMessages> = {
   },
   'zh-CN': {
     siteTitle: 'PickKR',
-    siteSubtitle: '赴韩旅游必买美妆指南与每周热门 Top 20 榜单',
+    siteSubtitle: '赴韩美妆购物指南与各渠道 Top 20 商品榜单',
     allSummary: '总览',
     viewTop20: '查看完整 Top 20 →',
     weeklyUpdate: '每周更新',
@@ -131,7 +131,7 @@ const MESSAGES: Record<Locale, UiMessages> = {
   },
   'zh-TW': {
     siteTitle: 'PickKR',
-    siteSubtitle: '訪韓旅遊必買美妝攻略與每週熱銷 Top 20 榜單',
+    siteSubtitle: '訪韓美妝購物指南與各通路 Top 20 商品排行榜',
     allSummary: '總覽',
     viewTop20: '查看完整 Top 20 →',
     weeklyUpdate: '每週更新',

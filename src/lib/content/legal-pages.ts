@@ -10,19 +10,42 @@ export const LEGAL_SLUGS = [
 
 export type LegalSlug = (typeof LEGAL_SLUGS)[number];
 
-export interface LegalPageContent {
-  title: string;
+export interface LegalPageContent extends RawLegalPageContent {
   lastUpdated: string;
   sectionHeadings: string[];
-  paragraphs: string[];
 }
 
 interface RawLegalPageContent {
   title: string;
   paragraphs: string[];
+  sectionLinks?: Record<number, { href: string; label: string }[]>;
 }
 
-export const LEGAL_LAST_UPDATED = '2026-11-01';
+const LEGAL_LAST_UPDATED: Record<LegalSlug, string> = {
+  about: '2026-11-18',
+  contact: '2026-11-01',
+  privacy: '2026-11-18',
+  terms: '2026-11-01',
+  disclaimer: '2026-11-01',
+};
+
+export const RANKING_SOURCES_SECTION = 'ranking-sources';
+
+export const RANKING_SOURCES_LABEL: Record<PublicLocale, string> = {
+  en: 'How we collect and interpret rankings',
+  ja: 'ランキングの収集方法と見方',
+  'zh-CN': '榜单如何收集与解读',
+  'zh-TW': '排行榜如何蒐集與解讀',
+};
+
+const RANKING_SOURCES = [
+  { href: 'https://kor.lottedfs.com/kr/display/category/first?dispShopNo1=10031760&treDpth=1', label: 'Lotte Duty Free' },
+  { href: 'https://missha.com/kr/skincare/product_list?cate=1&depth=1', label: 'MISSHA Korea' },
+  { href: 'https://www.daisomall.co.kr/ds/diy2/C115', label: 'DAISO Mall' },
+];
+
+const GOOGLE_DATA_URL = 'https://policies.google.com/technologies/partner-sites';
+const GOOGLE_AD_SETTINGS_URL = 'https://adssettings.google.com/';
 
 export const LEGAL_LABELS: Record<PublicLocale, Record<LegalSlug, string>> = {
   en: {
@@ -59,36 +82,40 @@ const CONTENT: Record<LegalSlug, Record<PublicLocale, RawLegalPageContent>> = {
   about: {
     en: {
       title: 'About PickKR',
+      sectionLinks: { 1: RANKING_SOURCES },
       paragraphs: [
         'PickKR is an independent curation and shopping guide for international travelers and global K-Beauty enthusiasts planning a trip to Korea.',
-        'Every week, our editorial team tracks top-20 best-selling skincare, makeup, and travel-size essentials across major Korean retail channels—including Lotte Duty Free, MISSHA official stores, and DAISO Korea—and verifies product naming, pricing units, and format trends before publishing.',
+        'PickKR collects up to 20 entries per channel. Lotte Duty Free uses the position shown in its beauty listing. MISSHA follows the order returned by the Korean skincare catalog. For DAISO Mall, we take the first distinct products from the beauty collection in the order they are returned. A higher position for MISSHA or DAISO shows where an item appeared in that retailer’s listing. Public data does not give us unit sales for those lists. Rank changes compare the same product in two published snapshots from the same retailer. Compare prices only after checking the size, shade, or number of units in each set.',
         'Rather than copying raw storefront feeds, PickKR pairs localized product rankings with practical editorial travel guides covering airport duty-free pickup logistics, instant road-shop tax refunds, Korean cosmetic label reading, and seasonal ingredient breakdowns in English, Japanese, Simplified Chinese, and Traditional Chinese.',
         'Our editorial selection process remains independent from brand sponsorships. Prices and ranking positions reflect periodic snapshots collected for reference so visitors can plan smarter itineraries, compare USD duty-free sets against KRW street pricing, and shop confidently in Seoul.',
       ],
     },
     ja: {
       title: 'PickKRについて',
+      sectionLinks: { 1: RANKING_SOURCES },
       paragraphs: [
         'PickKRは、韓国旅行者および海外の韓国コスメファン向けの独立したキュレーション＆ショッピングガイドです。',
-        '毎週、ロッテ免税店・ミシャ（MISSHA）・ダイソー韓国など主要チャネルの人気コスメTop 20を調査・確認し、英語・日本語・簡体字・繁体字の4言語で分かりやすく整理しています。',
+        'PickKRは各チャネルから最大20商品を収集します。ロッテ免税店は美容カテゴリーに表示された順位、MISSHAは韓国公式スキンケア一覧の掲載順、ダイソーモールは美容特集データの取得順を採用し、ダイソーの重複商品は除きます。MISSHAとダイソーの順位は掲載順を示し、両店の販売個数は公開データでは確認できません。順位の変動は、同じ店舗の公開スナップショット2回分で同一商品を比較した結果です。価格を比べる際は容量、色番号、セットの個数もご確認ください。',
         '単なる商品リンク集にとどまらず、空港免税品の受け取り動線、パスポート提示による路面店の即時免税ルール、韓国語パッケージの日付・成分表記の読み方、エリア別ショッピング比較まで編集記事として体系的に提供します。',
         'PickKRのランキング解説やガイド記事は特定のメーカーから広告費や掲載料を受け取って順位を操作するものではありません。旅行前の買い物リスト作成や現地での価格比較にお役立ていただけるよう、正確で実用的な情報更新を心がけています。',
       ],
     },
     'zh-CN': {
       title: '关于 PickKR',
+      sectionLinks: { 1: RANKING_SOURCES },
       paragraphs: [
         'PickKR 是一个面向赴韩游客和全球美妆爱好者的独立精选与购物指南平台。',
-        '我们每周追踪乐天免税店、谜尚（MISSHA）与韩国大创（DAISO）等主要韩国零售渠道的热销 Top 20 榜单，并核对多语言品名、币种价格与热门套装变化。',
+        'PickKR 每个渠道最多收录 20 款商品。乐天免税店沿用美妆页面显示的名次，谜尚沿用韩国官网护肤目录返回的顺序，大创则按美妆专题返回的顺序收录，重复商品仅计一次。谜尚和大创的名次反映商品在各自页面中的位置，公开数据没有提供这两份列表的实际销量。名次变化来自同一渠道两次已发布快照中同一商品的对比。比价时请同时确认容量、色号和套装件数。',
         '除了榜单索引之外，PickKR 编辑团队还持续编写涵盖仁川机场免税提货动线、明洞及弘大路面店即时退税、韩文化妆品标签识别与成分解析的深度攻略，支持英文、日文、简体中文与繁体中文阅读。',
         '我们的内容坚持独立整理原则，不接受品牌付费干预排名顺位。所有榜单快照与消费建议旨在帮助旅客行前合理分配预算，区分免税双支装与平价便携好物的选购场景，明确机场随身液体限制与退税金额门槛，让赴韩美妆采购更加从容准确。',
       ],
     },
     'zh-TW': {
       title: '關於 PickKR',
+      sectionLinks: { 1: RANKING_SOURCES },
       paragraphs: [
         'PickKR 是專為訪韓旅客與全球美妝愛好者打造的獨立精選與購物指南平台。',
-        '我們每週追蹤樂天免稅店、MISSHA 謎尚與韓國大創（DAISO）等韓國主要通路的熱銷 Top 20 榜單，並校對多語系品名、幣別價格與季節熱門趨勢。',
+        'PickKR 每個通路最多收錄 20 款商品。樂天免稅店沿用美妝頁面顯示的名次，MISSHA 沿用韓國官網保養品目錄傳回的順序，大創則按美妝專題傳回的順序收錄，重複商品只計一次。MISSHA 與大創的名次反映商品在各自清單中的位置，公開資料並未提供這兩份清單的實際銷量。名次變動是同一通路兩次已發布快照中同一商品的比較結果。比價時請一併確認容量、色號與套組件數。',
         '除了每週排行榜，PickKR 編輯團隊亦定期製作機場免稅取貨動線、街邊門市即時退稅門檻、韓文美妝標籤辨識以及首爾逛街區域比較等實戰指南，支援英文、日文、簡體中文與繁體中文瀏覽。',
         '本站選品說明與專欄內容維持編輯獨立性，不受品牌贊助影響排名次序。所有榜單快照與採購建議皆為旅客提供行前參考，協助您比較美元免稅優惠與韓元門市價差，同時避開登機液體容量限制與熱門缺貨時段，輕鬆規劃高效率的韓國購物清單。',
       ],
@@ -136,38 +163,62 @@ const CONTENT: Record<LegalSlug, Record<PublicLocale, RawLegalPageContent>> = {
     en: {
       title: 'Privacy Policy',
       paragraphs: [
-        'PickKR respects visitor privacy: this website does not require account registration, store payment details, or collect personally identifiable information directly.',
-        'Like most informational publications, standard web server logs and analytics tools may record non-identifying technical metadata such as browser type, preferred language path, referring URL, and approximate session timing to maintain site stability and improve guide coverage.',
-        'Third-party advertising and measurement partners—including Google AdSense and Google Analytics—may place and read cookies or web beacons on your browser to serve ads based on prior visits to PickKR and other websites. Users may opt out of personalized advertising through Google Ads Settings (https://adssettings.google.com) or industry opt-out portals such as aboutads.info.',
-        'Visitors located in the European Economic Area (EEA), the United Kingdom, or California retain applicable rights to manage cookie consent, limit third-party tracking via browser settings, or contact us at codenum404@gmail.com with any privacy questions.',
+        'PickKR offers public browsing without an account or checkout. If you email us, we receive your address and the details you choose to share, and use them to respond or investigate the issue you report.',
+        'Our hosting provider may process IP addresses and request information to deliver and secure the site. We use Vercel Web Analytics and may use Google Analytics to understand how visitors use our guides. Analytics can process page paths, referring sites, browser or device information, and approximate location. Google Analytics may also use cookies or other identifiers when enabled.',
+        'When Google AdSense is enabled, Google and other ad providers may place or read cookies in your browser or use web beacons, IP addresses, and other identifiers to collect information when ads are served. These providers can use and share this information to deliver or measure ads, prevent abuse, or personalize ads based on visits to PickKR and other sites. The links below explain Google’s data use and let you manage ad personalization.',
+        'You can manage browser cookies in your browser settings and use any consent controls shown on the site. For questions about your data or to exercise applicable privacy rights, email codenum404@gmail.com.',
       ],
+      sectionLinks: {
+        2: [
+          { href: GOOGLE_DATA_URL, label: 'How Google uses data from partner sites and apps' },
+          { href: GOOGLE_AD_SETTINGS_URL, label: 'Manage Google ad personalization' },
+        ],
+      },
     },
     ja: {
       title: 'プライバシーポリシー',
       paragraphs: [
-        'PickKR は利用者のプライバシーを尊重し、会員登録機能を持たず、氏名・住所・決済情報などの個人識別情報をサイト上で直接収集いたしません。',
-        'サイト品質の維持と記事改善のため、アクセス時のブラウザ種別、閲覧言語パス、参照元URL、端末画面サイズ等の匿名統計情報が一時的なサーバーログまたは解析ツールに記録される場合があります。',
-        '当サイトではアクセス解析および広告配信のために Google Analytics および Google AdSense などの第三者配信事業者を利用する場合があります。Google を含む第三者配信事業者は Cookie を使用して過去のアクセス情報に基づく広告を配信することがあり、利用者は Google 広告設定（https://adssettings.google.com）からパーソナライズ広告を無効にできます。',
-        'また、ブラウザの設定により Cookie の受け入れを拒否または削除することが可能です。個人データの取り扱いや広告Cookieに関するお問い合わせは codenum404@gmail.com までご連絡ください。',
+        'PickKRは会員登録や決済なしで閲覧できます。メールでお問い合わせいただいた場合は、メールアドレスとご提供いただいた内容を受け取り、回答やご報告の調査に利用します。',
+        'ホスティング事業者はサイトの配信と安全確保のためにIPアドレスやリクエスト情報を処理することがあります。閲覧状況の把握にはVercel Web Analyticsを使用し、Google Analyticsを利用する場合もあります。解析では閲覧ページ、参照元、ブラウザや端末情報、おおよその地域が処理されることがあります。Google Analyticsの有効時はCookieなどの識別子が使われる場合があります。',
+        'Google AdSenseを有効にすると、Googleやその他の広告配信事業者が、広告配信に伴いブラウザにCookieを保存または読み取ったり、ウェブビーコン、IPアドレス、その他の識別子を使って情報を収集したりする場合があります。収集された情報は、広告配信・効果測定、不正防止、PickKRや他サイトの閲覧履歴に基づく広告のパーソナライズのために利用・共有されることがあります。',
+        'Cookieはブラウザの設定から管理できます。当サイトに同意の設定が表示される場合は、その設定でも選択できます。個人データに関するご質問や適用されるプライバシー上の権利行使については、codenum404@gmail.comへご連絡ください。',
       ],
+      sectionLinks: {
+        2: [
+          { href: GOOGLE_DATA_URL, label: 'Googleによるパートナーサイト・アプリのデータ利用' },
+          { href: GOOGLE_AD_SETTINGS_URL, label: 'Google広告のパーソナライズ設定' },
+        ],
+      },
     },
     'zh-CN': {
       title: '隐私政策',
       paragraphs: [
-        'PickKR 重视并保护您的隐私：本网站无需注册账号，不设置会员登录体系，也不会主动向访客收集姓名、住址或支付卡号等个人身份信息。',
-        '为了保障网站运行安全并统计各语言指南的阅读需求，服务器日志与站点分析工具可能会记录浏览器类型、访问语言路径、来源页面及设备分辨率等非个人识别技术数据。',
-        '本网站使用 Google Analytics 与 Google AdSense 等第三方服务进行流量评估与广告展示。包括 Google 在内的第三方供应商可能通过 Cookie 根据用户过往访问本站或其他网站的记录投放相关广告；您可访问 Google 广告设置 (https://adssettings.google.com) 或 aboutads.info 停用个性化广告。',
-        '无论您位于欧洲经济区（EEA）、英国还是其他地区，您均可通过浏览器隐私设置随时管理或清除 Cookie；如对本站隐私实践有任何疑问，请发邮件至 codenum404@gmail.com 与我们联系。',
+        '浏览 PickKR 无需注册或付款。若您通过电子邮件联系我们，我们会收到您的邮箱地址及您主动提供的信息，并用来回复或调查您报告的问题。',
+        '托管服务商可能处理 IP 地址和请求信息，以提供网站服务并保障安全。我们使用 Vercel Web Analytics，也可能使用 Google Analytics 来了解指南的使用情况。分析服务可能处理访问页面、来源网站、浏览器或设备信息以及大致地理位置。启用 Google Analytics 时，也可能使用 Cookie 或其他标识符。',
+        '启用 Google AdSense 后，Google 及其他广告提供商在投放广告时可能会在浏览器中设置或读取 Cookie，或通过网络信标、IP 地址和其他标识符收集信息。这些提供商可能使用和共享这些信息，用于广告投放、效果衡量、防止滥用，或根据您访问 PickKR 及其他网站的记录提供个性化广告。',
+        '您可以通过浏览器设置管理 Cookie，也可使用本站显示的同意选项。如对数据处理有疑问，或希望行使适用的隐私权利，请发邮件至 codenum404@gmail.com。',
       ],
+      sectionLinks: {
+        2: [
+          { href: GOOGLE_DATA_URL, label: 'Google 如何使用来自合作伙伴网站和应用的数据' },
+          { href: GOOGLE_AD_SETTINGS_URL, label: '管理 Google 个性化广告' },
+        ],
+      },
     },
     'zh-TW': {
       title: '隱私權政策',
       paragraphs: [
-        'PickKR 重視您的隱私權：本網站不提供會員註冊，亦不會向訪客直接蒐集姓名、電話、地址或任何金流付款等個人識別資訊。',
-        '為維持網站正常運作並改善各語系內容品質，網站伺服器與流量統計工具可能會自動記錄瀏覽器類型、語系路徑、參照來源與裝置尺寸等去識別化技術資訊。',
-        '本網站可能使用 Google Analytics 與 Google AdSense 等第三方服務進行流量分析與廣告放送。包括 Google 在內的第三方廠商可能會使用 Cookie，依據使用者先前造訪本站或其他網站的紀錄顯示相關廣告；您可前往 Google 廣告設定 (https://adssettings.google.com) 關閉個人化廣告。',
-        '您亦可隨時透過瀏覽器設定封鎖或刪除 Cookie，或依所在地相關法規（如 GDPR／CCPA）來信 codenum404@gmail.com 詢問本站的資料處理說明。',
+        '瀏覽 PickKR 無須註冊或付款。若您透過電子郵件聯絡我們，我們會收到您的電子郵件地址及您主動提供的資料，並用來回覆或調查您回報的問題。',
+        '網站代管服務商可能處理 IP 位址和請求資訊，以提供網站服務並維護安全。我們使用 Vercel Web Analytics，也可能使用 Google Analytics 了解指南的使用情況。分析服務可能處理瀏覽頁面、來源網站、瀏覽器或裝置資訊及大致地區。Google Analytics 啟用時也可能使用 Cookie 或其他識別碼。',
+        '啟用 Google AdSense 後，Google 與其他廣告供應商在放送廣告時可能會在瀏覽器中放置或讀取 Cookie，或使用網路信標、IP 位址及其他識別碼來蒐集資訊。供應商可能使用及分享這些資訊，以放送或評估廣告、防止濫用，或依據您瀏覽 PickKR 和其他網站的紀錄提供個人化廣告。',
+        '您可透過瀏覽器設定管理 Cookie，或使用本站顯示的同意選項。若對資料處理有疑問，或希望行使適用的隱私權利，請寄信至 codenum404@gmail.com。',
       ],
+      sectionLinks: {
+        2: [
+          { href: GOOGLE_DATA_URL, label: 'Google 如何使用合作夥伴網站和應用程式的資料' },
+          { href: GOOGLE_AD_SETTINGS_URL, label: '管理 Google 個人化廣告' },
+        ],
+      },
     },
   },
   terms: {
@@ -252,25 +303,25 @@ const SECTION_HEADINGS: Record<LegalSlug, Record<PublicLocale, string[]>> = {
   about: {
     en: [
       '1. Independent K-Beauty Curation for Travelers',
-      '2. Weekly Multi-Channel Verification Process',
+      '2. Ranking Sources and Method',
       '3. Localized Rankings Paired With Travel Guides',
       '4. Editorial Independence & Reference Pricing',
     ],
     ja: [
       '1. 旅行者向けの独立した韓国コスメガイド',
-      '2. 毎週のチャネル横断調査と多言語検証',
+      '2. ランキングの収集元と集計方法',
       '3. ランキングと実践的な旅行攻略の統合',
       '4. 編集の独立性と参考価格の位置づけ',
     ],
     'zh-CN': [
       '1. 面向赴韩旅客的独立美妆精选平台',
-      '2. 每周跨渠道榜单追踪与多语言核对',
+      '2. 榜单来源与收录方式',
       '3. 榜单索引与深度购物攻略结合',
       '4. 编辑独立原则与行前预算参考',
     ],
     'zh-TW': [
       '1. 專為訪韓旅客打造的獨立美妝指南',
-      '2. 每週跨通路熱銷追蹤與多語系校對',
+      '2. 排行榜來源與整理方式',
       '3. 排行快照結合首爾採購實戰攻略',
       '4. 編輯獨立性與幣別比價參考說明',
     ],
@@ -303,26 +354,26 @@ const SECTION_HEADINGS: Record<LegalSlug, Record<PublicLocale, string[]>> = {
   },
   privacy: {
     en: [
-      '1. Zero Account & Personal Data Collection Policy',
-      '2. Standard Server Logs & Aggregate Analytics',
+      '1. Browsing and Email Inquiries',
+      '2. Hosting and Site Analytics',
       '3. Google AdSense, Cookies & Personalized Ad Opt-Out',
-      '4. Regional Privacy Rights (EEA, UK & California)',
+      '4. Privacy Choices and Contact',
     ],
     ja: [
-      '1. 個人識別情報の非収集方針',
-      '2. サーバーログと匿名統計データの利用',
+      '1. 閲覧とメールでのお問い合わせ',
+      '2. ホスティングとアクセス解析',
       '3. Google AdSense と Cookie 配信・オプトアウト',
       '4. ブラウザ設定による管理とお問い合わせ窓口',
     ],
     'zh-CN': [
-      '1. 无账号体系与个人身份信息保护',
-      '2. 服务器日志与匿名技术统计说明',
+      '1. 网站浏览与邮件联系',
+      '2. 网站托管与流量分析',
       '3. Google AdSense、Cookie 及个性化广告退订',
       '4. 用户隐私管理权利与联系方式',
     ],
     'zh-TW': [
-      '1. 免註冊與個人識別資料保護原則',
-      '2. 伺服器日誌與去識別化流量統計',
+      '1. 網站瀏覽與電子郵件聯絡',
+      '2. 網站代管與流量分析',
       '3. Google AdSense、Cookie 與個人化廣告管理',
       '4. 使用者瀏覽器控管與隱私洽詢窗口',
     ],
@@ -390,7 +441,7 @@ export function getLegalPage(slug: LegalSlug, locale: PublicLocale): LegalPageCo
   const headings = SECTION_HEADINGS[slug][locale] ?? SECTION_HEADINGS[slug].en;
   return {
     ...entry,
-    lastUpdated: LEGAL_LAST_UPDATED,
+    lastUpdated: LEGAL_LAST_UPDATED[slug],
     sectionHeadings: headings,
   };
 }

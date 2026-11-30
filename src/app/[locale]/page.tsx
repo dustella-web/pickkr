@@ -25,6 +25,7 @@ import {
   getChannelEditorial,
   getHomeEditorial,
 } from '@/lib/content/channel-editorial';
+import { RANKING_SOURCES_LABEL, RANKING_SOURCES_SECTION } from '@/lib/content/legal-pages';
 import { buildPageMetadata, buildProductImageAlt, getSiteBaseUrl } from '@/lib/seo/metadata';
 import { BrandLogo } from '@/components/brand-logo';
 import { ProductImage } from '@/components/product-image';
@@ -298,6 +299,13 @@ export default async function LocaleHomePage({
             {homeEditorial.paragraphs.map((paragraph, idx) => (
               <p key={idx}>{paragraph}</p>
             ))}
+            <Link
+              href={`/${locale}/legal/about#${RANKING_SOURCES_SECTION}`}
+              prefetch={false}
+              className="inline-block font-semibold text-(--color-ink-deep) underline underline-offset-4 hover:text-(--color-charcoal)"
+            >
+              {RANKING_SOURCES_LABEL[locale]}
+            </Link>
           </div>
         </section>
 

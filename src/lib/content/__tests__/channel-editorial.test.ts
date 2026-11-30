@@ -23,14 +23,13 @@ describe('channel editorial content', () => {
       for (const locale of PUBLIC_LOCALES) {
         const copy = editorial.copy[locale];
         expect(copy.heading.trim().length).toBeGreaterThan(5);
-        expect(copy.intro.trim().length).toBeGreaterThan(30);
-        expect(copy.homeSummary.trim().length).toBeGreaterThan(20);
+        expect(copy.intro.trim()).not.toBe('');
+        expect(copy.homeSummary.trim()).not.toBe('');
         expect(copy.homeSummary).not.toBe(copy.intro);
         expect(copy.paragraphs.length).toBeGreaterThanOrEqual(2);
-        const totalChars =
-          copy.intro.trim().length +
-          copy.paragraphs.map((p) => p.trim().length).reduce((a, b) => a + b, 0);
-        expect(totalChars).toBeGreaterThanOrEqual(300);
+        for (const paragraph of copy.paragraphs) {
+          expect(paragraph.trim().length).toBeGreaterThan(0);
+        }
       }
     }
   });

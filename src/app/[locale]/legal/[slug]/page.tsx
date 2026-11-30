@@ -2,7 +2,7 @@ import Link from 'next/link';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { PUBLIC_LOCALES, getUiMessages, isPublicLocale, type PublicLocale } from '@/lib/i18n/messages';
-import { LEGAL_LABELS, LEGAL_SLUGS, getLegalPage, isLegalSlug } from '@/lib/content/legal-pages';
+import { LEGAL_LABELS, LEGAL_SLUGS, RANKING_SOURCES_SECTION, getLegalPage, isLegalSlug } from '@/lib/content/legal-pages';
 import { buildBreadcrumbJsonLd, buildPageMetadata } from '@/lib/seo/metadata';
 import { PublicShell } from '@/components/ranking-view';
 
@@ -90,9 +90,24 @@ export default async function LegalPage({
 
         <div className="mt-8 space-y-7 text-base leading-relaxed text-[#1c1e21]">
           {page.paragraphs.map((text, idx) => (
-            <section key={idx}>
+            <section
+              key={idx}
+              id={slug === 'about' && idx === 1 ? RANKING_SOURCES_SECTION : undefined}
+              className="scroll-mt-24"
+            >
               <h2 className="text-lg font-bold text-[#0a1317]">{page.sectionHeadings[idx]}</h2>
               <p className="mt-2">{text}</p>
+              {page.sectionLinks?.[idx] && (
+                <ul className="mt-3 space-y-2">
+                  {page.sectionLinks[idx].map((link) => (
+                    <li key={link.href}>
+                      <a href={link.href} className="font-semibold underline underline-offset-4 hover:text-(--color-charcoal)">
+                        {link.label}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              )}
             </section>
           ))}
         </div>

@@ -2,6 +2,7 @@ import { describe, it, expect } from 'vitest';
 import {
   GUIDE_ARTICLES,
   formatReadingTime,
+  getGuideBySlug,
   getGuideCoverImage,
   getLocalizedCategory,
   getRelatedGuides,
@@ -9,7 +10,7 @@ import {
 import { PUBLIC_LOCALES } from '@/lib/i18n/messages';
 
 describe('GUIDE_ARTICLES', () => {
-  it('should provide at least 15 original articles for AdSense readiness', () => {
+  it('should keep at least 15 guides in the published collection', () => {
     expect(GUIDE_ARTICLES.length).toBeGreaterThanOrEqual(15);
   });
 
@@ -24,16 +25,10 @@ describe('GUIDE_ARTICLES', () => {
         expect(article.title[locale].trim().length).toBeGreaterThan(5);
         expect(article.summary[locale].trim().length).toBeGreaterThan(10);
         expect(article.sections[locale].length).toBeGreaterThanOrEqual(5);
-        const minSectionLen = 220;
-        const minTotalLen = 1500;
-        let totalLength = 0;
         for (const sec of article.sections[locale]) {
           expect(sec.heading.trim().length).toBeGreaterThan(3);
-          const bodyLen = sec.body.trim().length;
-          expect(bodyLen).toBeGreaterThanOrEqual(minSectionLen);
-          totalLength += bodyLen;
+          expect(sec.body.trim().length).toBeGreaterThan(0);
         }
-        expect(totalLength).toBeGreaterThanOrEqual(minTotalLen);
       }
 
       const cover = getGuideCoverImage(article.slug);
@@ -44,6 +39,37 @@ describe('GUIDE_ARTICLES', () => {
       uniqueCovers.add(cover);
     }
     expect(uniqueCovers.size).toBe(GUIDE_ARTICLES.length);
+  });
+
+  it.each([
+    {
+      slug: 'korea-duty-free-and-tax-refund-tips',
+      urls: [
+        'https://english.visitkorea.or.kr/svc/contents/infoHtmlView.do?vcontsId=248765',
+        'https://www.airport.kr/ap_en/1425/subview.do',
+        'https://www.airport.kr/ap_en/1531/subview.do',
+        'https://airinfo.airport.kr/ap_en/1468/subview.do',
+      ],
+    },
+    {
+      slug: 'airport-liquid-rules-and-packing-kbeauty',
+      urls: [
+        'https://airinfo.airport.kr/ap_en/1433/subview.do',
+        'https://airinfo.airport.kr/ap_en/1468/subview.do',
+        'https://www.airport.kr/ap_en/1425/subview.do',
+      ],
+    },
+  ])('includes official sources with localized labels for $slug', ({ slug, urls }) => {
+    const sources = getGuideBySlug(slug)?.sources ?? [];
+
+    expect(sources.map(({ href }) => href)).toEqual(expect.arrayContaining(urls));
+    expect(new Set(sources.map(({ href }) => href)).size).toBe(sources.length);
+
+    for (const source of sources) {
+      for (const locale of PUBLIC_LOCALES) {
+        expect(source.label[locale]?.trim(), `${source.href} (${locale})`).toBeTruthy();
+      }
+    }
   });
 
   it('should spread publishedAt dates across the past month instead of a single day', () => {

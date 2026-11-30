@@ -1,13 +1,13 @@
 import type { MetadataRoute } from 'next';
 import { PUBLIC_LOCALES, type PublicLocale } from '@/lib/i18n/messages';
 import { buildLocaleAlternates } from '@/lib/seo/metadata';
+import { getChannelEditorial, HOME_EDITORIAL_UPDATED_AT } from '@/lib/content/channel-editorial';
 import { GUIDE_ARTICLES, getGuideCoverImage } from '@/lib/content/guides';
-import { LEGAL_LAST_UPDATED, LEGAL_SLUGS } from '@/lib/content/legal-pages';
+import { getLegalPage, LEGAL_SLUGS } from '@/lib/content/legal-pages';
 import { readChannelSnapshot } from '@/lib/storage/json-store';
 
 const CHANNELS = ['lottedfs', 'missha', 'daisomall'] as const;
-const FIXED_SITE_MODIFIED = new Date('2026-11-14T00:00:00.000Z');
-const LEGAL_MODIFIED = new Date(`${LEGAL_LAST_UPDATED}T00:00:00.000Z`);
+const GUIDES_INDEX_PUBLISHED_AT = new Date('2026-11-14');
 
 function buildSitemapEntry(
   locale: PublicLocale,
@@ -31,43 +31,42 @@ function buildSitemapEntry(
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const entries: MetadataRoute.Sitemap = [];
 
-  const channelDates = new Map<(typeof CHANNELS)[number], Date>();
-  const channelImages = new Map<(typeof CHANNELS)[number], string[]>();
-  for (const channel of CHANNELS) {
-    const snapshot = await readChannelSnapshot('published', channel);
-    const modified = snapshot?.published_at
-      ? new Date(snapshot.published_at)
-      : FIXED_SITE_MODIFIED;
-    channelDates.set(channel, modified);
-    const imgs = (snapshot?.items ?? [])
-      .slice(0, 20)
-      .map((item) => item.image_url)
-      .filter((url): url is string => Boolean(url));
-    channelImages.set(channel, imgs);
-  }
+  const channelEntries = await Promise.all(
+    CHANNELS.map(async (channel) => {
+      const snapshot = await readChannelSnapshot('published', channel);
+      const publishedAt = new Date(snapshot?.published_at ?? 0);
+      const editorialUpdatedAt = new Date(getChannelEditorial(channel).updatedAt);
+      const lastModified = publishedAt > editorialUpdatedAt ? publishedAt : editorialUpdatedAt;
+      const images = (snapshot?.items ?? [])
+        .slice(0, 20)
+        .map((item) => item.image_url)
+        .filter((url): url is string => Boolean(url));
+      return { channel, lastModified, images };
+    })
+  );
 
-  const latestChannelDate = Array.from(channelDates.values()).reduce(
-    (latest, cur) => (cur.getTime() > latest.getTime() ? cur : latest),
-    FIXED_SITE_MODIFIED
+  const latestHomeDate = channelEntries.reduce(
+    (latest, { lastModified }) => (lastModified > latest ? lastModified : latest),
+    new Date(HOME_EDITORIAL_UPDATED_AT)
   );
 
   const latestGuideDate = GUIDE_ARTICLES.reduce((latest, article) => {
-    const dt = new Date(article.publishedAt);
+    const dt = new Date(article.updatedAt ?? article.publishedAt);
     return dt.getTime() > latest.getTime() ? dt : latest;
-  }, FIXED_SITE_MODIFIED);
+  }, GUIDES_INDEX_PUBLISHED_AT);
 
   for (const locale of PUBLIC_LOCALES) {
-    entries.push(buildSitemapEntry(locale, '', latestChannelDate, 'weekly', 1.0));
+    entries.push(buildSitemapEntry(locale, '', latestHomeDate, 'weekly', 1.0));
 
-    for (const channel of CHANNELS) {
+    for (const { channel, lastModified, images } of channelEntries) {
       entries.push(
         buildSitemapEntry(
           locale,
           `/channel/${channel}`,
-          channelDates.get(channel) ?? FIXED_SITE_MODIFIED,
+          lastModified,
           'weekly',
           0.9,
-          channelImages.get(channel)
+          images
         )
       );
     }
@@ -79,7 +78,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         buildSitemapEntry(
           locale,
           `/guides/${guide.slug}`,
-          new Date(guide.publishedAt),
+          new Date(guide.updatedAt ?? guide.publishedAt),
           'monthly',
           0.7,
           [getGuideCoverImage(guide.slug)]
@@ -88,7 +87,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     }
 
     for (const legal of LEGAL_SLUGS) {
-      entries.push(buildSitemapEntry(locale, `/legal/${legal}`, LEGAL_MODIFIED, 'yearly', 0.3));
+      const modified = new Date(getLegalPage(legal, locale).lastUpdated);
+      entries.push(buildSitemapEntry(locale, `/legal/${legal}`, modified, 'yearly', 0.3));
     }
   }
 

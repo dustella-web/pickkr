@@ -1,4 +1,10 @@
 import type { GuideArticle } from './guides';
+import {
+  INCHEON_DUTY_FREE_SOURCE,
+  INCHEON_TAX_REFUND_SOURCE,
+  INCHEON_TRANSFER_SOURCE,
+  KOREA_TAX_REFUND_SOURCE,
+} from './guide-sources';
 
 export const GUIDE_ARTICLES_PART1: GuideArticle[] = [
   {
@@ -112,8 +118,10 @@ export const GUIDE_ARTICLES_PART1: GuideArticle[] = [
   {
     slug: 'korea-duty-free-and-tax-refund-tips',
     publishedAt: '2026-11-07',
+    updatedAt: '2026-11-19',
+    sources: [KOREA_TAX_REFUND_SOURCE, INCHEON_TAX_REFUND_SOURCE, INCHEON_DUTY_FREE_SOURCE, INCHEON_TRANSFER_SOURCE],
     category: 'Travel Guide',
-    readingMinutes: 8,
+    readingMinutes: 3,
     title: {
       en: 'How Tax-Free & Duty-Free K-Beauty Shopping Works in Korea',
       ja: '韓国コスメの免税（タックスリファンド）と空港受け取り完全ガイド',
@@ -121,98 +129,98 @@ export const GUIDE_ARTICLES_PART1: GuideArticle[] = [
       'zh-TW': '韓國買美妝退稅與免稅店機場提貨全流程指南',
     },
     summary: {
-      en: 'Save 7–10% on road-shop purchases with instant tax refunds and learn how online duty-free airport pickup saves luggage space.',
-      ja: '路面店での即時還付（タックスフリー）の条件と、免税店の空港ピックアップを賢く使うコツを紹介します。',
-      'zh-CN': '详解韩国路面店即时退税门槛与乐天免税店线上预订、机场提货的省钱省力技巧。',
-      'zh-TW': '詳解韓國路面店即時退稅門檻與樂天免稅店線上預訂、機場提貨的省錢省力技巧。',
+      en: 'Use your passport at a participating shop, check the instant-refund limits, and plan airport pickup around any transfer screening.',
+      ja: '対象店での即時還付の条件、出国時の免税品受け取り、乗り継ぎ空港での液体物の注意点をまとめました。',
+      'zh-CN': '了解参与门店的即时退税条件、出境时的机场免税提货流程，以及转机时携带液体要核对的规定。',
+      'zh-TW': '了解合作門市的即時退稅條件、出境時的機場免稅品取貨方式，以及轉機攜帶液體前要查的規定。',
     },
     sections: {
       en: [
         {
-          heading: '1. Instant Tax Refund at Street Shops (15,000 KRW+)',
-          body: 'Always carry your physical passport when shopping at MISSHA or major beauty stores; mobile photos are usually rejected. Single receipts of 15,000 KRW or more qualify for instant tax deduction right at checkout, saving roughly 7–9% immediately without having to scan receipts at airport kiosks later.',
+          heading: '1. Check Whether the Store Offers an Immediate Refund',
+          body: 'At a participating store, ask before paying whether your purchase qualifies for an immediate tax refund. Show your passport so the cashier can check your eligibility. Check the amount deducted at checkout and keep the receipt. A general Tax Free sign may also mean the shop issues a voucher for you to claim later.',
         },
         {
-          heading: '2. Duty-Free Pre-Order & Incheon Airport Pickup',
-          body: 'Items bought at Lotte Duty Free downtown or through the duty-free app are delivered directly to the airport pickup desk past security. Because you receive your sealed STEB bags inside the airside departure hall, you do not have to pack heavy serum bottles in checked luggage or worry about 100ml cabin limits.',
+          heading: '2. Reserve Duty-Free Cosmetics for Airport Pickup',
+          body: 'When you order from a Korean duty-free store for departure pickup, use the passport and flight details from your booking. Check the pickup location and instructions on your order confirmation. Keep your exchange voucher, physical passport and boarding pass accessible, and collect the order before boarding.',
         },
         {
-          heading: '3. Common Mistakes to Avoid Before Departure',
-          body: 'Check your flight departure terminal carefully when placing online duty-free orders, as Incheon Terminal 1, Terminal 2, and Concourse gates have separate pickup counters. Arrive at the airport at least 30 minutes earlier than usual during peak morning or evening waves, since duty-free pickup lines can take 15–25 minutes.',
+          heading: '3. Choose a Pickup Plan for Your Departure Terminal',
+          body: 'Check the terminal and pickup counter on your voucher before you leave for the airport. If your flight changes, contact the seller to confirm how to amend the order. Compare the cost per full-size item when a duty-free gift set looks cheaper than buying a single product at a city shop.',
         },
         {
-          heading: '4. Instant Refund Caps vs. Airport Kiosk Refund',
-          body: 'Instant tax deduction at street shops typically applies per single transaction between 15,000 KRW and 1,000,000 KRW, up to a total trip cap of 5,000,000 KRW. If you make a larger purchase or visit a store without an instant terminal, ask for a Global Blue or Global Tax Free slip and scan your passport at the airport kiosk before security.',
+          heading: '4. Know the Instant Refund Caps and the Airport Alternative',
+          body: 'At participating shops, an immediate refund requires a transaction of at least KRW 15,000 and under KRW 1,000,000. Eligible purchases using immediate refunds may total up to KRW 5,000,000 during your trip. A KRW 1,000,000 purchase reaches the single-transaction cutoff. Ask the store for a refund voucher if you are using the airport process. Keep your passport, voucher and unused purchases accessible until any required customs check is complete.',
         },
         {
-          heading: '5. Transit Flight Rules for Sealed Duty-Free Liquids',
-          body: 'If you have a connecting flight on your way home, keep your airport-picked-up duty-free serums inside the clear tamper-evident STEB bag with the original receipt clearly visible inside, and never open the seal until you reach your final destination. Most international transfer security checkpoints accept properly sealed STEB bags, whereas opened bags risk liquid confiscation.',
+          heading: '5. Check Transfer Rules Before Buying Large Liquids',
+          body: 'Check the transfer airport’s screening rules with your airline before ordering a full-size toner or serum. Keep duty-free liquids in the original tamper-evident bag with the receipt and leave it sealed through your transfers. Screening rules can differ by airport, and a sealed bag may still be refused at a transfer checkpoint.',
         },
       ],
       ja: [
         {
-          heading: '1. 路面店での即時免税（15,000ウォン以上・パスポート原本必須）',
-          body: 'ミシャやオリーブヤングなどの路面店で買い物をする際は、必ずパスポートの原本を持参してください（スマホ写真やコピーでは断られるケースがほとんどです）。1回の会計が15,000ウォン以上であれば、レジでその場から約7〜9%相当の税金（付加価値税10%から手数料を引いた額）が即時差し引かれます。空港での還付手続きが不要になるだけでなく、購入品を手荷物でも預け荷物でも自由にパッキングできるのが大きな利点です。さらに小額購入を複数回に分けるより、同じ店舗で15,000ウォン以上にまとめて会計した方が毎回確実に免税対象となり、レシート管理の手間も省けます。なお即時免税レジは店舗によって対応状況が異なるため、入店時に「TAX FREE」の表示を確認しておくと安心です。',
+          heading: '1. 会計前に即時還付の対応を確認する',
+          body: '買い物の前に、店頭のTax Free表示を目印に即時還付を利用できるか店員に確認します。対象店舗ではパスポートを提示して条件を確認してもらい、会計時に実際の還付額を確認しましょう。Tax Freeの表示があっても、後で還付を受けるための書類を発行する方式の店舗もあります。会計後はレシートと還付書類を一緒に保管しておくと、出国時に提示しやすくなります。',
         },
         {
-          heading: '2. 免税店のオンライン予約＆出国時空港受け取りのメリット',
-          body: 'ロッテ免税店の市内店舗やオンラインアプリで購入した韓国コスメは、出国審査を通過した後の制限エリア内にある専用カウンターで受け取れます。100mlを超える大容量トナーやアンプル、ガラス瓶入りの高級セラムであっても保安検査後の受け渡しとなるため機内持ち込み制限の対象外となり、スーツケースの重量制限や液漏れリスクを減らせる点が旅行者に支持されています。またLCC利用で受託手荷物の重量枠が15kgまでと厳しい場合でも、免税受取品は機内持ち込みの手提げ袋として運べるため追加料金の節約につながります。さらに帰国日の朝までホテルで手ぶらに近い状態のまま観光でき、免税店のアプリ限定ポイントも活用できるのが魅力です。',
+          heading: '2. 出国時に受け取る免税品を予約する',
+          body: '空港受け取りの免税品を注文するときは、パスポートと予約情報のとおりに氏名やフライトを登録してください。注文確認書に記載されたカウンターで、搭乗前に商品を受け取ります。引換券とパスポート原本、搭乗券はすぐ提示できるようにしておきましょう。受け取ったら注文内容と照らし合わせ、違いがあればその場で係員に伝えてください。',
         },
         {
-          heading: '3. 空港受け取りで失敗しないための注意点',
-          body: 'オンライン免税店を注文する際は、利用航空会社の出発ターミナル（仁川第1ターミナル・第2ターミナル・コンコース搭乗棟）や便名を間違えないよう正確に入力しましょう。また、週末や午前・夕方の出発ピーク時間帯は受け取りカウンターに15〜25分ほどの行列ができるため、搭乗時刻より30〜40分ほど余裕を持って出国審査を済ませ、モバイル引換券とパスポートを手元に用意しておくとスムーズです。受け取り後はその場で商品点数と破損の有無を確認し、フライト遅延やゲート変更の掲示板にも注意を払いましょう。特に搭乗棟（コンコース）出発便はシャトルトレイン移動が必要なため、さらに15分ほど余分に見積もっておくと安心です。受取カウンターの場所は事前に地図で確認しておきましょう。',
+          heading: '3. 出発ターミナルに合わせて受け取りを計画する',
+          body: '空港に向かう前に引換券の受取場所と出発ターミナルを照らし合わせましょう。フライトを変更した場合は、購入した免税店に連絡して受取先や注文情報の変更方法を確認してください。免税セットと街中で売られている単品のどちらが安いかを比べるときは、試供品と現品を分け、現品の本数と容量をそれぞれ確認すると適切に比較できます。',
         },
         {
-          heading: '4. 即時還付の上限額と空港キオスク還付の使い分け',
-          body: '路面店のレジ即時還付には「1回あたり15,000〜1,000,000ウォン未満」「1回の韓国滞在あたり合計5,000,000ウォンまで」という上限ルールがあります。高額購入や即時還付非対応の店舗では、Global BlueやGlobal Tax Freeの免税書類を発行してもらい、空港の自動還付機（キオスク）でパスポートとレシートを読み取らせて手続きを行います。一定額以上の還付時は税関カウンターでの現物確認を求められる場合もあるため、対象商品はスーツケースに預ける前に空港で手続きを済ませるのが鉄則です。還付方法は現金（ウォン・円など）とカード返金から選べますが、少額なら手数料差の少ないカード返金やキオスク現金受け取りが便利です。',
+          heading: '4. 即時還付の上限と空港での還付手続き',
+          body: '対象店の即時還付は1回の会計が15,000ウォン以上、1,000,000ウォン未満で、滞在中の対象購入額は合計5,000,000ウォン以下です。たとえば1回の会計がちょうど1,000,000ウォンなら即時還付の対象外です。空港での還付を利用する場合は店舗で還付書類を受け取り、必要な税関確認が終わるまでパスポート、書類、未使用の商品を取り出せるようにしておきましょう。',
         },
         {
-          heading: '5. 乗り継ぎ便がある場合の免税密封袋（STEB）ルール',
-          body: '帰国時に経由便を利用する場合は、空港カウンターで受け取った液体コスメの不正開封防止袋（STEB）を最終目的地に着くまで絶対に開封しないでください。購入レシートが透明袋の内側から確認できる状態でしっかり密封されていれば、多くの国際線乗り継ぎ保安検査でも100ml超の液体として通過が認められますが、一度でも封を切ると没収対象になるため注意が必要です。かさばる化粧箱を空港のゴミ箱に捨てたくなることもありますが、乗り継ぎがある旅程では開封せずそのまま持ち帰る方が安全です。なお受託手荷物へ入れ直せる乗り継ぎ空港でない限り、手荷物内のSTEB袋は検査員に見やすい位置へ入れておくと通過がスムーズです。',
+          heading: '5. 大容量の液体は乗り継ぎ規則を確認する',
+          body: '大容量の化粧水や美容液を予約する前に、経由地の保安検査で免税品の液体が認められるか、航空会社に確認してください。免税品は購入時の不正開封防止袋にレシートと一緒に入れたまま、乗り継ぎ中も開封しないようにしましょう。経由地の規則によっては封が閉じていても持ち込めない場合があるため、手荷物に入れられる量と航空会社の手荷物条件も確認してください。',
         },
       ],
       'zh-CN': [
         {
-          heading: '1. 路面店满 15,000 韩元即买即退（务必带护照原件）',
-          body: '在谜尚、Olive Young 等品牌门店消费时请务必随身携带护照原件，绝大多数门店会拒绝护照照片或电子证件。只要单笔消费满 15,000 韩元，收银员就会直接在结账总额中扣除约 7%–9% 的净退税额（10% 增值税扣除手续费）。这样既能当场省钱，又无需把所有单据留到机场排长队退税，买完即可自由装入托运行李箱，非常适合高频零散采购。建议尽量把同店想买的面膜与防晒凑到一笔结满 15,000 韩元，避免分开买单低于门槛而白白损失退税资格。另外部分小型独立美妆店或百货专柜并不支持收银台直退，进店前先留意门口是否有 TAX FREE 即时退税标识，或者结账时主动询问店员“Tax Refund”最稳妥。如果忘记带护照，少数门店也支持先领纸质退税单后续去机场办理。',
+          heading: '1. 结账前确认门店是否提供即时退税',
+          body: '在参与退税的门店，付款前先询问能否直接在柜台办理，出示护照供店员核对资格，再确认本次结账实际扣减的金额。店铺贴有 Tax Free 标识，也可能采用先付款、之后凭退税凭证申请的方式。结账后请把购物小票和退税凭证留在同一个易取的位置。',
         },
         {
-          heading: '2. 免税店市区或线上下单、机场出境提货',
-          body: '在乐天免税店市区门店或官方线上商城购买的护肤品与双支装礼盒，统一在机场过完出境安检后的隔离区提货点领取。由于商品装在标准防拆免税密封袋（STEB）中且已在安检之后领取，即使购买 200ml 以上的大瓶爽肤水或玻璃瓶精华，也不受 100ml 随身液体限制，还能彻底解放托运行李额度和防摔空间，特别适合回程行李紧张的旅客。对于搭乘廉价航空、托运额度仅有 15 公斤的游客来说，把重磅面霜放在机场免税提货区领取是最省运费的办法；而且市中心逛街时也不用一路拎着沉甸甸的护肤礼盒，在首尔最后一天也能轻松轻装打卡咖啡店与景点。线上商城还经常发放会员积分与限时折上折券，实付往往比市区专柜更低，下单前对比一下汇率会更划算。',
+          heading: '2. 预订出境时在机场领取的免税商品',
+          body: '预订出境提货的免税商品时，请按护照和行程单填写姓名及航班信息。查阅订单或提货凭证，确认出境后应前往哪个柜台，并在登机前完成提货。将提货凭证、护照原件和登机牌放在手边。在取货柜台核对商品数量和规格，如有差异请当场向工作人员提出。',
         },
         {
-          heading: '3. 机场提货前必须核对的细节与时间预留',
-          body: '在线下单时请反复核对回程航班号以及仁川机场 T1 航站楼、T2 航站楼或卫星登机楼信息，一旦选错航站楼将无法跨区提货。遇到周末、节假日或早晚出境高峰期，免税品提货柜台取号排队通常需要 15–25 分钟，建议至少比平时提前 30–40 分钟过安检进入候机区，并提前打开手机里的提货二维码与护照方便核验。领货后请当场核对商品件数与外盒是否完好，再抓紧前往登机口以免错过登机广播。如果你的登机口位于需要搭乘机场摆渡小火车前往的卫星登机楼（Concourse），还应额外多预留 15 分钟交通与排队时间，避免领完货后一路狂奔赶飞机。提货点通常按品牌或订单号分区叫号，取号后注意抬头看电子屏提示以免过号重排。',
+          heading: '3. 按出发航站楼安排提货',
+          body: '出发前请核对提货凭证上的柜台与航站楼。如果航班变动，请联系免税店确认如何修改订单和提货安排。比较机场免税套装与市区单品时，可先区分正装和赠品，再核对正装的件数及总容量。若只需要一件，也要将套装的实际支出与购买单品的价格比较。',
         },
         {
-          heading: '4. 门店即时退税限额与机场自助机退税补充说明',
-          body: '街头门店即买即退通常要求单笔消费在 15,000 至 1,000,000 韩元之间，且单次赴韩期间累计即时退税消费总额不超过 5,000,000 韩元。如果单笔购买昂贵美容仪或遇到未开通即时退税的门店，记得向店员索取 Global Blue 或 Global Tax Free 退税单，在机场托运前先到自助退税机扫描护照登记，部分高额退税单还需前往海关柜台抽验实物。因此在打包行李时，最好把需要机场退税的高价商品放在箱子最上层方便开箱查验。机场退税支持原路退回信用卡、支付宝或现场领取韩元/外币现金，若选现金退税可在过完安检后的登机区柜台领取，建议提前算好汇率差再决定领取哪种币种，同时保留所有退税回执单直至款项入账，避免后续核对漏掉退款。',
+          heading: '4. 即时退税上限与机场退税方案',
+          body: '参与门店的即时退税要求单笔消费满 15,000 韩元且低于 1,000,000 韩元；同一次停留中，获即时退税的购物金额合计不超过 5,000,000 韩元。单笔刚好 1,000,000 韩元已达到上限，无法即时办理。选择机场退税时请在门店索取凭证，并将护照、凭证和未使用商品放在方便取出的位置，直至完成所需的海关查验。',
         },
         {
-          heading: '5. 需要中转联程航班时的免税密封袋注意事项',
-          body: '如果回程不是直飞而是需要在第三地机场中转，切记保持机场提货处发放的透明防拆密封袋（STEB）全程封口完好，且购物小票必须清晰朝外留在袋内可见位置。抵达最终目的地前千万不要为了省空间而拆袋分装，因为只要密封条被撕开，在转机二次安检时超过 100ml 的液体精华与面霜几乎都会被当场没收。哪怕觉得原装礼盒占地方，有中转行程时也务必忍住不要在机场拆盒整理；此外如果两段航程非联程且需要提取托运行李重新办理值机，建议直接在转机重新托运前把免税液体稳妥装入托运箱内更保险。提货时也可请工作人员帮忙用更结实的提袋套好，避免拎行途中袋身破损，过中转安检时记得主动把密封袋单独拿出来配合查验，让整趟转机过程顺利无阻。',
+          heading: '5. 预订大容量液体前先确认转机规定',
+          body: '购买大瓶爽肤水或精华前，请向航空公司确认中转机场是否允许相关免税液体通过安检。请保留防拆密封袋和袋内购物小票，转机期间避免拆封。各机场安检规定不同，即使密封完好，也可能在中转安检时无法通过。另请确认航空公司的随身行李额度。',
         },
       ],
       'zh-TW': [
         {
-          heading: '1. 路面店滿 15,000 韓元現場退稅（務必攜帶護照正本）',
-          body: '在品牌門市或 Olive Young 等美妝店採購時請務必隨身攜帶護照正本，多數櫃檯不接受手機翻拍畫面或影本。只要單筆消費滿 15,000 韓元即可於結帳時直接折抵約 7%～9% 淨退稅額（10% 增值稅扣除服務手續費），不必額外收集單據到機場退稅機掃描排隊，買完也能直接安心打包進託運行李，對行程緊湊的自由行旅客最省時。建議將同店欲購的面膜與防曬湊滿 15,000 韓元一次結帳，才不會因拆單未達門檻而錯失退稅優惠。此外部分獨立小店或百貨專櫃未提供收銀台現折，進店前可先確認門口是否有 TAX FREE 即時退稅標示，結帳時主動出示護照最保險；若當下真的忘記帶護照，部分門市仍可開立紙本退稅單供離境時在機場補辦。',
+          heading: '1. 結帳前確認門市是否支援即時退稅',
+          body: '在合作門市付款前先詢問能否直接在櫃檯辦理，出示護照供店員查驗資格，並確認本次結帳實際扣抵的金額。店家貼有 Tax Free 標誌，也可能採先付款、之後憑退稅憑證申請的方式。結帳後請把收據與退稅憑證放在同一個方便取用的位置。',
         },
         {
-          heading: '2. 免稅店市區下單、機場出境後提貨優勢',
-          body: '於樂天免稅店市區店或線上平台選購的保養禮盒，會配送至出境安檢後的機場提貨櫃檯。因為是在過完安檢後領取並附有免稅專用防拆封口包裝（STEB），就算購買 200ml 以上的大瓶化妝水或玻璃瓶精華液也能直接手提登機，完全不佔用回程託運行李箱重量與防撞空間，非常適合回程戰利品爆滿的旅人。尤其搭乘廉價航空託運限重僅 15 公斤時，將重量較沉的雙入乳霜改為機場免稅提貨能省下不少超重費；而且在首爾市區逛街時也不用提著大包小包走一整天，最後一天前往機場前依然能輕鬆跑景點。線上商城還經常推出會員點數與限定折價券，實付金額往往比市區門市更具競爭力，下單前比一下匯率會更划算，省下的預算還能多買幾盒面膜或防曬補貨。',
+          heading: '2. 預訂出境時在機場領取的免稅品',
+          body: '預訂出境取貨的免稅商品時，請按照護照和訂位紀錄填寫姓名及航班。核對訂單或取貨憑證上的櫃檯，並在登機前完成取貨。將取貨憑證、護照正本與登機證放在手邊。領貨時核對件數與商品規格，如有差異可當場向櫃檯反映。',
         },
         {
-          heading: '3. 領貨前要注意的航廈核對與排隊時間',
-          body: '線上下單時務必確認回程航班所屬的仁川第一航廈、第二航廈或衛星登機廊資訊，填錯航廈將無法現場調貨領取。逢連假或早晚熱門航班時段，機場提貨處抽號排隊可能需要 15～25 分鐘，建議至少提早 30～40 分鐘完成出境手續，並先將提貨條碼截圖與護照備妥，能大幅縮短現場等候時間。領到免稅品後請於櫃檯旁立刻清點件數與確認商品無破損，再從容前往登機門候機。若你的登機門位在需要搭乘接駁電車前往的衛星登機廊（Concourse），建議再多預留 15 分鐘移動時間，才不會領完貨後一路趕著登機；現場取號後也別忘了留意電子看板的叫號進度，避免過號重新排隊浪費時間，早點到機場也能順便逛逛候機區免稅店並預留充裕登機時間，返程更從容不迫又安心。',
+          heading: '3. 依出發航廈安排取貨',
+          body: '前往機場前請對照取貨憑證上的櫃檯與出發航廈。若航班異動，請聯絡免稅店確認如何更新訂單及取貨安排。比較機場免稅套組與市區單品時，先區分正貨與贈品，再確認正貨件數及總容量。若只需要一件，同時比較購買套組與單品的實際支出。',
         },
         {
-          heading: '4. 現場即時退稅額度上限與機場退稅機併用規則',
-          body: '門市現場即時退稅通常適用於單筆 15,000 至未滿 1,000,000 韓元之消費，且單趟旅遊累計現場退稅消費上限為 5,000,000 韓元。若單筆超過門檻或遇到未支援現場折抵的店家，請務必索取退稅單並於機場託運前至自助退稅機台掃描護照登記，若退稅金額較高則需依螢幕指示前往海關櫃檯查驗商品。打包時建議將需走機場人工退稅的高單價保養品置於行李箱最上層，方便海關快速核對。機場退稅可選擇退回原信用卡或於過完安檢後的管制區領取韓元或外幣現金，依個人需求自由選擇即可，領取現金前也可先留意櫃檯公告匯率，再決定領哪一種幣別最划算，以免匯差吃掉原本的退稅回饋，領完記得核對金額並保留收據直到返國確認入帳為止，保障自身權益不吃虧，讓退稅回饋真正落袋。',
+          heading: '4. 即時退稅上限與機場退稅方式',
+          body: '合作門市的即時退稅適用於單筆滿 15,000 韓元且低於 1,000,000 韓元的交易，一次停留期間適用即時退稅的購物金額合計不得超過 5,000,000 韓元。單筆剛好 1,000,000 韓元已達上限，無法即時辦理。若改用機場退稅，請在門市索取憑證，並將護照、憑證及未使用商品放在方便取用的位置，直到完成所需的海關查驗。',
         },
         {
-          heading: '5. 搭轉機航班時的免稅密封袋（STEB）攜帶須知',
-          body: '若返程需在中途機場轉機，於首爾機場領取的免稅保養品務必保持透明防拆密封袋（STEB）完整密封，千萬不可為了整理隨身包而提前拆封試用，並確認購物收據朝外清晰可見。只要紅色或藍色封條未破損，多數國際轉機安檢都能順利放行超過 100ml 的免稅液體商品，一旦拆封就可能面臨沒收風險。即使覺得外盒佔空間，只要行程包含轉機就千萬別在機場拆袋分裝；若兩段航班並非聯程且會在轉機點領出託運行李重新報到，建議在第二次託運前直接將免稅液體裝入行李箱最萬無一失。領貨時也可請店員加套較厚實的提袋，避免提行途中破損，過轉機安檢時記得主動將密封袋單獨取出配合檢查，流程會更順暢且安心無虞，順利帶回台灣不踩雷，省下不少麻煩與風險，旅途更安心。',
+          heading: '5. 預訂大容量液體前先查轉機規定',
+          body: '購入大瓶化妝水或精華液前，請向航空公司確認轉機機場是否允許該免稅液體通過安檢。保留原本的防拆密封袋與袋內收據，轉機期間也請避免拆封。各機場安檢規定不同，密封袋完整仍有可能無法通過轉機安檢。也請一併確認航空公司的隨身行李額度。',
         },
       ],
     },

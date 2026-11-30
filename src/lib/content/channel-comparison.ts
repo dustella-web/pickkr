@@ -49,14 +49,14 @@ const COMPARISON_DATA: Record<PublicLocale, ChannelComparisonData> = {
       {
         channel: 'missha',
         priceTier: '8,000–35,000 KRW',
-        taxBenefit: 'Instant VAT refund at Myeongdong/Hongdae (≥15,000 KRW)',
+        taxBenefit: 'Ask the store about immediate tax refunds',
         bestFor: 'BB creams, cushions, artemisia calming care',
         pickupTip: 'Bring your physical passport for immediate tax deduction at checkout.',
       },
       {
         channel: 'daisomall',
         priceTier: '1,000–5,000 KRW',
-        taxBenefit: 'Tax refund available at select tourist stores (≥15,000 KRW)',
+        taxBenefit: 'Ask the branch whether tax refunds are available',
         bestFor: 'Cleansing tools, rice cleansers, budget souvenirs',
         pickupTip: 'Visit multi-floor Myeongdong or Hongdae flagship stores for stock.',
       },
@@ -83,14 +83,14 @@ const COMPARISON_DATA: Record<PublicLocale, ChannelComparisonData> = {
       {
         channel: 'missha',
         priceTier: '8,000〜35,000ウォン',
-        taxBenefit: '15,000ウォン以上でパスポート即時免税',
+        taxBenefit: '即時還付の有無は店舗に確認',
         bestFor: 'BBクリーム・クッション・ヨモギ鎮静ケア',
         pickupTip: '明洞・弘大などの路面店では会計時にパスポート提示が必須。',
       },
       {
         channel: 'daisomall',
         priceTier: '1,000〜5,000ウォン',
-        taxBenefit: '観光エリア大型店で15,000ウォン以上免税対象',
+        taxBenefit: '還付の有無は利用店舗に確認',
         bestFor: '洗顔ツール・お米クレンザー・ばらまき土産',
         pickupTip: '明洞駅店・弘大2号店など大型フラッグシップ店が品揃え豊富。',
       },
@@ -117,14 +117,14 @@ const COMPARISON_DATA: Record<PublicLocale, ChannelComparisonData> = {
       {
         channel: 'missha',
         priceTier: '8,000–35,000 韩元',
-        taxBenefit: '单笔满 15,000 韩元支持门店即时退税',
+        taxBenefit: '请向门店确认是否支持即时退税',
         bestFor: '大红 BB 霜、气垫底妆、艾草舒缓系列',
         pickupTip: '明洞、弘大门店结账时出示护照原件即可直接扣除税额。',
       },
       {
         channel: 'daisomall',
         priceTier: '1,000–5,000 韩元',
-        taxBenefit: '部分游客热门大型门店满 15,000 韩元可退税',
+        taxBenefit: '请向计划前往的门店确认退税服务',
         bestFor: '洁面海绵、硅胶刷、平价伴手礼小样',
         pickupTip: '推荐前往明洞站 12 层大创或弘大旗舰店，热门美妆断货较少。',
       },
@@ -151,14 +151,14 @@ const COMPARISON_DATA: Record<PublicLocale, ChannelComparisonData> = {
       {
         channel: 'missha',
         priceTier: '8,000–35,000 韓元',
-        taxBenefit: '單筆滿 15,000 韓元享門市即時退稅',
+        taxBenefit: '請向門市確認是否支援即時退稅',
         bestFor: '經典紅管 BB 霜、氣墊粉餅、艾草舒緩系列',
         pickupTip: '明洞、弘大門市結帳時出示護照正本即可現場折抵稅額。',
       },
       {
         channel: 'daisomall',
         priceTier: '1,000–5,000 韓元',
-        taxBenefit: '指定觀光區大型門市滿 15,000 韓元可退稅',
+        taxBenefit: '請向預計造訪的門市確認退稅服務',
         bestFor: '洗臉海綿、矽膠刷具、高 CP 值平價伴手禮',
         pickupTip: '建議前往明洞站多層樓旗艦店或弘大店，熱門彩妝保養補貨最齊全。',
       },
@@ -174,7 +174,7 @@ const FAQ_ITEMS: Record<PublicLocale, TravelerFaqItem[]> = {
     },
     {
       question: 'What is the minimum spend for instant VAT tax refund in Korea?',
-      answer: 'Foreign visitors can receive an instant tax refund at participating road shops (such as MISSHA or flagship tourist stores) on single purchases of 15,000 KRW or more when presenting a valid passport.',
+      answer: 'At participating stores, show your passport to confirm eligibility. An immediate refund applies to a transaction of at least KRW 15,000 and under KRW 1,000,000, with eligible purchases totaling at most KRW 5,000,000 during your stay.',
     },
     {
       question: 'Should I buy skincare at Lotte Duty Free or in Myeongdong road shops?',
@@ -192,7 +192,7 @@ const FAQ_ITEMS: Record<PublicLocale, TravelerFaqItem[]> = {
     },
     {
       question: '韓国の路面店で即時免税（Tax Refund）を受けるための最低金額は？',
-      answer: 'ミシャなどの対象店舗では、1回の会計が15,000ウォン以上の場合、レジでパスポート原本を提示するとその場で消費税分が割引される即時免税が利用できます。',
+      answer: '対象店舗でパスポートを提示し、条件を確認してください。即時還付は1回の会計が15,000ウォン以上、1,000,000ウォン未満で、滞在中の対象購入額の合計が5,000,000ウォン以下の場合に利用できます。',
     },
     {
       question: 'ロッテ免税店と明洞・弘大の路面店・ダイソーはどう使い分けるべき？',
@@ -210,7 +210,7 @@ const FAQ_ITEMS: Record<PublicLocale, TravelerFaqItem[]> = {
     },
     {
       question: '在韩国美妆门店享受即时退税的最低消费门槛是多少？',
-      answer: '在参与即时退税的韩国门店（如谜尚明洞/弘大店），单笔消费满 15,000 韩元即可在结账时出示护照原件直接减免税款。',
+      answer: '请在参与门店出示护照核对资格。即时退税适用于单笔满 15,000 韩元且低于 1,000,000 韩元的交易，同一次停留期间适用即时退税的购物金额合计不得超过 5,000,000 韩元。',
     },
     {
       question: '乐天免税店、谜尚门店和韩国大创各自适合买什么？',
@@ -228,7 +228,7 @@ const FAQ_ITEMS: Record<PublicLocale, TravelerFaqItem[]> = {
     },
     {
       question: '在韓國美妝門市辦理即時退稅的最低消費門檻是多少？',
-      answer: '在支援即時退稅的韓國門市（如 MISSHA 明洞／弘大店），單筆消費滿 15,000 韓元即可於結帳時出示護照正本直接扣除稅額。',
+      answer: '請在合作門市出示護照查驗資格。即時退稅適用於單筆滿 15,000 韓元且低於 1,000,000 韓元的交易，一次停留期間適用即時退稅的購物金額合計不得超過 5,000,000 韓元。',
     },
     {
       question: '樂天免稅店、MISSHA 門市與韓國大創應該怎麼搭配採購？',

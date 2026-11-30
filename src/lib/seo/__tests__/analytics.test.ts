@@ -54,8 +54,8 @@ describe('Google Analytics helpers', () => {
     const treeWithoutGa = (await LocaleLayout({
       children: 'test-child',
       params: Promise.resolve({ locale: 'en' }),
-    })) as { props: { children: { props: { children: unknown[] } } } };
-    const bodyWithoutGa = treeWithoutGa.props.children.props.children;
+    })) as { props: { children: [unknown, { props: { children: unknown[] } }] } };
+    const bodyWithoutGa = treeWithoutGa.props.children[1].props.children;
     const hasGaWhenUnset = bodyWithoutGa.some(
       (child) =>
         typeof child === 'object' &&
@@ -69,8 +69,8 @@ describe('Google Analytics helpers', () => {
     const treeWithGa = (await LocaleLayout({
       children: 'test-child',
       params: Promise.resolve({ locale: 'en' }),
-    })) as { props: { children: { props: { children: unknown[] } } } };
-    const bodyWithGa = treeWithGa.props.children.props.children;
+    })) as { props: { children: [unknown, { props: { children: unknown[] } }] } };
+    const bodyWithGa = treeWithGa.props.children[1].props.children;
     const gaElement = bodyWithGa.find(
       (child) =>
         typeof child === 'object' &&

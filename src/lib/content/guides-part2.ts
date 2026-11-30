@@ -1,4 +1,5 @@
 import type { GuideArticle } from './guides';
+import { INCHEON_LIQUID_SOURCE, INCHEON_TAX_REFUND_SOURCE, INCHEON_TRANSFER_SOURCE } from './guide-sources';
 
 export const GUIDE_ARTICLES_PART2: GuideArticle[] = [
   {
@@ -328,6 +329,8 @@ export const GUIDE_ARTICLES_PART2: GuideArticle[] = [
   {
     slug: 'airport-liquid-rules-and-packing-kbeauty',
     publishedAt: '2026-10-24',
+    updatedAt: '2026-11-19',
+    sources: [INCHEON_LIQUID_SOURCE, INCHEON_TRANSFER_SOURCE, INCHEON_TAX_REFUND_SOURCE],
     category: 'Travel Guide',
     readingMinutes: 7,
     title: {
@@ -337,20 +340,20 @@ export const GUIDE_ARTICLES_PART2: GuideArticle[] = [
       'zh-TW': '韓國美妝行李打包指南：登機液體規範與防漏防碎技巧',
     },
     summary: {
-      en: 'Avoid getting serums or sheet masks confiscated at security—know the 100ml carry-on rule vs. duty-free STEB bags.',
-      ja: 'せっかく買った化粧水やシートマスクが保安検査で没収されないための100mlルールとパッキング術を解説します。',
-      'zh-CN': '避免精华液或面膜在安检被没收：掌握 100ml 随身携带上限、托运防漏与免税袋封签规则。',
-      'zh-TW': '避免精華液或面膜在安檢被沒收：掌握 100ml 隨身攜帶上限、託運防漏與免稅密封袋規則。',
+      en: 'Pack cosmetics for an international departure from Incheon, and check what happens to duty-free liquids at a transfer checkpoint.',
+      ja: '仁川空港の国際線における液体物の持ち込みと、乗り継ぎ時に免税品を持ち運ぶ際の注意点をまとめました。',
+      'zh-CN': '了解从仁川乘国际航班时的随身液体限制，以及携带免税液体转机前需要确认的规定。',
+      'zh-TW': '了解從仁川搭乘國際航班時的隨身液體限制，以及攜帶免稅液體轉機前要查的規定。',
     },
     sections: {
       en: [
         {
-          heading: '1. The 100ml Carry-On Rule Applies to Gels & Creams Too',
-          body: 'Airport security classifies toners, lotions, cushion foundations, cleansing balms, and even thick creams as liquids/gels. Any street-bought item in a container larger than 100ml (even if half empty) must go into your checked suitcase, while carry-on containers under 100ml must fit inside a single 1-liter clear zip bag.',
+          heading: '1. The 100 mL Carry-On Rule Applies to Gels & Creams Too',
+          body: 'For international departures from Incheon, each carry-on container of liquid, spray or gel must hold 100 mL or less. Put them in a single clear, resealable bag of up to 1 L per person. The container’s capacity counts, so a half-empty 150 mL toner bottle still exceeds the limit. Pack it in checked luggage if the airline allows it.',
         },
         {
           heading: '2. Why Sheet Masks & Duty-Free STEB Bags Are Different',
-          body: 'Single sheet masks usually pass security in reasonable numbers, whereas 30-sheet bulk tubs soaked in essence may be flagged as liquids—so pack heavy mask boxes in checked bags. By contrast, full-size toners picked up after immigration at duty-free counters come in tamper-evident STEB bags with receipts inside and can be carried onto the plane.',
+          body: 'Incheon allows duty-free liquids in the designated tamper-evident bag. Keep the receipt in the bag and leave the seal intact through transfers. Ask your airline about any transfer airport before buying, since a sealed bag may be refused at another checkpoint. For a multi-pack of sheet masks or other items soaked in liquid, check with the airport or put them in checked luggage if permitted.',
         },
         {
           heading: '3. Leak-Proof & Glass-Bottle Wrapping Tricks',
@@ -361,18 +364,18 @@ export const GUIDE_ARTICLES_PART2: GuideArticle[] = [
           body: 'Pressed powder compacts, blushes, and solid stick balms count as solids and travel safely in carry-on totes—putting fragile eyeshadow palettes inside your cabin backpack actually protects them from baggage-handler drops. Liquid cushion foundations, however, can count toward liquid limits if inspectors check closely, so keep spare refills with your 1-liter zip bag or checked luggage.',
         },
         {
-          heading: '5. Final Hotel-Room Packing Checklist Before Checkout',
-          body: 'Before zipping your suitcase at the hotel, separate purchases into three zones: checked liquids sealed in zip bags inside soft clothing, fragile powders and solid cosmetics in your cabin bag, and airport duty-free pickup confirmation barcodes saved offline on your phone.',
+          heading: '5. Final Packing and Tax Refund Checklist',
+          body: 'Before leaving the hotel, separate liquids for checked baggage, fragile solid cosmetics for your cabin bag, and your duty-free pickup documents. If your checked bag contains items you plan to claim a tax refund for at Incheon, tell the airline at check-in and take back the tagged bag. Visit the departure hall kiosk. If the kiosk directs you to customs, show your passport, proof of purchase and the unopened, unused items. After clearance, drop the bag on the designated conveyor next to customs.',
         },
       ],
       ja: [
         {
-          heading: '1. 100mlルールはクリーム・ジェル・クッションファンデも対象',
-          body: '仁川・金浦などの保安検査では、化粧水だけでなく乳液・クリーム・クレンジングバーム・リキッドファンデーション・ヘアオイル・スリーピングマスクも液体・ジェル類として扱われます。路面店やオリーブヤングで買った100ml超（120ml洗顔フォーム、150mlトナー、100g超のジャー入りクリームなど）の容器は中身が残りわずかでも「容器の表示容量」で判定され機内持ち込み不可となり、その場で廃棄を求められるため必ず受託手荷物へ入れましょう。100ml以下のアイテムを持ち込む場合も、縦横20cm×20cm以下の1リットル透明ジッパー袋1枚（1人1袋まで）にジッパーが閉まる量だけ収める必要があり、機内で使う分以外は預け荷物にまとめるのが安心です。',
+          heading: '1. 100 mLルールはクリーム・ジェル・クッションファンデも対象',
+          body: '仁川空港を出発する国際線では、液体、スプレー、ジェルは1容器につき100 mL以下です。1人につき容量1 L以下の透明な密閉袋1枚にまとめ、袋が完全に閉まるようにします。容器に表示された容量で判断されるため、150 mLの化粧水は半分しか入っていなくても制限を超えます。航空会社が認める場合は受託手荷物に入れましょう。',
         },
         {
           heading: '2. シートマスクと免税密封袋（STEB）の扱い方',
-          body: '個包装のシートマスク（1枚25ml前後）は機内で使う数枚程度なら持ち込み可能ですが、30枚入りの大容量ボックス（エッセンス総量350ml以上）や水分量の多いハイドロゲルマスクのまとめ買い分は液体とみなされる場合があるため預け荷物に入れるのが安全です。一方、出国審査後に受け取るロッテ・新羅免税店の商品は専用の不正開封防止袋（STEB）にレシートが見える状態で封入されるため、100ml以上の化粧水や美容液でもそのまま機内に持ち込めます。ただし搭乗30分前には空港受取カウンターが混み合うため早めの受け取りを心がけ、乗り継ぎ便がある場合は最終目的地に到着するまで絶対に袋を開封しないでください。万一開封すると没収対象になります。',
+          body: '仁川空港では、指定の不正開封防止袋に入った免税品の液体を持ち込めます。レシートを袋に入れたまま、乗り継ぎ中も封を切らないでください。ほかの空港では同じ条件で認められるとは限らないため、購入前に航空会社に経由地の規則を確認しましょう。液に浸かった大容量のシートマスクなどは、扱いを空港に確認するか、許可されていれば受託手荷物に入れてください。',
         },
         {
           heading: '3. 気圧変化による液漏れ・ガラス瓶の破損を防ぐパッキング術',
@@ -383,18 +386,18 @@ export const GUIDE_ARTICLES_PART2: GuideArticle[] = [
           body: 'パウダーチーク、プレストパウダー、アイシャドウパレット、固形のスティックバームやマットリップなどの粉体・固形物は液体制限の対象外です。むしろ多色アイシャドウやチークは預け荷物の積み下ろし時の衝撃で粉々に割れやすいため、クッションポーチやハンカチに包んで機内持ち込みバッグで運ぶほうが安全で、コンパクト内にコットンを1枚挟むとさらに割れにくくなります。ただし水分を多く含むウォータリーティントやグロスの複数本、湿ったクッションファンデ本体や替えレフィルは厳格な検査で液体扱いされることがあるため、お直し用1個だけ手元に置き予備分は預け荷物に分けておくと保安検査で慌てずに済み非常にスムーズで安心です。',
         },
         {
-          heading: '5. ホテルチェックアウト前の最終パッキング確認',
-          body: 'チェックアウト前にホテルのミニ冷蔵庫で冷やしていたシートマスクやアイパッチを取り忘れていないか確認し、携帯用ラゲッジスケールで受託手荷物の総重量（LCCなら15kg前後）を測っておけば空港での高額な超過料金を防げます。さらに預け荷物の中に免税手続きが必要な高額コスメを入れた場合は、航空会社カウンターで預ける前に空港のタックスリファンド端末や税関窓口へ立ち寄る手順を忘れないでください。そのうえで「二重密封した100ml超の液体（スーツケース中央）」「割れやすい固形メイクと機内用ミニコスメ」「パスポート・免税レシート・オフライン保存した受取バーコード」に分ければ慌てずスムーズに帰国でき、空港での手続きも迷いません。',
+          heading: '5. 出発前の荷造りと税還付の確認',
+          body: 'ホテルを出る前に、預ける液体、機内に持ち込む壊れやすい固形コスメ、免税品の引換券を分けておきましょう。仁川空港で税還付を申請する商品が受託手荷物に入っている場合は、チェックイン時に航空会社の係員に伝え、タグを付けた荷物をいったん受け取ります。出発ロビーのキオスクで手続きし、税関検査の案内が出たらパスポート、購入証明書、未開封・未使用の商品を提示してください。確認後は、税関窓口のそばにある指定のベルトコンベヤーに荷物を預けます。',
         },
       ],
       'zh-CN': [
         {
-          heading: '1. 随身 100ml 限制同样适用于面霜、凝胶与卸妆膏',
-          body: '仁川与金浦机场安检对“液体”的定义包含爽肤水、乳液、面霜、卸妆膏、护发精油、睡眠面膜甚至液态气垫替换芯。凡是在市区或 Olive Young 购买的容器标称容量超过 100ml（如常见的 120ml 洗面奶、150ml 爽肤水或 100g 以上大罐面霜，哪怕里面只剩一口）都按瓶身标注容量判定，无法通过安检只能现场丢弃，因此务必提前办理托运；随身携带的 100ml 以下小瓶也需统一装进一个 20×20 厘米的 1 升透明自封袋中接受查验，每人限带一袋且拉链必须能完全闭合，建议只留飞行途中的保湿小样与润唇膏随身，其余正装一律放进托运箱更省心，也能避免安检口临时拆箱翻找的尴尬，快速通过安检节省候机时间，顺手把小样分装袋放在背包最外层也更方便拿取查验。',
+          heading: '1. 随身 100 mL 限制同样适用于面霜、凝胶与卸妆膏',
+          body: '从仁川搭乘国际航班时，随身携带的液体、喷雾和凝胶每个容器不得超过 100 mL。每人限用一个不超过 1 升的透明自封袋，且袋口必须能完全封闭。安检按容器标注的容量计算，150 mL 的爽肤水即使只剩半瓶也超过限额。若航司允许，可改放在托运行李中。',
         },
         {
           heading: '2. 片装面膜与免税密封袋（STEB）的特殊规则',
-          body: '少量单片面膜（单片约 25ml）一般可随身登机供长途飞行时保湿，但 30 片抽取式大盒（精华总含量常超 350ml）或较厚重的胶原水凝胶面膜大量囤货时，安检人员很容易按液体总量计算，因此建议统一放入托运行李箱最稳妥，也能顺便减轻随身背包的重量与肩膀负担。至于在仁川或金浦机场隔离区提货的乐天或新罗免税大瓶护肤品，只要保持透明防拆密封袋（STEB）完整且袋内清晰留有购物小票，即可合规随身带上飞机；建议起飞前预留至少 40 分钟提前到提货柜台排队取货并当场核对件数和品项，若回程还需经第三地转机，切记抵达最终目的地前不要拆封，以免中转安检时遭到没收造成损失，尽量直接手提上机最稳妥，也能防止包装压扁，转机务必留意。',
+          body: '仁川机场允许将装在指定防拆密封袋内的免税液体带上飞机。请保留袋内购物小票，转机期间也不要拆封。其他机场的安检规定可能不同，即使包装完好也可能无法通过。购买前请向航空公司确认中转机场的规定。对于多片浸液面膜等难判断的商品，可先向机场确认，或在航司允许时放入托运行李。',
         },
         {
           heading: '3. 高空防漏液与玻璃瓶防碎打包技巧',
@@ -402,21 +405,21 @@ export const GUIDE_ARTICLES_PART2: GuideArticle[] = [
         },
         {
           heading: '4. 气垫、口红与眼影盘怎么放更安全',
-          body: '粉饼、腮红、散粉、固体哑光唇膏和眼影盘属于固体粉状化妆品，不受 100ml 液体限制，反而因为最容易在托运摔碰时碎盘，建议用防撞气泡袋或柔软化妆包包裹后放进随身背包带上飞机，甚至可在粉饼和眼影盒内夹一张化妆棉缓冲防震，能有效保护热门多色眼影盘在旅途中不受损，下飞机也不用担心打开碎一地。至于质地湿润的水光镜面唇釉、液体高光、染唇液以及气垫正装和替换芯，若携带有多盒且遇到安检严格抽查时可能会被计入随身液体额度，建议只留一个正装在随身包里下飞机前补妆用，其余全新的气垫替换芯、唇釉和防晒棒直接随箱托运更稳妥，通关速度也更快，不用反复开包接受复检，还能省下不少安检排队时间，轻松登机零失误，全程顺畅又省心，下机即可补妆。',
+          body: '粉饼、腮红、散粉、固体哑光唇膏和眼影盘属于固体粉状化妆品，不受 100 mL 液体限制，反而因为最容易在托运摔碰时碎盘，建议用防撞气泡袋或柔软化妆包包裹后放进随身背包带上飞机，甚至可在粉饼和眼影盒内夹一张化妆棉缓冲防震，能有效保护热门多色眼影盘在旅途中不受损，下飞机也不用担心打开碎一地。至于质地湿润的水光镜面唇釉、液体高光、染唇液以及气垫正装和替换芯，若携带有多盒且遇到安检严格抽查时可能会被计入随身液体额度，建议只留一个正装在随身包里下飞机前补妆用，其余全新的气垫替换芯、唇釉和防晒棒直接随箱托运更稳妥，通关速度也更快，不用反复开包接受复检，还能省下不少安检排队时间，轻松登机零失误，全程顺畅又省心，下机即可补妆。',
         },
         {
-          heading: '5. 酒店退房前 3 分钟行李分区检查清单',
-          body: '退房合上行李箱前先打开酒店小冰箱检查有没有漏拿的冰镇面膜或眼贴，顺便巡视浴室洗漱台和床头柜有没有遗落试用小样，并用便携电子行李秤确认未超过航空限重（廉航通常只有 15 公斤，提前调整随身包和托运箱配重能避免机场每公斤高额的超重费）。若托运箱里装有需要在机场办理退税的高价护肤套盒，记得先前往自助退税机或海关柜台完成查验后再去航司柜台托运，避免已托运无法核验实物。最后快速核对三件事：超 100ml 水乳套袋放箱体中央；易碎彩妆盘与 100ml 以下随身品放登机包；免税提货二维码离线截图并随身带好护照、登机牌与退税单即可从容登机，回程一路省心不慌乱，顺利把战利品安全带回家，不留遗憾，满载而归，安心开启下一段旅程，轻松通关。',
+          heading: '5. 出发前的打包与退税检查',
+          body: '离开酒店前，将需托运的液体、要随身带的易碎固体化妆品和免税提货凭证分开放好。在仁川机场，如果托运行李里有要办理退税的商品，请在值机时告知航空公司工作人员，并取回贴好行李标签的箱子。前往出发大厅的自助机办理。若自助机提示需海关查验，请出示护照、购物凭证及未开封、未使用的商品。完成查验后，将行李放到海关柜台旁的指定传送带上。',
         },
       ],
       'zh-TW': [
         {
-          heading: '1. 隨身 100ml 規定也包含乳霜、凝膠與卸妝膏',
-          body: '仁川與金浦機場安檢將化妝水、乳霜、凝膠、護髮油、晚安凍膜與卸妝膏皆視同液體管理。凡是在市區或 Olive Young 購買且容器標示超過 100ml 的商品（例如常見的 120ml 洗面乳、150ml 化妝水或 100g 以上大罐乳霜，即使已用掉一半仍以瓶身標示容量為準），在安檢關口無法通融只能當場丟棄，因此務必放進託運行李；隨身攜帶的 100ml 以下小瓶則需集中放入一個約 20×20 公分的 1 公升透明夾鏈袋中，每人限帶一袋且夾鏈必須能完全拉合，建議隨身僅留機上保濕用的旅行小樣與護唇膏，其餘正裝一律託運最安心，也能避免在安檢口臨時開箱整理手忙腳亂，快速通關更省時順暢，建議把透明夾鏈袋放在隨身包最上層，過關時一秒取出受檢最方便，省去翻找困擾。',
+          heading: '1. 隨身 100 mL 規定也包含乳霜、凝膠與卸妝膏',
+          body: '自仁川機場搭乘國際航班時，隨身液體、噴霧及凝膠每個容器限 100 mL 以下。每人限用一個不超過 1 公升的透明夾鏈袋，且袋口須能完全密封。安檢以容器標示的容量判定，150 mL 的化妝水即使只剩半瓶仍超過上限。若航空公司允許，可改放在託運行李。',
         },
         {
           heading: '2. 面膜數量與免稅專用密封袋（STEB）注意事項',
-          body: '少量單片面膜（每片約 25ml）通常可隨身攜帶上機敷臉，但 30 片裝大容量盒裝（精華總量超過 350ml）或大量採買的水凝膠面膜因含水量高，安檢時容易被計入液體總量而受阻，建議直接放進託運行李最安全，也能順便減輕隨身背包重量與肩膀負擔。至於在出境後樂天或新羅免稅櫃檯領取的大瓶保養品，只要維持防拆密封袋（STEB）完整且內附清楚收據即可安全手提登機；建議起飛前預留至少 40 分鐘前往取貨櫃檯排隊並當場清點件數與品項，若回程需經由第三地轉機，抵達最終目的地前千萬不要自行拆封，以免轉機安檢時遭到沒收，讓高價戰利品白白損失而掃興，全程請保持密封袋完好，也能避免外盒壓傷或漏液，直飛返台最安心，也能在機上好好休息。',
+          body: '仁川機場允許將裝在指定防拆密封袋內的免稅液體帶上飛機。請保留袋內收據，轉機期間也別拆封。其他機場的安檢規定可能不同，即使包裝完整仍可能無法通過。購買前請向航空公司查詢轉機規定。多片浸液面膜等難以判斷的品項，可先向機場確認，或在航空公司允許時放入託運行李。',
         },
         {
           heading: '3. 防止高空漏液與玻璃瓶碰撞的打包秘訣',
@@ -424,11 +427,11 @@ export const GUIDE_ARTICLES_PART2: GuideArticle[] = [
         },
         {
           heading: '4. 氣墊粉餅、口紅與粉狀眼影盤的分類攜帶建議',
-          body: '粉狀眼影盤、腮紅、蜜粉餅與固體潤唇膏不受 100ml 液體規定限制，反而是託運途中最容易因摔碰而碎裂的品項，建議用氣泡紙或防撞化妝包收好放在隨身登機包裡最安全，也可以在多色眼影盤或粉餅盒內夾入一張化妝棉緩衝防震，避免熱門彩盤在旅途中碎盤，回到家打開依舊完整如新。至於水光感液態唇釉、液體打亮、染唇液與濕潤的氣墊補充蕊，若攜帶數量較多在安檢嚴格時仍可能佔用隨身液體額度，建議隨身僅留一顆正裝方便下機前補妝，其餘全新補充蕊、唇釉與防曬棒直接併入託運行李最省事，過安檢也更順暢，不用在現場反覆開包受檢，能大幅節省排隊通關的時間與精力，從容登機零失誤，下機補妝也更方便，尤其買多盤眼影更要隨身手提保護，避免碎粉弄髒化妝包。',
+          body: '粉狀眼影盤、腮紅、蜜粉餅與固體潤唇膏不受 100 mL 液體規定限制，反而是託運途中最容易因摔碰而碎裂的品項，建議用氣泡紙或防撞化妝包收好放在隨身登機包裡最安全，也可以在多色眼影盤或粉餅盒內夾入一張化妝棉緩衝防震，避免熱門彩盤在旅途中碎盤，回到家打開依舊完整如新。至於水光感液態唇釉、液體打亮、染唇液與濕潤的氣墊補充蕊，若攜帶數量較多在安檢嚴格時仍可能佔用隨身液體額度，建議隨身僅留一顆正裝方便下機前補妝，其餘全新補充蕊、唇釉與防曬棒直接併入託運行李最省事，過安檢也更順暢，不用在現場反覆開包受檢，能大幅節省排隊通關的時間與精力，從容登機零失誤，下機補妝也更方便，尤其買多盤眼影更要隨身手提保護，避免碎粉弄髒化妝包。',
         },
         {
-          heading: '5. 飯店退房前的最終打包檢查三步驟',
-          body: '出發去機場前先打開飯店小冰箱檢查是否還有冰鎮中的面膜或眼膜，順便巡視浴室洗手台與床頭櫃有無遺漏試用小樣，並用隨身電子行李秤確認總重未超過限額（廉航常見 15 公斤，先在飯店調配好重量可避免現場補繳高額超重費）。若託運行李內裝有需辦理退稅的高單價保養品，記得先到機場退稅機台或海關櫃檯完成查驗再辦理託運，以免行李已寄出無法核對實物。最後確認三步驟：超過 100ml 的液體保養品全數封入夾鏈袋並置於行李箱中央；易碎彩妝盤與 100ml 以下隨身品放進登機包；免稅店機場領貨條碼已離線截圖並備妥護照、登機證與退稅單，就能輕鬆順利通關返家，零失誤結束旅程並滿載而歸，不留任何遺憾，一路順暢，還能順便在免稅店逛逛補貨帶回台灣。',
+          heading: '5. 出發前的打包與退稅檢查',
+          body: '離開飯店前，將須託運的液體、要隨身攜帶的易碎固體彩妝，以及免稅取貨憑證分開放好。在仁川機場，如果託運行李內有要辦理退稅的商品，請在報到時告知航空公司人員，並取回貼好行李標籤的行李。接著到出境大廳的自助機辦理。若自助機提示須接受海關查驗，請出示護照、購買憑證及未開封、未使用的商品。完成查驗後，將行李放到海關櫃檯旁指定的輸送帶上。',
         },
       ],
     },
