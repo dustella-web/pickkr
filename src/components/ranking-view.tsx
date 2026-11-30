@@ -13,7 +13,7 @@ import { LanguageSwitcher } from '@/components/language-switcher';
 import { BrandLogo } from '@/components/brand-logo';
 import { ProductImage } from '@/components/product-image';
 import { LEGAL_LABELS, LEGAL_SLUGS } from '@/lib/content/legal-pages';
-import { getProductEditorialNote } from '@/lib/content/product-editorial';
+import { cleanDisplayProductName, getProductEditorialNote } from '@/lib/content/product-editorial';
 import { buildProductImageAlt } from '@/lib/seo/metadata';
 
 const CHANNEL_ORDER: ChannelId[] = ['lottedfs', 'missha', 'daisomall'];
@@ -209,7 +209,7 @@ export function RankingGrid({
       <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
         {items.map((item) => {
           const displayBrand = item.brand[locale]?.trim() || item.brand.ko;
-          const displayName = item.name[locale]?.trim() || item.name.ko;
+          const displayName = cleanDisplayProductName(item.name[locale]?.trim() || item.name.ko);
           const { displayPrice, regularPrice, discountPct, originalPrice } =
             getProductPriceDisplay(item, locale, exchangeRates);
           const editorialNote = getProductEditorialNote(item, locale, variant);

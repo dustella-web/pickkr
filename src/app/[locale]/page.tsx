@@ -26,6 +26,7 @@ import {
   getHomeEditorial,
 } from '@/lib/content/channel-editorial';
 import { RANKING_SOURCES_LABEL, RANKING_SOURCES_SECTION } from '@/lib/content/legal-pages';
+import { cleanDisplayProductName } from '@/lib/content/product-editorial';
 import { buildPageMetadata, buildProductImageAlt, getSiteBaseUrl } from '@/lib/seo/metadata';
 import { BrandLogo } from '@/components/brand-logo';
 import { ProductImage } from '@/components/product-image';
@@ -143,7 +144,7 @@ export default async function LocaleHomePage({
                     const topItem = snapshot?.items?.[0];
                     if (!topItem) return null;
                     const itemBrand = topItem.brand[locale]?.trim() || topItem.brand.ko;
-                    const itemName = topItem.name[locale]?.trim() || topItem.name.ko;
+                    const itemName = cleanDisplayProductName(topItem.name[locale]?.trim() || topItem.name.ko);
                     return (
                       <Link
                         key={channel}

@@ -2,7 +2,8 @@ import { describe, it, expect, beforeEach, afterEach } from 'vitest';
 import fs from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
-import type { ChannelSnapshot, RankingItem } from '@/types/ranking';
+import { SUPPORTED_LOCALES, type ChannelSnapshot, type RankingItem } from '@/types/ranking';
+import { PUBLIC_LOCALES } from '@/lib/i18n/messages';
 import {
   applyRankDeltas,
   readChannelSnapshot,
@@ -67,5 +68,43 @@ describe('json-store', () => {
   it('should return null when snapshot file does not exist', async () => {
     const loaded = await readChannelSnapshot('published', 'missha', tempDir);
     expect(loaded).toBeNull();
+  });
+
+  it('keeps data/published snapshots complete, localized, and synced with latest staging snapshots', async () => {
+    for (const channel of ['lottedfs', 'missha', 'daisomall'] as const) {
+      const published = await readChannelSnapshot('published', channel);
+      const staging = await readChannelSnapshot('staging', channel);
+      expect(published, `Missing published snapshot for ${channel}`).not.toBeNull();
+      if (!published) continue;
+
+      expect(published.status).toBe('PUBLISHED');
+      expect(published.published_at).toBeTruthy();
+      expect(Number.isNaN(Date.parse(published.published_at ?? ''))).toBe(false);
+      expect(published.items.length).toBe(20);
+
+      for (const item of published.items) {
+        for (const loc of SUPPORTED_LOCALES) {
+          expect(item.brand[loc].trim(), `${channel} #${item.rank} brand.${loc}`).toBeTruthy();
+          expect(item.name[loc].trim(), `${channel} #${item.rank} name.${loc}`).toBeTruthy();
+        }
+        for (const loc of PUBLIC_LOCALES) {
+          expect(item.brand[loc], `${channel} #${item.rank} brand.${loc} has Hangul`).not.toMatch(/[가-힣]/);
+          expect(item.name[loc], `${channel} #${item.rank} name.${loc} has Hangul`).not.toMatch(/[가-힣]/);
+        }
+      }
+
+      if (staging) {
+        expect(published.snapshot_id).toBe(staging.snapshot_id);
+      }
+
+      const historyPath = path.join(
+        process.cwd(),
+        'data',
+        'history',
+        published.snapshot_id,
+        `${channel}.json`
+      );
+      await expect(fs.access(historyPath)).resolves.toBeUndefined();
+    }
   });
 });

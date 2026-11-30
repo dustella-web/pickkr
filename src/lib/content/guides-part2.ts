@@ -6,7 +6,7 @@ export const GUIDE_ARTICLES_PART2: GuideArticle[] = [
     slug: 'daiso-cleansing-tools-and-rice-cleansers',
     publishedAt: '2026-10-30',
     category: 'Product Review',
-    readingMinutes: 7,
+    readingMinutes: 2,
     title: {
       en: 'DAISO Korea’s Viral Cleansing Sponges & Rice Pack Cleansers Explained',
       ja: '韓国ダイソーでバズり中！洗顔スポンジ＆お米パッククレンザーの使い方',
@@ -114,7 +114,7 @@ export const GUIDE_ARTICLES_PART2: GuideArticle[] = [
     slug: 'how-to-read-korean-cosmetic-labels',
     publishedAt: '2026-10-28',
     category: 'Travel Guide',
-    readingMinutes: 7,
+    readingMinutes: 2,
     title: {
       en: 'How to Read Korean Skincare Labels: Expiration Dates & Key Terms',
       ja: '韓国コスメのパッケージ表示ガイド：使用期限（까지）と製造日の見分け方',
@@ -222,7 +222,7 @@ export const GUIDE_ARTICLES_PART2: GuideArticle[] = [
     slug: 'kbeauty-souvenir-bundle-under-100000-krw',
     publishedAt: '2026-10-26',
     category: 'Shopping Guide',
-    readingMinutes: 7,
+    readingMinutes: 2,
     title: {
       en: 'Build a Complete K-Beauty Gift Haul Under 100,000 KRW (~$75)',
       ja: '予算10万ウォン（約1万円）で作る韓国コスメお土産ベストセット',
@@ -265,7 +265,7 @@ export const GUIDE_ARTICLES_PART2: GuideArticle[] = [
         },
         {
           heading: '2. 4万ウォン枠：MISSHA路面店で親しい友人・家族向けギフト',
-          body: '次の40,000ウォンはミシャなどのブランド直営路面店へ。15,000ウォン以上でパスポートを提示すればレジで即時に付加価値税（約7%前後）が引かれる「即時還付（즉시환급）」が利用でき、空港のキオスクに並ぶ手間もありません。エアリーフィットシートマスクの10+10セットや定番MパーフェクトカバーBBクリーム（1+1開催時は約15,800ウォンで2本入手可能）、タイムレボリューションのヨモギエッセンスミニセットを選べば、見栄えのするアイテムを倍近い数量で確保できます。明洞や弘大の路面店では会計時にサンプルパウチを多めにもらえるのも嬉しいポイントで、ギフトの満足度がぐっと上がり自宅用にもしっかり残せます。',
+          body: '次の40,000ウォンはミシャなどのブランド直営路面店へ。対象店舗で15,000ウォン以上・1,000,000ウォン未満の会計時にパスポート原本を提示すれば、レジで付加価値税が差し引かれる「即時還付（즉시환급）」が利用できる場合があり、空港のキオスクに並ぶ手間を省けます（利用可否は会計前に店員へご確認ください）。エアリーフィットシートマスクの10+10セットや定番MパーフェクトカバーBBクリーム（1+1開催時は約15,800ウォンで2本入手可能）、タイムレボリューションのヨモギエッセンスミニセットを選べば、見栄えのするアイテムを倍近い数量で確保できます。明洞や弘大の路面店では会計時にサンプルパウチを多めにもらえるのも嬉しいポイントで、ギフトの満足度がぐっと上がり自宅用にもしっかり残せます。',
         },
         {
           heading: '3. 3万ウォン枠：免税店でリップマスクやアイクリームのご褒美買い',
@@ -287,7 +287,7 @@ export const GUIDE_ARTICLES_PART2: GuideArticle[] = [
         },
         {
           heading: '2. 4万韩元预算：谜尚门店挑选闺蜜与家人心意礼',
-          body: '将 4 万韩元（约人民币 210 元）留给谜尚等品牌直营专卖店，结账时出示实体护照即可直接享受满 15,000 韩元现场即时退税（当场立减约 7% 税额，不用再去机场排长队）。趁着门店买一送一活动入手 Airy Fit 片装面膜 10+10 组合、经典红管 BB 霜（赶上 1+1 促销约 15,800 韩元就能拿下两支正装，热门 21 号自然偏白最百搭）或 Time Revolution 艾草精华旅行套盒，不仅能把礼物数量翻倍，单份礼物的精致度也明显提升。明洞或弘大直营店的店员通常还会大方附赠多片免费试用小样，送闺蜜和家人体面又实用，自己也能留一半日常护肤使用，整趟采购质感瞬间升级，不用花大钱也能送出正装诚意。',
+          body: '将 4 万韩元（约人民币 210 元）留给谜尚等品牌直营专卖店，在支持即时退税的合作门店，单笔满 15,000 韩元且低于 1,000,000 韩元时出示护照原件即可直接在收银台办理即时退税（结账前请向店员确认是否适用）。趁着门店买一送一活动入手 Airy Fit 片装面膜 10+10 组合、经典红管 BB 霜（赶上 1+1 促销约 15,800 韩元就能拿下两支正装，热门 21 号自然偏白最百搭）或 Time Revolution 艾草精华旅行套盒，不仅能把礼物数量翻倍，单份礼物的精致度也明显提升。明洞或弘大直营店的店员通常还会大方附赠多片免费试用小样，送闺蜜和家人体面又实用，自己也能留一半日常护肤使用。',
         },
         {
           heading: '3. 3万韩元预算：免税店收尾一款明星单品或双支组',
@@ -309,7 +309,7 @@ export const GUIDE_ARTICLES_PART2: GuideArticle[] = [
         },
         {
           heading: '2. 4 萬韓元預算：品牌直營店入手閨蜜與親友禮物',
-          body: '將 4 萬韓元（約台幣 950 元）用於 MISSHA 等品牌直營門市，結帳時出示實體護照即可享有滿 15,000 韓元現場即時退稅（當場扣除約 7% 稅額、免去機場排隊退稅）。若遇上 1+1 優惠更能一次帶走 Airy Fit 面膜 10+10 組合、經典紅管 BB 霜（促銷時約 15,800 韓元就能入手兩條正裝，熱門 21 號自然亮白最受歡迎）或 Time Revolution 艾草保養旅行組，等於數量翻倍且質感與誠意兼具。明洞或弘大直營門市店員通常還會貼心附贈多包試用包，送給閨蜜與家人體面又實用，自己也能留一半日常保養使用，整趟採買質感瞬間升級，輕鬆買出專櫃水準，完全不輸百貨正貨，非常適合精打細算的小資族。',
+          body: '將 4 萬韓元（約台幣 950 元）用於 MISSHA 等品牌直營門市，於合作門市單筆滿 15,000 韓元且低於 1,000,000 韓元時出示護照正本，即可現場辦理即時退稅（結帳前請向店員確認是否支援）。若遇上 1+1 優惠更能一次帶走 Airy Fit 面膜 10+10 組合、經典紅管 BB 霜（促銷時約 15,800 韓元就能入手兩條正裝，熱門 21 號自然亮白最受歡迎）或 Time Revolution 艾草保養旅行組，等於數量翻倍且質感與誠意兼具。明洞或弘大直營門市店員通常還會貼心附贈多包試用包，送給閨蜜與家人體面又實用，自己也能留一半日常保養使用。',
         },
         {
           heading: '3. 3 萬韓元預算：免稅店挑選明星雙入組犒賞自己',
@@ -329,10 +329,10 @@ export const GUIDE_ARTICLES_PART2: GuideArticle[] = [
   {
     slug: 'airport-liquid-rules-and-packing-kbeauty',
     publishedAt: '2026-10-24',
-    updatedAt: '2026-11-19',
+    updatedAt: '2026-11-30',
     sources: [INCHEON_LIQUID_SOURCE, INCHEON_TRANSFER_SOURCE, INCHEON_TAX_REFUND_SOURCE],
     category: 'Travel Guide',
-    readingMinutes: 7,
+    readingMinutes: 4,
     title: {
       en: 'Packing K-Beauty Safely: Airport Liquid Limits & Leak-Proof Tips',
       ja: '韓国コスメの持ち帰りガイド：機内持ち込み液体ルールと液漏れ対策',
@@ -345,27 +345,93 @@ export const GUIDE_ARTICLES_PART2: GuideArticle[] = [
       'zh-CN': '了解从仁川乘国际航班时的随身液体限制，以及携带免税液体转机前需要确认的规定。',
       'zh-TW': '了解從仁川搭乘國際航班時的隨身液體限制，以及攜帶免稅液體轉機前要查的規定。',
     },
+    keyTakeaways: {
+      en: [
+        'Each carry-on container of liquid, gel, cream, or aerosol at Incheon must be 100 mL or less by labeled capacity and fit inside one sealed 1 L clear zip bag per passenger.',
+        'Pack fragile pressed powder palettes and solid lipsticks in your cabin bag to prevent breakage, while moving spare cushion refills and >100 mL bottles to checked luggage.',
+        'Seal pump nozzles and caps with plastic wrap and double zip bags cushioned in the middle of your suitcase—away from corners and wheels.',
+        'If checked baggage holds items for an Incheon tax refund, inform check-in staff first, reclaim the tagged bag for kiosk/customs verification, and drop it at the designated customs belt.',
+      ],
+      ja: [
+        '仁川空港の機内持ち込み液体は「容器容量100mL以下」で、1人1枚（1L以下）の透明密閉袋に完全に収める必要がある。',
+        '割れやすいパウダーパレットや固形口紅は機内バッグへ、100mL超のボトルや予備クッションレフィルは受託手荷物へ分けると安全。',
+        'ポンプやキャップはラップ＋二重ジッパー袋で密閉し、スーツケースの角を避けて衣類の中央に挟んで保護する。',
+        '受託手荷物に空港還付予定の商品がある場合は、チェックイン時に申告してタグ付き荷物を受け取り、キオスク・税関確認後に専用コンベヤーへ預ける。',
+      ],
+      'zh-CN': [
+        '仁川机场随身液体按容器标称容量计算，每瓶不得超过 100mL，并须装入每人限用一个的 1L 透明封口袋。',
+        '易碎粉状眼影盘和固体口红建议随身携带防摔，超过 100mL 护肤品及备用气垫替换芯放入托运行李更稳妥。',
+        '打包前在瓶口垫保鲜膜并装入双层自封袋，包裹衣物放置在箱体中央，远离易受撞击的四角与滚轮。',
+        '若托运行李内含待退税商品，值机时告知航司拿回贴标行李，完成自助机与海关查验后再放到指定传送带托运。',
+      ],
+      'zh-TW': [
+        '仁川機場隨身液體依容器標示容量判定，每瓶須為 100mL 以下，並裝入每人限用一個的 1 公升透明密封夾鏈袋。',
+        '易碎的粉狀眼影盤與固體口紅建議隨身手提防撞，超過 100mL 瓶罐與備用氣墊補充蕊改放託運最省心。',
+        '託運前在瓶口墊保鮮膜並封入雙層夾鏈袋，捲進衣物放在行李箱正中央，遠離邊角與輪子位置。',
+        '若託運行李含待退稅商品，報到時請先告知地勤取回貼標行李，完成自助機與海關查驗後再放入海關旁指定輸送帶。',
+      ],
+    },
+    comparisonTable: {
+      heading: {
+        en: 'Carry-On vs. Checked Baggage vs. Duty-Free STEB Rules (Incheon Departure)',
+        ja: '仁川空港出発時のコスメ持ち込み・預け入れ区分ガイド',
+        'zh-CN': '仁川离境化妆品携带方式对照表',
+        'zh-TW': '仁川離境化妝品攜帶方式對照表',
+      },
+      columns: {
+        en: ['Category', 'Carry-On Cabin Bag', 'Checked Baggage', 'Notes for Travelers'],
+        ja: ['アイテム区分', '機内持ち込み', '受託手荷物', 'チェックポイント'],
+        'zh-CN': ['商品类型', '随身登机包', '托运行李箱', '注意事项'],
+        'zh-TW': ['商品類型', '隨身登機包', '託運行李箱', '注意事項'],
+      },
+      rows: {
+        en: [
+          ['Toners, serums, creams (>100 mL)', 'Not allowed', 'Allowed (if airline permits)', 'Wrap bottle neck + double zip bag'],
+          ['Travel minis, lip gloss, gels (<=100 mL)', 'Up to 100 mL/item in one 1 L clear zip bag', 'Allowed', 'Checked by labeled container size, not fill level'],
+          ['Pressed powders, eyeshadow palettes, stick balms', 'Allowed (outside 1 L liquid bag)', 'Allowed (fragile)', 'Carry-on protects palettes from drops'],
+          ['Duty-free liquids (STEB sealed)', 'Allowed at Incheon departure', 'Optional if re-checked at transfer', 'Keep receipt inside; verify transfer airport rules'],
+        ],
+        ja: [
+          ['化粧水・美容液・クリーム（100mL超）', '不可', '可（航空会社の規定内）', 'ラップ＋二重密閉袋で液漏れ対策'],
+          ['ミニサイズ・グロス・ジェル（100mL以下）', '1人1枚の1L透明袋に収まれば可', '可', '残量ではなく容器の表示容量で判定'],
+          ['パウダー・アイシャドウ・固形バーム', '可（液体袋の外でOK）', '可（破損注意）', '割れ防止のため機内持ち込み推奨'],
+          ['免税品液体（STEB密封袋）', '仁川出発時は持ち込み可', '乗り継ぎで再預けする場合あり', 'レシート同梱・開封厳禁・経由地規則を確認'],
+        ],
+        'zh-CN': [
+          ['爽肤水、精华、面霜（>100mL）', '不可随身携带', '可（遵守航司行李规定）', '瓶口加保鲜膜并双层密封防漏'],
+          ['旅行装、唇釉、凝胶（<=100mL）', '需全数放入一个 1L 透明封口袋', '可', '按瓶身标称容量而非剩余液体判断'],
+          ['散粉、粉状眼影盘、固体唇膏', '可（不占液体袋额度）', '可（易碎）', '贵重彩盘建议随身防摔碎'],
+          ['免税液态商品（STEB 密封袋）', '仁川出境允许手提上机', '视中转机场规定决定是否改托运', '袋内保留小票且勿拆封，转机前先问航司'],
+        ],
+        'zh-TW': [
+          ['化妝水、精華、乳霜（>100mL）', '不可隨身攜帶', '可（須符合航空規範）', '瓶口墊保鮮膜並封入雙層夾鏈袋'],
+          ['旅行小樣、唇釉、凝膠（<=100mL）', '須全數收入一個 1L 透明夾鏈袋', '可', '依瓶身標示容量而非剩餘量計算'],
+          ['蜜粉餅、粉狀眼影盤、固體唇膏', '可（不計入液體袋）', '可（易碎）', '多色眼影盤建議隨身攜帶防摔碎'],
+          ['免稅液體商品（STEB 密封袋）', '仁川離境可隨身攜帶', '視轉機規定決定是否改託運', '保留袋內收據勿拆封，轉機前先詢問航司'],
+        ],
+      },
+    },
     sections: {
       en: [
         {
           heading: '1. The 100 mL Carry-On Rule Applies to Gels & Creams Too',
-          body: 'For international departures from Incheon, each carry-on container of liquid, spray or gel must hold 100 mL or less. Put them in a single clear, resealable bag of up to 1 L per person. The container’s capacity counts, so a half-empty 150 mL toner bottle still exceeds the limit. Pack it in checked luggage if the airline allows it.',
+          body: 'For international departures from Incheon, each carry-on container of liquid, spray, gel, or cream must hold 100 mL or less. Pack them inside a single clear, resealable plastic bag of up to 1 L per passenger so the zipper closes completely without bulging. Airport security evaluates the container’s printed capacity rather than how much product remains inside, meaning a half-empty 150 mL toner bottle still exceeds the cabin limit and belongs in checked baggage if your airline allows it.',
         },
         {
           heading: '2. Why Sheet Masks & Duty-Free STEB Bags Are Different',
-          body: 'Incheon allows duty-free liquids in the designated tamper-evident bag. Keep the receipt in the bag and leave the seal intact through transfers. Ask your airline about any transfer airport before buying, since a sealed bag may be refused at another checkpoint. For a multi-pack of sheet masks or other items soaked in liquid, check with the airport or put them in checked luggage if permitted.',
+          body: 'Incheon allows duty-free liquids bought past security or collected at airside desks when sealed inside the designated Security Tamper-Evident Bag (STEB) with the receipt visible inside. Leave the bag completely sealed until you reach your final destination. Ask your airline about every transfer airport before buying large bottles, as another country’s checkpoint may still refuse sealed STEB liquids. For multi-packs of liquid-soaked sheet masks or ambiguous items, confirm with airport guidance or place bulk boxes in checked luggage when permitted.',
         },
         {
           heading: '3. Leak-Proof & Glass-Bottle Wrapping Tricks',
-          body: 'Air-pressure changes inside cargo holds can force pump bottles to leak. Unscrew caps, place a small square of plastic wrap over the bottle neck before tightening, and slip each bottle inside a sealable freezer bag cushioned between sweaters in the center of your suitcase.',
+          body: 'Air-pressure shifts inside aircraft cargo holds frequently push oil cleansers and pump serums past loose caps. Twist pump nozzles back to their locked position, unscrew regular caps to lay a small square of plastic wrap across the mouth before tightening, and seal each bottle inside a thick double-zip freezer bag with the air squeezed out. Cushion glass serum bottles inside thick cotton socks or sweaters at the center of a hard-shell suitcase, well away from corners and wheels.',
         },
         {
           heading: '4. What About Cushion Compacts, Lipsticks & Powder Palettes?',
-          body: 'Pressed powder compacts, blushes, and solid stick balms count as solids and travel safely in carry-on totes—putting fragile eyeshadow palettes inside your cabin backpack actually protects them from baggage-handler drops. Liquid cushion foundations, however, can count toward liquid limits if inspectors check closely, so keep spare refills with your 1-liter zip bag or checked luggage.',
+          body: 'Pressed powder compacts, blushes, eyeshadow palettes, and solid stick balms count as solids and travel safely in your cabin backpack—carrying fragile palettes onboard actually shields them from rough baggage-handler drops, especially if you slip a clean cotton pad inside the compact lid. Liquid cushion foundations, watery lip tints, and spare moist cushion refills can still be counted as liquids during strict inspections, so keep one compact handy for the flight and place extra refills in your 1 L zip bag or checked suitcase.',
         },
         {
           heading: '5. Final Packing and Tax Refund Checklist',
-          body: 'Before leaving the hotel, separate liquids for checked baggage, fragile solid cosmetics for your cabin bag, and your duty-free pickup documents. If your checked bag contains items you plan to claim a tax refund for at Incheon, tell the airline at check-in and take back the tagged bag. Visit the departure hall kiosk. If the kiosk directs you to customs, show your passport, proof of purchase and the unopened, unused items. After clearance, drop the bag on the designated conveyor next to customs.',
+          body: 'Before leaving your Seoul hotel, separate >100 mL liquids for checked luggage, fragile powder cosmetics for your carry-on bag, and duty-free pickup vouchers in an accessible folder. If your checked suitcase contains purchases you plan to claim an airport tax refund for at Incheon, notify the airline agent at check-in and take back the tagged bag. Scan your receipts at the departure hall refund kiosk; if directed to customs inspection, present your passport, proof of purchase, and unopened, unused items before placing the bag onto the designated conveyor next to customs.',
         },
       ],
       ja: [
@@ -440,7 +506,7 @@ export const GUIDE_ARTICLES_PART2: GuideArticle[] = [
     slug: 'collagen-hydrogel-masks-trend-2026',
     publishedAt: '2026-10-23',
     category: 'Trend Report',
-    readingMinutes: 7,
+    readingMinutes: 2,
     title: {
       en: '2026 K-Beauty Trend: Why Collagen Hydrogel Masks Are Replacing Sheet Masks',
       ja: '2026年韓国コスメトレンド：次世代「コラーゲン・ゲルマスク」が人気の理由',

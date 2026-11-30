@@ -1,9 +1,9 @@
 {
   "snapshot_id": "2026-W49",
   "channel": "lottedfs",
-  "status": "PENDING_REVIEW",
+  "status": "PUBLISHED",
   "collected_at": "2026-11-29T23:39:18.586Z",
-  "published_at": null,
+  "published_at": "2026-11-30T13:38:41.316Z",
   "items": [
     {
       "rank": 1,
@@ -16,25 +16,25 @@
       "sale_price": 1.11,
       "brand": {
         "ko": "프레티",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
+        "en": "PRRETI",
+        "ja": "プレティ",
+        "zh-CN": "PRRETI 普莱蒂",
+        "zh-TW": "PRRETI 普萊蒂"
       },
       "name": {
         "ko": "[2개 이상 47%] 프레티 입술 허니앤베리 립 슬리핑 마스크 15g",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
+        "en": "[47% Off 2+] PRRETI Honey & Berry Lip Sleeping Mask 15g",
+        "ja": "[2点以上47%OFF] プレティ ハニー＆ベリー リップスリーピングマスク 15g",
+        "zh-CN": "[2件以上47折] PRRETI 蜂蜜浆果睡眠唇膜 15g",
+        "zh-TW": "[2件以上47折] PRRETI 蜂蜜莓果晚安唇膜 15g"
       },
       "category": "beauty",
       "editorial_summary": {
-        "ko": "",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
+        "ko": "꿀·베리 보습막이 밤사이 입술 각질을 잠재우는 15g 립 슬리핑 마스크로, 2개 이상 구매 시 면세 특가 가성비가 뛰어납니다.",
+        "en": "Honey and berry overnight lip mask (15g) that softens dry lips while offering standout duty-free multi-buy value.",
+        "ja": "ハチミツとベリーの保湿膜で寝ている間に唇をケアする15gリップマスク。複数買いの免税特価が魅力です。",
+        "zh-CN": "蜂蜜浆果夜间修护唇膜（15g），睡前厚敷即可软化唇部角质，2件以上免税折扣性价比极高。",
+        "zh-TW": "蜂蜜莓果晚安修護唇膜（15g），睡前厚敷能溫和柔嫩雙唇，兩件以上免稅特惠CP值極高。"
       }
     },
     {
@@ -48,25 +48,25 @@
       "sale_price": 29.6,
       "brand": {
         "ko": "에스트라",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
+        "en": "AESTURA",
+        "ja": "エストラ",
+        "zh-CN": "AESTURA 瑷丝特兰",
+        "zh-TW": "AESTURA 靄絲特蘭"
       },
       "name": {
         "ko": "아토베리어365 크림 듀오 기획세트",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
+        "en": "AESTURA Atobarrier365 Cream Duo Set",
+        "ja": "エストラ アトバリア365 クリーム デュオ企画セット",
+        "zh-CN": "AESTURA 每日保湿修护霜双支装礼盒",
+        "zh-TW": "AESTURA 每日保濕修護霜雙入組"
       },
       "category": "beauty",
       "editorial_summary": {
-        "ko": "",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
+        "ko": "세라마이드 캡슐이 피부 장벽을 채워주는 에스트라 대표 보습 크림 듀오 세트로, 건조한 기내와 환절기 선물용으로 인기가 높습니다.",
+        "en": "AESTURA signature ceramide-capsule barrier cream in a travel-friendly duo set, ideal for dry flights and winter care.",
+        "ja": "セラミドカプセルが肌のバリアを守るAESTURA定番保湿クリームのデュオセット。乾燥対策のお土産に最適です。",
+        "zh-CN": "AESTURA 招牌神经酰胺胶囊修护霜双支装，专为干燥机舱与换季屏障受损肌打造，送礼囤货首选。",
+        "zh-TW": "AESTURA 經典神經醯胺膠囊修護霜雙入組，乾燥機艙與換季敏弱肌必備，送禮自用兩相宜。"
       }
     },
     {
@@ -80,25 +80,25 @@
       "sale_price": 1.11,
       "brand": {
         "ko": "프레티",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
+        "en": "PRRETI",
+        "ja": "プレティ",
+        "zh-CN": "PRRETI 普莱蒂",
+        "zh-TW": "PRRETI 普萊蒂"
       },
       "name": {
         "ko": "[2개 이상 47%] 프레티 바이옴 콜라겐 아이크림 30ml",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
+        "en": "[47% Off 2+] PRRETI Biome Collagen Eye Cream 30ml",
+        "ja": "[2点以上47%OFF] プレティ バイオーム コラーゲン アイクリーム 30ml",
+        "zh-CN": "[2件以上47折] PRRETI 益生菌胶原蛋白眼霜 30ml",
+        "zh-TW": "[2件以上47折] PRRETI 益生菌膠原蛋白眼霜 30ml"
       },
       "category": "beauty",
       "editorial_summary": {
-        "ko": "",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
+        "ko": "바이옴과 콜라겐을 결합해 눈가 탄력을 케어하는 30ml 가성비 아이크림으로, 가벼운 발림성 덕분에 데일리 사용에 적합합니다.",
+        "en": "Lightweight 30ml biome-collagen eye cream delivering daily elasticity care at an accessible duty-free bundle price.",
+        "ja": "バイオームとコラーゲン配合で目元のハリをケアする30mlアイクリーム。軽い使用感で毎日のケアに人気です。",
+        "zh-CN": "融合益生菌与胶原蛋白的 30ml 轻盈眼霜，主打日常淡纹紧致，免税多件组合入手非常划算。",
+        "zh-TW": "結合益生菌與膠原蛋白的 30ml 輕盈眼霜，適合日常眼周彈力保養，免稅組合價相當划算。"
       }
     },
     {
@@ -112,25 +112,25 @@
       "sale_price": 13.26,
       "brand": {
         "ko": "듀이셀",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
+        "en": "DEWYCEL",
+        "ja": "デュイセル",
+        "zh-CN": "DEWYCEL 蒂唯希",
+        "zh-TW": "DEWYCEL 蒂唯希"
       },
       "name": {
         "ko": "[2개 이상 51%]듀이셀 프라이빗케어 마스크팩 1+1",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
+        "en": "[51% Off 2+] DEWYCEL Private Care Mask Pack 1+1",
+        "ja": "[2点以上51%OFF] デュイセル プライベートケア マスクパック 1+1",
+        "zh-CN": "[2件以上51折] DEWYCEL 奢华修护面膜 1+1",
+        "zh-TW": "[2件以上51折] DEWYCEL 奢華修護面膜 1+1"
       },
       "category": "beauty",
       "editorial_summary": {
-        "ko": "",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
+        "ko": "상·하단 분리형 시트로 밀착력을 높인 듀이셀 1+1 프리미엄 팩으로, 여행 후 집중 탄력·진정 케어에 자주 선택됩니다.",
+        "en": "Dual-zone sheet mask 1+1 set designed for snug facial fit and intensive post-travel firming and recovery.",
+        "ja": "上下セパレート型の高密着シートで集中ケアできるDEWYCEL 1+1マスク。旅後のスペシャルケアに定番です。",
+        "zh-CN": "上下分区高服帖膜布设计的 DEWYCEL 1+1 精华面膜，适合旅途疲惫后的密集紧致与修护。",
+        "zh-TW": "上下分區高服貼膜布設計的 DEWYCEL 1+1 修護面膜，適合旅途疲憊後的密集緊緻保養。"
       }
     },
     {
@@ -144,25 +144,25 @@
       "sale_price": 6.86,
       "brand": {
         "ko": "김정문알로에",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
+        "en": "KJM Aloe",
+        "ja": "キム・ジョンムン・アロエ",
+        "zh-CN": "金正门芦荟",
+        "zh-TW": "金正門蘆薈"
       },
       "name": {
         "ko": "[3개 51% 할인] 피토 그린 세럼 마스크 10매",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
+        "en": "[51% Off 3] KJM Aloe Phyto Green Serum Mask (10 Sheets)",
+        "ja": "[3点51%OFF] キム・ジョンムン・アロエ フィトグリーン セラムマスク 10枚入",
+        "zh-CN": "[3件51折] 金正门芦荟植萃精华面膜 10片装",
+        "zh-TW": "[3件51折] 金正門蘆薈植萃精華面膜 10片裝"
       },
       "category": "beauty",
       "editorial_summary": {
-        "ko": "",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
+        "ko": "제주 알로에 에센스를 담은 10매입 진정 마스크로, 3세트 묶음 할인 폭이 커서 가족·지인 선물용으로 수요가 꾸준합니다.",
+        "en": "Jeju aloe-infused soothing serum mask (10 sheets) with deep 3-pack duty-free savings for group gifting.",
+        "ja": "済州アロエエッセンス配合の10枚入り鎮静マスク。3セットまとめ買いの割引率が高くお土産に好評です。",
+        "zh-CN": "蕴含济州芦荟舒缓精华的 10 片装面膜，3 组囤货享半价以上免税折扣，非常适合伴手礼。",
+        "zh-TW": "蘊含濟州蘆薈舒緩精華的 10 片裝面膜，3 組入手享大幅免稅折扣，相當適合當作伴手禮。"
       }
     },
     {
@@ -176,17 +176,17 @@
       "sale_price": null,
       "brand": {
         "ko": "라로슈포제",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
+        "en": "La Roche-Posay",
+        "ja": "ラ ロッシュ ポゼ",
+        "zh-CN": "理肤泉",
+        "zh-TW": "理膚寶水"
       },
       "name": {
         "ko": "시카플라스트 밤 B5 100ml 듀오",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
+        "en": "La Roche-Posay Cicaplast Baume B5 100ml Duo",
+        "ja": "ラ ロッシュ ポゼ シカプラスト バーム B5 100ml デュオ",
+        "zh-CN": "理肤泉 B5 多效修复霜 100ml 双支装",
+        "zh-TW": "理膚寶水 B5+ 全面修復霜 100ml 雙入組"
       },
       "category": "beauty",
       "editorial_summary": {
@@ -208,17 +208,17 @@
       "sale_price": null,
       "brand": {
         "ko": "에스티로더",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
+        "en": "Estée Lauder",
+        "ja": "エスティ ローダー",
+        "zh-CN": "雅诗兰黛",
+        "zh-TW": "雅詩蘭黛"
       },
       "name": {
         "ko": "Advanced Night Repair 어드밴스드 나이트 리페어 싱크로나이즈드 멀티-리커버리 콤플렉스 듀오 100ml x 2",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
+        "en": "Estée Lauder Advanced Night Repair Synchronized Multi-Recovery Complex Duo 100ml x 2",
+        "ja": "エスティ ローダー アドバンス ナイト リペア SMR コンプレックス デュオ 100ml×2",
+        "zh-CN": "雅诗兰黛 第七代小棕瓶特润修护肌透精华露双瓶装 100ml x 2",
+        "zh-TW": "雅詩蘭黛 特潤超導全方位修護露雙入組 100ml x 2"
       },
       "category": "beauty",
       "editorial_summary": {
@@ -240,17 +240,17 @@
       "sale_price": 19.79,
       "brand": {
         "ko": "아로셀",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
+        "en": "AROCELL",
+        "ja": "アロセル",
+        "zh-CN": "AROCELL",
+        "zh-TW": "AROCELL"
       },
       "name": {
         "ko": "[2개 이상 45%]슈퍼 콜라겐 마스크 2.0 ECM ACTIVE 8매입",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
+        "en": "[45% Off 2+] AROCELL Super Collagen Mask 2.0 ECM Active (8 Sheets)",
+        "ja": "[2点以上45%OFF] アロセル スーパーコラーゲンマスク 2.0 ECM ACTIVE 8枚入",
+        "zh-CN": "[2件以上45折] AROCELL 超级胶原蛋白面膜 2.0 ECM 8片装",
+        "zh-TW": "[2件以上45折] AROCELL 超級膠原蛋白面膜 2.0 ECM 8片裝"
       },
       "category": "beauty",
       "editorial_summary": {
@@ -272,17 +272,17 @@
       "sale_price": 0.56,
       "brand": {
         "ko": "프레티",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
+        "en": "PRRETI",
+        "ja": "プレティ",
+        "zh-CN": "PRRETI 普莱蒂",
+        "zh-TW": "PRRETI 普萊蒂"
       },
       "name": {
         "ko": "프레티 퍼펙트 클린 데일리 클렌징 티슈(30매)",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
+        "en": "PRRETI Perfect Clean Daily Cleansing Tissue (30 Sheets)",
+        "ja": "プレティ パーフェクトクリーン デイリー クレンジングティッシュ（30枚）",
+        "zh-CN": "PRRETI 净澈每日卸妆湿巾 (30片)",
+        "zh-TW": "PRRETI 淨澈每日卸妝濕巾 (30片)"
       },
       "category": "beauty",
       "editorial_summary": {
@@ -304,17 +304,17 @@
       "sale_price": 2.23,
       "brand": {
         "ko": "프레티",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
+        "en": "PRRETI",
+        "ja": "プレティ",
+        "zh-CN": "PRRETI 普莱蒂",
+        "zh-TW": "PRRETI 普萊蒂"
       },
       "name": {
         "ko": "[2개 이상 47%] 프레티 EGF+ 리페어 인텐시브 아이크림 20ml",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
+        "en": "[47% Off 2+] PRRETI EGF+ Repair Intensive Eye Cream 20ml",
+        "ja": "[2点以上47%OFF] プレティ EGF+ リペア インテンシブ アイクリーム 20ml",
+        "zh-CN": "[2件以上47折] PRRETI EGF+ 密集修护眼霜 20ml",
+        "zh-TW": "[2件以上47折] PRRETI EGF+ 密集修護眼霜 20ml"
       },
       "category": "beauty",
       "editorial_summary": {
@@ -336,17 +336,17 @@
       "sale_price": 11.96,
       "brand": {
         "ko": "웰라쥬",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
+        "en": "WELLAGE",
+        "ja": "ウェラージュ",
+        "zh-CN": "WELLAGE 唯拉珠",
+        "zh-TW": "WELLAGE 唯拉珠"
       },
       "name": {
         "ko": "웰라쥬 리얼 히알루로닉 블루 앰플리필 기획 세트",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
+        "en": "WELLAGE Real Hyaluronic Blue Ampoule Refill Special Set",
+        "ja": "ウェラージュ リアルヒアルロニック ブルーアンプル リフィル企画セット",
+        "zh-CN": "WELLAGE 唯拉珠玻尿酸蓝色安瓶替换装礼盒",
+        "zh-TW": "WELLAGE 唯拉珠玻尿酸藍色安瓶補充組"
       },
       "category": "beauty",
       "editorial_summary": {
@@ -368,17 +368,17 @@
       "sale_price": 5.39,
       "brand": {
         "ko": "아리얼",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
+        "en": "Ariul",
+        "ja": "アリウル",
+        "zh-CN": "Ariul 艾丽尔",
+        "zh-TW": "Ariul 艾麗爾"
       },
       "name": {
         "ko": "아리얼 엑스퍼트 펩타이드 콜라겐 겔 마스크 4매입",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
+        "en": "Ariul Expert Peptide Collagen Gel Mask (4 Sheets)",
+        "ja": "アリウル エキスパート ペプチド コラーゲン ゲルマスク 4枚入",
+        "zh-CN": "Ariul 胜肽胶原蛋白凝胶面膜 4片装",
+        "zh-TW": "Ariul 胜肽膠原蛋白水凝膠面膜 4片裝"
       },
       "category": "beauty",
       "editorial_summary": {
@@ -400,17 +400,17 @@
       "sale_price": 56.93,
       "brand": {
         "ko": "설화수",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
+        "en": "Sulwhasoo",
+        "ja": "ソルファス",
+        "zh-CN": "雪花秀",
+        "zh-TW": "雪花秀"
       },
       "name": {
         "ko": "에센셜 데일리 세트 (2종)",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
+        "en": "Sulwhasoo Essential Daily Set (2 Items)",
+        "ja": "ソルファス エッセンシャル デイリーセット（2種）",
+        "zh-CN": "雪花秀 滋盈肌本水乳两件套",
+        "zh-TW": "雪花秀 滋陰光萃水乳組（2件）"
       },
       "category": "beauty",
       "editorial_summary": {
@@ -432,17 +432,17 @@
       "sale_price": 103.55,
       "brand": {
         "ko": "설화수",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
+        "en": "Sulwhasoo",
+        "ja": "ソルファス",
+        "zh-CN": "雪花秀",
+        "zh-TW": "雪花秀"
       },
       "name": {
         "ko": "윤조에센스 6세대 90ML 듀오",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
+        "en": "Sulwhasoo First Care Activating Serum VI 90ml Duo",
+        "ja": "ソルファス 潤燥（ユンジョ）エッセンス 第6世代 90ml デュオ",
+        "zh-CN": "雪花秀 润致焕活肌底精华露 第6代 90ml 双瓶装",
+        "zh-TW": "雪花秀 潤燥養膚精華 第6代 90ml 雙入組"
       },
       "category": "beauty",
       "editorial_summary": {
@@ -464,17 +464,17 @@
       "sale_price": 5.11,
       "brand": {
         "ko": "바닐라코",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
+        "en": "BANILA CO",
+        "ja": "バニラコ",
+        "zh-CN": "芭妮兰 BANILA CO",
+        "zh-TW": "BANILA CO 芭妮蘭"
       },
       "name": {
         "ko": "클린잇제로 오리지널 클렌징밤 트래블 키트-3ML*16",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
+        "en": "BANILA CO Clean It Zero Original Cleansing Balm Travel Kit (3ml x 16)",
+        "ja": "バニラコ クリーンイットゼロ オリジナル クレンジングバーム トラベルキット 3ml×16",
+        "zh-CN": "芭妮兰 致柔卸妆膏经典版旅行装 3ml×16",
+        "zh-TW": "BANILA CO Zero零感肌瞬卸凝霜旅行組 3ml×16"
       },
       "category": "beauty",
       "editorial_summary": {
@@ -496,17 +496,17 @@
       "sale_price": 13.5,
       "brand": {
         "ko": "바이오더마",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
+        "en": "BIODERMA",
+        "ja": "ビオデルマ",
+        "zh-CN": "贝德玛",
+        "zh-TW": "貝膚黛瑪"
       },
       "name": {
         "ko": "시카비오 포마드 100ml",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
+        "en": "BIODERMA Cicabio Pommade 100ml",
+        "ja": "ビオデルマ シカビオ ポマード 100ml",
+        "zh-CN": "贝德玛 赋妍修护霜 100ml",
+        "zh-TW": "貝膚黛瑪 舒敏修護滋養霜 100ml"
       },
       "category": "beauty",
       "editorial_summary": {
@@ -528,17 +528,17 @@
       "sale_price": 1.11,
       "brand": {
         "ko": "프레티",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
+        "en": "PRRETI",
+        "ja": "プレティ",
+        "zh-CN": "PRRETI 普莱蒂",
+        "zh-TW": "PRRETI 普萊蒂"
       },
       "name": {
         "ko": "[2개 이상 47%] 프레티 V라인 솔루션 패치 1매입",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
+        "en": "[47% Off 2+] PRRETI V-Line Solution Patch (1 Sheet)",
+        "ja": "[2点以上47%OFF] プレティ Vライン ソリューション パッチ 1枚入",
+        "zh-CN": "[2件以上47折] PRRETI V脸提拉紧致贴 1片装",
+        "zh-TW": "[2件以上47折] PRRETI V臉緊緻拉提貼 1片裝"
       },
       "category": "beauty",
       "editorial_summary": {
@@ -560,17 +560,17 @@
       "sale_price": null,
       "brand": {
         "ko": "키엘",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
+        "en": "Kiehl's",
+        "ja": "キールズ",
+        "zh-CN": "科颜氏",
+        "zh-TW": "契爾氏"
       },
       "name": {
         "ko": "키엘 울트라 훼이셜 크림",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
+        "en": "Kiehl's Ultra Facial Cream",
+        "ja": "キールズ クリーム UFC（ウルトラフェイシャルクリーム）",
+        "zh-CN": "科颜氏 高保湿面霜",
+        "zh-TW": "契爾氏 冰河醣蛋白保濕霜"
       },
       "category": "beauty",
       "editorial_summary": {
@@ -592,25 +592,25 @@
       "sale_price": null,
       "brand": {
         "ko": "헤라",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
+        "en": "HERA",
+        "ja": "ヘラ",
+        "zh-CN": "赫妍 HERA",
+        "zh-TW": "HERA 赫妍"
       },
       "name": {
         "ko": "UV프로텍터 톤업 피치 듀오",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
+        "en": "HERA UV Protector Tone-Up Peach Duo",
+        "ja": "ヘラ UVプロテクター トーンアップ ピーチ デュオ",
+        "zh-CN": "赫妍 UV防护提亮蜜桃防晒双支装",
+        "zh-TW": "HERA 赫妍 UV防護提亮蜜桃防曬雙入組"
       },
       "category": "beauty",
       "editorial_summary": {
-        "ko": "",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
+        "ko": "피치 톤업 보정과 자외선 차단을 동시에 챙기는 헤라 선크림 면세 듀오 세트입니다.",
+        "en": "Peach-tinted tone-up UV protector duo offering daily sun defense and natural brightening in duty-free travel packaging.",
+        "ja": "ピーチトーンアップ効果とUVケアを同時に叶えるヘラ人気日焼け止めの免税店限定デュオセット。",
+        "zh-CN": "集蜜桃润色提亮与日常防晒于一体的赫妍防晒双支装，适合免税囤货或分享。",
+        "zh-TW": "結合蜜桃潤色提亮與高倍防曬的 HERA 防曬雙入組，免稅帶回自用或分享皆適宜。"
       }
     },
     {
@@ -624,25 +624,25 @@
       "sale_price": 3.91,
       "brand": {
         "ko": "프레티",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
+        "en": "PRRETI",
+        "ja": "プレティ",
+        "zh-CN": "PRRETI",
+        "zh-TW": "PRRETI"
       },
       "name": {
         "ko": "[2개 이상 47%] 프레티 EGF+리페어 부스터 세럼 30ml",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
+        "en": "[47% Off 2+] PRRETI EGF+ Repair Booster Serum 30ml",
+        "ja": "[2点以上47%OFF] プレティ EGF+ リペア ブースターセラム 30ml",
+        "zh-CN": "[2件以上47折] PRRETI EGF+ 修护肌底精华 30ml",
+        "zh-TW": "[2件以上47折] PRRETI EGF+ 修護前導精華 30ml"
       },
       "category": "beauty",
       "editorial_summary": {
-        "ko": "",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
+        "ko": "EGF 성분이 담긴 30ml 부스터 세럼으로, 다구매 할인 시 합리적인 면세 가격으로 만날 수 있습니다.",
+        "en": "Compact 30ml EGF+ repair booster serum targeting post-travel skin recovery with deep multi-buy duty-free savings.",
+        "ja": "EGF配合の30mlブースター美容液。複数購入の免税割引で手軽にハリ・集中ケアが試せる人気品です。",
+        "zh-CN": "蕴含 EGF 修护成分的 30ml 肌底精华，免税多件购买享大幅折扣性价比突出。",
+        "zh-TW": "蘊含 EGF 修護成分的 30ml 前導精華，免稅多件入手享大幅折扣性價比高。"
       }
     }
   ]

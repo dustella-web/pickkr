@@ -1,6 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import {
   GUIDE_ARTICLES,
+  estimateReadingMinutes,
   formatReadingTime,
   getGuideBySlug,
   getGuideCoverImage,
@@ -8,6 +9,15 @@ import {
   getRelatedGuides,
 } from '../guides';
 import { PUBLIC_LOCALES } from '@/lib/i18n/messages';
+
+const CORE_ENRICHED_SLUGS = [
+  'seoul-kbeauty-shopping-channels-compared',
+  'daiso-korea-beauty-under-5-dollars',
+  'kbeauty-skincare-ingredients-guide',
+  'seoul-beauty-districts-myeongdong-hongdae-seongsu',
+  'korea-duty-free-and-tax-refund-tips',
+  'airport-liquid-rules-and-packing-kbeauty',
+] as const;
 
 describe('GUIDE_ARTICLES', () => {
   it('should keep at least 15 guides in the published collection', () => {
@@ -108,6 +118,88 @@ describe('GUIDE_ARTICLES', () => {
       const slugs = new Set(related.map((item) => item.slug));
       expect(slugs.size).toBe(3);
       expect(slugs.has(article.slug)).toBe(false);
+    }
+  });
+
+  it('matches readingMinutes to actual English content length within 1 minute', () => {
+    for (const article of GUIDE_ARTICLES) {
+      const estimated = estimateReadingMinutes(article);
+      expect(
+        Math.abs(article.readingMinutes - estimated),
+        `${article.slug}: readingMinutes=${article.readingMinutes}, estimated=${estimated}`
+      ).toBeLessThanOrEqual(1);
+    }
+  });
+
+  it('avoids traditional-Chinese typos in zh-CN and unhedged fixed VAT refund percentages', () => {
+    for (const article of GUIDE_ARTICLES) {
+      const zhCnText = [
+        article.title['zh-CN'],
+        article.summary['zh-CN'],
+        ...article.sections['zh-CN'].flatMap((s) => [s.heading, s.body]),
+      ].join(' ');
+      expect(zhCnText, `${article.slug} zh-CN contains 貨`).not.toContain('貨');
+
+      for (const locale of PUBLIC_LOCALES) {
+        const bodyText = article.sections[locale].map((s) => s.body).join(' ');
+        expect(
+          bodyText,
+          `${article.slug} (${locale}) contains fixed 7-9% claim`
+        ).not.toMatch(/7%\s*[–~～〜-]\s*9%/);
+      }
+    }
+  });
+
+  it('provides deep structured content (keyTakeaways, comparisonTable, >=550 EN words) for core 6 guides and >=4 guides with official sources', () => {
+    const withSources = GUIDE_ARTICLES.filter((a) => (a.sources?.length ?? 0) > 0);
+    expect(withSources.length).toBeGreaterThanOrEqual(4);
+
+    for (const slug of CORE_ENRICHED_SLUGS) {
+      const article = getGuideBySlug(slug);
+      expect(article, `Missing core guide ${slug}`).toBeDefined();
+      if (!article) continue;
+
+      expect(article.keyTakeaways, `${slug} missing keyTakeaways`).toBeDefined();
+      expect(article.comparisonTable, `${slug} missing comparisonTable`).toBeDefined();
+
+      for (const locale of PUBLIC_LOCALES) {
+        const takeaways = article.keyTakeaways?.[locale] ?? [];
+        expect(takeaways.length, `${slug} (${locale}) takeaways`).toBeGreaterThanOrEqual(3);
+        for (const item of takeaways) {
+          expect(item.trim().length).toBeGreaterThan(8);
+        }
+
+        const table = article.comparisonTable;
+        expect(table?.heading[locale].trim().length).toBeGreaterThan(5);
+        const cols = table?.columns[locale] ?? [];
+        const rows = table?.rows[locale] ?? [];
+        expect(cols.length, `${slug} (${locale}) columns`).toBeGreaterThanOrEqual(3);
+        expect(rows.length, `${slug} (${locale}) rows`).toBeGreaterThanOrEqual(3);
+        for (const row of rows) {
+          expect(row.length, `${slug} (${locale}) row cell count`).toBe(cols.length);
+          for (const cell of row) {
+            expect(cell.trim().length).toBeGreaterThan(0);
+          }
+        }
+      }
+
+      const enWords = [
+        ...article.sections.en.flatMap((s) => [s.heading, s.body]),
+        ...(article.keyTakeaways?.en ?? []),
+        ...(article.comparisonTable
+          ? [
+              article.comparisonTable.heading.en,
+              ...article.comparisonTable.columns.en,
+              ...article.comparisonTable.rows.en.flat(),
+            ]
+          : []),
+      ]
+        .join(' ')
+        .trim()
+        .split(/\s+/)
+        .filter(Boolean).length;
+
+      expect(enWords, `${slug} EN word count=${enWords}`).toBeGreaterThanOrEqual(550);
     }
   });
 });

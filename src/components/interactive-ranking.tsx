@@ -12,7 +12,8 @@ import {
   getProductPriceDisplay,
 } from '@/lib/i18n/format-price';
 import { getUiMessages, type PublicLocale } from '@/lib/i18n/messages';
-import { getProductEditorialNote } from '@/lib/content/product-editorial';
+import { cleanDisplayProductName, getProductEditorialNote } from '@/lib/content/product-editorial';
+import { buildTaxRefundNotice } from '@/lib/content/tax-refund-estimator';
 import { buildProductImageAlt } from '@/lib/seo/metadata';
 import { ProductImage } from '@/components/product-image';
 
@@ -31,10 +32,6 @@ interface InteractiveLabels {
   clearList: string;
   tripListTitle: string;
   itemsCountSuffix: string;
-  dutyFreeApplied: string;
-  taxRefundEligible: string;
-  taxRefundRemainingPrefix: string;
-  taxRefundRemainingSuffix: string;
   emptyFilterResult: string;
 }
 
@@ -51,10 +48,6 @@ const LABELS: Record<PublicLocale, InteractiveLabels> = {
     clearList: 'Clear',
     tripListTitle: 'Trip Shopping Estimator',
     itemsCountSuffix: 'items',
-    dutyFreeApplied: 'Duty-free pricing applied (no extra VAT refund needed).',
-    taxRefundEligible: 'Eligible for Korea instant tax refund (≥15,000 KRW). Est. ~6% back:',
-    taxRefundRemainingPrefix: 'Add',
-    taxRefundRemainingSuffix: 'more to reach 15,000 KRW tax-refund threshold.',
     emptyFilterResult: 'No products match the selected filter.',
   },
   ja: {
@@ -69,10 +62,6 @@ const LABELS: Record<PublicLocale, InteractiveLabels> = {
     clearList: 'クリア',
     tripListTitle: '旅行ショッピング計算',
     itemsCountSuffix: '点',
-    dutyFreeApplied: '免税価格が適用済みです（追加の免税手続き不要）。',
-    taxRefundEligible: '韓国即時免税対象（15,000ウォン以上）！目安還付額（約6%）:',
-    taxRefundRemainingPrefix: '即時免税ライン（15,000ウォン）まであと',
-    taxRefundRemainingSuffix: 'です。',
     emptyFilterResult: '条件に一致する商品がありません。',
   },
   'zh-CN': {
@@ -87,10 +76,6 @@ const LABELS: Record<PublicLocale, InteractiveLabels> = {
     clearList: '清空',
     tripListTitle: '赴韩购物预算与退税估算',
     itemsCountSuffix: '件',
-    dutyFreeApplied: '已享免税价，出境提货无需额外退税。',
-    taxRefundEligible: '已达韩国即时退税门槛（满15,000韩元），预计可退税约6%：',
-    taxRefundRemainingPrefix: '距 15,000 韩元退税门槛还差',
-    taxRefundRemainingSuffix: '。',
     emptyFilterResult: '当前筛选条件下暂无商品。',
   },
   'zh-TW': {
@@ -105,16 +90,9 @@ const LABELS: Record<PublicLocale, InteractiveLabels> = {
     clearList: '清空',
     tripListTitle: '訪韓購物預算與退稅試算',
     itemsCountSuffix: '件',
-    dutyFreeApplied: '已享免稅價格，出境取貨無需額外辦理退稅。',
-    taxRefundEligible: '已達韓國即時退稅門檻（滿15,000韓元），預估可退稅約6%：',
-    taxRefundRemainingPrefix: '距離 15,000 韓元退稅門檻還差',
-    taxRefundRemainingSuffix: '。',
     emptyFilterResult: '目前篩選條件下尚無商品。',
   },
 };
-
-const TAX_REFUND_THRESHOLD_KRW = 15_000;
-const EST_TAX_REFUND_RATE = 0.06;
 
 function getEffectiveItemPrice(item: RankingItem): number {
   return item.sale_price !== null && item.sale_price > 0 ? item.sale_price : item.price;
@@ -180,8 +158,6 @@ export function InteractiveRankingExplorer({
     return {
       totalKrw,
       totalLocal,
-      remainingKrw: Math.max(0, TAX_REFUND_THRESHOLD_KRW - totalKrw),
-      estRefundLocal: totalLocal * EST_TAX_REFUND_RATE,
     };
   }, [selectedItems, exchangeRates, targetCurrency]);
 
@@ -267,11 +243,13 @@ export function InteractiveRankingExplorer({
             </button>
           </div>
           <p className="mt-2 text-xs leading-5 text-[#1c1e21]">
-            {channel === 'lottedfs'
-              ? labels.dutyFreeApplied
-              : tripTotals.totalKrw >= TAX_REFUND_THRESHOLD_KRW
-                ? `${labels.taxRefundEligible} ${formatByCurrency(tripTotals.estRefundLocal, targetCurrency)}`
-                : `${labels.taxRefundRemainingPrefix} ${formatByCurrency(tripTotals.remainingKrw, 'KRW')} ${labels.taxRefundRemainingSuffix}`}
+            {buildTaxRefundNotice({
+              channel,
+              totalKrw: tripTotals.totalKrw,
+              totalLocal: tripTotals.totalLocal,
+              targetCurrency,
+              locale,
+            })}
           </p>
         </div>
       )}
@@ -281,7 +259,7 @@ export function InteractiveRankingExplorer({
         <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
           {filteredItems.map((item) => {
             const displayBrand = item.brand[locale]?.trim() || item.brand.ko;
-            const displayName = item.name[locale]?.trim() || item.name.ko;
+            const displayName = cleanDisplayProductName(item.name[locale]?.trim() || item.name.ko);
             const { displayPrice, regularPrice, discountPct, originalPrice } =
               getProductPriceDisplay(item, locale, exchangeRates);
             const editorialNote = getProductEditorialNote(item, locale, 'full');

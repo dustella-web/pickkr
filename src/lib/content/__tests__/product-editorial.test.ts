@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { PUBLIC_LOCALES } from '@/lib/i18n/messages';
-import { getProductEditorialNote } from '../product-editorial';
+import { cleanDisplayProductName, getProductEditorialNote } from '../product-editorial';
 import type { ChannelSnapshot, RankingItem } from '@/types/ranking';
 
 const baseItem: RankingItem = {
@@ -126,5 +126,44 @@ describe('product editorial notes', () => {
       expect(collagenNote).toContain('50ml');
       expect(cicaNote).toContain('100ml');
     }
+  });
+
+  it('qualifies road-shop tax refund cues as subject to participating store availability', () => {
+    const roadshopItem: RankingItem = {
+      ...baseItem,
+      currency: 'KRW',
+      price: 18000,
+      sale_price: null,
+    };
+
+    for (const locale of PUBLIC_LOCALES) {
+      const note = getProductEditorialNote(roadshopItem, locale, 'full');
+      expect(note).toMatch(/participating|ask|対象店舗|確認|参与门店|确认|合作門市|確認/i);
+    }
+  });
+
+  it('strips store promo brackets and internal (CN) tags while preserving product attribute brackets', () => {
+    expect(cleanDisplayProductName('[47% Off 2+] PRRETI Honey & Berry Lip Sleeping Mask 15g')).toBe(
+      'PRRETI Honey & Berry Lip Sleeping Mask 15g'
+    );
+    expect(cleanDisplayProductName('[2개 이상 47%] 프레티 입술 허니앤베리 립 슬리핑 마스크 15g')).toBe(
+      '프레티 입술 허니앤베리 립 슬리핑 마스크 15g'
+    );
+    expect(cleanDisplayProductName('[2点以上47%OFF] プレティ ハニー＆ベリー リップスリーピングマスク 15g')).toBe(
+      'プレティ ハニー＆ベリー リップスリーピングマスク 15g'
+    );
+    expect(cleanDisplayProductName('[2件以上47折] PRRETI 蜂蜜浆果睡眠唇膜 15g')).toBe(
+      'PRRETI 蜂蜜浆果睡眠唇膜 15g'
+    );
+    expect(cleanDisplayProductName('MISSHA Ultra Powerproof Thin Pen Liner (CN)')).toBe(
+      'MISSHA Ultra Powerproof Thin Pen Liner'
+    );
+    expect(cleanDisplayProductName('[Exfoliating] Teardrop Cleansing Sponge')).toBe(
+      '[Exfoliating] Teardrop Cleansing Sponge'
+    );
+    expect(cleanDisplayProductName('[Quick Hydration] VT PDRN Glow Toner 200ml')).toBe(
+      '[Quick Hydration] VT PDRN Glow Toner 200ml'
+    );
+    expect(cleanDisplayProductName('  [47% Off 2+]  ')).toBe('[47% Off 2+]');
   });
 });

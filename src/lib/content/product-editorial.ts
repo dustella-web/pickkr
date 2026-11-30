@@ -200,19 +200,19 @@ function getChannelCueNote(
     case 'roadshopSale': {
       const pctText = discountPct ? `${discountPct}% ` : '';
       const map: Record<PublicLocale, string> = {
-        en: `Promotional ${pctText}savings plus instant tax refund eligibility.`,
-        ja: `${pctText}割引中＆パスポート即時免税対象。`,
-        'zh-CN': `享 ${pctText}限时优惠且满额可即时退税。`,
-        'zh-TW': `享 ${pctText}限時優惠且滿額可即時退稅。`,
+        en: `Promotional ${pctText}savings; ask the store about instant tax refund eligibility.`,
+        ja: `${pctText}割引中（対象店舗ではパスポート提示による即時免税を確認可能）。`,
+        'zh-CN': `享 ${pctText}限时优惠；结账前可向参与门店确认即时退税资格。`,
+        'zh-TW': `享 ${pctText}限時優惠；結帳前可向合作門市確認即時退稅資格。`,
       };
       return map[locale];
     }
     case 'standard': {
       const map: Record<PublicLocale, string> = {
-        en: 'Eligible for instant road-shop tax refund.',
-        ja: '対象店舗で即時免税手続きが可能。',
-        'zh-CN': '支持贴标门店满额即时退税。',
-        'zh-TW': '支援貼標門市滿額即時退稅。',
+        en: 'Ask participating road shops about instant tax refund eligibility.',
+        ja: '対象店舗で即時免税に対応しているか会計前にご確認ください。',
+        'zh-CN': '结账前可向参与门店确认是否支持即时退税。',
+        'zh-TW': '結帳前可向合作門市確認是否支援即時退稅。',
       };
       return map[locale];
     }
@@ -387,6 +387,24 @@ function formatSizeBadge(sizeToken: string | null, locale: PublicLocale): string
     default:
       return ` (${sizeToken} size)`;
   }
+}
+
+const PROMO_PREFIX_RE =
+  /^(?:\[[^\]]*(?:%|\d+\s*(?:件|개|点)[^\]]*折|\d+折)[^\]]*\]\s*)+/u;
+const INTERNAL_REGION_TAG_RE = /\s*[(\uFF08]CN[)\uFF09]\s*$/i;
+
+/**
+ * Removes store promotional discount prefixes and internal region codes for cleaner display.
+ */
+export function cleanDisplayProductName(name: string): string {
+  const trimmed = name.trim();
+  if (!trimmed) return '';
+  const cleaned = trimmed
+    .replace(PROMO_PREFIX_RE, '')
+    .replace(INTERNAL_REGION_TAG_RE, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+  return cleaned || trimmed;
 }
 
 export function getProductEditorialNote(

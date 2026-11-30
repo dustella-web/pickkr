@@ -1,13 +1,13 @@
 {
-  "snapshot_id": "2026-W46",
+  "snapshot_id": "2026-W49",
   "channel": "lottedfs",
   "status": "PUBLISHED",
-  "collected_at": "2026-11-14T03:18:08.946Z",
-  "published_at": "2026-11-14T03:18:27.552Z",
+  "collected_at": "2026-11-29T23:39:18.586Z",
+  "published_at": "2026-11-30T13:38:41.316Z",
   "items": [
     {
       "rank": 1,
-      "rank_delta": null,
+      "rank_delta": 0,
       "source_product_id": "20000959645",
       "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000959645&prdOptNo=20001278569",
       "image_url": "https://static.lottedfs.com/prod/prd-img/69/85/27/01/00/02/20001278569_2.jpg/dims/resize/400x400",
@@ -39,7 +39,7 @@
     },
     {
       "rank": 2,
-      "rank_delta": null,
+      "rank_delta": 0,
       "source_product_id": "20000946008",
       "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000946008&prdOptNo=20001256135",
       "image_url": "https://static.lottedfs.com/prod/prd-img/35/61/25/01/00/02/20001256135_3.jpg/dims/resize/400x400",
@@ -71,7 +71,7 @@
     },
     {
       "rank": 3,
-      "rank_delta": null,
+      "rank_delta": 0,
       "source_product_id": "20000959649",
       "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000959649&prdOptNo=20001278573",
       "image_url": "https://static.lottedfs.com/prod/prd-img/73/85/27/01/00/02/20001278573_2.jpg/dims/resize/400x400",
@@ -103,13 +103,13 @@
     },
     {
       "rank": 4,
-      "rank_delta": null,
+      "rank_delta": 0,
       "source_product_id": "20000394541",
       "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000394541&prdOptNo=20000409926",
       "image_url": "https://static.lottedfs.com/prod/prd-img/26/99/40/00/00/02/20000409926_5.jpg/dims/resize/400x400",
       "currency": "USD",
       "price": 26,
-      "sale_price": 12.74,
+      "sale_price": 13.26,
       "brand": {
         "ko": "듀이셀",
         "en": "DEWYCEL",
@@ -135,7 +135,7 @@
     },
     {
       "rank": 5,
-      "rank_delta": null,
+      "rank_delta": 0,
       "source_product_id": "20000795441",
       "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000795441&prdOptNo=20001445044",
       "image_url": "https://static.lottedfs.com/prod/prd-img/44/50/44/01/00/02/20001445044_1.webp/dims/resize/400x400",
@@ -167,7 +167,39 @@
     },
     {
       "rank": 6,
-      "rank_delta": null,
+      "rank_delta": 12,
+      "source_product_id": "20000503177",
+      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000503177&prdOptNo=20000569889",
+      "image_url": "https://static.lottedfs.com/prod/prd-img/89/98/56/00/00/02/20000569889_6.jpg/dims/resize/400x400",
+      "currency": "USD",
+      "price": 50,
+      "sale_price": null,
+      "brand": {
+        "ko": "라로슈포제",
+        "en": "La Roche-Posay",
+        "ja": "ラ ロッシュ ポゼ",
+        "zh-CN": "理肤泉",
+        "zh-TW": "理膚寶水"
+      },
+      "name": {
+        "ko": "시카플라스트 밤 B5 100ml 듀오",
+        "en": "La Roche-Posay Cicaplast Baume B5 100ml Duo",
+        "ja": "ラ ロッシュ ポゼ シカプラスト バーム B5 100ml デュオ",
+        "zh-CN": "理肤泉 B5 多效修复霜 100ml 双支装",
+        "zh-TW": "理膚寶水 B5+ 全面修復霜 100ml 雙入組"
+      },
+      "category": "beauty",
+      "editorial_summary": {
+        "ko": "",
+        "en": "",
+        "ja": "",
+        "zh-CN": "",
+        "zh-TW": ""
+      }
+    },
+    {
+      "rank": 7,
+      "rank_delta": -1,
       "source_product_id": "20000729163",
       "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000729163&prdOptNo=20000903400",
       "image_url": "https://static.lottedfs.com/prod/prd-img/00/34/90/00/00/02/20000903400_2.jpg/dims/resize/400x400",
@@ -198,72 +230,8 @@
       }
     },
     {
-      "rank": 7,
-      "rank_delta": null,
-      "source_product_id": "20000938136",
-      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000938136&prdOptNo=20001241717",
-      "image_url": "https://static.lottedfs.com/prod/prd-img/17/17/24/01/00/02/20001241717_2.jpg/dims/resize/400x400",
-      "currency": "USD",
-      "price": 1,
-      "sale_price": 0.55,
-      "brand": {
-        "ko": "프레티",
-        "en": "PRRETI",
-        "ja": "プレティ",
-        "zh-CN": "PRRETI 普莱蒂",
-        "zh-TW": "PRRETI 普萊蒂"
-      },
-      "name": {
-        "ko": "프레티 퍼펙트 클린 데일리 클렌징 티슈(30매)",
-        "en": "PRRETI Perfect Clean Daily Cleansing Tissue (30 Sheets)",
-        "ja": "プレティ パーフェクトクリーン デイリー クレンジングティッシュ（30枚）",
-        "zh-CN": "PRRETI 净澈每日卸妆湿巾 (30片)",
-        "zh-TW": "PRRETI 淨澈每日卸妝濕巾 (30片)"
-      },
-      "category": "beauty",
-      "editorial_summary": {
-        "ko": "",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
-      }
-    },
-    {
       "rank": 8,
-      "rank_delta": null,
-      "source_product_id": "20000810648",
-      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000810648&prdOptNo=20001028991",
-      "image_url": "https://static.lottedfs.com/prod/prd-img/91/89/02/01/00/02/20001028991_4.jpg/dims/resize/400x400",
-      "currency": "USD",
-      "price": 29,
-      "sale_price": null,
-      "brand": {
-        "ko": "알엠케이",
-        "en": "RMK",
-        "ja": "RMK",
-        "zh-CN": "RMK",
-        "zh-TW": "RMK"
-      },
-      "name": {
-        "ko": "RMK W TREATMENT OIL",
-        "en": "RMK W Treatment Oil",
-        "ja": "RMK Wトリートメントオイル",
-        "zh-CN": "RMK 双效修护菁萃油",
-        "zh-TW": "RMK W修護菁萃油"
-      },
-      "category": "beauty",
-      "editorial_summary": {
-        "ko": "",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
-      }
-    },
-    {
-      "rank": 9,
-      "rank_delta": null,
+      "rank_delta": 1,
       "source_product_id": "20001057697",
       "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20001057697&prdOptNo=20001462767",
       "image_url": "https://static.lottedfs.com/prod/prd-img/67/27/46/01/00/02/20001462767_1.webp/dims/resize/400x400",
@@ -294,27 +262,27 @@
       }
     },
     {
-      "rank": 10,
-      "rank_delta": null,
-      "source_product_id": "20001029080",
-      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20001029080&prdOptNo=20001406766",
-      "image_url": "https://static.lottedfs.com/prod/prd-img/66/67/40/01/00/02/20001406766_4.webp/dims/resize/400x400",
+      "rank": 9,
+      "rank_delta": -2,
+      "source_product_id": "20000938136",
+      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000938136&prdOptNo=20001241717",
+      "image_url": "https://static.lottedfs.com/prod/prd-img/17/17/24/01/00/02/20001241717_2.jpg/dims/resize/400x400",
       "currency": "USD",
-      "price": 9,
-      "sale_price": 4.82,
+      "price": 1,
+      "sale_price": 0.56,
       "brand": {
-        "ko": "바닐라코",
-        "en": "BANILA CO",
-        "ja": "バニラコ",
-        "zh-CN": "芭妮兰 BANILA CO",
-        "zh-TW": "BANILA CO 芭妮蘭"
+        "ko": "프레티",
+        "en": "PRRETI",
+        "ja": "プレティ",
+        "zh-CN": "PRRETI 普莱蒂",
+        "zh-TW": "PRRETI 普萊蒂"
       },
       "name": {
-        "ko": "클린잇제로 오리지널 클렌징밤 트래블 키트-3ML*16",
-        "en": "BANILA CO Clean It Zero Original Cleansing Balm Travel Kit (3ml x 16)",
-        "ja": "バニラコ クリーンイットゼロ オリジナル クレンジングバーム トラベルキット 3ml×16",
-        "zh-CN": "芭妮兰 致柔卸妆膏经典版旅行装 3ml×16",
-        "zh-TW": "BANILA CO Zero零感肌瞬卸凝霜旅行組 3ml×16"
+        "ko": "프레티 퍼펙트 클린 데일리 클렌징 티슈(30매)",
+        "en": "PRRETI Perfect Clean Daily Cleansing Tissue (30 Sheets)",
+        "ja": "プレティ パーフェクトクリーン デイリー クレンジングティッシュ（30枚）",
+        "zh-CN": "PRRETI 净澈每日卸妆湿巾 (30片)",
+        "zh-TW": "PRRETI 淨澈每日卸妝濕巾 (30片)"
       },
       "category": "beauty",
       "editorial_summary": {
@@ -326,8 +294,8 @@
       }
     },
     {
-      "rank": 11,
-      "rank_delta": null,
+      "rank": 10,
+      "rank_delta": 1,
       "source_product_id": "20001007172",
       "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20001007172&prdOptNo=20001367893",
       "image_url": "https://static.lottedfs.com/prod/prd-img/93/78/36/01/00/02/20001367893_5.jpg/dims/resize/400x400",
@@ -358,8 +326,40 @@
       }
     },
     {
+      "rank": 11,
+      "rank_delta": 5,
+      "source_product_id": "20000917094",
+      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000917094&prdOptNo=20001209208",
+      "image_url": "https://static.lottedfs.com/prod/prd-img/08/92/20/01/00/02/20001209208_2.jpg/dims/resize/400x400",
+      "currency": "USD",
+      "price": 23,
+      "sale_price": 11.96,
+      "brand": {
+        "ko": "웰라쥬",
+        "en": "WELLAGE",
+        "ja": "ウェラージュ",
+        "zh-CN": "WELLAGE 唯拉珠",
+        "zh-TW": "WELLAGE 唯拉珠"
+      },
+      "name": {
+        "ko": "웰라쥬 리얼 히알루로닉 블루 앰플리필 기획 세트",
+        "en": "WELLAGE Real Hyaluronic Blue Ampoule Refill Special Set",
+        "ja": "ウェラージュ リアルヒアルロニック ブルーアンプル リフィル企画セット",
+        "zh-CN": "WELLAGE 唯拉珠玻尿酸蓝色安瓶替换装礼盒",
+        "zh-TW": "WELLAGE 唯拉珠玻尿酸藍色安瓶補充組"
+      },
+      "category": "beauty",
+      "editorial_summary": {
+        "ko": "",
+        "en": "",
+        "ja": "",
+        "zh-CN": "",
+        "zh-TW": ""
+      }
+    },
+    {
       "rank": 12,
-      "rank_delta": null,
+      "rank_delta": 0,
       "source_product_id": "20000993542",
       "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000993542&prdOptNo=20001342085",
       "image_url": "https://static.lottedfs.com/prod/prd-img/85/20/34/01/00/02/20001342085_5.jpg/dims/resize/400x400",
@@ -391,71 +391,7 @@
     },
     {
       "rank": 13,
-      "rank_delta": null,
-      "source_product_id": "20000503174",
-      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000503174&prdOptNo=20000569886",
-      "image_url": "https://static.lottedfs.com/prod/prd-img/86/98/56/00/00/02/20000569886_8.jpg/dims/resize/400x400",
-      "currency": "USD",
-      "price": 27,
-      "sale_price": null,
-      "brand": {
-        "ko": "라로슈포제",
-        "en": "La Roche-Posay",
-        "ja": "ラ ロッシュ ポゼ",
-        "zh-CN": "理肤泉",
-        "zh-TW": "理膚寶水"
-      },
-      "name": {
-        "ko": "시카플라스트 밤 B5 100ml",
-        "en": "La Roche-Posay Cicaplast Baume B5 100ml",
-        "ja": "ラ ロッシュ ポゼ シカプラスト バーム B5 100ml",
-        "zh-CN": "理肤泉 B5 多效修复霜 100ml",
-        "zh-TW": "理膚寶水 B5+ 全面修復霜 100ml"
-      },
-      "category": "beauty",
-      "editorial_summary": {
-        "ko": "",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
-      }
-    },
-    {
-      "rank": 14,
-      "rank_delta": null,
-      "source_product_id": "20000938137",
-      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000938137&prdOptNo=20001241718",
-      "image_url": "https://static.lottedfs.com/prod/prd-img/18/17/24/01/00/02/20001241718_2.jpg/dims/resize/400x400",
-      "currency": "USD",
-      "price": 2,
-      "sale_price": 1.11,
-      "brand": {
-        "ko": "프레티",
-        "en": "PRRETI",
-        "ja": "プレティ",
-        "zh-CN": "PRRETI 普莱蒂",
-        "zh-TW": "PRRETI 普萊蒂"
-      },
-      "name": {
-        "ko": "[2개 이상 47%] 프레티 V라인 솔루션 패치 1매입",
-        "en": "[47% Off 2+] PRRETI V-Line Solution Patch (1 Sheet)",
-        "ja": "[2点以上47%OFF] プレティ Vライン ソリューション パッチ 1枚入",
-        "zh-CN": "[2件以上47折] PRRETI V脸提拉紧致贴 1片装",
-        "zh-TW": "[2件以上47折] PRRETI V臉緊緻拉提貼 1片裝"
-      },
-      "category": "beauty",
-      "editorial_summary": {
-        "ko": "",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
-      }
-    },
-    {
-      "rank": 15,
-      "rank_delta": null,
+      "rank_delta": 2,
       "source_product_id": "20001028218",
       "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20001028218&prdOptNo=20001404966",
       "image_url": "https://static.lottedfs.com/prod/prd-img/66/49/40/01/00/02/20001404966_3.webp/dims/resize/400x400",
@@ -486,27 +422,27 @@
       }
     },
     {
-      "rank": 16,
-      "rank_delta": null,
-      "source_product_id": "20000917094",
-      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000917094&prdOptNo=20001209208",
-      "image_url": "https://static.lottedfs.com/prod/prd-img/08/92/20/01/00/02/20001209208_2.jpg/dims/resize/400x400",
+      "rank": 14,
+      "rank_delta": 6,
+      "source_product_id": "20001028277",
+      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20001028277&prdOptNo=20001405091",
+      "image_url": "https://static.lottedfs.com/prod/prd-img/91/50/40/01/00/02/20001405091_1.webp/dims/resize/400x400",
       "currency": "USD",
-      "price": 23,
-      "sale_price": 11.96,
+      "price": 158,
+      "sale_price": 103.55,
       "brand": {
-        "ko": "웰라쥬",
-        "en": "WELLAGE",
-        "ja": "ウェラージュ",
-        "zh-CN": "WELLAGE 唯拉珠",
-        "zh-TW": "WELLAGE 唯拉珠"
+        "ko": "설화수",
+        "en": "Sulwhasoo",
+        "ja": "ソルファス",
+        "zh-CN": "雪花秀",
+        "zh-TW": "雪花秀"
       },
       "name": {
-        "ko": "웰라쥬 리얼 히알루로닉 블루 앰플리필 기획 세트",
-        "en": "WELLAGE Real Hyaluronic Blue Ampoule Refill Special Set",
-        "ja": "ウェラージュ リアルヒアルロニック ブルーアンプル リフィル企画セット",
-        "zh-CN": "WELLAGE 唯拉珠玻尿酸蓝色安瓶替换装礼盒",
-        "zh-TW": "WELLAGE 唯拉珠玻尿酸藍色安瓶補充組"
+        "ko": "윤조에센스 6세대 90ML 듀오",
+        "en": "Sulwhasoo First Care Activating Serum VI 90ml Duo",
+        "ja": "ソルファス 潤燥（ユンジョ）エッセンス 第6世代 90ml デュオ",
+        "zh-CN": "雪花秀 润致焕活肌底精华露 第6代 90ml 双瓶装",
+        "zh-TW": "雪花秀 潤燥養膚精華 第6代 90ml 雙入組"
       },
       "category": "beauty",
       "editorial_summary": {
@@ -518,14 +454,46 @@
       }
     },
     {
-      "rank": 17,
-      "rank_delta": null,
+      "rank": 15,
+      "rank_delta": -5,
+      "source_product_id": "20001029080",
+      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20001029080&prdOptNo=20001406766",
+      "image_url": "https://static.lottedfs.com/prod/prd-img/66/67/40/01/00/02/20001406766_4.webp/dims/resize/400x400",
+      "currency": "USD",
+      "price": 9,
+      "sale_price": 5.11,
+      "brand": {
+        "ko": "바닐라코",
+        "en": "BANILA CO",
+        "ja": "バニラコ",
+        "zh-CN": "芭妮兰 BANILA CO",
+        "zh-TW": "BANILA CO 芭妮蘭"
+      },
+      "name": {
+        "ko": "클린잇제로 오리지널 클렌징밤 트래블 키트-3ML*16",
+        "en": "BANILA CO Clean It Zero Original Cleansing Balm Travel Kit (3ml x 16)",
+        "ja": "バニラコ クリーンイットゼロ オリジナル クレンジングバーム トラベルキット 3ml×16",
+        "zh-CN": "芭妮兰 致柔卸妆膏经典版旅行装 3ml×16",
+        "zh-TW": "BANILA CO Zero零感肌瞬卸凝霜旅行組 3ml×16"
+      },
+      "category": "beauty",
+      "editorial_summary": {
+        "ko": "",
+        "en": "",
+        "ja": "",
+        "zh-CN": "",
+        "zh-TW": ""
+      }
+    },
+    {
+      "rank": 16,
+      "rank_delta": 1,
       "source_product_id": "20000841552",
       "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000841552&prdOptNo=20001085242",
       "image_url": "https://static.lottedfs.com/prod/prd-img/42/52/08/01/00/02/20001085242_3.webp/dims/resize/400x400",
       "currency": "USD",
       "price": 25,
-      "sale_price": 12.42,
+      "sale_price": 13.5,
       "brand": {
         "ko": "바이오더마",
         "en": "BIODERMA",
@@ -550,27 +518,27 @@
       }
     },
     {
-      "rank": 18,
-      "rank_delta": null,
-      "source_product_id": "20000503177",
-      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000503177&prdOptNo=20000569889",
-      "image_url": "https://static.lottedfs.com/prod/prd-img/89/98/56/00/00/02/20000569889_6.jpg/dims/resize/400x400",
+      "rank": 17,
+      "rank_delta": -3,
+      "source_product_id": "20000938137",
+      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000938137&prdOptNo=20001241718",
+      "image_url": "https://static.lottedfs.com/prod/prd-img/18/17/24/01/00/02/20001241718_2.jpg/dims/resize/400x400",
       "currency": "USD",
-      "price": 50,
-      "sale_price": null,
+      "price": 2,
+      "sale_price": 1.11,
       "brand": {
-        "ko": "라로슈포제",
-        "en": "La Roche-Posay",
-        "ja": "ラ ロッシュ ポゼ",
-        "zh-CN": "理肤泉",
-        "zh-TW": "理膚寶水"
+        "ko": "프레티",
+        "en": "PRRETI",
+        "ja": "プレティ",
+        "zh-CN": "PRRETI 普莱蒂",
+        "zh-TW": "PRRETI 普萊蒂"
       },
       "name": {
-        "ko": "시카플라스트 밤 B5 100ml 듀오",
-        "en": "La Roche-Posay Cicaplast Baume B5 100ml Duo",
-        "ja": "ラ ロッシュ ポゼ シカプラスト バーム B5 100ml デュオ",
-        "zh-CN": "理肤泉 B5 多效修复霜 100ml 双支装",
-        "zh-TW": "理膚寶水 B5+ 全面修復霜 100ml 雙入組"
+        "ko": "[2개 이상 47%] 프레티 V라인 솔루션 패치 1매입",
+        "en": "[47% Off 2+] PRRETI V-Line Solution Patch (1 Sheet)",
+        "ja": "[2点以上47%OFF] プレティ Vライン ソリューション パッチ 1枚入",
+        "zh-CN": "[2件以上47折] PRRETI V脸提拉紧致贴 1片装",
+        "zh-TW": "[2件以上47折] PRRETI V臉緊緻拉提貼 1片裝"
       },
       "category": "beauty",
       "editorial_summary": {
@@ -582,8 +550,8 @@
       }
     },
     {
-      "rank": 19,
-      "rank_delta": null,
+      "rank": 18,
+      "rank_delta": 1,
       "source_product_id": "10001386386",
       "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=10001386386&prdOptNo=10001386386",
       "image_url": "https://static.lottedfs.com/prod/prd-img/86/63/38/01/00/01/10001386386_1.webp/dims/resize/400x400",
@@ -614,35 +582,67 @@
       }
     },
     {
-      "rank": 20,
+      "rank": 19,
       "rank_delta": null,
-      "source_product_id": "20001028277",
-      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20001028277&prdOptNo=20001405091",
-      "image_url": "https://static.lottedfs.com/prod/prd-img/91/50/40/01/00/02/20001405091_1.webp/dims/resize/400x400",
+      "source_product_id": "20001067907",
+      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20001067907&prdOptNo=20001482676",
+      "image_url": "https://static.lottedfs.com/prod/prd-img/76/26/48/01/00/02/20001482676_1.webp/dims/resize/400x400",
       "currency": "USD",
-      "price": 158,
-      "sale_price": 103.55,
+      "price": 53,
+      "sale_price": null,
       "brand": {
-        "ko": "설화수",
-        "en": "Sulwhasoo",
-        "ja": "ソルファス",
-        "zh-CN": "雪花秀",
-        "zh-TW": "雪花秀"
+        "ko": "헤라",
+        "en": "HERA",
+        "ja": "ヘラ",
+        "zh-CN": "赫妍 HERA",
+        "zh-TW": "HERA 赫妍"
       },
       "name": {
-        "ko": "윤조에센스 6세대 90ML 듀오",
-        "en": "Sulwhasoo First Care Activating Serum VI 90ml Duo",
-        "ja": "ソルファス 潤燥（ユンジョ）エッセンス 第6世代 90ml デュオ",
-        "zh-CN": "雪花秀 润致焕活肌底精华露 第6代 90ml 双瓶装",
-        "zh-TW": "雪花秀 潤燥養膚精華 第6代 90ml 雙入組"
+        "ko": "UV프로텍터 톤업 피치 듀오",
+        "en": "HERA UV Protector Tone-Up Peach Duo",
+        "ja": "ヘラ UVプロテクター トーンアップ ピーチ デュオ",
+        "zh-CN": "赫妍 UV防护提亮蜜桃防晒双支装",
+        "zh-TW": "HERA 赫妍 UV防護提亮蜜桃防曬雙入組"
       },
       "category": "beauty",
       "editorial_summary": {
-        "ko": "",
-        "en": "",
-        "ja": "",
-        "zh-CN": "",
-        "zh-TW": ""
+        "ko": "피치 톤업 보정과 자외선 차단을 동시에 챙기는 헤라 선크림 면세 듀오 세트입니다.",
+        "en": "Peach-tinted tone-up UV protector duo offering daily sun defense and natural brightening in duty-free travel packaging.",
+        "ja": "ピーチトーンアップ効果とUVケアを同時に叶えるヘラ人気日焼け止めの免税店限定デュオセット。",
+        "zh-CN": "集蜜桃润色提亮与日常防晒于一体的赫妍防晒双支装，适合免税囤货或分享。",
+        "zh-TW": "結合蜜桃潤色提亮與高倍防曬的 HERA 防曬雙入組，免稅帶回自用或分享皆適宜。"
+      }
+    },
+    {
+      "rank": 20,
+      "rank_delta": null,
+      "source_product_id": "20000969202",
+      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000969202&prdOptNo=20001297084",
+      "image_url": "https://static.lottedfs.com/prod/prd-img/84/70/29/01/00/02/20001297084_2.jpg/dims/resize/400x400",
+      "currency": "USD",
+      "price": 7,
+      "sale_price": 3.91,
+      "brand": {
+        "ko": "프레티",
+        "en": "PRRETI",
+        "ja": "プレティ",
+        "zh-CN": "PRRETI",
+        "zh-TW": "PRRETI"
+      },
+      "name": {
+        "ko": "[2개 이상 47%] 프레티 EGF+리페어 부스터 세럼 30ml",
+        "en": "[47% Off 2+] PRRETI EGF+ Repair Booster Serum 30ml",
+        "ja": "[2点以上47%OFF] プレティ EGF+ リペア ブースターセラム 30ml",
+        "zh-CN": "[2件以上47折] PRRETI EGF+ 修护肌底精华 30ml",
+        "zh-TW": "[2件以上47折] PRRETI EGF+ 修護前導精華 30ml"
+      },
+      "category": "beauty",
+      "editorial_summary": {
+        "ko": "EGF 성분이 담긴 30ml 부스터 세럼으로, 다구매 할인 시 합리적인 면세 가격으로 만날 수 있습니다.",
+        "en": "Compact 30ml EGF+ repair booster serum targeting post-travel skin recovery with deep multi-buy duty-free savings.",
+        "ja": "EGF配合の30mlブースター美容液。複数購入の免税割引で手軽にハリ・集中ケアが試せる人気品です。",
+        "zh-CN": "蕴含 EGF 修护成分的 30ml 肌底精华，免税多件购买享大幅折扣性价比突出。",
+        "zh-TW": "蘊含 EGF 修護成分的 30ml 前導精華，免稅多件入手享大幅折扣性價比高。"
       }
     }
   ]

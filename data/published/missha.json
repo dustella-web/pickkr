@@ -1,13 +1,13 @@
 {
-  "snapshot_id": "2026-W46",
+  "snapshot_id": "2026-W49",
   "channel": "missha",
   "status": "PUBLISHED",
-  "collected_at": "2026-11-14T03:09:02.731Z",
-  "published_at": "2026-11-14T03:18:27.556Z",
+  "collected_at": "2026-11-29T23:39:20.390Z",
+  "published_at": "2026-11-30T13:38:41.321Z",
   "items": [
     {
       "rank": 1,
-      "rank_delta": null,
+      "rank_delta": 0,
       "source_product_id": "1089",
       "product_url": "https://www.mynunc.com/product/goods/view-goods?goodsId=BO00084684",
       "image_url": "https://missha.com/upload/product/productmanage/20261028110512a232f7db-dab0-4711-a432-efbb02d23320.png",
@@ -39,7 +39,7 @@
     },
     {
       "rank": 2,
-      "rank_delta": null,
+      "rank_delta": 0,
       "source_product_id": "BO00112068",
       "product_url": "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00112067",
       "image_url": "https://missha.com/upload/product/productmanage/20230508162325803b81e4-6c50-4965-a280-3a79bac74688.jpg",
@@ -71,7 +71,7 @@
     },
     {
       "rank": 3,
-      "rank_delta": null,
+      "rank_delta": 0,
       "source_product_id": "BO00079267",
       "product_url": "https://www.mynunc.com/product/goods/view-goods?goodsId=BO00079267",
       "image_url": "https://missha.com/upload/product/productmanage/20230508162155e1934276-4dd9-4e4b-94bb-d0b7f158a4c6.jpg",
@@ -103,7 +103,7 @@
     },
     {
       "rank": 4,
-      "rank_delta": null,
+      "rank_delta": 0,
       "source_product_id": "BO00112495",
       "product_url": "https://www.mynunc.com/product/goods/view-goods?goodsId=BO00112495",
       "image_url": "https://missha.com/upload/product/productmanage/202111081744412eb8ddaf-cc89-49fa-a3a7-b679e18c2583.png",
@@ -135,7 +135,7 @@
     },
     {
       "rank": 5,
-      "rank_delta": null,
+      "rank_delta": 0,
       "source_product_id": "BO00112433",
       "product_url": "https://www.mynunc.com/product/goods/view-goods?goodsId=BO00112433",
       "image_url": "https://missha.com/upload/product/productmanage/2021110113423701106f7f-473c-419b-87e7-abf3431e355c.jpg",
@@ -167,7 +167,7 @@
     },
     {
       "rank": 6,
-      "rank_delta": null,
+      "rank_delta": 0,
       "source_product_id": "BO00112475",
       "product_url": "https://www.mynunc.com/product/goods/view-goods?goodsId=BO00112475&amp;dspCateId=",
       "image_url": "https://missha.com/upload/product/productmanage/2021092717331740f24ddd-5c6b-44f5-9d2c-c03185eb016e.jpg",
@@ -199,7 +199,7 @@
     },
     {
       "rank": 7,
-      "rank_delta": null,
+      "rank_delta": 0,
       "source_product_id": "BO00112474",
       "product_url": "https://www.mynunc.com/product/goods/view-goods?goodsId=BO00112474&amp;dspCateId=",
       "image_url": "https://missha.com/upload/product/productmanage/20210927172957faa1e8d6-0bf5-42bc-ac58-5b4d3658d916.jpg",
@@ -231,7 +231,7 @@
     },
     {
       "rank": 8,
-      "rank_delta": null,
+      "rank_delta": 0,
       "source_product_id": "BO00112473",
       "product_url": "https://www.mynunc.com/product/goods/view-goods?goodsId=BO00112473",
       "image_url": "https://missha.com/upload/product/productmanage/2021110210374076079177-7279-4ba3-9bd0-227b342cb646.jpg",
@@ -263,7 +263,7 @@
     },
     {
       "rank": 9,
-      "rank_delta": null,
+      "rank_delta": 0,
       "source_product_id": "BO00112432",
       "product_url": "https://www.mynunc.com/product/goods/view-goods?goodsId=BO00112432",
       "image_url": "https://missha.com/upload/product/productmanage/20210810114201fb524947-dcac-4fe9-97eb-be0676d46082.jpg",
@@ -295,7 +295,7 @@
     },
     {
       "rank": 10,
-      "rank_delta": null,
+      "rank_delta": 0,
       "source_product_id": "BO00112434",
       "product_url": "https://www.mynunc.com/product/goods/view-goods?goodsId=BO00112434",
       "image_url": "https://missha.com/upload/product/productmanage/202108101024462ab4e14c-08c9-46d2-be83-9b17c515d28f.jpg",
@@ -327,7 +327,7 @@
     },
     {
       "rank": 11,
-      "rank_delta": null,
+      "rank_delta": 0,
       "source_product_id": "BO00112429",
       "product_url": "https://www.mynunc.com/product/goods/view-goods?goodsId=BO00112429",
       "image_url": "https://missha.com/upload/product/productmanage/20210716095158717f81f8-be2e-4258-8a55-9eba072b1afb.jpg",
@@ -359,7 +359,7 @@
     },
     {
       "rank": 12,
-      "rank_delta": null,
+      "rank_delta": 0,
       "source_product_id": "BO00112428",
       "product_url": "https://www.mynunc.com/product/goods/view-goods?goodsId=BO00112428",
       "image_url": "https://missha.com/upload/product/productmanage/202107160944458c496110-7505-4f87-afda-ca0a8b4bdc2c.jpg",
@@ -391,7 +391,7 @@
     },
     {
       "rank": 13,
-      "rank_delta": null,
+      "rank_delta": 0,
       "source_product_id": "BO00112427",
       "product_url": "https://www.mynunc.com/product/goods/view-goods?goodsId=BO00112427",
       "image_url": "https://missha.com/upload/product/productmanage/202107160926541e37089b-9067-4eb1-bfef-e1a02f6fb658.jpg",
@@ -423,7 +423,7 @@
     },
     {
       "rank": 14,
-      "rank_delta": null,
+      "rank_delta": 0,
       "source_product_id": "BO00112426",
       "product_url": "https://www.mynunc.com/product/goods/view-goods?goodsId=\tBO00112426",
       "image_url": "https://missha.com/upload/product/productmanage/202107160919075503b6a2-60ba-40eb-9a53-60e1c17a9992.jpg",
@@ -455,7 +455,7 @@
     },
     {
       "rank": 15,
-      "rank_delta": null,
+      "rank_delta": 0,
       "source_product_id": "BO00112204",
       "product_url": "https://www.mynunc.com/product/goods/view-goods?goodsId=BO00112204",
       "image_url": "https://missha.com/upload/product/productmanage/20210607135429bc394e27-2105-451f-b0ca-fb55f5edde07.jpg",
@@ -487,7 +487,7 @@
     },
     {
       "rank": 16,
-      "rank_delta": null,
+      "rank_delta": 0,
       "source_product_id": "BO00112205",
       "product_url": "https://www.mynunc.com/product/goods/view-goods?goodsId=BO00112205",
       "image_url": "https://missha.com/upload/product/productmanage/202106031501261052d079-8832-4e66-bd34-6dcbd3b486ea.jpg",
@@ -519,7 +519,7 @@
     },
     {
       "rank": 17,
-      "rank_delta": null,
+      "rank_delta": 0,
       "source_product_id": "BO00112067",
       "product_url": "https://www.mynunc.com/product/goods/view-goods?goodsId=BO00112067",
       "image_url": "https://missha.com/upload/product/productmanage/20210603145520a9d8c605-b836-42f7-a135-8cf90e033b5d.jpg",
@@ -551,7 +551,7 @@
     },
     {
       "rank": 18,
-      "rank_delta": null,
+      "rank_delta": 0,
       "source_product_id": "BO00112066",
       "product_url": "https://www.mynunc.com/product/goods/view-goods?goodsId=BO00112066",
       "image_url": "https://missha.com/upload/product/productmanage/2021060314252756a31f9a-1f0b-44e0-85c2-7573f9fefa47.jpg",
@@ -583,7 +583,7 @@
     },
     {
       "rank": 19,
-      "rank_delta": null,
+      "rank_delta": 0,
       "source_product_id": "BO00112163",
       "product_url": "https://www.mynunc.com/product/goods/view-goods?goodsId=BO00112163",
       "image_url": "https://missha.com/upload/product/productmanage/202106031342162b070eb3-ebef-4b1a-9a7e-d0dca5413c01.jpg",
@@ -615,7 +615,7 @@
     },
     {
       "rank": 20,
-      "rank_delta": null,
+      "rank_delta": 0,
       "source_product_id": "1038",
       "product_url": "https://www.mynunc.com/product/goods/view-goods?goodsId=BO00112037&amp;recopick=4&amp;product_type=R",
       "image_url": "https://missha.com/upload/product/productmanage/20210602103527fad0903f-2b38-4057-8e46-807d0c853b15.jpg",

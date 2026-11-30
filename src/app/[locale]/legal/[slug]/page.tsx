@@ -101,7 +101,12 @@ export default async function LegalPage({
                 <ul className="mt-3 space-y-2">
                   {page.sectionLinks[idx].map((link) => (
                     <li key={link.href}>
-                      <a href={link.href} className="font-semibold underline underline-offset-4 hover:text-(--color-charcoal)">
+                      <a
+                        href={link.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="font-semibold underline underline-offset-4 hover:text-(--color-charcoal)"
+                      >
                         {link.label}
                       </a>
                     </li>

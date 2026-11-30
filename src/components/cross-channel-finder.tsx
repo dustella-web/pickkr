@@ -5,6 +5,7 @@ import type { ExchangeRateMap } from '@/lib/i18n/currency';
 import { convertPrice, getProductPriceDisplay } from '@/lib/i18n/format-price';
 import { getUiMessages, type PublicLocale } from '@/lib/i18n/messages';
 import type { CrossChannelItem } from '@/lib/content/cross-channel-insights';
+import { cleanDisplayProductName } from '@/lib/content/product-editorial';
 import { buildProductImageAlt } from '@/lib/seo/metadata';
 import { ProductImage } from '@/components/product-image';
 
@@ -220,7 +221,7 @@ export function CrossChannelFinder({
         <div className="mt-3 grid grid-cols-1 gap-4 md:grid-cols-3 lg:grid-cols-4">
           {displayedItems.map(({ channel, item }) => {
             const displayBrand = item.brand[locale]?.trim() || item.brand.ko;
-            const displayName = item.name[locale]?.trim() || item.name.ko;
+            const displayName = cleanDisplayProductName(item.name[locale]?.trim() || item.name.ko);
             const { displayPrice, regularPrice, discountPct, originalPrice } =
               getProductPriceDisplay(item, locale, exchangeRates);
 

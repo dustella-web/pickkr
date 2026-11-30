@@ -10,8 +10,10 @@ export const GUIDE_ARTICLES_PART1: GuideArticle[] = [
   {
     slug: 'seoul-beauty-districts-myeongdong-hongdae-seongsu',
     publishedAt: '2026-11-08',
+    updatedAt: '2026-11-30',
+    sources: [KOREA_TAX_REFUND_SOURCE],
     category: 'Travel Guide',
-    readingMinutes: 8,
+    readingMinutes: 4,
     title: {
       en: 'Seoul K-Beauty Shopping Districts: Myeongdong vs. Hongdae vs. Seongsu',
       ja: 'ソウル韓国コスメ買い物エリア比較：明洞・弘大・聖水（ソンス）どこに行くべき？',
@@ -24,33 +26,95 @@ export const GUIDE_ARTICLES_PART1: GuideArticle[] = [
       'zh-CN': '从明洞大型免税旗舰店、弘大平价美妆街到圣水洞独立品牌快闪店，帮你按行程高效扫货。',
       'zh-TW': '從明洞大型免稅旗艦店、弘大平價美妝街到聖水洞獨立品牌快閃店，幫你按行程高效掃貨。',
     },
+    keyTakeaways: {
+      en: [
+        'Anchor gift runs and duty-free browsing in Myeongdong between 10:30 AM and 2:00 PM before tour groups pack the main street.',
+        'Visit Seongsu-dong Tuesday through Thursday afternoons to explore indie fragrance bars and pop-ups without weekend queues.',
+        'Save Hongdae for evening shopping after 7:00 PM—its beauty stores and DAISO branches stay open until 10:30–11:00 PM near the AREX airport line.',
+        'Keep your physical passport handy across all three districts to ask participating stores for immediate VAT refunds on 15,000 to under 1,000,000 KRW receipts.',
+      ],
+      ja: [
+        '明洞は団体客が増える前の10:30〜14:00に回ると、ダイソー12階建て店や路面店の人気在庫が見つけやすい。',
+        '聖水洞のポップアップや体験型ショップは、週末の待ち時間を避けて火〜木曜日の午後に訪れるのが快適。',
+        '弘大は22:30〜23:00頃まで営業する店舗が多く、空港鉄道AREX利用時の夜ショッピングに最適。',
+        'どのエリアでも1回15,000ウォン以上・1,000,000ウォン未満の会計で即時還付を受けられるようパスポート原本を携帯する。',
+      ],
+      'zh-CN': [
+        '明洞建议安排在上午 10:30 至 14:00 逛店，避开傍晚旅行团高峰并抢先挑选大创补货单品。',
+        '圣水洞适合周二至周四下午前往，错开周末快闪店长队，从容体验独立香氛与定制试色吧。',
+        '弘大周边门店营业至 22:30–23:00 且直通机场快线 AREX，适合安排在晚餐后的夜间采购。',
+        '无论前往哪个商圈，都随身携带护照原件，以便在参与门店单笔满 15,000 韩元且低于 1,000,000 韩元时确认即时退税。',
+      ],
+      'zh-TW': [
+        '明洞推薦於上午 10:30 至 14:00 造訪，避開傍晚人潮並趁大創補貨後搶先挑選熱門單品。',
+        '聖水洞建議安排週二至週四下午前往，省去週末快閃店排隊時間，悠閒體驗小眾香氛與試妝。',
+        '弘大商圈多數門市營業至 22:30～23:00 且直達機場快線 AREX，最適合晚餐後夜逛補貨。',
+        '三個商圈皆建議隨身攜帶護照正本，於合作門市單筆滿 15,000 韓元且低於 1,000,000 韓元時確認即時退稅資格。',
+      ],
+    },
+    comparisonTable: {
+      heading: {
+        en: 'Seoul K-Beauty Districts Compared',
+        ja: 'ソウル3大コスメ買い物エリア比較表',
+        'zh-CN': '首尔三大美妆商圈对比表',
+        'zh-TW': '首爾三大美妝商圈比較表',
+      },
+      columns: {
+        en: ['District & Subway', 'Best Hours', 'Store Mix', 'Ideal Shopper'],
+        ja: ['エリア・最寄り駅', 'おすすめの時間帯', '店舗の特徴', '向いている旅行者'],
+        'zh-CN': ['商圈与地铁站', '最佳逛街时段', '店铺类型特点', '最适合人群'],
+        'zh-TW': ['商圈與捷運站', '最佳逛街時段', '門市型態特色', '最適合旅客'],
+      },
+      rows: {
+        en: [
+          ['Myeongdong (Line 4 Myeongdong / Line 2 Euljiro 1-ga)', '10:30 AM – 2:00 PM', 'Lotte Duty Free Main, 12-floor DAISO, multilingual flagships', 'First-time visitors & bulk gift buyers'],
+          ['Seongsu-dong (Line 2 Seongsu)', 'Tue–Thu 1:00 PM – 4:00 PM', 'Indie skincare labs, scent bars, limited pop-ups', 'Repeat visitors & niche fragrance fans'],
+          ['Hongdae (Line 2 / AREX Hongik Univ.)', '7:00 PM – 10:30 PM', 'Late-night trend shops, budget tools, sheet mask bundles', 'Night owls & budget-conscious travelers'],
+        ],
+        ja: [
+          ['明洞（4号線 明洞駅 / 2号線 乙支路入口駅）', '10:30〜14:00', 'ロッテ免税店本店、12階建てダイソー、多言語旗艦店', '初訪韓・お土産まとめ買い派'],
+          ['聖水（2号線 聖水駅）', '火〜木 13:00〜16:00', '新興スキンケア旗艦店、香水バー、限定ポップアップ', 'リピーター・最新トレンド＆香り重視派'],
+          ['弘大（2号線・空港鉄道 弘大入口駅）', '19:00〜22:30', '深夜営業のプチプラ店、トレンド彩りコスメ、マスク', '日中観光派・高コスパ重視の旅行者'],
+        ],
+        'zh-CN': [
+          ['明洞（4号线明洞站 / 2号线乙支路入口站）', '10:30 – 14:00', '乐天免税店总店、12层大创、多语言品牌旗舰店', '首次赴韩与集中采买伴手礼旅客'],
+          ['圣水洞（2号线圣水站）', '周二至周四 13:00 – 16:00', '新锐护肤概念店、调香馆、周末快闪店', '多次访韩与喜欢小众香氛体验旅客'],
+          ['弘大（2号线 / 机场快线弘大入口站）', '19:00 – 22:30', '营业至深夜的美妆连锁、平价工具与趋势彩妆', '白天跑景点与高性价比夜逛旅客'],
+        ],
+        'zh-TW': [
+          ['明洞（4號線明洞站 / 2號線乙支路入口站）', '10:30 – 14:00', '樂天免稅店總店、12層大創、多語系品牌旗艦店', '首次訪韓與大量採購伴手禮旅客'],
+          ['聖水洞（2號線聖水站）', '週二至週四 13:00 – 16:00', '話題新銳保養概念店、香氛酒吧、限定快閃', '回訪旅客與偏好設計感小眾品牌者'],
+          ['弘大（2號線 / 機場快線弘大入口站）', '19:00 – 22:30', '夜間營業美妝門市、平價刷具與潮流彩妝', '白天排滿景點與預算型夜逛旅客'],
+        ],
+      },
+    },
     sections: {
       en: [
         {
           heading: '1. Myeongdong: One-Stop Convenience & Multilingual Staff',
-          body: 'Myeongdong remains the easiest hub for first-time visitors, with Lotte Duty Free Main Store, multi-story brand flagships, and a 12-story DAISO branch all within a ten-minute walk. Almost every shop employs English-, Japanese-, and Mandarin-speaking staff and offers instant tax-free terminals right at the register, making price comparisons effortless.',
+          body: 'Myeongdong remains the easiest hub for first-time visitors, with Lotte Duty Free Main Store, multi-story MISSHA and olive-toned brand flagships, and a 12-story DAISO branch all within a ten-minute walk. Almost every major storefront employs English-, Japanese-, and Mandarin-speaking staff and features Tax Free signage so you can confirm immediate passport refunds (on eligible receipts from 15,000 to under 1,000,000 KRW) right at checkout. Because competing stores sit side by side along the same pedestrian lanes, you can compare 1+1 promotions, complimentary sample pouches, and luggage-friendly wrapping within minutes.',
         },
         {
           heading: '2. Seongsu: Indie Flagships, Fragrance Bars & Pop-Ups',
-          body: 'Often called the Brooklyn of Seoul, Seongsu-dong is packed with architectural flagship stores, customizable lip tint bars, and limited-edition pop-up events. While discounts are rarer than in Myeongdong, Seongsu excels for discovering niche Korean skincare brands, trying tester bars in calm gallery-like interiors, and grabbing exclusive travel-size gifts with purchase.',
+          body: 'Often called the Brooklyn of Seoul, Seongsu-dong is packed with architectural flagship stores, customizable lip tint bars, hand-wash sinks for testing scented creams, and limited-edition weekend pop-ups. While steep bundle discounts are rarer than in Myeongdong, Seongsu excels for discovering emerging Korean skincare labs in calm, gallery-like interiors. Many pop-ups offer exclusive mini vials or canvas pouches when you reserve ahead or follow official channels, with single gifts typically priced between 15,000 and 45,000 KRW.',
         },
         {
           heading: '3. Hongdae: Late-Night Shopping & Budget Youth Picks',
-          body: 'If your daytime itinerary is packed with palaces or day tours, Hongdae is the best neighborhood for beauty shopping after dinner. Many cosmetic boutiques and DAISO outlets around Hongik University Station stay open until 10:30 or 11:00 PM, featuring trendy cushion compacts, lash fixers, and affordable sheet-mask bundles tailored to students and younger travelers.',
+          body: 'If your daytime itinerary is packed with palaces, Hanok villages, or day tours, Hongdae is the smartest neighborhood for beauty shopping after dinner. Cosmetic boutiques and DAISO outlets near Hongik University Station Exits 8 and 9 commonly stay open until 10:30 or 11:00 PM, stocking fast-moving lip tints, 1,000–3,000 KRW makeup puffs, lash fixers, and affordable sheet-mask multi-packs. Because the district connects directly to Incheon Airport via the AREX line and offers plenty of station coin lockers, it also doubles as a stress-free base on your final evening.',
         },
         {
           heading: '4. Subway Transit & Best Time of Day to Visit Each Hub',
-          body: 'Visit Myeongdong between 10:30 AM and 2:00 PM before tour groups crowd narrow alleys and popular DAISO shelves sell out. Head to Seongsu on weekday afternoons (Tuesday through Thursday) to avoid 40-minute pop-up queues, and save Hongdae for 7:00 PM onward when street buskers and late-night cosmetic shops are in full swing.',
+          body: 'Visit Myeongdong via Line 4 (Myeongdong Station) or Line 2 (Euljiro 1-ga) between 10:30 AM and 2:00 PM before tour groups crowd the lanes and popular DAISO beauty shelves empty out. Ride Line 2 to Seongsu Station on weekday afternoons (Tuesday through Thursday, 1:00–4:00 PM) to skip 40-minute weekend pop-up lines, and wear comfortable sneakers since Seongsu boutiques are spread across side alleys—note that smaller indie studios sometimes close on Mondays. Save Hongdae for 7:00 PM onward when street performances and late-night retail are at their liveliest.',
         },
         {
           heading: '5. Neighborhood Matching by Traveler Profile',
-          body: 'First-time visitors buying gifts for family and coworkers should anchor their haul in Myeongdong for tax-free ease and duty-free pickup access. Repeat Seoul travelers hunting aesthetic perfumes or emerging skincare labs will enjoy Seongsu most, while budget-conscious shoppers staying near the airport railroad line can handle almost everything conveniently around Hongdae.',
+          body: 'First-time visitors buying gifts for family and coworkers should anchor their haul in Myeongdong for multilingual staff, immediate tax-free checkout, and downtown duty-free counter access. Repeat Seoul travelers hunting aesthetic hand creams or emerging labs will enjoy Seongsu most, while night-owl shoppers can split a three-day itinerary cleanly: pick up travel masks in Hongdae on night one, browse Seongsu pop-ups on afternoon two, and finalize duty-free sets and gifts in Myeongdong before packing.',
         },
       ],
       ja: [
         {
           heading: '1. 明洞：免税店と大型フラッグシップが集結する王道エリア',
-          body: 'ロッテ免税店本店や12階建ての大型ダイソー、ミシャ・オリーブヤングの旗艦店が徒歩10分圏内に密集しており、初めての韓国旅行でも迷わず効率よく買い回れます。日本語対応スタッフやパスポート提示でその場から約7〜9%引かれる即時免税レジを備えた店舗が圧倒的に多く、1,000〜5,000ウォンのプチプラ雑貨から数万ウォンの機能性美容液まで、同じ通りで価格やおまけのサンプル数、1+1企画を比較しながら選べるのが最大のメリットです。さらに明洞駅近くの主要路面店では、購入金額に応じたシートマスクの無料進呈やスーツケースに詰めやすい化粧水パウチの特典も充実しており、短時間で大量のギフトを揃える際に重宝します。また瓶入りアイテムには緩衝材を二重に巻いてくれる店舗も多く、持ち帰り時の破損対策も万全です。',
+          body: 'ロッテ免税店本店や12階建ての大型ダイソー、ミシャ・オリーブヤングの旗艦店が徒歩10分圏内に密集しており、初めての韓国旅行でも迷わず効率よく買い回れます。日本語対応スタッフや、パスポート原本の提示で条件を満たす会計（1回15,000ウォン以上・1,000,000ウォン未満）に即時還付を受けられる対象店舗が多く、1,000〜5,000ウォンのプチプラ雑貨から数万ウォンの機能性美容液まで、同じ通りで価格やおまけのサンプル数、1+1企画を比較しながら選べるのが最大のメリットです。さらに明洞駅近くの主要路面店では、購入金額に応じたシートマスクの無料進呈やスーツケースに詰めやすい化粧水パウチの特典も充実しており、短時間で大量のギフトを揃える際に重宝します。また瓶入りアイテムには緩衝材を二重に巻いてくれる店舗も多く、持ち帰り時の破損対策も万全です。',
         },
         {
           heading: '2. 聖水（ソンス）：最新トレンド発信地＆体験型ショップ',
@@ -72,7 +136,7 @@ export const GUIDE_ARTICLES_PART1: GuideArticle[] = [
       'zh-CN': [
         {
           heading: '1. 明洞：免税店与旗舰店一站式扫货中心',
-          body: '乐天免税店总店、12层大型大创以及谜尚、Olive Young 等品牌旗舰店步行十分钟内均可到达，配备中文导购和满 15,000 韩元即可现场减免约 7%–9% 税费的即时退税机，最适合首次赴韩或行程紧凑的游客。在明洞主街步行几分钟就能横向对比不同门店的买一送一活动、满额赠小样数量以及 1,000–5,000 韩元平价美妆工具，一次买齐日常护肤与免税礼盒最为省心。此外不少明洞专卖店还支持支付宝或微信跨境满减立减券，且店员会贴心把玻璃瓶精华包上多层防震气泡膜，直接拎回酒店装箱非常方便；如果买了太多大瓶护肤品，主街周边也有多处自助快递点可直接寄回国内，彻底解放双手继续逛街。主街两侧每隔百米就有换钱所，临时补换韩元现金也很顺手，逛累了还能顺便在街头小吃摊补充体力。',
+          body: '乐天免税店总店、12层大型大创以及谜尚、Olive Young 等品牌旗舰店步行十分钟内均可到达，配备中文导购，许多参与门店也支持凭护照原件在单笔满 15,000 韩元且低于 1,000,000 韩元时办理即时退税（结账前请向店员确认门店是否参与），最适合首次赴韩或行程紧凑的游客。在明洞主街步行几分钟就能横向对比不同门店的买一送一活动、满额赠小样数量以及 1,000–5,000 韩元平价美妆工具，一次买齐日常护肤与免税礼盒最为省心。此外不少明洞专卖店还支持支付宝或微信跨境满减立减券，且店员会贴心把玻璃瓶精华包上多层防震气泡膜，直接拎回酒店装箱非常方便；如果买了太多大瓶护肤品，主街周边也有多处自助快递点可直接寄回国内，彻底解放双手继续逛街。主街两侧每隔百米就有换钱所，临时补换韩元现金也很顺手，逛累了还能顺便在街头小吃摊补充体力。',
         },
         {
           heading: '2. 圣水洞：小众潮牌快闪与沉浸式试妆空间',
@@ -94,7 +158,7 @@ export const GUIDE_ARTICLES_PART1: GuideArticle[] = [
       'zh-TW': [
         {
           heading: '1. 明洞：免稅店與旗艦店一站式掃貨首選',
-          body: '樂天免稅店總店、12 層大型大創與各大品牌專賣店步行十分鐘內即可串聯逛完，多數門市提供中文服務與單筆滿 15,000 韓元現場折抵約 7%～9% 稅額的即時退稅結帳，最適合首次訪韓或時間有限的旅客。在同一條商圈內就能輕鬆比價並確認買一送一檔期、滿額贈試用包與 1,000～5,000 韓元的平價美妝小物，採購效率與選擇完整度都是全首爾最高。此外多數明洞門市支援行動支付海外折價券，店員也會主動替玻璃瓶保養品包上厚實氣泡紙，帶回飯店裝箱十分安心；若戰利品過重，主街周邊也有不少國際快遞寄送點，買完就能直接寄回台灣繼續輕鬆逛街。主街巷口還聚集多家匯率不錯的民間換錢所，臨時補換韓元現鈔也很方便，逛累了還能順道品嚐街邊小吃補充體力。',
+          body: '樂天免稅店總店、12 層大型大創與各大品牌專賣店步行十分鐘內即可串聯逛完，多數門市提供中文服務，許多合作門市亦支援單筆滿 15,000 韓元且低於 1,000,000 韓元時憑護照正本辦理現場即時退稅（結帳前請向店員確認適用資格），最適合首次訪韓或時間有限的旅客。在同一條商圈內就能輕鬆比價並確認買一送一檔期、滿額贈試用包與 1,000～5,000 韓元的平價美妝小物，採購效率與選擇完整度都是全首爾最高。此外多數明洞門市支援行動支付海外折價券，店員也會主動替玻璃瓶保養品包上厚實氣泡紙，帶回飯店裝箱十分安心；若戰利品過重，主街周邊也有不少國際快遞寄送點，買完就能直接寄回台灣繼續輕鬆逛街。主街巷口還聚集多家匯率不錯的民間換錢所，臨時補換韓元現鈔也很方便，逛累了還能順道品嚐街邊小吃補充體力。',
         },
         {
           heading: '2. 聖水洞：話題新銳品牌概念店與限定快閃',
@@ -118,10 +182,10 @@ export const GUIDE_ARTICLES_PART1: GuideArticle[] = [
   {
     slug: 'korea-duty-free-and-tax-refund-tips',
     publishedAt: '2026-11-07',
-    updatedAt: '2026-11-19',
+    updatedAt: '2026-11-30',
     sources: [KOREA_TAX_REFUND_SOURCE, INCHEON_TAX_REFUND_SOURCE, INCHEON_DUTY_FREE_SOURCE, INCHEON_TRANSFER_SOURCE],
     category: 'Travel Guide',
-    readingMinutes: 3,
+    readingMinutes: 4,
     title: {
       en: 'How Tax-Free & Duty-Free K-Beauty Shopping Works in Korea',
       ja: '韓国コスメの免税（タックスリファンド）と空港受け取り完全ガイド',
@@ -134,27 +198,89 @@ export const GUIDE_ARTICLES_PART1: GuideArticle[] = [
       'zh-CN': '了解参与门店的即时退税条件、出境时的机场免税提货流程，以及转机时携带液体要核对的规定。',
       'zh-TW': '了解合作門市的即時退稅條件、出境時的機場免稅品取貨方式，以及轉機攜帶液體前要查的規定。',
     },
+    keyTakeaways: {
+      en: [
+        'Immediate in-store tax refunds apply at participating shops for a single receipt of at least KRW 15,000 and under KRW 1,000,000, up to KRW 5,000,000 total per stay.',
+        'If a single receipt reaches KRW 1,000,000 or a shop does not deduct VAT at the counter, ask for a tax-free voucher and claim at airport kiosks with unused items.',
+        'Book online duty-free cosmetics using your exact passport name and departure flight details, and verify your terminal pickup desk well before boarding.',
+        'If you have a connecting flight, confirm transfer liquid rules with your airline before buying large duty-free liquids, even inside sealed STEB bags.',
+      ],
+      ja: [
+        '対象店舗の即時還付は1回の会計が15,000ウォン以上・1,000,000ウォン未満、滞在中の合計対象購入額5,000,000ウォン以下が条件。',
+        '1回の会計が1,000,000ウォン以上の場合や店頭即時還付非対応店では、還付書類を受け取って空港で手続きする（未使用品とパスポート提示が必要になる場合あり）。',
+        'オンライン免税店はパスポートどおりの氏名と出発便情報を入力し、搭乗前に引換券で受取カウンターと出発ターミナルを確認する。',
+        '乗り継ぎ便がある場合は、不正開封防止袋（STEB）に入っていても経由地で液体が認められないことがあるため事前に航空会社へ確認する。',
+      ],
+      'zh-CN': [
+        '参与门店的即时退税适用于单笔满 15,000 韩元且低于 1,000,000 韩元的交易，同一次停留累计上限为 5,000,000 韩元。',
+        '若单笔达到 1,000,000 韩元或门店不支持收银台直退，请索取退税凭证并在离境时按要求携未使用商品前往机场办理。',
+        '线上免税店下单务必按护照和机票填写姓名及航班号，出发前确认提货凭证上注明的航站楼与柜台位置。',
+        '如有中转航班，购买大容量液体免税品前请先向航司确认中转安检规定，并全程保持防拆密封袋完好不拆封。',
+      ],
+      'zh-TW': [
+        '合作門市的即時退稅適用於單筆滿 15,000 韓元且低於 1,000,000 韓元的交易，單次停留累計上限為 5,000,000 韓元。',
+        '若單筆達 1,000,000 韓元或店家僅提供退稅單，請於結帳時索取憑證並保留未開封商品至機場依指示辦理退稅。',
+        '預訂機場取貨免稅品時須與護照及訂位紀錄完全一致，出發前請核對取貨憑證上的航廈與取貨櫃檯。',
+        '若有轉機行程，購買大容量免稅液體前請先向航空公司確認轉機安檢規定，並全程維持防拆密封袋完整不拆封。',
+      ],
+    },
+    comparisonTable: {
+      heading: {
+        en: 'Immediate Refund vs. Airport Refund vs. Duty-Free Pickup',
+        ja: '即時還付・空港還付・免税店受け取りの比較',
+        'zh-CN': '门店即时退税、机场退税与免税店提货对比',
+        'zh-TW': '門市即時退稅、機場退稅與免稅店取貨比較',
+      },
+      columns: {
+        en: ['Method', 'Eligible Spend', 'Documents Needed', 'Where Items Travel'],
+        ja: ['方式', '対象金額の条件', '必要なもの', '商品の持ち運び'],
+        'zh-CN': ['方式', '消费金额要求', '所需凭证', '商品携带方式'],
+        'zh-TW': ['方式', '消費金額條件', '所需證件與憑證', '商品攜帶方式'],
+      },
+      rows: {
+        en: [
+          ['In-Store Immediate Refund', 'KRW 15,000 to <1,000,000 (max KRW 5,000,000/stay)', 'Physical passport at checkout', 'Pack >100 mL liquids in checked bag'],
+          ['Airport / Post-Checkout Refund', 'Eligible Tax Free voucher receipts (incl. >=KRW 1,000,000)', 'Passport, tax-free voucher, unused items if inspected', 'Checked bag (tell check-in staff) or cabin if <=100 mL'],
+          ['Duty-Free Airport Pickup', 'No KRW 15,000 minimum; priced in USD', 'Passport, boarding pass, exchange voucher', 'Collected airside in sealed STEB bag'],
+        ],
+        ja: [
+          ['店頭での即時還付', '1回15,000〜1,000,000ウォン未満（滞在計5,000,000ウォン迄）', '会計時のパスポート原本', '100mL超の液体は受託手荷物へ'],
+          ['空港での還付手続き', 'Tax Free書類発行分（1,000,000ウォン以上含む）', 'パスポート、還付書類、未開封・未使用商品', '受託時はチェックイン時に申告／100mL以下は機内も可'],
+          ['免税店の空港受取', '最低額条件なし・USD建て免税価格', 'パスポート、搭乗券、引換券', '出国後の制限エリアでSTEB密封袋にて受取'],
+        ],
+        'zh-CN': [
+          ['门店即时退税', '单笔 15,000 至低于 1,000,000 韩元（停留累计 5,000,000 韩元上限）', '结账时出示护照原件', '>100mL 液体须放入托运行李'],
+          ['机场退税手续', '门店开具退税单的交易（含单笔 >=1,000,000 韩元）', '护照、退税单、未开封未使用商品', '托运品需值机时申报；<=100mL 可随身'],
+          ['免税店机场提货', '无 15,000 韩元门槛，美元免税价', '护照、登机牌、提货凭证', '出境安检后在隔离区领取防拆密封袋'],
+        ],
+        'zh-TW': [
+          ['門市即時退稅', '單筆 15,000 至低於 1,000,000 韓元（停留累計上限 5,000,000 韓元）', '結帳時出示護照正本', '>100mL 液體須放入託運行李'],
+          ['機場退稅手續', '開立退稅憑證之消費（含單筆 >=1,000,000 韓元）', '護照、退稅憑證、未開封未使用商品', '託運品須報到時告知；<=100mL 可隨身'],
+          ['免稅店機場取貨', '無 15,000 韓元門檻，美元免稅價', '護照、登機證、取貨憑證', '出境後於管制區領取防拆密封袋'],
+        ],
+      },
+    },
     sections: {
       en: [
         {
           heading: '1. Check Whether the Store Offers an Immediate Refund',
-          body: 'At a participating store, ask before paying whether your purchase qualifies for an immediate tax refund. Show your passport so the cashier can check your eligibility. Check the amount deducted at checkout and keep the receipt. A general Tax Free sign may also mean the shop issues a voucher for you to claim later.',
+          body: 'At a participating store, ask before paying whether your purchase qualifies for an immediate tax refund. Show your physical passport so the cashier can check eligibility and process the deduction on the spot, then confirm the amount deducted on your receipt and keep it accessible. A general Tax Free sign may also mean the shop participates in the voucher system rather than deducting tax at the register—in that case, keep the issued refund slip and itemized receipt together so you can complete processing before leaving Korea.',
         },
         {
           heading: '2. Reserve Duty-Free Cosmetics for Airport Pickup',
-          body: 'When you order from a Korean duty-free store for departure pickup, use the passport and flight details from your booking. Check the pickup location and instructions on your order confirmation. Keep your exchange voucher, physical passport and boarding pass accessible, and collect the order before boarding.',
+          body: 'When you order from a Korean duty-free store for departure pickup, enter your passport number, full name, and flight details exactly as shown on your booking. Review your order confirmation to verify the pickup desk location and order cutoff deadline, which is typically several hours before departure. At the airport, keep your exchange voucher, physical passport, and boarding pass ready, and inspect your bag at the pickup counter so any missing unit or damaged box can be reported to staff immediately.',
         },
         {
           heading: '3. Choose a Pickup Plan for Your Departure Terminal',
-          body: 'Check the terminal and pickup counter on your voucher before you leave for the airport. If your flight changes, contact the seller to confirm how to amend the order. Compare the cost per full-size item when a duty-free gift set looks cheaper than buying a single product at a city shop.',
+          body: 'Check the terminal and pickup counter on your voucher before heading to the airport, as Incheon Terminal 1, Terminal 2, and Concourse gates operate separate pickup desks. If your flight time or carrier changes, contact the duty-free retailer promptly to confirm how to amend your pickup record. When comparing a duty-free gift set against a street-shop promotion, count full-size bottles and total milliliters separately from bonus sample sachets so your unit-price comparison stays accurate.',
         },
         {
           heading: '4. Know the Instant Refund Caps and the Airport Alternative',
-          body: 'At participating shops, an immediate refund requires a transaction of at least KRW 15,000 and under KRW 1,000,000. Eligible purchases using immediate refunds may total up to KRW 5,000,000 during your trip. A KRW 1,000,000 purchase reaches the single-transaction cutoff. Ask the store for a refund voucher if you are using the airport process. Keep your passport, voucher and unused purchases accessible until any required customs check is complete.',
+          body: 'At participating street shops, an immediate refund requires a single transaction of at least KRW 15,000 and under KRW 1,000,000, and eligible purchases using immediate refunds may total up to KRW 5,000,000 during your trip. A KRW 1,000,000 purchase hits the single-transaction cutoff and cannot be deducted immediately at the register. Ask the store for a refund voucher instead if you are using the airport process, and keep your passport, voucher, and unused, unopened items accessible until any required customs inspection is finished.',
         },
         {
           heading: '5. Check Transfer Rules Before Buying Large Liquids',
-          body: 'Check the transfer airport’s screening rules with your airline before ordering a full-size toner or serum. Keep duty-free liquids in the original tamper-evident bag with the receipt and leave it sealed through your transfers. Screening rules can differ by airport, and a sealed bag may still be refused at a transfer checkpoint.',
+          body: 'Check every transfer airport’s security screening rules with your airline before ordering full-size toners, essences, or cleansing oils for airside pickup. Keep duty-free liquids inside their original tamper-evident bag (STEB) with the receipt clearly visible inside, and leave the seal completely unopened throughout any connecting flights. Because screening policies differ by country and airport, even an intact sealed bag can be refused at a transfer checkpoint, so also check whether your ticket permits re-checking luggage mid-journey or requires keeping liquids under 100 mL.',
         },
       ],
       ja: [
@@ -229,7 +355,7 @@ export const GUIDE_ARTICLES_PART1: GuideArticle[] = [
     slug: 'missha-bestsellers-bb-cream-vs-artemisia',
     publishedAt: '2026-11-05',
     category: 'Product Review',
-    readingMinutes: 7,
+    readingMinutes: 2,
     title: {
       en: 'MISSHA Bestsellers Review: M Perfect Cover BB Cream vs. Artemisia Line',
       ja: 'MISSHA（ミシャ）定番名品レビュー：BBクリームRXとヨモギ鎮静ラインの実力',
@@ -337,7 +463,7 @@ export const GUIDE_ARTICLES_PART1: GuideArticle[] = [
     slug: 'lotte-duty-free-top-skincare-duo-sets',
     publishedAt: '2026-11-03',
     category: 'Product Review',
-    readingMinutes: 7,
+    readingMinutes: 2,
     title: {
       en: 'Top 5 Skincare Duo Sets at Lotte Duty Free Worth Buying in Korea',
       ja: 'ロッテ免税店で買うべきスキンケア・デュオセットTOP5',
@@ -445,7 +571,7 @@ export const GUIDE_ARTICLES_PART1: GuideArticle[] = [
     slug: 'winter-barrier-creams-aestura-larocheposay-kiehls',
     publishedAt: '2026-11-01',
     category: 'Skin Concern',
-    readingMinutes: 8,
+    readingMinutes: 2,
     title: {
       en: 'Best Barrier Creams in Korea for Dry & Sensitive Skin (AESTURA vs. Cicaplast)',
       ja: '乾燥・敏感肌向け韓国人気バリアクリーム比較：エストラ vs シカプラスト',

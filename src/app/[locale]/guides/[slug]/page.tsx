@@ -26,24 +26,28 @@ const RELATED_HEADING: Record<PublicLocale, string> = {
   'zh-TW': '相關韓國美妝購物攻略推薦',
 };
 
-const EDITORIAL_BYLINE: Record<PublicLocale, { authorLabel: string; sources: string; updated: string }> = {
+const EDITORIAL_BYLINE: Record<PublicLocale, { authorLabel: string; takeaways: string; sources: string; updated: string }> = {
   en: {
     authorLabel: 'By PickKR Editorial Team',
+    takeaways: 'Quick Checklist & Key Takeaways',
     sources: 'Official sources',
     updated: 'Updated',
   },
   ja: {
     authorLabel: '執筆・監修: PickKR Editorial Team',
+    takeaways: 'この記事の要点チェックリスト',
     sources: '公式情報',
     updated: '更新日',
   },
   'zh-CN': {
     authorLabel: '撰稿与核验：PickKR Editorial Team',
+    takeaways: '核心要点清单',
     sources: '官方资料',
     updated: '更新于',
   },
   'zh-TW': {
     authorLabel: '撰稿與校對：PickKR Editorial Team',
+    takeaways: '重點整理與出發檢查清單',
     sources: '官方資料',
     updated: '更新於',
   },
@@ -170,6 +174,25 @@ export default async function GuideDetailPage({
             <p className="font-bold text-[#0a1317]">{EDITORIAL_BYLINE[locale].authorLabel}</p>
           </div>
 
+          {article.keyTakeaways && article.keyTakeaways[locale].length > 0 && (
+            <section className="mt-6 rounded-[24px] border border-[#dee3e9] bg-[#f1f4f7] p-5 md:p-6">
+              <h2 className="text-sm font-bold text-[#0a1317] md:text-base">
+                {EDITORIAL_BYLINE[locale].takeaways}
+              </h2>
+              <ul className="mt-3 space-y-2 text-sm leading-6 text-[#1c1e21]">
+                {article.keyTakeaways[locale].map((point) => (
+                  <li key={point} className="flex items-start gap-2.5">
+                    <span
+                      aria-hidden="true"
+                      className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#0a1317]"
+                    />
+                    <span>{point}</span>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
+
           <div className="mt-8 space-y-8 border-t border-[#dee3e9] pt-8">
             {article.sections[locale].map((sec) => (
               <section key={sec.heading}>
@@ -179,13 +202,57 @@ export default async function GuideDetailPage({
             ))}
           </div>
 
+          {article.comparisonTable && article.comparisonTable.rows[locale].length > 0 && (
+            <section className="mt-8 rounded-[24px] border border-[#dee3e9] bg-white p-5 md:p-6">
+              <h2 className="text-lg font-bold text-[#0a1317]">
+                {article.comparisonTable.heading[locale]}
+              </h2>
+              <div className="mt-4 overflow-x-auto">
+                <table className="w-full min-w-[540px] border-collapse text-left text-sm">
+                  <thead>
+                    <tr className="border-b border-[#dee3e9] text-xs font-bold uppercase tracking-wide text-[#5d6c7b]">
+                      {article.comparisonTable.columns[locale].map((col) => (
+                        <th key={col} className="py-2.5 pr-4 last:pr-0">
+                          {col}
+                        </th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-[#eef1f5]">
+                    {article.comparisonTable.rows[locale].map((row, rowIdx) => (
+                      <tr key={rowIdx} className="align-top">
+                        {row.map((cell, cellIdx) => (
+                          <td
+                            key={cellIdx}
+                            className={`py-3 pr-4 last:pr-0 ${
+                              cellIdx === 0
+                                ? 'font-bold text-[#0a1317]'
+                                : 'text-[#4b4c4f]'
+                            }`}
+                          >
+                            {cell}
+                          </td>
+                        ))}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </section>
+          )}
+
           {article.sources && (
             <section className="mt-8 space-y-3 rounded-2xl bg-(--color-surface-soft) p-4 md:p-6">
               <h2 className="text-lg font-bold text-(--color-ink-deep)">{EDITORIAL_BYLINE[locale].sources}</h2>
               <ul className="space-y-2 text-sm">
                 {article.sources.map((source) => (
                   <li key={source.href}>
-                    <a href={source.href} className="font-semibold underline underline-offset-4 hover:text-(--color-charcoal)">
+                    <a
+                      href={source.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="font-semibold underline underline-offset-4 hover:text-(--color-charcoal)"
+                    >
                       {source.label[locale]}
                     </a>
                   </li>
