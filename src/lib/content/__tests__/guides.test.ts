@@ -19,6 +19,14 @@ const CORE_ENRICHED_SLUGS = [
   'airport-liquid-rules-and-packing-kbeauty',
 ] as const;
 
+const PRIORITY_HUB_SLUGS = [
+  'seoul-kbeauty-shopping-channels-compared',
+  'korea-duty-free-and-tax-refund-tips',
+  'daiso-korea-beauty-under-5-dollars',
+  'missha-bestsellers-bb-cream-vs-artemisia',
+  'winter-barrier-creams-aestura-larocheposay-kiehls',
+] as const;
+
 describe('GUIDE_ARTICLES', () => {
   it('should keep at least 15 guides in the published collection', () => {
     expect(GUIDE_ARTICLES.length).toBeGreaterThanOrEqual(15);
@@ -200,6 +208,122 @@ describe('GUIDE_ARTICLES', () => {
         .filter(Boolean).length;
 
       expect(enWords, `${slug} EN word count=${enWords}`).toBeGreaterThanOrEqual(550);
+    }
+  });
+
+  it('routes at least 3 cluster incoming links via getRelatedGuides to each of the 5 priority hub guides', () => {
+    const incomingCounts = new Map<string, number>(
+      PRIORITY_HUB_SLUGS.map((slug) => [slug, 0])
+    );
+
+    for (const article of GUIDE_ARTICLES) {
+      for (const related of getRelatedGuides(article.slug, 3)) {
+        if (incomingCounts.has(related.slug)) {
+          incomingCounts.set(related.slug, (incomingCounts.get(related.slug) ?? 0) + 1);
+        }
+      }
+    }
+
+    for (const hubSlug of PRIORITY_HUB_SLUGS) {
+      expect(
+        incomingCounts.get(hubSlug) ?? 0,
+        `Incoming related links to ${hubSlug}`
+      ).toBeGreaterThanOrEqual(3);
+    }
+  });
+
+  it('expands all 5 priority hub guides to >=1200 EN words with comparisonTable, keyTakeaways, and official sources', () => {
+    for (const slug of PRIORITY_HUB_SLUGS) {
+      const article = getGuideBySlug(slug);
+      expect(article, `Missing priority hub ${slug}`).toBeDefined();
+      if (!article) continue;
+
+      expect(article.sources?.length ?? 0, `${slug} sources`).toBeGreaterThanOrEqual(2);
+      expect(article.keyTakeaways, `${slug} missing keyTakeaways`).toBeDefined();
+      expect(article.comparisonTable, `${slug} missing comparisonTable`).toBeDefined();
+
+      for (const locale of PUBLIC_LOCALES) {
+        expect(
+          article.keyTakeaways?.[locale]?.length ?? 0,
+          `${slug} (${locale}) keyTakeaways`
+        ).toBeGreaterThanOrEqual(3);
+        const table = article.comparisonTable;
+        const cols = table?.columns[locale] ?? [];
+        const rows = table?.rows[locale] ?? [];
+        expect(cols.length, `${slug} (${locale}) columns`).toBeGreaterThanOrEqual(3);
+        expect(rows.length, `${slug} (${locale}) rows`).toBeGreaterThanOrEqual(3);
+        if (slug === 'seoul-kbeauty-shopping-channels-compared') {
+          expect(rows.length, `${slug} (${locale}) 4-channel rows`).toBeGreaterThanOrEqual(4);
+          expect(rows.flat().join(' ')).toMatch(/Olive Young|オリーブヤング/);
+          expect(rows.flat().join(' ')).toContain('55,000');
+          expect(rows.flat().join(' ')).not.toContain('35,000');
+        }
+      }
+
+      const enWords = [
+        ...article.sections.en.flatMap((s) => [s.heading, s.body]),
+        ...(article.keyTakeaways?.en ?? []),
+        ...(article.comparisonTable
+          ? [
+              article.comparisonTable.heading.en,
+              ...article.comparisonTable.columns.en,
+              ...article.comparisonTable.rows.en.flat(),
+            ]
+          : []),
+      ]
+        .join(' ')
+        .trim()
+        .split(/\s+/)
+        .filter(Boolean).length;
+
+      expect(enWords, `${slug} EN word count=${enWords}`).toBeGreaterThanOrEqual(1200);
+    }
+  });
+
+  it('ensures every published guide (18/18) has keyTakeaways, comparisonTable, official sources, and >=600 EN words', () => {
+    expect(GUIDE_ARTICLES.length).toBeGreaterThanOrEqual(18);
+    for (const article of GUIDE_ARTICLES) {
+      expect(article.sources?.length ?? 0, `${article.slug} sources`).toBeGreaterThanOrEqual(1);
+      expect(article.keyTakeaways, `${article.slug} missing keyTakeaways`).toBeDefined();
+      expect(article.comparisonTable, `${article.slug} missing comparisonTable`).toBeDefined();
+
+      for (const locale of PUBLIC_LOCALES) {
+        const takeaways = article.keyTakeaways?.[locale] ?? [];
+        expect(takeaways.length, `${article.slug} (${locale}) takeaways`).toBeGreaterThanOrEqual(3);
+        for (const bullet of takeaways) {
+          expect(bullet.trim().length, `${article.slug} (${locale}) takeaway empty`).toBeGreaterThan(8);
+        }
+
+        const table = article.comparisonTable;
+        const cols = table?.columns[locale] ?? [];
+        const rows = table?.rows[locale] ?? [];
+        expect(cols.length, `${article.slug} (${locale}) columns`).toBeGreaterThanOrEqual(3);
+        expect(rows.length, `${article.slug} (${locale}) rows`).toBeGreaterThanOrEqual(3);
+        for (const row of rows) {
+          expect(row.length, `${article.slug} (${locale}) cell count`).toBe(cols.length);
+          for (const cell of row) {
+            expect(cell.trim().length, `${article.slug} (${locale}) cell empty`).toBeGreaterThan(0);
+          }
+        }
+      }
+
+      const enWords = [
+        ...article.sections.en.flatMap((s) => [s.heading, s.body]),
+        ...(article.keyTakeaways?.en ?? []),
+        ...(article.comparisonTable
+          ? [
+              article.comparisonTable.heading.en,
+              ...article.comparisonTable.columns.en,
+              ...article.comparisonTable.rows.en.flat(),
+            ]
+          : []),
+      ]
+        .join(' ')
+        .trim()
+        .split(/\s+/)
+        .filter(Boolean).length;
+
+      expect(enWords, `${article.slug} EN word count=${enWords}`).toBeGreaterThanOrEqual(600);
     }
   });
 });

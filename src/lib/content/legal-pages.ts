@@ -163,7 +163,7 @@ const CONTENT: Record<LegalSlug, Record<PublicLocale, RawLegalPageContent>> = {
     en: {
       title: 'Privacy Policy',
       paragraphs: [
-        'PickKR offers public browsing without an account or checkout. If you email us, we receive your address and the details you choose to share, and use them to respond or investigate the issue you report.',
+        'PickKR offers public browsing without an account or checkout. Emails sent to us are used only to respond or investigate issues.',
         'Our hosting provider may process IP addresses and request information to deliver and secure the site. We use Vercel Web Analytics and may use Google Analytics to understand how visitors use our guides. Analytics can process page paths, referring sites, browser or device information, and approximate location. Google Analytics may also use cookies or other identifiers when enabled.',
         'When Google AdSense is enabled, Google and other ad providers may place or read cookies in your browser or use web beacons, IP addresses, and other identifiers to collect information when ads are served. These providers can use and share this information to deliver or measure ads, prevent abuse, or personalize ads based on visits to PickKR and other sites. The links below explain Google’s data use and let you manage ad personalization.',
         'You can manage browser cookies in your browser settings and use any consent controls shown on the site. For questions about your data or to exercise applicable privacy rights, email codenum404@gmail.com.',
@@ -225,7 +225,7 @@ const CONTENT: Record<LegalSlug, Record<PublicLocale, RawLegalPageContent>> = {
     en: {
       title: 'Terms of Service',
       paragraphs: [
-        'By accessing and reading PickKR, you agree to use all product rankings, currency figures, and shopping guides solely for lawful, personal, non-commercial reference.',
+        'By accessing PickKR, you agree to use all product rankings, currency figures, and shopping guides solely for personal, non-commercial reference.',
         'Weekly ranking snapshots, reference prices, and promotional notes are gathered periodically from public retail listings and may differ from live inventory, exchange rates, or checkout totals on official merchant websites at the time of your purchase.',
         'All brand names, product trademarks, and original retailer photography belong to their respective owners and are displayed strictly for informational identification. PickKR retains copyright over its localized editorial commentary, guides, site design, and compiled ranking structure.',
         'You agree not to scrape, mirror, automate bulk extraction, or republish PickKR editorial guides without prior written consent. We reserve the right to update, revise, or discontinue pages and ranking snapshots without advance notice.',
@@ -263,7 +263,7 @@ const CONTENT: Record<LegalSlug, Record<PublicLocale, RawLegalPageContent>> = {
     en: {
       title: 'External Links & Disclaimer',
       paragraphs: [
-        'PickKR is an independent editorial curation guide—not an e-commerce retailer—and does not process customer orders, payments, customs filings, or international shipping.',
+        'PickKR is an independent editorial curation guide—not an e-commerce retailer—and does not handle orders, payments, or shipping.',
         'Product cards and shopping guides include outbound links directing visitors to official third-party storefronts such as Lotte Duty Free, MISSHA, and DAISO Korea. Localized prices shown in USD, JPY, CNY, or TWD are reference estimates converted from KRW/USD exchange rates updated twice daily and may differ from final checkout totals. Once you leave PickKR, all browsing, checkout terms, return windows, and privacy rules are governed solely by the destination website.',
         'Skincare ingredient summaries, skin-type notes, airport liquid limits, and tax-refund thresholds published on PickKR are compiled for general informational planning only and do not constitute dermatological, medical, customs, or legal advice. Always check official packaging labels and current airport rules before flying.',
         'Some outbound links or site placements may participate in affiliate or advertising programs in the future; however, editorial guide selection and weekly ranking positions are never sold or altered in exchange for compensation.',

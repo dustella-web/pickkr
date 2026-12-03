@@ -84,4 +84,42 @@ describe('computeChannelInsights', () => {
     expect(insights.saleCount).toBe(0);
     expect(insights.maxDiscountPct).toBe(0);
   });
+
+  it('classifies pen liner, mascara, and glossy eyes items under makeup', () => {
+    const items: RankingItem[] = [
+      makeItem({
+        rank: 2,
+        name: {
+          ko: '울트라 파워프루프 씬 펜 라이너',
+          en: 'MISSHA Ultra Powerproof Thin Pen Liner',
+          ja: 'ミシャ ライナー',
+          'zh-CN': '眼线液笔',
+          'zh-TW': '眼線液筆',
+        },
+      }),
+      makeItem({
+        rank: 3,
+        name: {
+          ko: '듀이 글로시 아이즈',
+          en: 'MISSHA Dewy Glossy Eyes',
+          ja: 'ミシャ アイズ',
+          'zh-CN': '单色眼影',
+          'zh-TW': '單色眼影',
+        },
+      }),
+      makeItem({
+        rank: 16,
+        name: {
+          ko: '울트라 파워프루프 씬 마스카라',
+          en: 'MISSHA Ultra Powerproof Thin Mascara',
+          ja: 'ミシャ マスカラ',
+          'zh-CN': '睫毛膏',
+          'zh-TW': '睫毛膏',
+        },
+      }),
+    ];
+
+    const insights = computeChannelInsights(items, SAMPLE_RATES, 'KRW');
+    expect(insights.topCategories).toEqual([{ key: 'makeup', count: 3 }]);
+  });
 });

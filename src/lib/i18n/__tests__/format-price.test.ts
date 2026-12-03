@@ -26,7 +26,8 @@ describe('convertPrice', () => {
 
 describe('formatProductPrice', () => {
   it('should format USD and KRW prices when positive without rates', () => {
-    expect(formatProductPrice({ currency: 'USD', price: 14, sale_price: 9.8 }, 'en')).toBe('$9.8');
+    expect(formatProductPrice({ currency: 'USD', price: 14, sale_price: 9.8 }, 'en')).toBe('$9.80');
+    expect(formatProductPrice({ currency: 'USD', price: 29.6, sale_price: null }, 'en')).toBe('$29.60');
     expect(formatProductPrice({ currency: 'USD', price: 42, sale_price: null }, 'en')).toBe('$42');
     expect(formatProductPrice({ currency: 'KRW', price: 3000, sale_price: null }, 'en')).toBe('3,000원');
   });
@@ -36,13 +37,13 @@ describe('formatProductPrice', () => {
     expect(formatProductPrice(item, 'ko', SAMPLE_RATES)).toBe('3,000원');
     expect(formatProductPrice(item, 'en', SAMPLE_RATES)).toBe('$2.16');
     expect(formatProductPrice(item, 'ja', SAMPLE_RATES)).toBe('¥330');
-    expect(formatProductPrice(item, 'zh-CN', SAMPLE_RATES)).toBe('CN¥15.6');
+    expect(formatProductPrice(item, 'zh-CN', SAMPLE_RATES)).toBe('CN¥15.60');
     expect(formatProductPrice(item, 'zh-TW', SAMPLE_RATES)).toBe('NT$69');
   });
 
   it('should convert and format USD prices for each locale when exchange rates are provided', () => {
     const item = { currency: 'USD' as const, price: 14, sale_price: 9.8 };
-    expect(formatProductPrice(item, 'en', SAMPLE_RATES)).toBe('$9.8');
+    expect(formatProductPrice(item, 'en', SAMPLE_RATES)).toBe('$9.80');
     expect(formatProductPrice(item, 'ko', SAMPLE_RATES)).toBe('13,611원');
     expect(formatProductPrice(item, 'ja', SAMPLE_RATES)).toBe('¥1,497');
     expect(formatProductPrice(item, 'zh-CN', SAMPLE_RATES)).toBe('CN¥70.78');
@@ -61,7 +62,7 @@ describe('formatOriginalPrice', () => {
   it('should return original price string only when converted to a different currency', () => {
     expect(formatOriginalPrice({ currency: 'KRW', price: 3000, sale_price: null }, 'en')).toBe('3,000원');
     expect(formatOriginalPrice({ currency: 'KRW', price: 3000, sale_price: null }, 'ko')).toBeNull();
-    expect(formatOriginalPrice({ currency: 'USD', price: 14, sale_price: 9.8 }, 'ja')).toBe('$9.8');
+    expect(formatOriginalPrice({ currency: 'USD', price: 14, sale_price: 9.8 }, 'ja')).toBe('$9.80');
     expect(formatOriginalPrice({ currency: 'USD', price: 14, sale_price: 9.8 }, 'en')).toBeNull();
     expect(formatOriginalPrice({ currency: 'KRW', price: 0, sale_price: null }, 'ja')).toBeNull();
   });
@@ -72,7 +73,7 @@ describe('getProductPriceDisplay', () => {
     const misshaItem = { currency: 'KRW' as const, price: 20000, sale_price: 14000 };
     const enDisplay = getProductPriceDisplay(misshaItem, 'en', SAMPLE_RATES);
     expect(enDisplay.displayPrice).toBe('$10.08');
-    expect(enDisplay.regularPrice).toBe('$14.4');
+    expect(enDisplay.regularPrice).toBe('$14.40');
     expect(enDisplay.discountPct).toBe(30);
     expect(enDisplay.originalPrice).toBe('14,000원');
 

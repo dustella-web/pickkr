@@ -7,16 +7,30 @@ import {
 } from '../channel-comparison';
 
 describe('channel-comparison', () => {
-  it('provides localized 3-channel comparison rows for every public locale', () => {
+  it('provides localized 4-channel comparison rows including Olive Young benchmark for every public locale', () => {
     for (const locale of PUBLIC_LOCALES) {
       const data = getChannelComparisonData(locale);
-      expect(data.rows).toHaveLength(3);
-      expect(data.rows.map((r) => r.channel)).toEqual(['lottedfs', 'missha', 'daisomall']);
+      expect(data.rows).toHaveLength(4);
+      expect(data.rows.map((r) => r.channel)).toEqual([
+        'lottedfs',
+        'missha',
+        'daisomall',
+        'oliveyoung',
+      ]);
       for (const row of data.rows) {
         expect(row.priceTier.trim().length).toBeGreaterThan(2);
         expect(row.taxBenefit.trim().length).toBeGreaterThan(5);
         expect(row.bestFor.trim().length).toBeGreaterThan(5);
+        if (row.channel === 'oliveyoung') {
+          expect(row.isTrackedChannel).toBe(false);
+          expect(row.label?.trim().length).toBeGreaterThan(2);
+        } else {
+          expect(row.isTrackedChannel).toBe(true);
+        }
       }
+      const misshaRow = data.rows.find((r) => r.channel === 'missha');
+      expect(misshaRow?.priceTier).toContain('55,000');
+      expect(misshaRow?.priceTier).not.toContain('35,000');
     }
   });
 

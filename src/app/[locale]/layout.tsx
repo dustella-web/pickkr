@@ -5,6 +5,13 @@ import { PUBLIC_LOCALES, isPublicLocale } from '@/lib/i18n/messages';
 import { getAdSenseScriptClientId } from '@/lib/seo/adsense';
 import { getGoogleAnalyticsId } from '@/lib/seo/analytics';
 
+const IMAGE_CDN_ORIGINS = [
+  'https://static.lottedfs.com',
+  'https://missha.com',
+  'https://cdn.daisomall.co.kr',
+  'https://images.unsplash.com',
+] as const;
+
 export function generateStaticParams() {
   return PUBLIC_LOCALES.map((locale) => ({ locale }));
 }
@@ -26,15 +33,18 @@ export default async function LocaleLayout({
 
   return (
     <html lang={locale}>
-      {adsenseId && (
-        <head>
+      <head>
+        {IMAGE_CDN_ORIGINS.map((origin) => (
+          <link key={origin} rel="preconnect" href={origin} crossOrigin="anonymous" />
+        ))}
+        {adsenseId && (
           <script
             async
             src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adsenseId}`}
             crossOrigin="anonymous"
           />
-        </head>
-      )}
+        )}
+      </head>
       <body className="min-h-screen antialiased">
         {children}
         {gaId && <GoogleAnalytics gaId={gaId} />}

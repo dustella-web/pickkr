@@ -13,8 +13,13 @@ import { LanguageSwitcher } from '@/components/language-switcher';
 import { BrandLogo } from '@/components/brand-logo';
 import { ProductImage } from '@/components/product-image';
 import { LEGAL_LABELS, LEGAL_SLUGS } from '@/lib/content/legal-pages';
-import { cleanDisplayProductName, getProductEditorialNote } from '@/lib/content/product-editorial';
-import { buildProductImageAlt } from '@/lib/seo/metadata';
+import {
+  cleanDisplayProductName,
+  extractMultiBuyBadge,
+  getEditorialDisclosure,
+  getProductEditorialNote,
+} from '@/lib/content/product-editorial';
+import { buildProductImageAlt, sanitizeExternalUrl } from '@/lib/seo/metadata';
 
 const CHANNEL_ORDER: ChannelId[] = ['lottedfs', 'missha', 'daisomall'];
 
@@ -192,12 +197,14 @@ export function RankingGrid({
   variant = 'full',
   exchangeRates,
   exchangeUpdatedAt,
+  channelId,
 }: {
   items: RankingItem[];
   locale: PublicLocale;
   variant?: 'full' | 'compact';
   exchangeRates?: ExchangeRateMap;
   exchangeUpdatedAt?: string;
+  channelId?: ChannelId;
 }) {
   const t = getUiMessages(locale);
   const formattedUpdatedAt = exchangeUpdatedAt
@@ -213,11 +220,12 @@ export function RankingGrid({
           const { displayPrice, regularPrice, discountPct, originalPrice } =
             getProductPriceDisplay(item, locale, exchangeRates);
           const editorialNote = getProductEditorialNote(item, locale, variant);
+          const multiBuyBadge = extractMultiBuyBadge(item, locale);
 
         return (
           <article
             key={`${item.rank}-${item.source_product_id}`}
-            id={`rank-${item.rank}`}
+            id={channelId ? `${channelId}-rank-${item.rank}` : `rank-${item.rank}`}
             className="flex flex-col rounded-[24px] border border-[#dee3e9] bg-white p-4 transition-colors hover:border-[#ced0d4]"
           >
             <div className="relative aspect-square w-full shrink-0 overflow-hidden rounded-[16px] bg-[#f1f4f7]">
@@ -239,6 +247,11 @@ export function RankingGrid({
                     }`}
                   >
                     {item.rank_delta > 0 ? `▲${item.rank_delta}` : `▼${Math.abs(item.rank_delta)}`}
+                  </span>
+                )}
+                {multiBuyBadge && (
+                  <span className="rounded-full bg-[#fef3c7] px-2 py-0.5 text-[11px] font-bold text-[#92400e]">
+                    {multiBuyBadge}
                   </span>
                 )}
                 {discountPct !== null && discountPct > 0 && (
@@ -284,7 +297,7 @@ export function RankingGrid({
                   )}
                 </div>
                 <a
-                  href={item.product_url}
+                  href={sanitizeExternalUrl(item.product_url)}
                   target="_blank"
                   rel="nofollow noopener noreferrer"
                   className="whitespace-nowrap rounded-full bg-[#0064e0] px-3.5 py-1.5 text-xs font-bold text-white transition-colors hover:bg-[#0457cb] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0064e0]"
@@ -297,12 +310,15 @@ export function RankingGrid({
         );
       })}
       </div>
-      {exchangeRates && (
-        <p className="mt-4 text-xs text-[#5d6c7b]">
-          {t.exchangeRateNotice}
-          {formattedUpdatedAt ? ` (${formattedUpdatedAt})` : ''}
-        </p>
-      )}
+      <p className="mt-4 text-xs leading-5 text-[#5d6c7b]">
+        {exchangeRates && (
+          <>
+            {t.exchangeRateNotice}
+            {formattedUpdatedAt ? ` (${formattedUpdatedAt})` : ''}{' '}
+          </>
+        )}
+        {getEditorialDisclosure(locale)}
+      </p>
     </div>
   );
 }

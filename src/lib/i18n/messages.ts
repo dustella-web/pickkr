@@ -19,13 +19,16 @@ export const LOCALE_META: Record<PublicLocale, LocaleMeta> = {
 export interface UiMessages {
   siteTitle: string;
   siteSubtitle: string;
+  homeMetaDescription: string;
   allSummary: string;
   viewTop20: string;
   weeklyUpdate: string;
   buyOfficial: string;
   emptyChannel: string;
   guidesTitle: string;
+  guidesMetaTitle: string;
   guidesSubtitle: string;
+  guidesMetaDescription: string;
   readGuide: string;
   heroBadge: string;
   heroHighlightTitle: string;
@@ -40,13 +43,16 @@ const MESSAGES: Record<Locale, UiMessages> = {
   ko: {
     siteTitle: 'PickKR',
     siteSubtitle: '한국 주요 뷰티·면세 채널 주간 인기 Top 20',
+    homeMetaDescription: '롯데면세점·미샤·다이소몰 주간 뷰티 인기 Top 20 랭킹과 한국 여행자를 위한 면세점·로드샵·세금 환급 K-뷰티 쇼핑 가이드를 제공합니다.',
     allSummary: '전체 요약',
     viewTop20: 'Top 20 전체 보기 →',
     weeklyUpdate: '주간 업데이트',
     buyOfficial: '공식몰 보기 ↗',
     emptyChannel: '아직 승인된 주간 랭킹 데이터가 없습니다.',
     guidesTitle: '쇼핑 가이드 & 리뷰',
+    guidesMetaTitle: '한국 뷰티 쇼핑 가이드 & 리뷰 아티클 모음',
     guidesSubtitle: '한국 여행자를 위한 K-Beauty 구매 가이드',
+    guidesMetaDescription: '면세점·다이소·브랜드 로드샵 비교부터 공항 수령, 즉시 환급, 주요 스킨케어 성분까지 여행자를 위한 K-뷰티 쇼핑 가이드를 확인하세요.',
     readGuide: '가이드 읽기 →',
     heroBadge: '주간 한국 뷰티 인덱스',
     heroHighlightTitle: '이번 주 채널별 1위',
@@ -63,13 +69,16 @@ const MESSAGES: Record<Locale, UiMessages> = {
   en: {
     siteTitle: 'PickKR',
     siteSubtitle: 'Korean Beauty Shopping Guides & Store Top 20 Lists',
+    homeMetaDescription: 'Weekly Top 20 K-Beauty rankings from Lotte Duty Free, MISSHA, and DAISO Korea, plus tax-free shopping and airport pickup guides for travelers.',
     allSummary: 'Overview',
     viewTop20: 'View Full Top 20 →',
     weeklyUpdate: 'Weekly Update',
     buyOfficial: 'Official Store ↗',
     emptyChannel: 'No published ranking data yet.',
     guidesTitle: 'Shopping Guides',
+    guidesMetaTitle: 'Korea K-Beauty Shopping Guides & Reviews',
     guidesSubtitle: 'Must-buy Korean skincare guides & honest product reviews for travelers',
+    guidesMetaDescription: 'Practical Korean beauty shopping guides for travelers: duty-free vs. road-shop pricing, DAISO picks under $5, tax refunds, and skincare ingredients.',
     readGuide: 'Read Guide →',
     heroBadge: 'Weekly Korea Beauty Index',
     heroHighlightTitle: 'This week’s #1 picks',
@@ -86,13 +95,16 @@ const MESSAGES: Record<Locale, UiMessages> = {
   ja: {
     siteTitle: 'PickKR',
     siteSubtitle: '韓国旅行者のためのコスメ買い物ガイド＆週間Top 20',
+    homeMetaDescription: 'ロッテ免税店・MISSHA・韓国ダイソーの週間Top 20韓国コスメランキングと、免税受取・即時還付・人気成分がわかる旅行者向けK-Beauty買い物ガイド。',
     allSummary: '総合サマリー',
     viewTop20: 'Top 20 をすべて見る →',
     weeklyUpdate: '週間更新',
     buyOfficial: '公式ストアへ ↗',
     emptyChannel: '公開されたランキングデータはまだありません。',
     guidesTitle: 'ショッピングガイド',
+    guidesMetaTitle: '韓国コスメ買い物ガイド＆レビュー記事一覧',
     guidesSubtitle: '韓国旅行で買うべきコスメ解説＆レビュー記事',
+    guidesMetaDescription: '韓国旅行で買うべき人気コスメ、免税店と路面店・ダイソーの価格比較、空港免税受取や即時還付の手順までわかりやすく解説するショッピングガイド一覧。',
     readGuide: '記事を読む →',
     heroBadge: '週間韓国ビューティー指数',
     heroHighlightTitle: '今週のチャネル別1位',
@@ -109,13 +121,16 @@ const MESSAGES: Record<Locale, UiMessages> = {
   'zh-CN': {
     siteTitle: 'PickKR',
     siteSubtitle: '赴韩美妆购物指南与各渠道 Top 20 商品榜单',
+    homeMetaDescription: '每周更新乐天免税店、谜尚与韩国大创美妆 Top 20 热销榜单，提供首尔商圈对比、机场免税提货、即时退税与热门护肤成分实用购物指南。',
     allSummary: '总览',
     viewTop20: '查看完整 Top 20 →',
     weeklyUpdate: '每周更新',
     buyOfficial: '前往官方商城 ↗',
     emptyChannel: '暂无已发布的榜单数据。',
     guidesTitle: '购物指南与测评',
+    guidesMetaTitle: '韩国美妆购物指南与旅行必买攻略合集',
     guidesSubtitle: '专为赴韩游客打造的韩国护肤攻略与好物测评',
+    guidesMetaDescription: '汇集韩国免税店、品牌专卖店与大创平价美妆比价攻略，涵盖明洞、弘大与圣水洞商圈逛街路线、机场液体携行规定及护照即时退税实用技巧。',
     readGuide: '阅读指南 →',
     heroBadge: '每周韩国美妆指数',
     heroHighlightTitle: '本周三大渠道榜首',
@@ -132,13 +147,16 @@ const MESSAGES: Record<Locale, UiMessages> = {
   'zh-TW': {
     siteTitle: 'PickKR',
     siteSubtitle: '訪韓美妝購物指南與各通路 Top 20 商品排行榜',
+    homeMetaDescription: '每週更新樂天免稅店、MISSHA 與韓國大創美妝 Top 20 熱銷排行榜，提供首爾商圈比較、機場免稅領貨、即時退稅與熱門保養成分指南。',
     allSummary: '總覽',
     viewTop20: '查看完整 Top 20 →',
     weeklyUpdate: '每週更新',
     buyOfficial: '前往官方商城 ↗',
     emptyChannel: '尚無已發佈的榜單資料。',
     guidesTitle: '購物指南與評測',
+    guidesMetaTitle: '韓國美妝購物指南與旅行必買攻略合集',
     guidesSubtitle: '專為訪韓旅客打造的韓國美妝攻略與必買評測',
+    guidesMetaDescription: '彙整韓國免稅店、品牌門市與大創平價美妝比價攻略，涵蓋明洞、弘大與聖水洞逛街路線、機場隨身液體規範與護照即時退稅實用技巧。',
     readGuide: '閱讀指南 →',
     heroBadge: '每週韓國美妝指數',
     heroHighlightTitle: '本週三大通路冠軍',

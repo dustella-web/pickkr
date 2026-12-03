@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "skills": {
+    "seo-audit": {
+      "source": {
+        "type": "github",
+        "id": "github:AgricIDaniel/claude-seo/skills/seo-audit",
+        "owner": "AgricIDaniel",
+        "repo": "claude-seo",
+        "path": "skills/seo-audit",
+        "ref": "main",
+        "commit": "5d7d85ef32ade08dd4265cb678af8357ca6e6098",
+        "url": "https://github.com/AgricIDaniel/claude-seo/tree/5d7d85ef32ade08dd4265cb678af8357ca6e6098/skills/seo-audit"
+      },
+      "license": "UNKNOWN",
+      "targets": [
+        ".agents/skills/seo-audit",
+        ".claude/skills/seo-audit"
+      ],
+      "output": {
+        "SKILL.md": "a0c654c9827c41df342ac425920f8aaf0898b3666bc3b6618a8dea45bf470456",
+        "NOTICE.md": "52e504c9416ab96a406392ed1fa628b4b4513bf07c544b946f55e02cd2c971db"
+      },
+      "projectHash": "2c4c7fe377c2e76d",
+      "agents": [],
+      "adoptedAt": "2026-11-30",
+      "job": "f76b05cb",
+      "private": true
+    }
+  }
+}

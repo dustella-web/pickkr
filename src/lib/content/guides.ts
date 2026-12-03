@@ -52,7 +52,7 @@ const BASE_GUIDE_ARTICLES: GuideArticle[] = [
   {
     slug: 'seoul-kbeauty-shopping-channels-compared',
     publishedAt: '2026-11-13',
-    updatedAt: '2026-11-30',
+    updatedAt: '2026-12-03',
     sources: [
       KOREA_TAX_REFUND_SOURCE,
       INCHEON_DUTY_FREE_SOURCE,
@@ -61,7 +61,7 @@ const BASE_GUIDE_ARTICLES: GuideArticle[] = [
       DAISO_BEAUTY_SOURCE,
     ],
     category: 'Shopping Guide',
-    readingMinutes: 4,
+    readingMinutes: 7,
     title: {
       en: 'Where to Buy K-Beauty in Korea: Duty-Free vs. DAISO vs. Brand Stores',
       ja: '韓国コスメはどこで買うべき？免税店・ダイソー・ブランド公式店の違いを徹底解説',
@@ -102,10 +102,10 @@ const BASE_GUIDE_ARTICLES: GuideArticle[] = [
     },
     comparisonTable: {
       heading: {
-        en: 'Channel-by-Channel Comparison for Korea Visitors',
-        ja: '訪韓旅行者向け 3大チャネル比較表',
-        'zh-CN': '赴韩美妆三大购物渠道对比表',
-        'zh-TW': '訪韓美妝三大購物通路比較表',
+        en: '4-Channel Comparison for Korea Visitors (incl. Olive Young)',
+        ja: '訪韓旅行者向け 4大チャネル比較表（オリーブヤング参考含む）',
+        'zh-CN': '赴韩美妆四大渠道对比表（含 Olive Young 参考）',
+        'zh-TW': '訪韓美妝四大通路比較表（含 Olive Young 參考）',
       },
       columns: {
         en: ['Channel', 'Pricing & Currency', 'Tax Handling', 'Best Products', 'Luggage Impact'],
@@ -116,113 +116,153 @@ const BASE_GUIDE_ARTICLES: GuideArticle[] = [
       rows: {
         en: [
           ['Lotte Duty Free', 'USD duty-free pricing', 'Tax-free at checkout', 'Duo serum sets, barrier creams, sheet mask packs', 'Collected airside (check transfer liquid rules)'],
-          ['MISSHA Road Shop', '8,000–35,000 KRW', 'Ask store for immediate refund (15,000+ KRW) or voucher', 'BB Cream RX, Artemisia essence, cushion refills', 'Must pack >100 mL liquids in checked bag'],
+          ['MISSHA Road Shop', '8,000–55,000 KRW', 'Ask store for immediate refund (15,000+ KRW) or voucher', 'BB Cream RX, Artemisia essence, Primestem100 cream, cushion refills', 'Must pack >100 mL liquids in checked bag'],
           ['DAISO Korea', '1,000–5,000 KRW fixed', 'Ask large tourist branches if tax refund applies', 'Cleansing sponges, silicone brushes, 15–30 mL pouches', 'Ultralight; dry tools fit cabin luggage'],
+          ['Olive Young (Benchmark)', '12,000–48,000 KRW', 'Passport immediate refund (15,000+ KRW) at participating shops', 'Award serums, sheet mask 1+1 promos, barrier creams', 'Heavy bottles require checked luggage space'],
         ],
         ja: [
           ['ロッテ免税店', 'USD建て免税価格', '購入時点で免税価格', '2本セット美容液、保湿クリーム、大容量マスク', '出国後受取（乗り継ぎ時は液体規則を確認）'],
-          ['MISSHA路面店', '8,000〜35,000ウォン', '対象店で即時還付（15,000ウォン〜）または還付書類', 'BBクリームRX、ヨモギエッセンス、リフィル', '100mL超の液体は受託手荷物へ'],
+          ['MISSHA路面店', '8,000〜55,000ウォン', '対象店で即時還付（15,000ウォン〜）または還付書類', 'BBクリームRX、ヨモギエッセンス、プライムステム100', '100mL超の液体は受託手荷物へ'],
           ['ダイソー韓国', '1,000〜5,000ウォン均一', '大型観光店は還付対応可否を確認', '洗顔スポンジ、シリコンブラシ、少量パウチ', '軽量＆ドライツールは機内持ち込み可'],
+          ['オリーブヤング（参考比較）', '12,000〜48,000ウォン', '対象店でパスポート即時還付（15,000ウォン〜）', '話題のアワード美容液、1+1パック、トレンド鎮静ケア', '大容量や瓶類は受託手荷物スペースが必要'],
         ],
         'zh-CN': [
           ['乐天免税店', '美元免税价', '结账时已含免税', '双支装精华、修护面霜、盒装面膜', '出境后提货（若有转机需核对液体规定）'],
-          ['MISSHA 专卖店', '8,000–35,000 韩元', '参与门店支持即时退税（15,000 韩元起）或开退税单', '大红 BB 霜 RX、艾草精华、气垫替换芯', '超过 100mL 液体须放入托运行李'],
+          ['MISSHA 专卖店', '8,000–55,000 韩元', '参与门店支持即时退税（15,000 韩元起）或开退税单', '大红 BB 霜 RX、艾草精华、抗初老面霜、气垫', '超过 100mL 液体须放入托运行李'],
           ['韩国大创', '1,000–5,000 韩元均一价', '大型门店可向店员确认退税资格', '洁面海绵、硅胶刷、15–30mL 便携装', '重量极轻，干用工具可随身登机'],
+          ['Olive Young（线下参考）', '12,000–48,000 韩元', '参与门店满 15,000 韩元可凭护照即时退税', '榜单新锐精华、1+1 促销面膜、企划礼盒', '大瓶液体较多时须注意托运重量'],
         ],
         'zh-TW': [
           ['樂天免稅店', '美元免稅價', '結帳時即為免稅價', '雙入組精華、修護乳霜、盒裝面膜', '出境後領貨（轉機旅客請先查液體規定）'],
-          ['MISSHA 門市', '8,000–35,000 韓元', '合作門市支援即時退稅（滿 15,000 韓元）或退稅單', 'BB 霜 RX、艾草精華、氣墊補充蕊', '超過 100mL 液體須放入託運行李'],
+          ['MISSHA 門市', '8,000–55,000 韓元', '合作門市支援即時退稅（滿 15,000 韓元）或退稅單', 'BB 霜 RX、艾草精華、抗初老乳霜、氣墊粉餅', '超過 100mL 液體須放入託運行李'],
           ['韓國大創', '1,000–5,000 韓元均一價', '大型觀光分店可先向店員確認退稅', '洗臉海綿、矽膠刷具、15–30mL 隨身包', '極輕巧，乾燥美妝工具可隨身登機'],
+          ['Olive Young（門市參考）', '12,000–48,000 韓元', '合作門市單筆滿 15,000 韓元可憑護照即時退稅', '話題新品牌精華、1+1 促銷面膜、限定組合', '瓶裝保養品多時需留意託運空間與重量'],
         ],
       },
     },
     sections: {
       en: [
         {
-          heading: '1. Duty-Free (Lotte Duty Free): Best for Premium Skincare Sets',
-          body: 'If you are purchasing Sulwhasoo, AESTURA, or multi-pack serums, duty-free stores offer USD pricing, upfront tax exemption, and travel-exclusive duo sets that frequently lower the per-milliliter cost compared with single retail bottles. Even better, ordering online or at downtown counters lets you pick up your sealed bags after immigration at Incheon or Gimpo Airport, freeing up checked-luggage weight for clothing and snacks while keeping fragile glass bottles out of your hotel suitcase. Always compare the number of full-size jars against bonus miniatures before checking out, and verify transfer security rules if you do not fly nonstop home.',
+          heading: '1. Four Channels, Four Distinct Roles in Your Seoul Budget',
+          body: 'First-time visitors to Seoul often assume one megastore covers every beauty need, yet experienced shoppers consistently split their budget across four complementary storefronts: Lotte Duty Free, Olive Young, brand flagships like MISSHA, and DAISO Korea. Each channel wins on a different combination of unit volume, shade testing, tax handling, and airline baggage impact. Lotte Duty Free leads on prestige skincare and derma barrier duos because online coupon stacks and tax-free USD pricing are paired with airside airport pickup. Olive Young excels at discovering indie Korean serums, Sun Care award winners, and rotating 1+1 planner sets. MISSHA road shops specialize in house staples spanning 8,000 to 55,000 KRW where staff help match undertones in natural store lighting. DAISO Korea dominates fixed-price 1,000 to 5,000 KRW beauty tools and single-use trial pouches without confusing discount math.',
         },
         {
-          heading: '2. DAISO Korea Beauty Zone: Best Under-$5 Souvenirs',
-          body: 'DAISO Korea has transformed into a K-Beauty discovery zone with collaborations from VT, MEDIPEEL, Mamonde sub-lines, and TonyMoly. Expect sheet masks, spot patches, and trial-size ampoules priced cleanly between 1,000 and 5,000 KRW. Because there are no confusing percentage discounts to calculate, you can quickly fill a basket with travel-friendly pouches, teardrop cleansing sponges, and individually wrapped gifts for friends and coworkers back home. Compact 15ml–30ml sachets also let sensitive-skin travelers test trending actives like PDRN or retinol at their hotel before committing to an expensive full-size bottle elsewhere.',
+          heading: '2. Lotte Duty Free vs. Olive Young: Per-Milliliter Math Before Checkout',
+          body: 'Do not assume either channel is universally cheaper without calculating price per milliliter. On prestige brands such as Sulwhasoo, AESTURA, Torriden, and Kiehl’s, Lotte Duty Free online pre-orders frequently bundle two full-size 75 mL serums or two 80 mL barrier creams together, cutting unit cost well below standard Korean street retail—especially when layered with flight-linked coupons and payment discounts. Meanwhile, Olive Young runs aggressive monthly sales and seasonal Olive Young Awards sets that pair one full bottle with an extra refill, mini cleanser, or 10 sheet masks for the standard KRW shelf price. Before paying in store at Olive Young or Myeongdong street counters, pull up the Lotte Duty Free app to compare exact total milliliters of full-size product rather than counting free cardboard miniatures.',
         },
         {
-          heading: '3. Single-Brand Flagships (MISSHA): Best for Iconic Classics',
-          body: 'Brand stores such as MISSHA in Myeongdong, Hongdae, or Seongsu frequently run 1+1 promotions and seasonal bundle deals on classics like Time Revolution Artemisia Essence and M Perfect Cover BB Cream RX. Visiting an official road shop lets you swatch undertones along your jawline in natural light, ask staff to verify expiration dates stamped on tube crimps, and inquire about instant passport tax refunds at checkout when your single receipt is at least 15,000 KRW and under 1,000,000 KRW. Staff at major tourist branches also often provide paper gift sleeves and sample sachets.',
+          heading: '3. Single-Brand Flagships (MISSHA): Shade Matching and 8,000–55,000 KRW Classics',
+          body: 'While multi-brand drugstores prioritize trendy indie labels, single-brand flagships such as MISSHA remain unbeatable when you want deep tester access, shade guidance, and signature fermented lines. Core items range roughly from 8,000 KRW eye-makeup staples and cleanser foams up to 55,000 KRW intensive Time Revolution Primestem100 lifting serums and Chogongjin creams. Visiting a Myeongdong or Hongdae flagship lets you swatch M Perfect Cover BB Cream RX shades #21 Light Beige and #23 Natural Beige along your jawline in daylight, verify whether Time Revolution Artemisia essence feels right for reactive skin, and ask staff about member-week 1+1 deals. On single receipts of 15,000 KRW to under 1,000,000 KRW, always confirm whether immediate passport tax deduction is active at that branch before tapping your card.',
         },
         {
-          heading: '4. Smart Channel Strategy for a 3-to-5 Day Seoul Trip',
-          body: 'The most cost-effective itinerary splits your shopping list across all three channels instead of relying on just one storefront. Reserve heavy barrier creams, eye-cream twins, and serum duos for Lotte Duty Free online pre-order the night before departure once your flight number is locked. Pick up shade-matched cushions, BB creams, or fermented toners at MISSHA after testing textures in person, and finish with a morning visit to a multi-floor DAISO branch for affordable tools, cotton pads, and under-5,000 KRW travel pouches.',
+          heading: '4. DAISO Korea Beauty Floor: Fixed 1,000–5,000 KRW Finds Without Promo Fatigue',
+          body: 'DAISO Korea’s beauty aisles have evolved far beyond basic cotton buds. Today, multi-floor branches stock miniature collaborations from respected labs including VT Reedle Shot sachets, MEDIPEEL tightening packs, and rice or mint cleansing pouches priced cleanly at 1,000, 2,000, 3,000, or 5,000 KRW. This fixed pricing removes the mental arithmetic of coupon thresholds and makes DAISO ideal for two traveler jobs: stocking up on weightless dry tools (teardrop cleansing sponges, silicone mask brushes, hydrocolloid spot patches) that breeze through carry-on screening, and buying inexpensive 15–30 mL trial pouches to patch-test bold active ingredients at your Seoul hotel before committing to full-size bottles elsewhere.',
         },
         {
-          heading: '5. Quick Pre-Checkout Checklist Before You Pay',
-          body: 'Before tapping your card at any counter, verify four practical details: first, confirm whether the street shop participates in immediate passport refunds (15,000 to under 1,000,000 KRW per transaction, up to 5,000,000 KRW total per stay) or issues a voucher for airport kiosks; second, check whether the date stamped on the bottle ends in 까지 (expiration) rather than 제조 (manufactured); third, check whether liquid containers over 100 mL fit inside your checked-baggage weight allowance; and fourth, verify whether bonus refills are actually sealed inside cushion boxes before leaving the counter.',
+          heading: '5. Optimal 3-to-5 Day Seoul Shopping Order by Neighborhood',
+          body: 'Scheduling your shopping in the right sequence prevents duplicate purchases and overweight suitcases. On Day 1 or Day 2 in Myeongdong or Seongsu, swatch cushions, lip tints, and BB creams in person at MISSHA and compare trending serums on Olive Young shelves without immediately buying heavy lotions you would have to lug upstairs. On Day 3 morning around 10:00 AM, visit the 12-story Myeongdong Station DAISO or Hongdae Entrance flagship while shelves are freshly restocked to gather under-5,000 KRW tools, patches, and trial pouches. Then, once your hotel packing space is clear on your penultimate evening, place your Lotte Duty Free online order before midnight—checking cutoff hours for your airline terminal—so heavy glass bottles wait for you airside after security.',
+        },
+        {
+          heading: '6. Immediate Tax Refunds vs. Airport Duty-Free Pickup and STEB Bags',
+          body: 'Understanding Korea’s two tax systems keeps your airport morning calm. Road shops such as MISSHA and participating Olive Young branches charge domestic VAT upfront and let eligible tourists holding a physical passport receive an immediate deduction when spending at least 15,000 KRW and under 1,000,000 KRW per transaction (within Korea’s 5,000,000 KRW per-stay limit), or receive a tax-free voucher processed at airport kiosks before baggage check if goods exceed 100 mL. Online duty-free purchases at Lotte Duty Free skip domestic VAT automatically and are handed over past security at Incheon Terminals 1 and 2 or Gimpo Airport. Keep receipts until boarding, arrive at least 20–30 minutes earlier if collecting large pickup orders, and note that travelers with an international layover outside Korea must keep duty-free liquids sealed inside an intact STEB tamper-evident security bag with the itemized receipt visible.',
+        },
+        {
+          heading: '7. Final Pre-Checkout Verification Before Leaving Any Store',
+          body: 'Run a quick four-point check at every counter before leaving the register. First, read date stamps on bottom crimps carefully: 까지 indicates the expiration date whereas 제조 marks only the manufacturing date. Second, open two-pack or refill boxes in front of the clerk whenever permitted, or confirm seals are intact so bonus cushion refills are not missing. Third, separate all creams, gel cleansers, mists, and essences exceeding 100 mL (3.4 oz) for your checked suitcase—even nearly empty bottles are judged by printed container capacity at airport X-ray checkpoints. Fourth, photograph your duty-free exchange vouchers and passport tax receipts so you never scramble in terminal lines during departure day.',
+        },
+        {
+          heading: '8. Frequently Overlooked Cost Traps Across Seoul Beauty Stores',
+          body: 'Watch out for three subtle traps that inflate tourist beauty bills unnecessarily. First, dynamic currency conversion at payment terminals often adds several percent above Korean won pricing—always choose to pay in KRW at Olive Young, MISSHA, and DAISO rather than your home currency on the PIN pad. Second, do not judge value solely by cardboard bundle boxes stamped with bold discount banners; check exact milliliter volumes because a smaller tourist edition can cost more per milliliter than a standard refill duo online. Third, remember that sheet-mask stacks and glass toner bottles add surprising weight fast: two 300 mL glass toners plus twenty hydrogel masks weigh over two kilograms, so reserve heavy water-based bottles for post-security duty-free pickup whenever your airline baggage allowance is tight.',
         },
       ],
       ja: [
         {
-          heading: '1. ロッテ免税店：デパコス・大容量セットがお得',
-          body: 'ソルファスやエストラ、エスティローダーなどの人気スキンケアをまとめて買うなら免税店が最適です。USD建ての免税価格に加えてオンラインクーポンや会員ランク割引、決済カード別の即時割引が適用されるため、百貨店より20〜40%ほど安く購入できるケースが多くあります。さらに出国審査後の空港カウンターで受け取れるため、移動中に重いガラスボトルを持ち歩く必要がなく、受託手荷物の重量節約や液漏れ防止にもつながります。人気セットは週末前に在庫が動くため、渡韓3〜5日前にアプリで確保しておくのが賢明です。ギフト用の2本組やトラベル限定サイズは路面店での取り扱いがないことも多く、家族や友人への少し特別な贈り物を選ぶ場としても非常に重宝します。',
+          heading: '1. 4チャネルの役割分担：1か所で買い切らないのが節約の鍵',
+          body: '韓国旅行のコスメ買い出しは「ロッテ免税店」「オリーブヤング（参考比較）」「MISSHA直営路面店」「韓国ダイソー」の4つの強みを組み合わせるのが最も合理的です。ロッテ免税店はUSD建ての事前免税価格とオンラインクーポン、そして出国後の空港受取により重いガラス瓶や2本組セットのコスパと持ち帰りやすさで圧倒します。オリーブヤングはアワード受賞の新鋭美容液や1+1企画セットのチェックに最適で、路面店の即時還付も使いやすい存在です。MISSHA直営店は8,000〜55,000ウォンの幅広い価格帯で、自然光の下で色味を相談しながらBBクリームや高機能ラインを選べます。韓国ダイソーは1,000〜5,000ウォンの均一価格で美容ツールや小容量お試し品を手軽に揃えられます。',
         },
         {
-          heading: '2. ダイソー韓国：1,000〜5,000ウォンのトレンド美容アイテム',
-          body: 'VT（リードルショット）やメディピール、トニーモリー、マモンドなど有名ブランドとのコラボ商品が豊富で、バラマキ用のお土産や旅行中の応急ケアに大人気です。価格帯は1,000〜5,000ウォンの均一プライスで明朗会計なため、複雑なセール条件を計算せずに気軽にカゴへ入れられます。個包装のパウチ型アンプルや涙型クレンジングパフ、ニキビパッチなど、機内持ち込み制限を気にせず試せる小容量アイテムが充実しており、明洞駅や弘大の大型店舗では専用フロアでゆっくり比較できます。季節ごとに新作コラボや限定パッケージが入れ替わるため、韓国コスメの最新トレンドを手軽にチェックしたい方にとっても見逃せないスポットです。',
+          heading: '2. ロッテ免税店 vs オリーブヤング：購入前に1mL単価を比較する',
+          body: '「常に免税店が最安」「オリーブヤングのセールが一番安い」と決めつけず、正味の容量合計（mLあたり単価）を比べるのがプロの買い方です。エストラ、ソルファス、キールズ、トリデンなどの定番保湿クリームや大容量美容液は、ロッテ免税店の2本組デュオに会員割引や決済クーポンを重ねると1本あたりの単価が大きく下がり、受託手荷物枠も消費しません。一方でオリーブヤングの大型セールやアワード企画では「本品＋リフィル」「本品1+1＋ミニクレンザー」のように現品換算で実質半額近くなるセットが出ます。店頭で迷ったらスマホで免税店アプリの最終決済額を開き、オマケのミニサイズではなく「本体とリフィルの総mL数」で割り戻して判断しましょう。',
         },
         {
-          heading: '3. ブランド直営店（MISSHA）：定番名品と1+1セール',
-          body: '明洞や弘大の路面店では、タイムレボリューション「ザ・ファーストエッセンス」やMパーフェクトカバーBBクリーム、ヨモギ鎮静ラインなど定番シリーズの1+1イベントやサンプル特典が充実しています。実際にテスターで色味や肌なじみを確認できるうえ、パスポート原本を提示すれば15,000ウォン以上の会計でその場から付加価値税が差し引かれる即時還付にも対応しているため、色選びに失敗したくないベースメイクやギフト選びに最適です。店舗スタッフに肌質や普段使っている色番号を伝えると、相性の良い試供品パウチや小分けバッグを添えてくれることも多く、対面ならではの満足感が味わえます。',
+          heading: '3. MISSHA路面店：8,000〜55,000ウォン帯の試色と定番名品',
+          body: 'マルチブランド店とは異なり、ブランド直営店のMISSHAはライン全体のテスターが揃っているのが大きな魅力です。アイライナーや洗顔料などの8,000ウォン前後から、BBクリームRXやヨモギエッセンス（2万〜3万ウォン台）、さらにプライムステム100セラムや超拱辰シリーズの55,000ウォン帯まで一通り比較できます。特にMパーフェクトカバーBBクリームRXの21号・23号は手の甲ではなくフェイスラインに試し、数分後のトーン変化を確認するのが失敗しないコツです。1回の会計が15,000ウォン以上・100万ウォン未満であれば、パスポート原本の提示で店頭即時免税が受けられるかも会計前に必ず確認しましょう。',
         },
         {
-          heading: '4. 賢い買い分けスケジュールと予算配分のコツ',
-          body: '3〜5日間のソウル旅行では、1店舗で済ませずに購入品ごとにチャネルを分けるのが最も効率的です。高単価の美容液や2本組クリームセットは旅行前半に免税店アプリで予約し、色合わせが必要なファンデーションやティントリップは路面店で試して購入、最終日の夜にダイソーでメイクツールやコットン、ミニコスメを補充すると無駄がありません。同じ製品でも免税店はセット価格、路面店は1+1やサンプル量、ダイソーは使い切りやすさに強みがあるため、用途別に予算を割り振るのが満足度を高めるコツです。あらかじめスマホのメモに購入リストを作っておくと重複買いも防げますし、帰国直前のパッキングも短時間で完了します。',
+          heading: '4. ダイソー韓国：割引計算不要の1,000〜5,000ウォン実験室',
+          body: '韓国ダイソーのビューティーコーナーは、VTやメディピールなど有名メーカーのミニサイズやコラボ商品が1,000・2,000・3,000・5,000ウォンの4段階均一価格で並びます。複雑な割引条件を気にせずカゴに入れられるため、旅行中は2つの用途で活躍します。ひとつは涙型洗顔スポンジ、シリコンブラシ、ハイドロコロイドパッチなど液体規制を受けない軽量ツールのまとめ買い。もうひとつはPDRNやCICA、レチノールなどの話題成分を15〜30mLの使い切りパウチで先にホテルで試し、自分の肌に合うか確認してから免税店や路面店で本品を買う事前テストとしての活用です。',
         },
         {
-          heading: '5. 会計前に確認したい3つのチェックポイント',
-          body: 'レジで決済する前に確認したいポイントが3つあります。まず路面店なら15,000ウォン以上でパスポート原本による即時免税が適用されるか確認しましょう。次にパッケージ底面やチューブ圧着部の日付表示が「까지（使用期限）」と「제조（製造日）」のどちらなのかを見分けることが大切です。最後に、100mlを超える化粧水やクレンジングは機内持ち込みができないため、スーツケースの受託手荷物に余裕を持って入れられるか、あるいは空港受け取りの免税店注文へ切り替えるべきかを事前に判断しておくと帰国時のトラブルを防げます。特にセール品は返品交換不可の場合が多いため、色番号と容量の最終確認も忘れずに行いましょう。また、免税店受け取りを利用する際は搭乗ゲートまでの移動時間も考慮し、余裕を持って空港に到着するのが安心です。',
+          heading: '5. 3〜5日間のソウル旅行で失敗しない買い物スケジュール',
+          body: '買い物の順番を工夫するだけで重複買いとスーツケースの重量オーバーを防げます。1〜2日目は明洞・聖水・弘大の散策がてら、MISSHAでベースメイクの色選びを行い、オリーブヤングで人気成分の質感を確認する「試着デー」にします。この時点では重い大容量化粧水は買い込まず、メモを取るだけに留めるのがコツです。3日目の午前10時台に明洞駅12階建てダイソーや弘大旗艦店へ立ち寄り、補充直後の棚からツール類と小容量パックを確保します。そして帰国前日の夜、スーツケースの空き容量を確認したうえでロッテ免税店オンラインの最終注文を確定すれば、重いボトルは空港の保安検査後カウンターでスムーズに受け取れます。',
+        },
+        {
+          heading: '6. 即時還付と空港免税受取・乗り継ぎ時STEBバッグの注意点',
+          body: '韓国の2種類の免税動線を整理しておきましょう。MISSHAや対象オリーブヤング店舗では1回の購入が15,000ウォン以上〜100万ウォン未満（滞在合計500万ウォン上限）でパスポート原本を提示すると、その場で税額が引かれる即時還付が受けられます。還付書類方式の店舗で買った100mL超のボトルは受託手荷物に入れる前に空港キオスクや税関手続きを確認してください。一方、ロッテ免税店オンライン品は仁川T1/T2または金浦空港の出国後に受取ります。直行便なら問題ありませんが、日本やアジアを経由して第三国へ乗り継ぐ場合は、免税店受取時に封入される不正開封防止バッグ（STEB）とレシートを最終到着地まで絶対に開封しないでください。',
+        },
+        {
+          heading: '7. 会計前と帰国パッキング時の最終確認チェックリスト',
+          body: 'どのチャネルで買う場合も、レジを離れる前に4点を必ずチェックしましょう。第1にボトル底やチューブ上部の日付表示で、「까지（使用期限）」と「제조（製造日）」を見間違えないこと。第2にセット箱やクッションファンデのリフィル同梱品に抜けや破損がないか確認し、レシートは帰国まで保管すること。第3に100mLを超える化粧水・乳液・クレンジングオイルは残量が少なくても容器容量基準で判定されるため、必ず受託手荷物側へ回すこと。第4に免税店の受取場所（第1・第2ターミナルや搭乗棟コンコース）と締切時間を出発前にスクリーンショットで控えておくと、当日の搭乗口移動に余裕が生まれます。',
         },
       ],
       'zh-CN': [
         {
-          heading: '1. 乐天免税店：高端护肤套装首选',
-          body: '购买雪花秀、AESTURA、雅诗兰黛等双瓶装或礼盒时，免税店美元定价叠加满减券、会员等级折扣以及支付平台立减活动，通常比百货专柜划算 20%~40%。更重要的是支持市区店或线上提前下单、仁川或金浦机场出境安检后提货，重瓶玻璃精华完全不占用托运行李额度，也不用担心托运途中挤压漏液。热门两支装经常在周末前断货，建议出发前 3~5 天先在手机端锁单，到机场直接凭护照与登机牌轻松领取。此外，免税店常有限定双支礼盒或专供大容量版本，包装体面且单毫升均价更低，非常适合买来送给长辈、伴侣或作为年度囤货。只要提前绑定航空航班号并留意提货截止时间，就能把线下逛街时间留给景点与美食，省时又省力，还能避免机场柜台临时缺货的遗憾。而且线上订单如果遇到行程微调，在规定截止时间前也支持修改航班号，灵活性很高。',
+          heading: '1. 四大渠道互补分工：行前先看懂各自优势',
+          body: '在首尔采购韩妆时，最省钱、最省心的方案往往不是只逛一家店，而是把乐天免税店、Olive Young（线下参考）、MISSHA 品牌专卖店与韩国大创四大渠道按需求组合使用。乐天免税店胜在美元免税定价、叠加满减券以及机场隔离区提货不占行李重量，是高端抗老面霜和双支装精华的主场。Olive Young 适合第一时间体验新锐品牌和 1+1 促销企划礼盒。MISSHA 专卖店涵盖约 8,000 至 55,000 韩元丰富产品线，支持自然光试色并由店员协助匹配色号。韩国大创则以 1,000–5,000 韩元均一价提供极高性价比的美妆工具和便携试妆小样。',
         },
         {
-          heading: '2. 韩国大创（DAISO）：5美元以下高性价比好物',
-          body: '韩国大创美妆区汇集 VT、MEDIPEEL、托尼魅力、梦妆副牌等联名平价单品，1000~5000 韩元即可入手热门微针精华、胶原蛋白冻膜、祛痘贴与硅胶洗脸刷。全店明码标价无需凑满减或计算复杂折扣，非常适合买来当作送给同事和朋友的伴手礼，或者在酒店临时补充旅行装洁面与湿敷棉片。明洞站 12 层大创与弘大旗舰店陈列最全，晚上逛街顺路补货最省时间。由于每季都会上新平价联名系列与季节限定彩妆工具，不少韩妆爱好者甚至会专门安排半天时间在大型大创慢慢淘货，用不到一顿咖啡的钱就能体验当前首尔街头最受年轻群体欢迎的新锐配方与实用小物，性价比与趣味性兼具。',
+          heading: '2. 乐天免税店 vs Olive Young：先算每毫升单价再下手',
+          body: '购物时切忌只凭印象判断“哪家一定更便宜”，学会对比“正装总毫升数单价”才能避开营销陷阱。像雪花秀、AESTURA、Torriden 或科颜氏等单瓶容量大的面霜与精华，在乐天免税店线上预订双支礼盒并叠加支付立减后，折合每毫升单价往往显著低于市区原价。然而遇到 Olive Young 月度大促或年度获奖企划盒（如买一瓶正装送同款替换芯或一整套正比小样），换算后也可能媲美甚至优于免税单买价格。推荐在门店拿定主意前打开手机核对免税店实时到手价，按正装与替换芯真实总量做对比，不被赠品小样数量迷惑。',
         },
         {
-          heading: '3. 品牌专卖店（MISSHA）：经典爆款与买一送一',
-          body: '明洞、弘大、圣水等商圈门店常有神仙水精华、红BB霜、艾草舒缓系列等经典单品的买一送一促销及丰厚小样赠送。线下专卖店最大的优势在于可以现场试色并确认肤感，尤其是选择 BB 霜 21 号或 23 号色调时能直接在手背对比自然光效果。结账时只要携带护照原件且单笔消费满 15,000 韩元，就能直接享受门店即时退税扣减，省去机场退税柜台排队与整理单据的麻烦。部分旗舰门店还提供中文或日文导购服务，能够根据你的肤质（干皮、油敏肌或混合肌）推荐最合适的套装组合，并在结账时贴心附上分装礼品袋与旅行小样，送礼体验比纯线上购买更好，也更容易拿到最新生产批次的正装产品。遇到周末会员日或换季特惠时，热门系列还常叠加满赠化妆棉或旅行装礼盒。',
+          heading: '3. MISSHA 品牌门店：8,000–55,000 韩元经典系列与精准试色',
+          body: '相较于综合集合店，单品牌旗舰店拥有最完整的试色与试香资源。MISSHA 门店货品跨度从 8,000 韩元平价眼线笔与洁面，到 20,000–35,000 韩元大红 BB 霜 RX、强化岛艾草精华，再到最高 55,000 韩元档的 Time Revolution Primestem100 紧致抗老与超拱辰高端系列一应俱全。到明洞或弘大门店选购底妆时，建议将 21 号浅米色与 23 号自然米色分别轻拍在下颌线边缘，观察几分钟氧化后的贴合度再决定。同时请留意门店会员日 1+1 活动，若单笔消费满 15,000 韩元且低于 1,000,000 韩元，记得出示护照原件询问店员是否支持现场即时退税。',
         },
         {
-          heading: '4. 赴韩3~5天行程的最优分流采购策略',
-          body: '建议按产品单价与体积拆分购物渠道：高单价抗老精华和双瓶装礼盒优先在乐天免税店预订并走机场提货通道；需要试色的气垫、BB霜和口红去品牌专卖店挑选并办理现场退税；最后一天晚上逛大型大创补齐粉扑刷具、独立包装安瓶和平价面膜。把不同属性的商品分配到最擅长的渠道后，同样 20 万韩元预算往往能多带回三成以上的实用好物，同时避免行李箱超重罚款。如果行程中包含多个商圈，建议先在明洞或圣水试色确认色号，再用手机比对免税店实时折扣价，确认哪边优惠力度更大后再果断下单，做到精明消费不花冤枉钱，还能把返程行李重量控制得恰到好处。合理利用三类渠道的错峰优惠，整趟旅程的护肤采购体验会更从容高效。',
+          heading: '4. 韩国大创美妆专区：零心算负担的 1,000–5,000 韩元宝库',
+          body: '韩国大创美妆区早已不只是化妆棉和发圈，明洞 12 层及弘大旗舰店内陈列着 VT、MEDIPEEL 等正规大厂开发的轻装支线，按 1,000、2,000、3,000、5,000 韩元清晰分级定价。无需研究优惠券门槛，它主要承担两项实用任务：一是购买干用工具与轻巧护理品（水滴洁面海绵、硅胶面膜刷、隐形痘痘贴），完全不受登机液体限制；二是花 3,000 韩元购入 15–30mL 便携装 PDRN 或积雪草精华，在酒店先连续试用几天确认不致敏，再决定是否去免税店下单正装，大幅降低试错成本。',
         },
         {
-          heading: '5. 结账前必核对的三大实用细节清单',
-          body: '付款前建议逐项核对三件事：第一，品牌专卖店单笔是否已满 15,000 韩元并出示护照原件办理即买即退，部分特价清仓区可能不参与满额赠礼但仍可退税；第二，瓶身或管尾印刷日期后缀是“까지（有效期至）”还是“제조（生产日期）”，避免把生产日期误当过期时间；第三，单瓶超过 100ml 的爽肤水、卸妆油与面霜无法随身登机，务必提前确认托运行李箱空间，或直接改用免税店出境后提货服务。此外，购买买一送一促销装或赠品套盒时，记得现场清点盒内正装与小样数量是否完整并保留小票，以便离开韩国前核对退税金额与海关申报限额，确保整趟购物旅程顺利无忧。若遇促销高峰排队较长，提前准备好护照与支付二维码也能大幅节省结账等待时间。',
+          heading: '5. 3–5 天首尔行程最高效的采购时间线',
+          body: '按科学顺序逛店能有效防止买重和行李箱爆仓。第 1 至第 2 天游览明洞、圣水或弘大时，集中完成试色和肤感体验——到 MISSHA 确认色号、在 Olive Young 试用新锐质地，但把单瓶 100mL 以上且分量沉重的正装先记入备忘录；第 3 天上午 10 点刚开门时直奔明洞站 12 层大创，一次性抢齐清晨补货好的平价工具和独立小样；到了返程前一晚核对行李箱剩余空间后，再在乐天免税店 App 截止时间前锁定重瓶玻璃精华和大容量套盒，离境安检后直接轻松提货上飞机。',
+        },
+        {
+          heading: '6. 街头即时退税、机场提货与中转 STEB 密封袋规则',
+          body: '理清两种免税路径能避免离境手忙脚乱：第一，在参与即买即退的 MISSHA 或 Olive Young 门店出示本人护照原件，单笔消费满 15,000 韩元且低于 1,000,000 韩元（在韩累计退税消费上限为 5,000,000 韩元），可直接扣除税款或领取退税单；若退税商品超过 100mL 需托运，请先看清机场自助机或海关核验窗口流程再办理行李托运。第二，乐天免税店线上下单商品于仁川 T1/T2 或金浦机场出境安检后领取，若你的返程包含境外中转联程航班，务必保持免税液体处于封好的 STEB 防拆安全袋内且小票清晰可见，中途转机安检切勿自行拆袋。',
+        },
+        {
+          heading: '7. 付款前与打包前的四项收尾核查清单',
+          body: '在离开任何门店或整理行李箱前，花一分钟确认以下四项细节：第一，看清瓶底或软管封尾日期字母，“까지”为有效期截止日期，“제조”仅为生产日期；第二，购买促销套盒或双支装时确认外盒密封完好，避免回家后发现少装替换芯；第三，所有单瓶标注容量大于 100mL 的爽肤水、卸妆油或面霜必须装入托运行李，即使瓶内仅剩少量液体仍按容器标称容积检查；第四，把免税店提货单号截图保存在手机相册，登机当日预留 20–30 分钟提前前往隔离区提货柜台排队领取。',
         },
       ],
       'zh-TW': [
         {
-          heading: '1. 樂天免稅店：專櫃護膚禮盒首選',
-          body: '購買雪花秀、AESTURA、雅詩蘭黛等雙瓶組或大容量禮盒時，免稅店美元定價搭配會員折扣、積分與行動支付優惠券，常比百貨專櫃省下 20%～40%。此外支援市區門市或線上下單、出境安檢後於仁川或金浦機場櫃檯取貨，玻璃瓶裝保養品完全不佔用託運行李重量，也能避免長途飛行擠壓滲漏。熱門雙支組經常在週末前售罄，建議出發前幾天先線上預訂鎖定庫存。而且免稅店常有市區買不到的旅行限定雙入組或大ml數版本，外盒體面且換算每毫升單價更划算，無論是買來孝敬長輩、送給另一半或自己年度補貨都非常超值，只要事先綁定回程航班資訊就能輕鬆在登機前取貨，完全不必擔心行程最後一天行李超重或趕時間打包，還能避開機場現場排隊結帳的人潮。',
+          heading: '1. 四大通路分工搭配：分流採購比單買一家更省錢',
+          body: '規劃首爾美妝血拼行程時，熟門熟路的旅客通常會把樂天免稅店、Olive Young（門市參考）、MISSHA 品牌專賣店與韓國大創四個通路互補併用。樂天免稅店強在美元免稅定價、線上折價券加上機場管制區領貨不佔託運重量，最適合重瓶玻璃精華與雙入組乳霜。Olive Young 擅長即時反應韓國最新美妝話題榜與 1+1 企劃禮盒。MISSHA 直營門市涵蓋 8,000 至 55,000 韓元價位帶，方便現場試色並挑齊經典系列。韓國大創則以 1,000～5,000 韓元均一價守住平價美妝工具與隨身試用包市場。',
         },
         {
-          heading: '2. 韓國大創（DAISO）：百元台幣以內必買好物',
-          body: '韓國大創美妝區引進 VT、MEDIPEEL、TONYMOLY、Mamonde 副牌等聯名平價系列，1,000～5,000 韓元即可入手高人氣修護安瓶、矽膠潔顏刷、水滴粉撲與痘痘貼。全館均一價標示清楚，不必費心計算滿額門檻，非常適合大量採購當作辦公室伴手禮，或購買小容量鋁箔包在飯店即時補水舒緩。明洞站 12 層門市與弘大旗艦店品項最齊全，夜間逛街順道採買最有效率。由於每一季都會推出新的聯名保養系列與彩妝輔助工具，許多喜歡嚐鮮的旅客甚至會特地安排逛一趟大型大創，用銅板價就能搶先體驗韓國本地最流行的新成分與話題小物，就算買一整籃也不會心疼荷包，是自由行必排的尋寶行程。',
+          heading: '2. 樂天免稅店 vs Olive Young：結帳前先換算每毫升單價',
+          body: '千萬別憑感覺認定某個通路一定最便宜，拿出計算機算清楚「每毫升單價」才能買在最高點。面對雪花秀、AESTURA、Torriden 或契爾氏等單價較高的保濕乳霜與精華，樂天免稅店雙入旅用組搭配信用卡或會員折扣後，單位容量價格往往比街邊正價優惠許多，還能直接免去託運重量。相反地，Olive Young 逢大促檔期或年度獲獎限定盒常祭出 1+1 優惠或贈送完整補充蕊，實際總毫升數有時甚至更超值。在街邊專櫃準備結帳前，先打開手機查一次免稅店最終折扣價，以「正貨＋補充蕊總容量」公平比價最精準。',
         },
         {
-          heading: '3. 品牌專賣店（MISSHA）：經典熱銷與 1+1 優惠',
-          body: '明洞與弘大門市經常推出經典神仙水、完美無瑕紅 BB 霜與艾草舒緩系列促銷活動，不僅能現場試擦色號與質地，還常依消費金額贈送旅行小樣。購買底妝時能當場比對 21 號與 23 號自然色調差異，大幅降低盲買踩雷風險。只要隨身攜帶護照正本且單筆消費滿 15,000 韓元，結帳時就能直接享有現場退稅折抵，省去機場排隊辦理退稅的時間。許多觀光熱區門市還備有親切的中文或英文店員，能依照你的膚況推薦合適的抗老或舒緩組合，結帳時主動索取分裝小紙袋也能讓伴手禮包裝看起來更有質感，同時還能現場確認最新的製造日期與密封狀態。逢週末會員日或換季檔期時，指定品項更有滿額加贈旅行組或化妝棉的驚喜禮遇，換算下來非常划算。',
+          heading: '3. MISSHA 專賣門市：8,000–55,000 韓元線條試色與即時退稅',
+          body: '比起綜合開架藥妝，品牌直營門市擁有最齊全的色號測試與質地體驗。MISSHA 門市價格從 8,000 韓元上下眼線筆與洗顏單品，橫跨 20,000～35,000 韓元的經典紅管 BB 霜 RX 與艾草精華，延伸至最高 55,000 韓元等級的 Primestem100 緊緻抗老精華與超拱辰修護乳霜。挑底妝時請將 #21 亮膚色與 #23 自然色輕拍在下顎與脖子交界處，待幾分鐘融合後觀察是否自然不暗沉。若單筆購物滿 15,000 韓元且未達 1,000,000 韓元，結帳前務必出示護照正本確認是否適用門市即時退稅折抵。',
         },
         {
-          heading: '4. 聰明分流採購建議：省錢又不怕行李超重',
-          body: '建議將購物清單依照單價與重量分成三路採買：高價精華、眼霜雙入組與專櫃禮盒先在免稅店下單並於機場提貨，徹底省下託運重量；需試色的氣墊、BB 霜與唇彩留在路面專賣店入手；粉撲、刷具、痘痘貼與單次包裝安瓶則交給韓國大創一次補齊。透過三通路互補採購，同樣預算能買到更多實用正貨與旅用小物，回程整理行李也更輕鬆從容。若行程跨越多個商圈，不妨先在專賣店試色記下色號，再打開免稅店頁面比價折扣後下單，就能把每一分旅遊購物預算都花在刀口上，輕鬆避開重複購買與衝動消費。善用各通路的獨家促銷與滿額折扣，更能讓採購效率大幅提升，即使只有週末三天快閃首爾也能從容買齊所有清單。',
+          heading: '4. 韓國大創美妝專區：免動腦比價的 1,000–5,000 韓元尋寶地',
+          body: '韓國大創美妝區以 1,000、2,000、3,000、5,000 韓元清晰分級標價，不必算滿額折扣就能輕鬆把 VT、MEDIPEEL 等韓國專業廠代工的輕巧合作款放進購物籃。在旅遊動線上，大創主要完成兩大任務：第一是大量採購不受 100mL 液體規定限制的乾燥好物（水滴洗臉海綿、矽膠敷膜刷、隱形痘痘貼）當伴手禮；第二是以 3,000 韓元入手 15～30mL 隨身包 PDRN 或積雪草精華，先在首爾飯店試用幾天確認肌膚穩定不泛紅，再決定是否買大瓶正貨回家，徹底告別盲買浪費。',
         },
         {
-          heading: '5. 結帳前務必確認的三項購物細節',
-          body: '刷卡付款前請先確認三個細節：第一，路面專賣店單筆是否已達 15,000 韓元退稅門檻並出示護照正本折抵，部分特賣花車商品雖不參與滿額贈禮但依然可計算退稅；第二，包裝底部或軟管封口印製的日期標示為「까지（有效期限）」還是「제조（製造日期）」，以免誤判效期而白白丟棄；第三，單瓶超過 100ml 的化妝水、卸妝油與凝膠不可帶入隨身手提行李，務必預留託運行李箱空間，或改由免稅店出境後取貨更省力。結帳後也別忘了當場核對贈品小樣數量與收據明細，確保退稅與優惠都有正確套用，安心滿載而歸。建議出發前在手機建立購物清單備忘錄，現場比對才不容易遺漏親友託買的熱門品項，同時也方便掌控個人免稅額度與托運總重，讓整體採購更加從容有序、省心又省錢，回國後也能快速分送給每一位親友與同事，留下愉快的首爾血拼回憶。',
+          heading: '5. 3～5 天首爾自由行最順手的分區採買節奏',
+          body: '排對採買順序能讓行程更輕鬆又不怕行李箱爆炸。旅程第 1～2 天逛明洞、聖水洞或弘大時先鎖定「試色與體驗」：到 MISSHA 試底妝色號、在 Olive Young 感受精華與乳霜質地，先記下清單而不急著搬走所有大瓶保養品。第 3 天上午 10 點開門時段造訪明洞站 12 層大創旗艦店或弘大入口站分店，趁早把剛補貨的聯名安瓶與洗卸工具一次購齊。到了回國前一晚檢視行李箱餘裕後，趕在截止時間前完成樂天免稅店線上預訂，讓玻璃重罐留在出境管制區內直接領貨帶上飛機。',
+        },
+        {
+          heading: '6. 門市即時退稅、機場提貨與轉機 STEB 保安袋注意要點',
+          body: '出發返國前先弄懂兩套免稅規則能讓機場動線更從容：在有配合即時退稅的 MISSHA 或 Olive Young 門市，外國旅客持護照正本單筆消費滿 15,000 韓元且低於 1,000,000 韓元（入境期間累計免稅購物上限為 5,000,000 韓元）即可於櫃檯直接扣抵稅額；若為須機場領取退稅單的大瓶液體（>100mL），請先配合海關與退稅機台查驗再託運。線上預訂的樂天免稅品則於仁川第一、二航廈或金浦機場過安檢後櫃檯領取；若搭機途中須經由第三地轉機，免稅液體務必維持封裝於 STEB 透明防拆保安袋內並附收據正本，轉機途中絕不可拆封。',
+        },
+        {
+          heading: '7. 離店前與回程打包的最後四道把關清單',
+          body: '無論在哪個通路結帳，離開櫃檯前先花三十秒核對這四件事：第一，確認瓶身底部或軟管尾端的韓文字母，「까지」代表有效期限截止日，「제조」只是製造日期；第二，購買特惠組或氣墊組合時確認封膜完整且內附補充蕊無誤；第三，凡標示容量超過 100mL 的化妝水、卸妝油與凝膠務必放進託運行李，安檢儀器一律以瓶身標示滿容量判定而非剩餘量；第四，把免稅店取貨憑證與電子登機證截圖存在手機內，回程當天預留 20～30 分鐘提早到管制區櫃檯取貨即可優雅登機。',
         },
       ],
     },
@@ -230,10 +270,10 @@ const BASE_GUIDE_ARTICLES: GuideArticle[] = [
   {
     slug: 'daiso-korea-beauty-under-5-dollars',
     publishedAt: '2026-11-12',
-    updatedAt: '2026-11-30',
+    updatedAt: '2026-12-03',
     sources: [DAISO_BEAUTY_SOURCE, KOREA_TAX_REFUND_SOURCE],
     category: 'Product Review',
-    readingMinutes: 4,
+    readingMinutes: 7,
     title: {
       en: 'DAISO Korea Beauty Must-Buys Under $5: Why Travelers Love Them',
       ja: '韓国ダイソーで買うべき500円以下のプチプラ美容アイテム特集',
@@ -315,90 +355,130 @@ const BASE_GUIDE_ARTICLES: GuideArticle[] = [
     sections: {
       en: [
         {
-          heading: '1. Small-Batch Packaging Made for Carry-On Travel',
-          body: 'Unlike full-size glass bottles sold at department stores, DAISO Korea stocks compact 10 mL–30 mL pouches, twist-up stick balms, and single-use capsules that fit easily inside a standard 1-liter airport zip bag. Travelers flying with carry-on luggage only can sample trending Korean actives—including Reedle Shot, niacinamide, PDRN, or Madecassoside—for 3,000 KRW before investing in a full-size jar later. If a formula does not suit your skin during the trip, you avoid wasting an expensive bottle or hauling unwanted liquid weight back home.',
+          heading: '1. Small-Batch Packaging Built for Modern Carry-On Travel',
+          body: 'Unlike heavy glass dropper bottles sold at luxury department stores, DAISO Korea stocks compact 10 mL to 30 mL pouches, twist-up multi-balm sticks, and sealed single-use ampoule capsules engineered to fit comfortably inside an airport 1-liter transparent zip bag. Travelers flying low-cost carriers with carry-on luggage only can run a complete multi-step Korean skincare routine in their Seoul hotel room without paying checked-baggage surcharges. Even if you already checked a large suitcase for duty-free haul items, DAISO minis let you patch-test potent actives—such as micro-spicule Reedle Shot, niacinamide, PDRN, or high-concentration Cica—for 3,000 KRW over three nights before spending 40,000 KRW on a full bottle elsewhere.',
         },
         {
-          heading: '2. Top Categories to Look For in Every Branch',
-          body: 'Start in the beauty tools aisle for teardrop cleansing sponges (1,000 KRW), dual-ended silicone mask spatulas, and ultra-thin hydrocolloid pimple patches. Check the Hangul label for 클렌징 퍼프 (cleansing puff) so you do not accidentally grab a dry cushion applicator instead. Next, browse end-cap displays for co-branded Cica, retinol, PDRN, and collagen mini ampoules alongside 4 g single-use rice pack cleansers, which routinely sell out by late afternoon in heavy tourist zones.',
+          heading: '2. 1,000–2,000 KRW Essentials: Sponges, Silicone Tools, and Spot Patches',
+          body: 'Begin in the beauty tools corridor, where DAISO routinely outperforms specialty drugstores on unit value. Look for 1,000 KRW teardrop cellulose cleansing sponges, ultra-thin waterproof hydrocolloid pimple patches (often 36 to 48 dots per sheet), and mesh foaming nets that turn any travel cleanser into dense cushion foam. Check the Hangul package wording carefully: 클렌징 퍼프 marks a washable cleansing sponge meant for rinsing mud masks and oil cleansers, whereas dry makeup puffs target foundation tapping. Move one rack over for 2,000 KRW suction-cup silicone pore scrubbers and dual-ended cream spatulas that rinse clean in seconds, weigh almost nothing, and sail through airport X-ray screening as non-liquid dry accessories.',
         },
         {
-          heading: '3. Which DAISO Branches Have the Best Stock',
-          body: 'Smaller neighborhood DAISO branches often carry only basic cotton swabs and hair ties. To browse the full beauty assortment, prioritize multi-floor flagships such as the 12-story Myeongdong Station branch, the Hongdae Entrance Station store, or the Gangnam Station flagship, where dedicated floors organize skincare by brand collaboration and concern. Visiting shortly after morning opening (around 10:00–11:00 AM) gives you the cleanest shelves and best chance of finding viral restocks, plus staff-assisted counters where you can ask whether tourist tax refunds apply on 15,000+ KRW receipts.',
+          heading: '3. 3,000–5,000 KRW Lab Collaborations: Reedle Shot, PDRN, and Rice Cleansers',
+          body: 'What truly pushed DAISO Korea onto international beauty rankings is its expanding lineup of brand collaborations priced strictly at 3,000 or 5,000 KRW. Dedicated end-cap displays showcase scaled-down skincare co-developed with labs behind VT Cosmetics, MEDIPEEL, Mamonde, and TonyMoly. Bestsellers rotate weekly: 6-pouch strips of Cica or micro-needling ampoules (2 mL each), 4 g single-dose rice or mint mud pack cleansers that slip flat into cosmetic organizers, 5,000 KRW glow toners in lightweight plastic flasks, and peptide moisture balm sticks for mid-flight cheek touch-ups. Because restocks vanish quickly in central neighborhoods, pick up promising boxes as soon as you spot them.',
         },
         {
-          heading: '4. How Korean Collaborations Keep Prices Under 5,000 KRW',
-          body: 'Shoppers often ask how established Korean cosmetics labs sell formulas at DAISO for a fraction of flagship pricing. Brands streamline production by dropping heavy outer cartons, glass droppers, and department-store counter commissions while downsizing volumes to lean 15–30 mL travel sachets or lightweight plastic tubes. The core formulations are still manufactured by reputable Korean OEM labs under national cosmetic regulations, turning DAISO’s beauty floor into an accessible test lab before big hits even graduate into larger retail sizes.',
+          heading: '4. Flagship Branches With Complete Beauty Floors and Best Morning Hours',
+          body: 'Not every neighborhood DAISO carries viral K-Beauty collaborations; compact subway-concourse outlets frequently stock only cotton pads, mirrors, and hair ties. To browse the full beauty assortment, prioritize multi-story flagship branches: the 12-story Myeongdong Station branch (where an entire upper floor organizes collaborations by brand and concern), the multi-floor Hongdae Entrance Station #2 flagship, or the large Gangnam Station store. Visiting between 10:00 and 11:30 AM right after morning shelf replenishment gives you the best shot at sold-out Reedle Shot pouches and mint cleansers before tour buses arrive, and self-checkout kiosks accept international credit cards and mobile wallets cleanly.',
         },
         {
-          heading: '5. Budget Basket Example: 10+ Items Under 30,000 KRW',
-          body: 'For under 30,000 KRW (~$22), you can assemble a balanced travel and gifting basket: two packs of hydrocolloid spot patches (2,000 KRW), a teardrop cleansing sponge pack (1,000 KRW), a suction silicone pore brush (2,000 KRW), three 6-pouch packs of rice or mint pack cleanser (9,000 KRW), two Cica or PDRN mini ampoule boxes (6,000 KRW), and a peptide multi-balm stick (5,000 KRW), plus 1,000 KRW organza or zip gift bags from the stationery floor to sort them into neat coworker bundles.',
+          heading: '5. How Established Korean OEM Labs Hit the 5,000 KRW Ceiling Safely',
+          body: 'Many first-time visitors wonder how recognized K-Beauty brands sell active serums for three dollars without cutting safety corners. Rather than shrinking formula quality, brands eliminate outer laminated gift boxes, frosted glass jars, magnetic caps, and department-store counter commissions, while sizing formulas cleanly to 15–30 mL travel tubes or foil packs manufactured by established Korean OEM facilities under domestic cosmetic labeling laws. Several smash-hit DAISO trials—including rice pack cleansers and PDRN glow essences—actually build consumer word-of-mouth first before graduating into full-size drugstore editions, making DAISO an inexpensive barometer for what Seoul locals are actually repurchasing.',
+        },
+        {
+          heading: '6. Hangul Labels, Expiry Stamps, and Branch-Level Tax Refunds',
+          body: 'Even at 3,000 KRW per box, checking two label details protects your routine and budget. First, inspect the crimped pouch edge or tube seam for dates: 까지 indicates the use-by expiration deadline, whereas 제조 prints the manufacturing date. Second, remember that tax-refund participation varies by individual DAISO branch size and location; do not assume every corner store handles tourist VAT refunds automatically. At major tourist flagships such as Myeongdong Station, keep your items over 15,000 KRW in one receipt, carry your physical passport, and ask the staffed counter before scanning at self-checkout whether passport immediate deduction or tax-refund slip issuance is supported for beauty purchases.',
+        },
+        {
+          heading: '7. Complete 30,000 KRW (~$22) Carry-On & Coworker Souvenir Basket Blueprint',
+          body: 'With a strict 30,000 KRW budget, you can pack over a dozen practical items that double as personal travel staples and easy-to-distribute gifts: two packs of thin hydrocolloid pimple patches (2,000 KRW), two teardrop cleansing puff packs (2,000 KRW), one suction silicone pore brush (2,000 KRW), three multi-pouch packs of rice or mint pack cleanser (9,000 KRW), two boxes of Cica or PDRN mini ampoule sachets (6,000 KRW), one hyaluronic glow stick or multi-balm (5,000 KRW), and one soothing hydrogel eye-patch pack (3,000 KRW)—leaving 1,000 KRW for zip-lock organza gift pouches from the stationery aisle so every coworker bundle looks tidy and never leaks inside a suitcase.',
+        },
+        {
+          heading: '8. Packing Rules and Texture Checks Before Departure Day',
+          body: 'Before sealing your luggage on your last night in Seoul, sort DAISO beauty finds into three practical pouches so nothing gets confiscated at airport security screening. Put solid cleansing brushes, cellulose sponges, dry puffs, foil pimple patches, and wax-like multi-balm sticks directly inside your backpack or overhead carry-on tote, since solid accessories do not count against your liquid quota. Group 2 mL ampoule sachets and 4 g cleanser packets cleanly inside one clear 1-liter zip bag alongside lip balm if you plan to fly carry-on only without a checked suitcase. Finally, any 200 mL brightening toner bottle, soothing gel jar, or aerosol mist marked above 100 mL must move straight into a sealed zip pouch inside your checked bag—cushioning plastic caps with rolled socks prevents pressure changes at cruising altitude from nudging flip-tops open mid-flight. Before buying multiples, open one single-dose pouch at your hotel to test fragrance level and tingling sensation, especially for spicule-infused boosters that can feel prickly on sensitive cheeks.',
+        },
+        {
+          heading: '9. Matching DAISO Picks to Skin Types and Age Groups',
+          body: 'If you are assembling thank-you sets for friends or family with unfamiliar skin types, prioritize fragrance-free hydrocolloid patches, soft cellulose cleansing puffs, soothing madecassoside sheet masks, and non-sticky lip treatments rather than high-strength exfoliating acids or retinol serums. Teenagers and oily skin travelers typically appreciate tea-tree spot patches and oil-blotting mineral powders, whereas frequent flyers love hydrating collagen sleeping capsules and peptide balm sticks that stay spill-free inside office desk drawers all winter long.',
         },
       ],
       ja: [
         {
-          heading: '1. 機内持ち込みしやすいコンパクトサイズと試しやすい価格',
-          body: '韓国ダイソーのコスメは10〜30mlの少量パウチやスティック型、1回使い切りカプセルが多く、旅行中の滞在日数に合わせて無駄なく使い切れるのが魅力です。話題の成分や人気ブランドのコラボラインも3,000ウォン前後で気軽に試せるため、本品を買う前のトライアルとしても優秀です。さらに機内持ち込みの100ml制限にも引っかかりにくいため、LCCや手荷物のみの弾丸旅行でもホテルでの夜ケアを妥協せず充実させられます。旅先で肌に合わなかった場合でも金銭的ダメージが小さく、帰国時に使い切ってゴミを減らせる点もミニマリスト派の旅行者から高く評価されており、初めて韓国コスメに挑戦する方にも安心です。',
+          heading: '1. 機内持ち込みや弾丸旅に合う10〜30mL設計と試用コストの低さ',
+          body: '韓国ダイソーのコスメは10〜30mLの少量パウチ、繰り出し式スティックバーム、1回分カプセルが中心で、空港の1L透明ジッパー袋にすっきり収まるのが魅力です。受託手荷物のないLCC弾丸旅行でも、滞在中のホテルケアに話題成分を取り入れられます。また免税店で4万ウォン以上の現品を買う前に、3,000ウォンの小袋でPDRNやCICA、針美容液（リードルショット）を3日間肌テストできるため、敏感肌の方でも失敗や無駄遣いを大きく減らせます。',
         },
         {
-          heading: '2. 売り場で真っ先にチェックしたい定番カテゴリー',
-          body: 'まず押さえたいのは1,000ウォンの涙型クレンジングスポンジやシリコンスパチュラ、極薄タイプのニキビパッチなどの美容ツールです。続いてエンド棚に並ぶCICA・レチノール・コラーゲン配合のミニ美容液やアイパッチをチェックすると、流行のアイテムを効率よく見つけられます。最近はPDRN配合トナーや2WAYパックフォームなど成分にこだわった新作も増えており、1,000〜5,000ウォンとは思えない使い心地でリピーターが絶えません。さらにヘアケア用の洗い流さないトリートメントカプセルや携帯用リップスクラブなど、ちょっとしたお土産に喜ばれる隙間アイテムも充実しているので見逃せません。',
+          heading: '2. 1,000〜2,000ウォン帯：スポンジ・シリコンツール・スポットパッチ',
+          body: 'まず押さえたいのが1,000〜2,000ウォン台の美容ツール棚です。涙型クレンジングスポンジ（1,000ウォン）、極薄ハイドロコロイド製のニキビパッチ、泡立てネットなどは液体制限に一切引っかからず、持ち帰り重量もほとんどゼロです。購入時は「클렌징 퍼프（洗顔スポンジ）」とファンデーション用ドライパフを取り違えないようパッケージ表示を確認しましょう。吸盤付きシリコン洗顔ブラシや両面マスクスパチュラ（各2,000ウォン）は清潔に洗って繰り返し使え、実用的なばらまき土産にも好評です。',
         },
         {
-          heading: '3. 品揃えが豊富な大型店舗と狙い目の時間帯',
-          body: '同じダイソーでも小型店舗ではコスメの取り扱いが限られます。明洞駅前の12階建て大型店や弘大入口駅店、江南駅周辺店など、ワンフロア丸ごとビューティーコーナーになっている旗艦店がおすすめです。人気商品は夕方に売り切れることが多いため、開店直後の午前10時台に訪れると在庫が揃っています。陳列棚のPOPに日本語や英語表記があるコーナーも多く、観光客でも商品特徴を見比べながら楽しく選べます。また明洞や弘大の店舗ではセルフレジに加えて観光客向けの有人レジや免税案内表示も整っているため、混雑時間帯を避ければ会計も驚くほどスムーズに完了します。',
+          heading: '3. 3,000〜5,000ウォン帯：人気メーカーコラボのPDRN・CICA・お米洗顔',
+          body: '世界的な注目を集めている最大の理由は、VTやメディピール、マモンド、トニーモリーなど有名ラボと組んだ3,000・5,000ウォンの高機能コラボ群です。1回2mL×6包のアンプルパウチ、4g小分けのお米・ミントパッククレンザー、5,000ウォンの軽量プラスチック化粧水、ペプチドマルチバームスティックなどが定番人気です。中心部の店舗では午後に欠品しやすいため、見つけたタイミングでカゴを確保しておくのが鉄則です。',
         },
         {
-          heading: '4. なぜ大手ブランドとのコラボが5,000ウォン以下で買えるのか',
-          body: '韓国の有名メーカーがダイソー向けに低価格ラインを展開できる理由は、豪華な外箱やガラス瓶を省いたシンプル包装、内容量を15〜30mlに抑えたミニ設計、そして百貨店カウンターの販売手数料を省いた流通構造にあります。中身の基本処方は韓国の正規化粧品メーカーが製造しているため品質面でも安心感があり、旅行中の使い切り用やお試し用、複数人へのお土産として非常に合理的な選択肢となっています。大ヒットした商品は数か月後にオリーブヤングや公式ショップで大容量版として展開されることもあり、いわば韓国コスメのトレンド発信基地のような役割も担っています。そのため価格だけでなく成分の鮮度や企画力でも高い支持を集めています。',
+          heading: '4. 品揃え豊富な大型旗艦店と在庫が揃う午前中の回り方',
+          body: '駅構内の小型店では綿棒とコットン程度しか置いていないことも多いため、明洞駅12階建て店（ワンフロア丸ごとビューティーコーナー）、弘大入口駅2号店、江南駅大型店などの旗艦店を狙いましょう。補充直後の午前10時〜11時30分に来店すると、話題のコラボ新作や人気パウチの在庫が最も充実しています。大型店には多言語POPが掲示されているほか、海外クレジットカード対応のセルフレジも整っており会計もスムーズです。',
         },
         {
-          heading: '5. 3万ウォン以内で作れる満足度抜群のお買い物バスケット例',
-          body: '予算30,000ウォンあれば、ニキビパッチ2袋（2,000ウォン）、涙型洗顔スポンジ（1,000ウォン）、シリコン洗顔ブラシ（2,000ウォン）、パックフォーム小分けパウチ3包（3,000ウォン）、CICA・PDRNミニ美容液2本（6,000ウォン）、マルチバームスティック（5,000ウォン）などをまとめて買ってもお釣りが来ます。さらに個包装のヘアオイルやシートマスクを数枚追加すれば、自分用にも職場へのバラマキ土産にも完璧なセットが完成します。会計前にはダイソーのギフト用ミニ紙袋や小分けジップ袋も1,000ウォンで一緒に購入しておくと、ホテルに戻ってからすぐに配りやすいお土産セットへ仕分けられます。季節限定のハンドクリームやリップマスクを組み合わせれば、年齢や性別を問わず喜ばれる実用ギフトになります。',
+          heading: '5. 有名韓国ブランド商品が5,000ウォン以下に収まる仕組み',
+          body: '「なぜ有名メーカーの処方が300円前後で買えるのか」という疑問に対しては、流通と包材の合理化が答えになります。百貨店並みの厚手化粧箱や重いガラス瓶、カウンター接客コストを省き、内容を15〜30mLのトラベル規格に絞ることで価格を5,000ウォン以内に抑えています。処方自体は韓国の化粧品規定に則った正規OEM工場で生産されており、ダイソーで大ヒットしてから大容量の本品ラインへ昇格する製品も少なくありません。',
+        },
+        {
+          heading: '6. 韓国語の日付ラベル見分け方と店舗別免税の確認ルール',
+          body: '3,000ウォンのプチプラ品でも購入前に2点を確認しましょう。第1にパウチ端やチューブ上部にある「까지（使用期限）」と「제조（製造日）」の違いです。第2に免税（Tax Refund）対応は店舗の規模・立地によって異なり、すべてのダイソーで自動適用されるわけではありません。明洞駅店など大型観光支店で1会計15,000ウォン以上まとめ買いする際は、セルフレジを通す前に有人カウンターでパスポート提示による還付可否を確認してください。',
+        },
+        {
+          heading: '7. 30,000ウォン以内で組めるばらまき＆機内持ち込みバスケット例',
+          body: '予算30,000ウォン（約3,000円前後）で10点以上の充実セットが作れます。極薄ニキビパッチ2袋（2,000ウォン）、涙型洗顔パフ2袋（2,000ウォン）、吸盤シリコン洗顔ブラシ1個（2,000ウォン）、お米・ミントパッククレンザー小袋セット3点（9,000ウォン）、CICA・PDRNミニ美容液2箱（6,000ウォン）、マルチバームスティック（5,000ウォン）、ハイドロゲルアイパッチ1袋（3,000ウォン）、仕上げに文具売場の小分けジップ袋（1,000ウォン）を足せば液漏れしない清潔なお土産セットが完成します。',
         },
       ],
       'zh-CN': [
         {
-          heading: '1. 方便登机的便携小包装与零门槛试错成本',
-          body: '大创美妆主打 10ml~30ml 迷你瓶、条状保湿棒与独立胶囊包装，非常适合短途旅行随身携带，也能轻松通过机场 100ml 液体安检限制。只需 3000 韩元左右就能体验热门品牌联名的微针精华、烟酰胺或积雪草系列，比直接盲买正装更划算、不易踩雷。哪怕是只带登机箱的周末特种兵行程，也能在酒店享受到完整的多步骤护肤体验，用完即抛不占返程行李空间。对于皮肤容易敏感的游客来说，先用小包装测试三五天确认不过敏再决定是否去免税店买正装，也是最理性的消费方式，既省预算又减少闲置浪费，尤其适合第一次来韩国购买本土美妆的新手旅客，也能减少买回大瓶却不合用的困扰。',
+          heading: '1. 贴合随身登机需求的 10–30mL 小规格与零负担试新',
+          body: '不同于专柜沉重的玻璃滴管瓶，韩国大创主打 10–30mL 独立铝箔袋、旋转保湿棒与单次浓缩胶囊，能够轻松装进机场 1 升透明液体自封袋。哪怕乘坐廉价航空只带随身行李箱，也能在首尔酒店里享受完整的多步韩系护肤。即使你已经买了托运行李额用于免税店囤货，也可以先花 3,000 韩元买一板微针精华、烟酰胺或 PDRN 小样连续试用三天，确认肌肤不过敏、肤感喜欢再去买 4 万韩元以上正装，大幅降低试错浪费。',
         },
         {
-          heading: '2. 进店推荐优先挑选的高人气品类',
-          body: '美妆工具区首推 1000 韩元水滴洁面海绵、硅胶涂抹棒以及隐形水胶体痘痘贴，性价比远超普通药妆店。护肤区则可重点关注货架显眼位置的积雪草、视黄醇、PDRN 与胶原蛋白联名小安瓶，这类单品单价低且回购率极高，经常出现整排被扫空的情况。此外还有 3000 韩元一盒的多片装面膜洁面乳与鼻贴组合，体积轻薄好塞行李箱，送给闺蜜或同事也显得很有心意。护发区的免洗护发胶囊与便携卷发夹同样口碑极佳，顺手带两板就能解决旅行期间头发毛躁的问题，实用度拉满，是本地女生逛大创时几乎人手一份的常备消耗品，也是游客回购率最高的明星分类。',
+          heading: '2. 1,000–2,000 韩元必扫工具区：洁面扑、硅胶刷与痘痘贴',
+          body: '进店后推荐第一时间直奔美妆工具通道，这里的性价比普遍高于街边药妆店。1,000 韩元水滴洁面海绵、36–48 贴装的超薄隐形水胶体痘痘贴以及起泡网，全部属于非液体干用好物，既不占重量也不受机场安检限制。挑选洗脸海绵时注意看清包装韩文“클렌징 퍼프（洁面扑）”，免得与干用底妆粉扑拿混。一旁的 2,000 韩元吸盘硅胶洗鼻刷和双头面膜刮棒清洗方便、耐用度高，非常适合当成轻巧伴手礼。',
         },
         {
-          heading: '3. 货最全的旗舰门店与最佳扫货时间',
-          body: '并非每家大创都有完整美妆区，建议优先前往明洞站 12 层旗舰店、弘大入口站店或江南站大型门店，这些分店通常会设有一整层的独立美妆专区。由于热门联名款在下午茶时段后极易断货，早上 10 点刚开门时进店挑选成功率最高。大型旗舰店货架旁通常会贴有英文或中文热门榜单标签，即使看不懂韩文也能一眼锁定近期口碑爆款，大幅缩短逛店比价时间。同时这些大型门店支持自助结账机与多种移动支付方式，遇到周末客流高峰时走自助通道可以省下十多分钟排队时间，部分门店还提供退税服务，结账前可携带护照向店员确认是否适用。逛店时建议顺手在门口拿一个购物篮，顺便在同楼层补齐分装空瓶与旅行收纳袋。',
+          heading: '3. 3,000–5,000 韩元大厂联名档：微针、PDRN 与米萃洁面',
+          body: '真正让韩国大创出圈的，是严格定价在 3,000 与 5,000 韩元两档的品牌合作支线。货架端头集中展示着 VT、MEDIPEEL、Mamonde 副线与 TonyMoly 等实验室推出的轻量装产品：2mL×6 支积雪草或微针安瓶条、便于扁平收纳的 4g×6 袋大米/薄荷泥膜洁面乳、5,000 韩元轻质塑料瓶装光彩爽肤水以及便携肽类保湿棒。因为热门单品经常在傍晚售罄，看见架上有充足库存时建议果断先拿进购物篮。',
         },
         {
-          heading: '4. 知名韩妆大厂联名却能控制在 5000 韩元以内的秘密',
-          body: '很多游客好奇为什么大牌联名护肤品在大创这么便宜，其实秘诀在于精简了昂贵外盒与玻璃瓶包装、把容量缩减为 15~30ml 便携装，并省去了百货专柜高额抽成与营销广告费。核心保湿与舒缓成分依然由正规韩国化妆品代工厂按严格标准生产，用来尝鲜、测试肤质耐受度或应付短期差旅十分可靠，完全不必担心低价等于低质。正因如此，韩国本土大学生和上班族也经常在大创回购日常消耗品，一些销量爆发的联名款甚至会反哺品牌正装线推出升级版产品，堪称平价美妆风向标，值得每次赴韩时都来逛一逛新品区。而且单品价格亲民，即使多人分摊试用成本也几乎没有心理负担。',
+          heading: '4. 货品最齐的大型旗舰店与上午黄金补货时段',
+          body: '地铁通道或社区小型大创通常只卖化妆棉和皮筋，很难找齐网红联名护肤品。请优先锁定多楼层旗舰门店：明洞站 12 层大创（设有一整层系统分区的美妆天地）、弘大入口站 2 号大型门店或江南站旗舰店。上午 10:00–11:30 刚完成早间上架时货品最齐，避开下午旅游团高峰也更好拍照对照。旗舰店内多配有中英文热销标识，自助结账机器亦支持外币信用卡与常见电子支付。',
         },
         {
-          heading: '5. 3万韩元搞定 10 件人气好物的购物篮参考',
-          body: '按榜单热门款搭配：水胶体痘痘贴两包（2,000 韩元）、水滴洁面海绵（1,000 韩元）、吸盘硅胶洗脸刷（2,000 韩元）、独立装大米泥膜洁面 3 包（3,000 韩元）、积雪草与 PDRN 便携精华各一（6,000 韩元）外加保湿棒（5,000 韩元），全套不到 2~3 万韩元就能带走。剩下的预算还可以顺手拿两盒便携护手霜或护发胶囊，自用送人两相宜。结账前不妨再在文具包装区花 1000 韩元买一包透明分装自封袋，回酒店后就能把工具和小样整齐分装成多份伴手礼，如果还想增加实用度，再挑两支 2000 韩元的迷你润唇膏或压缩湿敷棉片即可轻松凑齐。',
+          heading: '5. 正规韩国品牌联名为何能稳稳压在 5,000 韩元以下',
+          body: '很多初次逛大创的游客担心便宜没好货，其实秘密在于包装与渠道减法：品牌省去厚重烫金纸盒、昂贵磨砂玻璃瓶和商场专柜高额抽成，只保留正规韩国代工厂按安全规范生产的 15–30mL 精简实用配方，让消费者花极低门槛就能体验前沿活性成分。事实上，不少大创爆款米萃洁面和胶原安瓶在口碑发酵后，还会进一步由原品牌推出常规大容量零售版，堪称韩国街头审美与配方潮流的风向标。',
+        },
+        {
+          heading: '6. 看懂韩文有效期标识与不同分店的退税政策差异',
+          body: '哪怕单价只需 3,000 韩元，付款前仍有两件事值得多看一眼：第一，捏起小袋封边或管尾看清日期汉字前缀对应的韩文，“까지”代表到期截止日，“제조”只是出厂日期；第二，并非每一家大创分店都自动支持外籍游客退税。在明洞站等大型观光旗舰店若同一张小票购买满 15,000 韩元美妆，使用自助结账前建议先携带护照原件向人工服务台确认该门店是否支持即时退税或开立退税单。',
+        },
+        {
+          heading: '7. 30,000 韩元以内搞定个人护理与同事伴手礼的购物清单',
+          body: '控制在 30,000 韩元（约合人民币百余元）预算内，可以轻松配出十多件高实用度组合：隐形痘痘贴 2 包（2,000 韩元）、水滴洁面海绵 2 袋（2,000 韩元）、吸盘硅胶洗脸刷 1 个（2,000 韩元）、大米或薄荷泥膜洁面便携袋装 3 组（9,000 韩元）、积雪草与 PDRN 迷你安瓶条 2 盒（6,000 韩元）、多效保湿棒 1 支（5,000 韩元）、水凝胶眼膜 1 袋（3,000 韩元），再加文具区 1,000 韩元分装礼品自封袋，回酒店一分装就能体面送人又完全不漏液。',
         },
       ],
       'zh-TW': [
         {
-          heading: '1. 適合隨身登機的輕巧包裝與低門檻體驗',
-          body: '大創美妝主打 10ml～30ml 迷你瓶、保濕棒與單次獨立包裝，非常適合短期旅遊使用，也能輕鬆符合機場 100ml 液體隨身攜帶規範。只要約 3,000 韓元就能搶先試用話題品牌聯名的積雪草、PDRN 或 A 醇系列，不必擔心買了大瓶不合膚質造成浪費。對於只帶登機箱快閃首爾的旅客來說，既能在飯店維持完整保養儀式，回程也不用煩惱瓶罐超重。特別是容易敏感的肌膚，先趁旅途中用小包裝試擦幾天確認穩定不致敏，再決定要不要去免稅店帶正貨回家，是最聰明又省錢的採購節奏，也能大幅降低盲買踩雷的風險，讓每次開箱都有驚喜感。',
+          heading: '1. 專為隨身登機與短天數旅程設計的 10–30mL 輕量哲學',
+          body: '有別於百貨專櫃沉重的玻璃滴管瓶，韓國大創主打 10～30mL 鋁箔隨身袋、旋轉固體保濕棒與單次膠囊包裝，能輕鬆通過機場 1 公升透明液體袋安檢。就算只買廉航手提行李額度快閃首爾，也能在飯店裡享受多步驟韓系保養。即使有購買託運行李，大創 3,000 韓元的迷你合作款也能讓你先連續三天實測 PDRN、微針或高濃度積雪草是否適合膚況，確認不泛紅敏感再入手高單價正貨，大幅減少買錯閒置的浪費。',
         },
         {
-          heading: '2. 建議優先鎖定的熱賣品項與工具區',
-          body: '進店後可先拿 1,000 韓元水滴潔面海綿、矽膠面膜刮棒與超薄隱形痘痘貼，實用度極高。接著再逛保養專區的積雪草、A 醇、胜肽及膠原蛋白小安瓶與眼膜，這些高 CP 值單品經常是旅客整籃掃貨的目標，看到架上有貨建議直接先放入購物籃。另外像米萃泥膜潔顏乳與吸盤洗臉刷也是回購率極高的銅板好物，體積輕巧好收納。美髮區還有免沖洗護髮膠囊與便攜髮捲可挑選，價格同樣落在 1,000 至 3,000 韓元之間，非常適合補齊日常旅行裝備，是韓國在地女生每個月都會固定補貨的人氣日用品，送給同事也相當實用不失禮。',
+          heading: '2. 1,000–2,000 韓元必逛工具區：潔顏粉撲、矽膠刷與痘痘貼',
+          body: '走進美妝樓層建議先拿工具類單品，CP 值遠勝一般開架通路。1,000 韓元水滴潔顏海綿、單片含數十貼的超薄隱形水膠體痘痘貼與起泡網，全屬無液體限制配件，拿再多也不擔心安檢超標。選購海綿時記得看準韓文「클렌징 퍼프（潔顏粉撲）」，以免誤拿成乾用底妝海綿。旁邊 2,000 韓元吸盤式矽膠洗臉刷與雙頭敷膜刮棒沖洗方便又耐用，非常適合當成體面又不佔行李空間的辦公室小禮。',
         },
         {
-          heading: '3. 貨源最齊全的推薦分店與補貨時段',
-          body: '社區小型大創的彩妝保養品項較少，建議直接鎖定明洞站 12 層旗艦店、弘大入口站店或江南站大型門市，這幾間大型店通常設有完整美妝專區。熱門聯名精華到了下午往往會被掃空，安排在上午 10 點剛營業時前往，最容易買齊清單上的缺貨商品。大型分店陳列架上常見中英文熱銷標示，第一次造訪也能快速找到話題新品。此外這些旗艦門市多配有自助結帳機台並支援信用卡與海外行動支付，避開傍晚尖峰時段的話，從挑選到結帳離開往往不到二十分鐘就能完成，買滿規定金額還能依門市規定辦理退稅。若是搭乘首爾地鐵前往，明洞站出口直達的旗艦店動線最順，逛完還能順路把戰利品先放回飯店再繼續跑行程，省力又有效率，同時建議自備環保購物袋以減少塑膠袋費用。',
+          heading: '3. 3,000–5,000 韓元大廠聯名強檔：微針、PDRN 與米萃潔顏',
+          body: '讓韓國大創紅遍社群的關鍵，是嚴格落在 3,000 與 5,000 韓元價位的各大美妝實驗室聯名系列。陳列端架上常駐 VT、MEDIPEEL、Mamonde 副線與 TONYMOLY 合作款：2mL×6 入的積雪草或微針安瓶條、好塞進行李縫隙的 4g×6 包大米與薄荷泥膜潔顏袋、5,000 韓元輕量塑膠瓶裝光澤化妝水以及胜肽保濕棒。市中心熱區分店到了下午常會被掃空，只要架上補滿就建議先放入購物籃。',
         },
         {
-          heading: '4. 為何大牌聯名系列能壓在 5,000 韓元以內',
-          body: '知名韓系品牌與大創合作的關鍵在於拿掉繁複紙盒與玻璃瓶成本、將容量濃縮為 15～30ml 輕巧規格，並透過大創高週轉門市直接銷售，省去專櫃抽成與廣告費用。成分配方仍由韓國正規美妝廠把關生產，既能大幅降低價格門檻，也讓旅客能用銅板價一次體驗多種熱門功能成分，確認適合自己後再到專櫃或免稅店回購正貨。就連韓國在地學生與上班族也常在大創補貨日常保養，部分熱銷聯名款甚至會成為品牌推出大容量正貨的起點，品質與口碑都相當有保障，絕對值得排進行程細細挖掘。而且對預算有限的學生族群或背包客而言，這類平價聯名款更是兼顧質感與荷包的最佳選擇，用來當作旅途應急保養也不心疼。',
+          heading: '4. 貨色最齊全的旗艦門市與早鳥補貨黃金時段',
+          body: '車站閘口附近的小型大創多半只賣棉花棒和化妝棉，想買齊聯名保養一定要前往多層樓旗艦店：首推明洞站 12 層大創（擁有整層分類清晰的美妝樓層）、弘大入口站 2 號大型門市與江南站旗艦店。建議在上午 10:00～11:30 剛補完貨的時段入店，趁觀光團大批湧入前慢慢挑選。旗艦店內常見中英文熱銷標示，自助結帳機台亦普遍支援國際信用卡與電子支付，流程相當流暢。',
         },
         {
-          heading: '5. 3 萬韓元就能裝滿的必買清單組合範例',
-          body: '預算控制在 3 萬韓元內，可以搭配兩包隱形痘痘貼（2,000 韓元）、水滴洗臉海綿（1,000 韓元）、矽膠潔顏刷（2,000 韓元）、三包袋裝面膜潔顏乳（3,000 韓元）、積雪草與 PDRN 迷你精華各一（6,000 韓元）以及一支隨身保濕棒（5,000 韓元），自用送禮都划算。剩餘預算還能補進護手霜與獨立包裝護髮膠囊，輕鬆打包十多件實用小物回家。離開前順手在文具包裝區買一組 1,000 韓元的小夾鏈袋或禮物紙袋，回飯店就能馬上分裝成多份實用的同事伴手禮；如果想讓禮袋內容更豐富，再加購幾片單價 1,000 韓元的舒緩面膜或壓縮濕敷棉即可。',
+          heading: '5. 為何正規韓國 OEM 大廠合作系列能壓在 5,000 韓元內',
+          body: '許多首次造訪的旅客會好奇平價聯名款的品質控管。其實核心秘密在於省下豪華外紙盒、厚玻璃罐與百貨專櫃抽成，將規格調整為精實的 15～30mL 旅用包裝，成分配方仍由韓國合法美妝 OEM 大廠依國家標準生產製造。許多在大創引爆搶購潮的米萃潔顏泥膜與 PDRN 精華，甚至會靠著真實回購口碑進一步成為品牌主力常態大瓶裝，可說是首爾最新流行成分的平價前哨站。',
+        },
+        {
+          heading: '6. 看懂韓文效期印刷與各分店退稅服務差異',
+          body: '就算銅板價入手，結帳前仍有兩項細節不可少：第一，檢查小袋封口或軟管尾端印字，「까지」代表有效期限截止日，「제조」只是製造日期；第二，旅遊退稅並不是所有大創分店皆全面支援。若在明洞站等大型觀光門市單筆買滿 15,000 韓元美妝，使用自助結帳前請先帶著護照正本向服務櫃檯確認該分店是否適用即時退稅或退稅單據開立。',
+        },
+        {
+          heading: '7. 30,000 韓元以內組完個人保養與伴手禮的超值採購藍圖',
+          body: '控制在 30,000 韓元預算內，就能一次帶回超過十件實用好物：超薄痘痘貼 2 包（2,000 韓元）、水滴潔顏海綿 2 袋（2,000 韓元）、吸盤矽膠洗臉刷 1 支（2,000 韓元）、大米與薄荷泥膜潔顏隨身組 3 袋（9,000 韓元）、積雪草與 PDRN 迷你安瓶盒各一（6,000 韓元）、胜肽多效保濕棒 1 支（5,000 韓元）、水凝膠眼膜 1 包（3,000 韓元），加上文具區 1,000 韓元禮物夾鏈袋，回飯店立刻輕鬆分裝且全無漏液煩惱。',
         },
       ],
     },
@@ -513,6 +593,10 @@ const BASE_GUIDE_ARTICLES: GuideArticle[] = [
         {
           heading: '5. Ingredient Combinations to Use Carefully During Travel',
           body: 'When your skin is already adapting to dry airplane air, unfamiliar tap water, and cold Seoul winds, avoid stacking high-strength exfoliating acids (AHA/BHA) with strong retinol on the same night. Instead, alternate active treatment nights with barrier-recovery nights focused on Cica, ceramides, and panthenol, and apply broad-spectrum SPF50+ PA++++ sunscreen every morning. If you pick up a new functional ampoule at DAISO or a brand store, test it along your jawline for one evening before buying multi-pack sets.',
+        },
+        {
+          heading: '6. Quick Counter Check for Fragrance and Alcohol on Sensitive Skin',
+          body: 'Even soothing Cica or Artemisia products can vary in essential oils across brands. Scan the bottom third of the Korean ingredient panel for 향료 (fragrance) or 에탄올 (alcohol / denatured ethanol) if redness flares easily, and prioritize formulas labeled 무향료 (fragrance-free) or 저자극 테스트 완료 (hypoallergenic tested) when stocking up for multi-month home routines.',
         },
       ],
       ja: [
@@ -700,16 +784,119 @@ export function formatReadingTime(minutes: number, locale: PublicLocale): string
   }
 }
 
+const GUIDE_CLUSTER_LINKS: Record<string, readonly string[]> = {
+  'seoul-kbeauty-shopping-channels-compared': [
+    'korea-duty-free-and-tax-refund-tips',
+    'daiso-korea-beauty-under-5-dollars',
+    'seoul-beauty-districts-myeongdong-hongdae-seongsu',
+  ],
+  'korea-duty-free-and-tax-refund-tips': [
+    'seoul-kbeauty-shopping-channels-compared',
+    'airport-liquid-rules-and-packing-kbeauty',
+    'lotte-duty-free-top-skincare-duo-sets',
+  ],
+  'daiso-korea-beauty-under-5-dollars': [
+    'daiso-cleansing-tools-and-rice-cleansers',
+    'seoul-kbeauty-shopping-channels-compared',
+    'kbeauty-souvenir-bundle-under-100000-krw',
+  ],
+  'missha-bestsellers-bb-cream-vs-artemisia': [
+    'seoul-kbeauty-shopping-channels-compared',
+    'kbeauty-skincare-ingredients-guide',
+    'kbeauty-gift-etiquette-and-korean-makeup-trends',
+  ],
+  'winter-barrier-creams-aestura-larocheposay-kiehls': [
+    'lotte-duty-free-top-skincare-duo-sets',
+    'seoul-in-flight-and-post-trip-skincare',
+    'kbeauty-skincare-ingredients-guide',
+  ],
+  'seoul-beauty-districts-myeongdong-hongdae-seongsu': [
+    'seoul-kbeauty-shopping-channels-compared',
+    'korea-duty-free-and-tax-refund-tips',
+    'missha-bestsellers-bb-cream-vs-artemisia',
+  ],
+  'kbeauty-skincare-ingredients-guide': [
+    'winter-barrier-creams-aestura-larocheposay-kiehls',
+    'missha-bestsellers-bb-cream-vs-artemisia',
+    'pdrn-and-peptide-skincare-guide',
+  ],
+  'airport-liquid-rules-and-packing-kbeauty': [
+    'korea-duty-free-and-tax-refund-tips',
+    'seoul-in-flight-and-post-trip-skincare',
+    'lotte-duty-free-top-skincare-duo-sets',
+  ],
+  'lotte-duty-free-top-skincare-duo-sets': [
+    'korea-duty-free-and-tax-refund-tips',
+    'seoul-kbeauty-shopping-channels-compared',
+    'winter-barrier-creams-aestura-larocheposay-kiehls',
+  ],
+  'daiso-cleansing-tools-and-rice-cleansers': [
+    'daiso-korea-beauty-under-5-dollars',
+    'cleansing-balm-vs-foam-for-travelers',
+    'kbeauty-souvenir-bundle-under-100000-krw',
+  ],
+  'how-to-read-korean-cosmetic-labels': [
+    'daiso-korea-beauty-under-5-dollars',
+    'kbeauty-skincare-ingredients-guide',
+    'korea-duty-free-and-tax-refund-tips',
+  ],
+  'kbeauty-souvenir-bundle-under-100000-krw': [
+    'seoul-kbeauty-shopping-channels-compared',
+    'daiso-korea-beauty-under-5-dollars',
+    'missha-bestsellers-bb-cream-vs-artemisia',
+  ],
+  'collagen-hydrogel-masks-trend-2026': [
+    'winter-barrier-creams-aestura-larocheposay-kiehls',
+    'pdrn-and-peptide-skincare-guide',
+    'seoul-in-flight-and-post-trip-skincare',
+  ],
+  'pdrn-and-peptide-skincare-guide': [
+    'winter-barrier-creams-aestura-larocheposay-kiehls',
+    'kbeauty-skincare-ingredients-guide',
+    'collagen-hydrogel-masks-trend-2026',
+  ],
+  'cleansing-balm-vs-foam-for-travelers': [
+    'daiso-cleansing-tools-and-rice-cleansers',
+    'missha-bestsellers-bb-cream-vs-artemisia',
+    'daiso-korea-beauty-under-5-dollars',
+  ],
+  'seoul-in-flight-and-post-trip-skincare': [
+    'winter-barrier-creams-aestura-larocheposay-kiehls',
+    'airport-liquid-rules-and-packing-kbeauty',
+    'collagen-hydrogel-masks-trend-2026',
+  ],
+  'kbeauty-eye-cream-and-neck-care-picks': [
+    'winter-barrier-creams-aestura-larocheposay-kiehls',
+    'pdrn-and-peptide-skincare-guide',
+    'lotte-duty-free-top-skincare-duo-sets',
+  ],
+  'kbeauty-gift-etiquette-and-korean-makeup-trends': [
+    'missha-bestsellers-bb-cream-vs-artemisia',
+    'seoul-kbeauty-shopping-channels-compared',
+    'kbeauty-souvenir-bundle-under-100000-krw',
+  ],
+};
+
 /**
- * Selects related guide articles excluding the current slug, prioritizing shared category.
+ * Selects related guide articles excluding the current slug, prioritizing hub-and-spoke cluster links.
  */
 export function getRelatedGuides(currentSlug: string, limit = 3): GuideArticle[] {
   const current = getGuideBySlug(currentSlug);
   const candidates = GUIDE_ARTICLES.filter((article) => article.slug !== currentSlug);
+  const curatedSlugs = GUIDE_CLUSTER_LINKS[currentSlug] ?? [];
+  const curated = curatedSlugs
+    .filter((slug) => slug !== currentSlug)
+    .map((slug) => getGuideBySlug(slug))
+    .filter((article): article is GuideArticle => Boolean(article));
+
+  const seen = new Set(curated.map((article) => article.slug));
+  const fallback = candidates.filter((article) => !seen.has(article.slug));
+
   if (!current) {
-    return candidates.slice(0, limit);
+    return [...curated, ...fallback].slice(0, limit);
   }
-  const sameCategory = candidates.filter((article) => article.category === current.category);
-  const others = candidates.filter((article) => article.category !== current.category);
-  return [...sameCategory, ...others].slice(0, limit);
+
+  const sameCategory = fallback.filter((article) => article.category === current.category);
+  const others = fallback.filter((article) => article.category !== current.category);
+  return [...curated, ...sameCategory, ...others].slice(0, limit);
 }

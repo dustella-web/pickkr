@@ -4,6 +4,8 @@ import {
   INCHEON_TAX_REFUND_SOURCE,
   INCHEON_TRANSFER_SOURCE,
   KOREA_TAX_REFUND_SOURCE,
+  LOTTE_DFS_BEAUTY_SOURCE,
+  MISSHA_SKINCARE_SOURCE,
 } from './guide-sources';
 
 export const GUIDE_ARTICLES_PART1: GuideArticle[] = [
@@ -182,10 +184,10 @@ export const GUIDE_ARTICLES_PART1: GuideArticle[] = [
   {
     slug: 'korea-duty-free-and-tax-refund-tips',
     publishedAt: '2026-11-07',
-    updatedAt: '2026-11-30',
+    updatedAt: '2026-12-03',
     sources: [KOREA_TAX_REFUND_SOURCE, INCHEON_TAX_REFUND_SOURCE, INCHEON_DUTY_FREE_SOURCE, INCHEON_TRANSFER_SOURCE],
     category: 'Travel Guide',
-    readingMinutes: 4,
+    readingMinutes: 7,
     title: {
       en: 'How Tax-Free & Duty-Free K-Beauty Shopping Works in Korea',
       ja: '韓国コスメの免税（タックスリファンド）と空港受け取り完全ガイド',
@@ -263,90 +265,142 @@ export const GUIDE_ARTICLES_PART1: GuideArticle[] = [
     sections: {
       en: [
         {
-          heading: '1. Check Whether the Store Offers an Immediate Refund',
-          body: 'At a participating store, ask before paying whether your purchase qualifies for an immediate tax refund. Show your physical passport so the cashier can check eligibility and process the deduction on the spot, then confirm the amount deducted on your receipt and keep it accessible. A general Tax Free sign may also mean the shop participates in the voucher system rather than deducting tax at the register—in that case, keep the issued refund slip and itemized receipt together so you can complete processing before leaving Korea.',
+          heading: '1. Understanding Korea’s Three Duty-Free and Tax-Free Purchase Paths',
+          body: 'International visitors buying cosmetics in Seoul encounter three distinct tax-handling systems, and mixing them up costs both money and time at the airport. First, downtown and online duty-free stores such as Lotte Duty Free sell goods in USD completely free of Korean VAT and customs duties upfront, holding your sealed bags for pickup airside after departure security. Second, participating street-level retailers—including Olive Young tourist branches, MISSHA flagships, and department stores—support immediate tax deduction at checkout when you present your physical passport. Third, stores displaying a general Tax Free badge without register deduction issue paper or electronic refund slips that you validate through airport kiosks or customs counters before flying out.',
         },
         {
-          heading: '2. Reserve Duty-Free Cosmetics for Airport Pickup',
-          body: 'When you order from a Korean duty-free store for departure pickup, enter your passport number, full name, and flight details exactly as shown on your booking. Review your order confirmation to verify the pickup desk location and order cutoff deadline, which is typically several hours before departure. At the airport, keep your exchange voucher, physical passport, and boarding pass ready, and inspect your bag at the pickup counter so any missing unit or damaged box can be reported to staff immediately.',
+          heading: '2. Official 2026 Thresholds and Caps for Immediate Store Tax Refunds',
+          body: 'Before counting on an instant discount at a Myeongdong, Hongdae, or Seongsu counter, verify that your receipt stays inside South Korea’s official immediate-refund window. Each individual transaction at a participating retailer must total at least KRW 15,000 and strictly under KRW 1,000,000, while your cumulative immediate-refund purchases across your entire trip cannot exceed KRW 5,000,000. Remember that hitting KRW 1,000,000 on the dot crosses out of instant register deduction and moves that basket into the standard airport refund workflow instead. Because Korea’s 10% VAT and local processing fees yield varying net deductions depending on total basket tier and refund operator, inspect the itemized receipt deduction before tapping your card rather than estimating a fixed flat percentage.',
         },
         {
-          heading: '3. Choose a Pickup Plan for Your Departure Terminal',
-          body: 'Check the terminal and pickup counter on your voucher before heading to the airport, as Incheon Terminal 1, Terminal 2, and Concourse gates operate separate pickup desks. If your flight time or carrier changes, contact the duty-free retailer promptly to confirm how to amend your pickup record. When comparing a duty-free gift set against a street-shop promotion, count full-size bottles and total milliliters separately from bonus sample sachets so your unit-price comparison stays accurate.',
+          heading: '3. Immediate Store Deduction vs. Airport Voucher Processing for Heavy Liquids',
+          body: 'If a single receipt reaches KRW 1,000,000, or if a neighborhood shop only issues a paper tax-refund slip, keep your unused cosmetic boxes sealed and accessible when arriving at Incheon or Gimpo Airport. Purchases exceeding 100 mL per bottle—such as 200 mL barrier lotions, glass toner packs, or cleansing oils—must travel inside your checked suitcase, not cabin bags. At Incheon Airport, visit the self-service tax-refund kiosk or customs desk to scan your slips before handing over checked luggage, notifying airline check-in staff if physical inspection of tax-free items is requested. Once checked baggage is accepted, collect cash KRW or card-refund confirmation inside the departure concourse beyond security.',
         },
         {
-          heading: '4. Know the Instant Refund Caps and the Airport Alternative',
-          body: 'At participating street shops, an immediate refund requires a single transaction of at least KRW 15,000 and under KRW 1,000,000, and eligible purchases using immediate refunds may total up to KRW 5,000,000 during your trip. A KRW 1,000,000 purchase hits the single-transaction cutoff and cannot be deducted immediately at the register. Ask the store for a refund voucher instead if you are using the airport process, and keep your passport, voucher, and unused, unopened items accessible until any required customs inspection is finished.',
+          heading: '4. Booking Online Duty-Free Cosmetics and Exact Cutoff Schedules',
+          body: 'Shopping via Lotte Duty Free online or mobile before departure removes checked-luggage weight concerns because your purchases sit behind airport security until boarding day. Enter your given name, surname, passport number, and outbound flight code identically to your airline e-ticket—a middle-name mismatch or swapped digit can delay pickup counter verification. Most Korean online duty-free stores allow pre-orders up until several hours before departure depending on whether merchandise sits in bonded downtown stock or airport warehouses; lock in fragile glass ampoules and heavyweight multi-pack creams at least one full evening ahead so last-minute flight delays or app outages never interrupt checkout.',
         },
         {
-          heading: '5. Check Transfer Rules Before Buying Large Liquids',
-          body: 'Check every transfer airport’s security screening rules with your airline before ordering full-size toners, essences, or cleansing oils for airside pickup. Keep duty-free liquids inside their original tamper-evident bag (STEB) with the receipt clearly visible inside, and leave the seal completely unopened throughout any connecting flights. Because screening policies differ by country and airport, even an intact sealed bag can be refused at a transfer checkpoint, so also check whether your ticket permits re-checking luggage mid-journey or requires keeping liquids under 100 mL.',
+          heading: '5. Terminal Pickup Logistics at Incheon T1, Concourse, T2, and Gimpo',
+          body: 'Confirm both the airline terminal and the exact duty-free pickup desk number printed on your exchange voucher before departure morning. Incheon Terminal 1, the satellite Concourse gates (reachable only by automated shuttle train), Terminal 2, and Gimpo International Airport operate separate branded desks that close promptly prior to boarding. Plan to finish security and immigration 40 to 60 minutes before boarding begins so you can queue calmly, present your physical passport, boarding pass, and digital exchange barcode, and inspect every item inside your pickup bag while standing right at the counter so any missing duo box or shattered jar can be documented on the spot.',
+        },
+        {
+          heading: '6. Connecting Flights and Sealed STEB Security Bag Restrictions',
+          body: 'Nonstop passengers returning home face few liquid headaches with airside duty-free pickups, yet travelers flying through an intermediate hub—such as Tokyo, Taipei, Hong Kong, Singapore, or European gateways—must verify STEB rules in advance. Airport duty-free staff seal liquids above 100 mL inside a standardized Security Tamper-Evident Bag (STEB) alongside a clearly visible dated purchase receipt. Keep that bag completely unopened through every layover; breaking the adhesive strip even once for photography guarantees confiscation at transit security. Furthermore, certain connecting countries enforce strict transit screening exemptions or limit STEB acceptance based on issuing airport lists, so consult your airline before ordering oversized toners on a multi-leg itinerary.',
+        },
+        {
+          heading: '7. Real Unit-Price Math: Duty-Free Sets vs. Road-Shop Tax-Refund Promos',
+          body: 'To ensure every KRW or USD goes furthest, compare total usable volume rather than banner percentages alone. For example, a Lotte Duty Free twin pack containing two full 80 mL barrier creams paid in USD with member coupons often undercuts two individual street-shop tubes even after a road-shop instant passport deduction. Conversely, during a quarterly Olive Young seasonal sale or a MISSHA 1+1 event, a street bundle packing a full jar plus a full refill pouch can edge out airport duty-free pricing. Separate cardboard sample sachets from primary full-size milliliters in your head, always pay KRW terminals in local currency rather than dynamic home-currency conversion, and photograph every refund slip before packing.',
+        },
+        {
+          heading: '8. Departure-Day Documents and Baggage Split Checklist',
+          body: 'Run through a quick four-item departure checklist the night before your flight: keep your physical passport in an outer travel wallet because smartphone photos do not satisfy retail immediate-refund terminals or airport customs scanners; stash all street-bought liquids larger than 100 mL inside cushion bags in your checked luggage prior to terminal arrival unless an inspection counter specifically needs to view them first; hold paper tax-free vouchers, airline boarding passes, and duty-free pickup QR codes together in one zip folder; and keep duty-free bags sealed untouched until you clear your final arrival airport back home.',
+        },
+        {
+          heading: '9. Common Airport Kiosk and Passport Cap Mistakes to Avoid',
+          body: 'Three avoidable errors trip up departing beauty shoppers at Incheon and Gimpo every week. First, checking luggage before visiting the departure-hall tax-refund kiosk when holding oversized serum receipts blocks customs validation if an officer requests visual verification of unused bottles; always check customs status before dropping checked bags at the airline belt. Second, splitting an oversized purchase artificially inside one shop without realizing Korea tracks total stay limits per passport number can stall immediate deductions once your cumulative total approaches KRW 5,000,000 across Myeongdong and Seongsu receipts. Third, accidentally opening a Lotte Duty Free purchase receipt sticker or resealing a torn STEB bag at a cafe past Korean security renders the liquid ineligible for protected airside transit on connecting international sectors—wait until final home arrival before unboxing.',
         },
       ],
       ja: [
         {
-          heading: '1. 会計前に即時還付の対応を確認する',
-          body: '買い物の前に、店頭のTax Free表示を目印に即時還付を利用できるか店員に確認します。対象店舗ではパスポートを提示して条件を確認してもらい、会計時に実際の還付額を確認しましょう。Tax Freeの表示があっても、後で還付を受けるための書類を発行する方式の店舗もあります。会計後はレシートと還付書類を一緒に保管しておくと、出国時に提示しやすくなります。',
+          heading: '1. 韓国コスメ購入で押さえるべき3つの免税・還付ルート',
+          body: '韓国でのショッピングには大きく3つの免税ルートがあり、違いを理解しておくと当日の空港で迷いません。第1にロッテ免税店などの事前免税はUSD建てで税金が最初から引かれており、出国審査後の制限エリアで受け取る仕組みです。第2に対象路面店（オリーブヤングやMISSHAなど）の「即時還付」はレジでパスポート原本を提示してその場で税額を差し引きます。第3に空港キオスク・税関確認を経て受け取る「事後還付書類方式」は、1回の会計が大きい場合やレジ即時還付非対応店で使われます。',
         },
         {
-          heading: '2. 出国時に受け取る免税品を予約する',
-          body: '空港受け取りの免税品を注文するときは、パスポートと予約情報のとおりに氏名やフライトを登録してください。注文確認書に記載されたカウンターで、搭乗前に商品を受け取ります。引換券とパスポート原本、搭乗券はすぐ提示できるようにしておきましょう。受け取ったら注文内容と照らし合わせ、違いがあればその場で係員に伝えてください。',
+          heading: '2. 2026年公式基準：店頭即時還付の金額条件と上限ルール',
+          body: '明洞・弘大・聖水などの対象店でレジ即時還付を受けるには、公式の金額条件を満たす必要があります。1回の会計が15,000ウォン以上・1,000,000ウォン未満であること、そして1回の韓国内滞在における即時還付対象購入の合計が5,000,000ウォン以下であることです。会計額がちょうど1,000,000ウォンに達すると店頭即時還付の対象外となり、空港での還付手続きへ切り替わります。還付手数料差引後の実質控除額は購入帯と代行事業者によって異なるため、レシートの控除額表示を会計時に確認してください。',
         },
         {
-          heading: '3. 出発ターミナルに合わせて受け取りを計画する',
-          body: '空港に向かう前に引換券の受取場所と出発ターミナルを照らし合わせましょう。フライトを変更した場合は、購入した免税店に連絡して受取先や注文情報の変更方法を確認してください。免税セットと街中で売られている単品のどちらが安いかを比べるときは、試供品と現品を分け、現品の本数と容量をそれぞれ確認すると適切に比較できます。',
+          heading: '3. 大容量液体（100mL超）と還付書類を扱う空港手順',
+          body: '1会計が1,000,000ウォン以上になった場合や還付書類のみ受け取った場合は、未使用・未開封のまま商品を持参して仁川または金浦空港へ向かいます。100mLを超える化粧水やクレンジングは機内持ち込みができないため受託手荷物に入れる必要があります。空港では荷物を預ける前にキオスク端末や税関で書類登録を行い、現物確認が必要な場合はチェックイン係員に申告してから受託手荷物を預け、出国審査後に還付金を受け取ります。',
         },
         {
-          heading: '4. 即時還付の上限と空港での還付手続き',
-          body: '対象店の即時還付は1回の会計が15,000ウォン以上、1,000,000ウォン未満で、滞在中の対象購入額は合計5,000,000ウォン以下です。たとえば1回の会計がちょうど1,000,000ウォンなら即時還付の対象外です。空港での還付を利用する場合は店舗で還付書類を受け取り、必要な税関確認が終わるまでパスポート、書類、未使用の商品を取り出せるようにしておきましょう。',
+          heading: '4. オンライン免税店の予約入力と購入締切時間の注意点',
+          body: 'ロッテ免税店オンラインで事前予約しておけば、重いガラス瓶を持ち歩く負担がなくなり受託手荷物の重量も節約できます。入力時はパスポート記載のスペル・パスポート番号・帰国便名を航空券どおり正確に登録してください。利用ターミナルや在庫倉庫によって出発数時間前〜前日まで締切時間が設定されているため、出発前夜までに決済を済ませておくと安心です。',
         },
         {
-          heading: '5. 大容量の液体は乗り継ぎ規則を確認する',
-          body: '大容量の化粧水や美容液を予約する前に、経由地の保安検査で免税品の液体が認められるか、航空会社に確認してください。免税品は購入時の不正開封防止袋にレシートと一緒に入れたまま、乗り継ぎ中も開封しないようにしましょう。経由地の規則によっては封が閉じていても持ち込めない場合があるため、手荷物に入れられる量と航空会社の手荷物条件も確認してください。',
+          heading: '5. 仁川T1・コンコース・T2・金浦空港の受取カウンター動線',
+          body: '仁川空港は第1ターミナル（T1）、シャトルトレインで移動するコンコース（搭乗棟）、第2ターミナル（T2）で免税品受取デスクが完全に分かれています。出発前に引換券のデスク番号を確認し、保安検査後〜搭乗開始40〜60分前にはカウンターへ到着しておきましょう。受取時はパスポート・搭乗券・引換券を提示し、その場で本数やセット箱の破損がないか必ず中身を確認してください。',
+        },
+        {
+          heading: '6. 乗り継ぎ便利用時のSTEB不正開封防止袋と保安検査ルール',
+          body: '日本への直行便なら空港受取の免税品液体をそのまま持ち込めますが、第三国を経由して乗り継ぐ場合は要注意です。免税店では100mL超の液体をレシート視認可能な不正開封防止袋（STEB）に封入して渡しますが、経由地の保安検査ルールによってはSTEB袋が未開封でも没収対象となる場合があります。乗り継ぎ旅程では絶対に袋を開けず、事前に利用航空会社と経由空港の液体規定を確認してください。',
+        },
+        {
+          heading: '7. 免税店デュオ vs 路面店セール＋即時還付の比較術',
+          body: 'どちらがお得かは「総容量（mL）と最終決済通貨」で比べると明確です。エストラやソルファスなどの保湿クリーム2本組はロッテ免税店のUSD会員割引＋クーポンが有利になりやすく、一方でオリーブヤングの限定企画セットやMISSHAの1+1セールはパスポート即時還付を組み合わせることで同水準まで迫ることがあります。決済端末では外貨建て変換（DCC）を避け、現地通貨ウォン建て決済を選ぶのも手数料節約の基本です。',
+        },
+        {
+          heading: '8. 出国前夜に確認したい書類・パッキング最終チェック',
+          body: '出発前夜に4点を確認しましょう。①パスポート原本（写真やコピー不可）をすぐ取り出せる場所へ入れる、②100mL超の路面店購入コスメは受託手荷物用ジップ袋へまとめる、③紙の還付書類・引換券QRコード・搭乗券を1つのフォルダに揃える、④空港受取の免税品STEB袋は最終到着地に着くまで開封しないことです。',
         },
       ],
       'zh-CN': [
         {
-          heading: '1. 结账前确认门店是否提供即时退税',
-          body: '在参与退税的门店，付款前先询问能否直接在柜台办理，出示护照供店员核对资格，再确认本次结账实际扣减的金额。店铺贴有 Tax Free 标识，也可能采用先付款、之后凭退税凭证申请的方式。结账后请把购物小票和退税凭证留在同一个易取的位置。',
+          heading: '1. 先分清韩国购物退税与免税店购物的三大路径',
+          body: '在首尔购买美妆通常涉及三种不同的免税结算模式：第一类是乐天免税店等线上及市区免税店，采用美元标价且已免除税费，商品会在出境安检后由机场隔离区柜台交付；第二类是参与即买即退的 Olive Young、MISSHA 等线下门店，凭护照原件在收银台直接扣除税额；第三类则是门店开具退税单据，离境时在机场自助机与海关核验后再于退税柜台领款或退回银行卡。',
         },
         {
-          heading: '2. 预订出境时在机场领取的免税商品',
-          body: '预订出境提货的免税商品时，请按护照和行程单填写姓名及航班信息。查阅订单或提货凭证，确认出境后应前往哪个柜台，并在登机前完成提货。将提货凭证、护照原件和登机牌放在手边。在取货柜台核对商品数量和规格，如有差异请当场向工作人员提出。',
+          heading: '2. 2026 年官方规则：门店即时退税的金额区间与停留累计上限',
+          body: '前往明洞、弘大或圣水洞逛街时，务必确认消费金额落在官方即时退税范围之内：参与门店单笔订单须满 15,000 韩元且严格低于 1,000,000 韩元，同一趟在韩停留期间适用即时退税的总消费金额不得超过 5,000,000 韩元。一旦单笔金额刚好达到 1,000,000 韩元，收银台就无法现场扣税，必须改走机场退税单流程。由于不同消费档位与退税运营商的手续费结构有差异，结算后请以小票实际扣减净额为准。',
         },
         {
-          heading: '3. 按出发航站楼安排提货',
-          body: '出发前请核对提货凭证上的柜台与航站楼。如果航班变动，请联系免税店确认如何修改订单和提货安排。比较机场免税套装与市区单品时，可先区分正装和赠品，再核对正装的件数及总容量。若只需要一件，也要将套装的实际支出与购买单品的价格比较。',
+          heading: '3. 大于 100mL 液体商品的退税核验与托运顺序',
+          body: '若某张小票金额达到 1,000,000 韩元以上，或你逛的门店只开具传统退税凭证，请保持商品未开封、未使用状态带到仁川或金浦机场。所有单瓶容量超过 100mL 的爽肤水、卸妆油或大罐面霜不能随身带进客舱，必须在办理行李托运前先完成自助退税机扫描及所需海关查验，并主动告知值机柜台有退税物品需核对后再交付托运，进入隔离区后再前往退税窗口完成领款。',
         },
         {
-          heading: '4. 即时退税上限与机场退税方案',
-          body: '参与门店的即时退税要求单笔消费满 15,000 韩元且低于 1,000,000 韩元；同一次停留中，获即时退税的购物金额合计不超过 5,000,000 韩元。单笔刚好 1,000,000 韩元已达到上限，无法即时办理。选择机场退税时请在门店索取凭证，并将护照、凭证和未使用商品放在方便取出的位置，直至完成所需的海关查验。',
+          heading: '4. 线上预订机场提货免税品的填写核对与截单时间',
+          body: '通过乐天免税店官网或 App 提前下单，能把沉重的玻璃精华和礼盒留到机场隔离区提货，彻底释放托运行李重量。下单时姓名拼音、护照号与回程航班号必须与机票完全一致，任何字符误差都可能影响柜台核验发放。各地门店与机场仓库针对不同航站楼设有明确截单时间（通常为起飞前数小时），建议最迟在回国前一天晚间锁单付款，以免临近起飞因航班信息变更或网络波动错过截止窗口。',
         },
         {
-          heading: '5. 预订大容量液体前先确认转机规定',
-          body: '购买大瓶爽肤水或精华前，请向航空公司确认中转机场是否允许相关免税液体通过安检。请保留防拆密封袋和袋内购物小票，转机期间避免拆封。各机场安检规定不同，即使密封完好，也可能在中转安检时无法通过。另请确认航空公司的随身行李额度。',
+          heading: '5. 仁川 T1、卫星厅（Concourse）、T2 与金浦机场取货动线',
+          body: '仁川机场第一航站楼、需搭乘捷运接驳的登机楼卫星厅、第二航站楼以及金浦国际机场分别设有独立免税品提货点。抵达机场前请对照提货单确认对应柜台编号，安检出境后建议在登机前 40–60 分钟到达提货柜台排队。领取时请备妥护照原件、登机牌与提货二维码，并在柜台当面清点件数与玻璃瓶是否完好，发现漏装或破损可立即由工作人员记录处理。',
+        },
+        {
+          heading: '6. 境外中转联程航班携带 STEB 防拆免税袋的重要提醒',
+          body: '直飞回国旅客在机场提货后通常可直接登机，但如果在东京、台北、香港、新加坡或欧洲机场转机，购买大瓶液体前必须先向承运航司核对中转安检规定。韩国免税柜台会将超量液体封装进印有安全封条的 STEB 透明防拆袋并附入内含日期的小票。联程飞行途中千万不要拆开或破坏袋口封条；同时部分国家对中转免税袋的来源地也有白名单限制，跨航司中转尤须提前核实。',
+        },
+        {
+          heading: '7. 怎么比更划算：免税双支装 vs 街头大促叠加即买即退',
+          body: '真正精准比价要把重心放在每毫升正装净价上，而非单纯被促销百分比吸引。高保湿面霜和精粹双支装在乐天免税店叠加积分券后的单价常常领先街头；但如果碰上 Olive Young 季度大促赠送同款正装替换芯，或 MISSHA 门店举办买一送一再叠即买即退，街头门店反而可能胜出。刷外币卡结算时请务必选择以韩元原币扣款，避开 DCC 动态货币转换带来的额外汇兑成本。',
+        },
+        {
+          heading: '8. 回国前夜必查的四项单据与打包收尾清单',
+          body: '临行前一晚请花一分钟完成四步确认：第一，把实体护照放在顺手夹层，手机照片无法办理退税或提货核验；第二，街头购买的 100mL 以上水乳精华提前装入托运行李防撞袋（若须海关注检则留到检毕再封箱）；第三，将纸质退税单、登机牌与免税提货二维码集中收在同一个卡包；第四，免税柜台领取的 STEB 密封液体袋直到落地抵达最终目的地后再拆封。',
         },
       ],
       'zh-TW': [
         {
-          heading: '1. 結帳前確認門市是否支援即時退稅',
-          body: '在合作門市付款前先詢問能否直接在櫃檯辦理，出示護照供店員查驗資格，並確認本次結帳實際扣抵的金額。店家貼有 Tax Free 標誌，也可能採先付款、之後憑退稅憑證申請的方式。結帳後請把收據與退稅憑證放在同一個方便取用的位置。',
+          heading: '1. 先搞懂韓國購物的三種免稅與退稅運作方式',
+          body: '在首爾買美妝會遇到三套完全不同的免稅結帳路徑：第一種是以樂天免稅店為代表的預先免稅系統，直接以美元定價並於出境管制區內取貨；第二種是合作實體門市（如 Olive Young 觀光分店或 MISSHA 直營店）於收銀台刷護照正本直接扣抵的門市即時退稅；第三種則是由店家先開立紙本或電子退稅憑證，待旅客於離境當天至機場機台與海關查驗後再領取退稅金額。',
         },
         {
-          heading: '2. 預訂出境時在機場領取的免稅品',
-          body: '預訂出境取貨的免稅商品時，請按照護照和訂位紀錄填寫姓名及航班。核對訂單或取貨憑證上的櫃檯，並在登機前完成取貨。將取貨憑證、護照正本與登機證放在手邊。領貨時核對件數與商品規格，如有差異可當場向櫃檯反映。',
+          heading: '2. 2026 年官方規定：門市即時退稅的金額門檻與停留上限',
+          body: '在明洞、弘大或聖水洞逛街想享有現場扣抵，單筆交易金額須落於韓國官方規定區間內：單張收據至少滿 15,000 韓元且嚴格低於 1,000,000 韓元，同一趟入境停留期間的累計即時退稅消費總額不可超過 5,000,000 韓元。若單筆剛好達 1,000,000 韓元就會超出門市直退上限，須改開機場退稅憑證。因不同金額級距與退稅公司手續費不同，實際減免金額請以結帳收據顯示為準。',
         },
         {
-          heading: '3. 依出發航廈安排取貨',
-          body: '前往機場前請對照取貨憑證上的櫃檯與出發航廈。若航班異動，請聯絡免稅店確認如何更新訂單及取貨安排。比較機場免稅套組與市區單品時，先區分正貨與贈品，再確認正貨件數及總容量。若只需要一件，同時比較購買套組與單品的實際支出。',
+          heading: '3. 超過 100mL 大瓶液體的機場退稅與託運先後順序',
+          body: '遇到單筆超過百萬韓元或只開立退稅單的門市消費，請維持包裝完整與未開封狀態帶往仁川或金浦機場。凡容量超過 100mL 的化妝水、卸妝油與乳霜瓶罐均須放入託運行李，切記不可先拖運完才去掃描退稅單。請先至退稅機台或海關櫃檯完成登錄查驗，並在報到託運時提醒地勤有免稅查驗件，進入出境管制區後再領取現金或核對信用卡入帳紀錄。',
         },
         {
-          heading: '4. 即時退稅上限與機場退稅方式',
-          body: '合作門市的即時退稅適用於單筆滿 15,000 韓元且低於 1,000,000 韓元的交易，一次停留期間適用即時退稅的購物金額合計不得超過 5,000,000 韓元。單筆剛好 1,000,000 韓元已達上限，無法即時辦理。若改用機場退稅，請在門市索取憑證，並將護照、憑證及未使用商品放在方便取用的位置，直到完成所需的海關查驗。',
+          heading: '4. 線上預訂機場免稅品的資料核對與截單時間',
+          body: '透過樂天免稅店網站或 App 事先訂好重瓶精華與雙入禮盒，能讓商品留在出境後取貨，徹底省下託運重量與防摔煩惱。結帳務必核對英文姓名拼音、護照號碼與回程班機代碼與電子機票完全相符。因各航廈倉庫調撥規定不同，多數免稅店會在班機起飛前數小時停止下單，建議至少於回國前一晚完成結帳並截圖保留取貨憑證。',
         },
         {
-          heading: '5. 預訂大容量液體前先查轉機規定',
-          body: '購入大瓶化妝水或精華液前，請向航空公司確認轉機機場是否允許該免稅液體通過安檢。保留原本的防拆密封袋與袋內收據，轉機期間也請避免拆封。各機場安檢規定不同，密封袋完整仍有可能無法通過轉機安檢。也請一併確認航空公司的隨身行李額度。',
+          heading: '5. 仁川 T1、登機廊（Concourse）、T2 與金浦機場取貨實務',
+          body: '仁川第一航廈、須搭接駁列車前往的登機廊衛星廳、第二航廈以及金浦機場各自設有獨立領貨櫃檯。建議過完安檢與證照查驗後，最晚於登機前 40～60 分鐘前往憑證註明的櫃檯號碼領貨。領取時出示護照正本、登機證與條碼，務必當場核對瓶數與外盒封膜是否齊全，若有短少或破損可立刻請櫃檯人員處理。',
+        },
+        {
+          heading: '6. 轉機行程必讀：STEB 防拆保安袋與中轉安檢限制',
+          body: '直飛返國旅客取貨後即可安心帶上飛機，但若回程須經第三地中轉（如東京、香港、新加坡或歐美機場），訂購大容量免稅液體前請務必先向航空公司確認中轉機場的安檢認可規定。免稅櫃檯會把超量液體封進附有明顯收據的 STEB 透明防拆保安袋內，整段轉機期間絕對不可撕開封條，否則在中轉安檢站極可能遭到沒收。',
+        },
+        {
+          heading: '7. 精準比價實戰：免稅雙入組 vs 門市優惠加現場退稅',
+          body: '比較兩邊誰更省時，請把注意力放在「正貨＋補充蕊總容量」的每毫升單價上。專櫃等級修護乳霜與抗老精華雙入組，在樂天免稅店搭配美元折扣與折價券通常極具價格優勢；但逢 Olive Young 季節檔期贈送同款補充瓶，或 MISSHA 舉辦買一送一活動再疊加現場護照退稅，街邊專賣店也可能追平甚至勝出。刷外國信用卡務必勾選韓元原幣計價，避免 DCC 動態匯率加價。',
+        },
+        {
+          heading: '8. 出境前一晚的證件與行李分類確認清單',
+          body: '收好行李箱前花一分鐘檢查這四點：第一，隨身攜帶實體護照正本（手機翻拍畫面無法辦理門市退稅或領取免稅品）；第二，市區購入超過 100mL 的瓶罐確實放入託運行李防漏袋內；第三，將紙本退稅單、登機證與取貨條碼收進同一個透明資料夾；第四，出境後領取的 STEB 密封免稅液體維持完好直到抵達最終家鄉機場再拆箱整理。',
         },
       ],
     },
@@ -354,8 +408,10 @@ export const GUIDE_ARTICLES_PART1: GuideArticle[] = [
   {
     slug: 'missha-bestsellers-bb-cream-vs-artemisia',
     publishedAt: '2026-11-05',
+    updatedAt: '2026-12-03',
+    sources: [MISSHA_SKINCARE_SOURCE, KOREA_TAX_REFUND_SOURCE],
     category: 'Product Review',
-    readingMinutes: 2,
+    readingMinutes: 7,
     title: {
       en: 'MISSHA Bestsellers Review: M Perfect Cover BB Cream vs. Artemisia Line',
       ja: 'MISSHA（ミシャ）定番名品レビュー：BBクリームRXとヨモギ鎮静ラインの実力',
@@ -368,93 +424,207 @@ export const GUIDE_ARTICLES_PART1: GuideArticle[] = [
       'zh-CN': '深度解析谜尚升级版大红BB霜 RX 的遮瑕持妆表现，以及强化岛艾草舒缓系列的适用肤质。',
       'zh-TW': '深度解析 MISSHA 升級版 BB 霜 RX 的遮瑕持妝表現，以及江華島艾草舒緩系列的適用膚質。',
     },
+    keyTakeaways: {
+      en: [
+        'Swatch BB Cream RX shades #21 Light Beige and #23 Natural Beige along your jawline and check them in daylight outside the store before buying multipacks.',
+        'Use Ganghwa double-fermented Artemisia Calming Essence for heat or travel redness, and step up to Time Revolution Primestem100 (up to 55,000 KRW) for mature barrier bounce.',
+        'Compare road-shop 1+1 promotions plus passport immediate tax refunds (15,000+ KRW) against Lotte Duty Free twin sets before deciding.',
+        'Pack glass Artemisia bottles carefully in checked luggage, while 50 mL BB Cream RX tubes comply easily with carry-on 100 mL liquid rules.',
+      ],
+      ja: [
+        'BBクリームRXの21号・23号は手の甲ではなくフェイスラインに伸ばし、店頭外の自然光で馴染みを確認してからまとめ買いする。',
+        '赤みやほてり鎮静には江華島産ヨモギエッセンス、ハリ・弾力ケアにはプライムステム100（最大55,000ウォン帯）と目的で使い分ける。',
+        '明洞・弘大直営店の1+1セール＋即時還付（15,000ウォン〜）とロッテ免税店セットの1本あたり単価を必ず比較する。',
+        '50mLのBBクリームRXは機内持ち込み可、150mLのガラス製ヨモギ化粧水は受託手荷物用として緩衝材で保護する。',
+      ],
+      'zh-CN': [
+        '试色大红 BB 霜 RX 的 21 号与 23 号时请点涂在下颌线，并在店外自然光下观察 5 分钟后再决定囤货支数。',
+        '晒后泛红敏感主打江华岛发酵艾草精华，熟龄抗初老与紧致护理则选择 Primestem100 系列（最高约 55,000 韩元档）。',
+        '入手多支时对比直营门店 1+1 促销叠加即买即退（满 15,000 韩元）与免税店双支装实际单价。',
+        '50mL 管装 BB 霜可直接随身登机，150mL 玻璃瓶艾草精华须裹好气泡膜放入托运行李。',
+      ],
+      'zh-TW': [
+        '試色 BB 霜 RX #21 與 #23 時請塗抹於下顎線交界，並至店外自然光檢視五分鐘貼合度再決定採購數量。',
+        '敏感泛紅舒緩首選江華島雙重發酵艾草精華，進階緊緻彈性保養則對應 Primestem100 系列（最高約 55,000 韓元價位）。',
+        '大量購入前先對照直營門市 1+1 優惠加現場退稅（滿 15,000 韓元）與免稅店多入組每支均價。',
+        '50mL 軟管 BB 霜可隨身登機，150mL 玻璃瓶裝艾草神仙水須妥善防撞並改放託運行李。',
+      ],
+    },
+    comparisonTable: {
+      heading: {
+        en: 'MISSHA Bestsellers & BB Shade Chart (8,000–55,000 KRW)',
+        ja: 'MISSHA 人気定番ラインナップ＆BB色選び早見表（8,000〜55,000ウォン）',
+        'zh-CN': 'MISSHA 热销代表作与 BB 色号对照表（8,000–55,000 韩元）',
+        'zh-TW': 'MISSHA 熱銷經典單品與 BB 色號對照表（8,000–55,000 韓元）',
+      },
+      columns: {
+        en: ['Product / Shade', 'Undertone or Key Active', 'Finish / Texture', 'Best Skin Profile', 'Typical KRW Range'],
+        ja: ['商品名・色番号', 'アンダートーン／主要成分', '仕上がり・質感', 'おすすめの肌悩み', '店頭目安価格'],
+        'zh-CN': ['单品 / 色号', '色调或核心成分', '妆效 / 质地特征', '适合人群与场景', '常见韩元价位'],
+        'zh-TW': ['單品 / 色號', '色調或核心成分', '妝效 / 質地表現', '適合膚況與場景', '常見韓元價位'],
+      },
+      rows: {
+        en: [
+          ['BB Cream RX #17 Bright Beige', 'Neutral-cool fair beige', 'Satin high-coverage cushion cream', 'Very fair or brightened Korean porcelain finish', '16,000–18,000 KRW (50 mL)'],
+          ['BB Cream RX #21 Light Beige', 'Clear light beige (warm-neutral)', 'Satin balanced glow', 'Fair-to-light skin tones seeking radiant evening tone', '16,000–18,000 KRW (50 mL)'],
+          ['BB Cream RX #23 Natural Beige', 'Muted natural yellow-beige', 'Satin skin-like blend', 'Light-medium tones or redness-prone cheeks', '16,000–18,000 KRW (50 mL)'],
+          ['BB Cream RX #25 Warm Beige', 'Warm golden-sand beige', 'Smooth medium-full cream', 'Medium-tan skin avoiding gray cast', '16,000–18,000 KRW (50 mL)'],
+          ['Artemisia Calming Essence', 'Ganghwa double-fermented mugwort', 'Watery cooling liquid', 'Flushed, sensitive, or heat-irritated skin', '28,000–38,000 KRW (150 mL)'],
+          ['Time Revolution Primestem100', 'Angelica + barrier peptides', 'Rich elastic serum & cream', 'Mature dry skin targeting firmness', '38,000–55,000 KRW'],
+        ],
+        ja: [
+          ['BBクリームRX 17号 ブライト', '明るいニュートラル〜クール寄り', 'セミツヤ・高カバークリーム', '色白肌・韓国風トーンアップ重視', '16,000〜18,000ウォン'],
+          ['BBクリームRX 21号 ライト', '明るい標準ライトベージュ', '自然なツヤと均一カバー', '日本の標準〜やや色白の肌トーン', '16,000〜18,000ウォン'],
+          ['BBクリームRX 23号 ナチュラル', '黄み寄りの落ち着いたベージュ', '素肌感ある密着仕上げ', '標準〜ヘルシー肌・赤み補正重視', '16,000〜18,000ウォン'],
+          ['BBクリームRX 25号 ウォーム', '健康的なウォームサンド系', '白浮きしない伸び良い質感', '小麦肌・日焼け後の首元合わせ', '16,000〜18,000ウォン'],
+          ['ヨモギ鎮静エッセンス', '江華島産二重発酵ヨモギエキス', 'シャバシャバ系クール化粧水', '乾燥・ほてり・敏感ゆらぎ肌', '28,000〜38,000ウォン'],
+          ['プライムステム100 クリーム・目元', 'アンジェリカ根・バリアペプチド', '濃密ハリ密着タイプ', 'ハリ不足・エイジングケア重視', '38,000〜55,000ウォン'],
+        ],
+        'zh-CN': [
+          ['大红 BB 霜 RX #17 亮白米', '偏冷白瓷浅米调', '奶油微光泽高遮瑕', '白皙一白肤色或喜欢明显提亮者', '16,000–18,000 韩元 (50mL)'],
+          ['大红 BB 霜 RX #21 浅米色', '中性偏亮清透米调', '自然缎光均匀贴肤', '黄一白至二白大众提亮需求', '16,000–18,000 韩元 (50mL)'],
+          ['大红 BB 霜 RX #23 自然米色', '自然黄调中浅米色', '融肤度极佳不假面', '自然肤色或想遮盖两颊红血丝', '16,000–18,000 韩元 (50mL)'],
+          ['大红 BB 霜 RX #25 暖小麦色', '暖金色健康米调', '顺滑服帖零灰感', '健康小麦肤色或脖子偏深人群', '16,000–18,000 韩元 (50mL)'],
+          ['强化岛艾草舒缓精华水', '双重发酵纯艾草精粹', '清爽舒缓水感质地', '泛红发热肌与换季维稳护肤', '28,000–38,000 韩元 (150mL)'],
+          ['Time Revolution Primestem100', '当归植萃与弹力肽复合物', '润泽高弹面霜/眼霜', '熟龄干皮抗皱与下颌线紧致', '38,000–55,000 韩元'],
+        ],
+        'zh-TW': [
+          ['BB 霜 RX #17 明亮米', '中性偏冷白皙色調', '緞光高遮瑕乳霜', '偏白肌膚或喜愛明顯韓系提亮者', '16,000–18,000 韓元 (50mL)'],
+          ['BB 霜 RX #21 亮膚米', '清透自然淺米調', '自然微光服貼妝效', '亞洲一般白皙至自然偏白膚色', '16,000–18,000 韓元 (50mL)'],
+          ['BB 霜 RX #23 自然米', '柔和自然暖黃調', '原生好皮低粉感', '自然健康膚色與臉頰泛紅修飾', '16,000–18,000 韓元 (50mL)'],
+          ['BB 霜 RX #25 暖麥色', '暖金調健康砂色', '滑順延展不泛灰', '健康膚色或偏好自然陰影修飾者', '16,000–18,000 韓元 (50mL)'],
+          ['艾草舒緩神仙水', '江華島雙重發酵艾草', '水感清爽降溫液態', '泛紅敏弱、冷熱溫差躁動肌', '28,000–38,000 韓元 (150mL)'],
+          ['Time Revolution Primestem100', '歐當歸根與抗老胜肽', '濃厚彈力乳霜／眼霜', '熟齡乾燥肌拉提與彈性保養', '38,000–55,000 韓元'],
+        ],
+      },
+    },
     sections: {
       en: [
         {
-          heading: '1. M Perfect Cover BB Cream RX: Natural Coverage That Lasts',
-          body: 'The upgraded RX version of MISSHA’s iconic red-tube BB cream balances 8-type hyaluronic acid hydration with strong blemish coverage. Shades #21 Light Beige and #23 Natural Beige neutralize redness without turning gray after six hours, making it a reliable all-in-one base for busy sightseeing days with SPF42 protection.',
+          heading: '1. M Perfect Cover BB Cream RX: Natural Coverage That Still Dominates Ranks',
+          body: 'Few Korean base products maintain a decade-long following like MISSHA’s signature red-tube M Perfect Cover BB Cream, and the upgraded RX version continues to anchor the brand’s Seoul #1 spot on weekly ranking charts. Formulated with an 8-type hyaluronic acid complex, collagen, and ceramides alongside built-in SPF42/PA+++ protection, RX bridges cushion-level radiance with reliable coverage over blemishes, redness, and post-acne marks. Earlier BB generations gained a reputation for oxidizing into an ashy gray undertone on medium skin after lunchtime; the RX reformulation shifts the pigment balance warmer and clearer so shades blend cleanly across a full eight-hour sightseeing day without creasing around smile lines.',
         },
         {
-          heading: '2. Time Revolution Artemisia Line: Pure Calm for Sensitive Skin',
-          body: 'Harvested from Ganghwa Island and double-fermented in clay jars, MISSHA’s Artemisia Treatment Essence features a minimalist single-ingredient focus designed to cool heated, irritated skin. Travelers love soaking cotton pads with the essence at night after long walks in wind or dry indoor heating.',
+          heading: '2. Complete RX Shade-Matching Guide: #17, #21, #23, and #25 in Daylight',
+          body: 'Because Korean base shades typically sit half a tone brighter than Western or North American foundation bottles, guessing your color online often produces a pale mask effect in outdoor photos. Fair or porcelain skin tones usually prefer #17 Bright Beige or #21 Light Beige, with #21 ranking as the universal bright neutral bestseller across Asia. Light-medium, warm, or redness-prone complexions generally achieve the cleanest jawline match in #23 Natural Beige, while golden or sun-kissed tones look most cohesive in #25 Warm Beige. When testing inside Myeongdong or Hongdae stores, dot #21 and #23 along your lower cheek—never the back of your tanned hand—step just outside the door for five minutes of daylight, and blend both edges before buying multiple gift tubes.',
         },
         {
-          heading: '3. Where to Buy MISSHA at the Best Value in Seoul',
-          body: 'Watch for MISSHA’s frequent 1+1 or 30–50% off member weeks at Myeongdong and Hongdae flagships, where you can test BB shades directly under bright store mirrors. If you are stocking up on multiple tubes for family or gifting, check both road-shop bundle packs and duty-free multi-packs before deciding.',
+          heading: '3. Ganghwa Artemisia Line: Double-Fermented Relief for Heated or Reactive Skin',
+          body: 'On the skincare side of the store, MISSHA’s Time Revolution Artemisia Calming collection addresses one of the biggest travel skin complaints: sudden flushing, barrier tightness, and stress breakouts triggered by dry airplane air and changing local water. Harvested from coastal Ganghwa Island and naturally double-fermented first in warm environments and then inside breathable Korean clay jars, the Artemisia Treatment Essence delivers single-focus mugwort relief in an alcohol-free, lightweight watery texture. Travelers routinely keep a pack of thin cotton sheets at their hotel to soak two cheek compresses for five minutes at night, visibly cooling sun-exposed or windburned redness without heavy cream residue.',
         },
         {
-          heading: '4. Choosing Between #21 Light Beige and #23 Natural Beige',
-          body: 'Because Korean base shades run slightly brighter than Western foundations, fair-to-light skin tones usually match #21 Light Beige, while light-medium or warm neutral complexions look most natural in #23 Natural Beige. Always blend a small swipe along your jawline rather than the back of your hand before buying multiple tubes.',
+          heading: '4. Stepping Up to Time Revolution Primestem100 and Chogongjin (Up to 55,000 KRW)',
+          body: 'While Artemisia targets daily calming and BB Cream RX handles morning coverage in the 16,000–38,000 KRW tier, MISSHA’s store catalog reaches up to 55,000 KRW for its concentrated firming and anti-aging skincare lines. Standing out on weekly rankings are Time Revolution Primestem100 Eye Cream, Lifting Serum, and Cream, formulated with plant stem extracts and barrier lipids for mature or severely dehydrated skin, alongside the herbal Chogongjin Sulbon brightening range packaged as prestige gifting jars. Shoppers seeking high-performance Korean fermented skincare at roughly half department-store counter pricing often pair an Artemisia essence base with Primestem100 night cream.',
         },
         {
-          heading: '5. How to Layer Artemisia Skincare Under BB Cream RX',
-          body: 'For smooth, crease-free makeup on dry travel mornings, pat two thin layers of Artemisia Treatment Essence onto clean skin, seal with a lightweight gel moisturizer, and wait two minutes before tapping a pea-sized amount of BB Cream RX with a damp sponge. This keeps coverage fresh without caking around the nose.',
+          heading: '5. MISSHA Road-Shop 1+1 Deals vs. Duty-Free Twin Packs',
+          body: 'Scoring true value on MISSHA requires watching promotional calendars closely rather than paying full sticker price on day one. Official Myeongdong, Hongdae, and Seongsu brand stores rotate frequent 1+1 events, Black Friday weeks, and 30–50% seasonal markdowns where a 16,000–18,000 KRW BB Cream RX tube drops effectively in half when purchased in pairs—and tourist counters frequently include instant passport tax deduction on 15,000+ KRW receipts plus sample sachets. Check both tube crimps for expiration dates ending in 까지, and compare against Lotte Duty Free twin bundles online if stocking up on heavier 150 mL glass Artemisia bottles.',
+        },
+        {
+          heading: '6. Exact AM Layering Protocol: Artemisia Essence Under BB Cream RX',
+          body: 'Rushing heavy occlusive creams underneath BB Cream RX often causes makeup to slide off the T-zone by midday. Instead, use a structured three-step travel morning routine: press two thin palms of Artemisia Calming Essence into damp skin immediately after cleansing, seal lightly with a fast-absorbing gel cream or Primestem100 emulsion, and wait two full minutes for skincare to settle cleanly. Squeeze a single pea-sized drop of M Perfect Cover BB Cream RX onto the back of your hand and press it outward from the center of your face using a slightly damp makeup sponge, finishing with translucent powder strictly around the nose wings and under-eye crease.',
+        },
+        {
+          heading: '7. Carry-On Packing Rules and Companion Product Checklist',
+          body: 'MISSHA’s hero items divide naturally between cabin bags and checked luggage at Incheon Airport. Because M Perfect Cover BB Cream RX comes in a shatterproof 50 mL squeeze tube—and MISSHA’s bestselling Ultra Powerproof Thin Pen Liners and Thin Mascaras (ranging around 8,000–14,000 KRW) take almost zero space—your color cosmetics easily slip straight into your 1-liter carry-on liquid zip pouch. By contrast, full-size 150 mL glass Artemisia bottles and 200 mL Super Aqua Hyalron Toner Pad tubs exceed airport 100 mL carry-on thresholds, so wrap jars tightly inside thick sweater layers inside your checked bag or ask staff for padded foam sleeves at checkout.',
+        },
+        {
+          heading: '8. Cushion vs. BB Cream RX: How Tourists Should Pick Inside MISSHA Stores',
+          body: 'Shoppers browsing Seoul counters often debate between MISSHA Stay Cushion or Glow Cushion Light (featured in weekly rankings around 18,000–24,000 KRW) and the classic M Perfect Cover BB Cream RX tube. Choose a cushion compact when you want mirror-assisted midday touch-ups in cafes or after humid subway commutes and prefer lighter sheer-to-medium buildability. Pick the 50 mL BB Cream RX tube when maximizing coverage per dollar, packing light for week-long trips, or layering a moisturizing barrier base against chilly outdoor gusts—a single RX tube generally outlasts two liquid cushion sponges and never dries out inside carry-on bags.',
+        },
+        {
+          heading: '9. Checking Batch Dates and Counter Samples Before You Leave',
+          body: 'Before walking out of any Myeongdong or Hongdae MISSHA branch, inspect the crimped seam on squeeze tubes and printed base markings on glass bottles: 까지 marks the expiration deadline, while 제조 shows only when the cream left the factory floor. If grabbing 1+1 bundles for gifts six months from now, ask staff for fresher stock from rear drawers rather than warm display trays directly beneath storefront spotlights, and keep sample foils for your hotel evening routine.',
         },
       ],
       ja: [
         {
           heading: '1. M パーフェクトカバー BBクリーム RX：崩れにくさとツヤの両立',
-          body: 'ミシャの象徴ともいえる赤パケBBクリームの進化版「RX」（50ml）は、8種のヒアルロン酸やコラーゲン、セラミド配合による保湿力と高いカバー力を両立しています。従来品で気になりやすかった灰み（グレー浮き）を抑えた調色に刷新されており、人気の21号・23号は時間が経ってもくすみにくいのが魅力です。SPF42・PA+++で紫外線対策も兼ねられるため、観光で長時間歩く日の時短ベースメイクに最適です。さらにチューブ先端が細く量を微調整しやすいため、持ち運び用の化粧ポーチに入れてお直し用として使う旅行者も多く見られます。少量でも伸びが良いため、1本で数か月持つコストパフォーマンスの良さも長年愛される理由で、日常使いにも重宝します。',
+          body: 'ミシャの象徴ともいえる赤パケBBクリームの進化版「RX」（50mL）は、8種のヒアルロン酸やコラーゲン、セラミド配合による保湿力と高いカバー力を両立しています。従来品で気になりやすかった灰み（グレー浮き）を抑えた調色に刷新されており、SPF42・PA+++で紫外線対策も兼ねられるため観光で長時間歩く日の時短ベースメイクに最適です。少量でも伸びが良くコストパフォーマンスが高いため、週間ランキングでも常にトップ常連となっています。',
         },
         {
-          heading: '2. タイムレボリューション ヨモギライン：ゆらぎ肌の集中鎮静',
-          body: '韓国・江華島産のヨモギを甕で二重発酵させた「アルテミシア トリートメントエッセンス」（150ml）は、余計な成分を省いたシンプル処方で、長時間のフライトや日差しによる赤み・熱感を穏やかに整えてくれます。ホテルに戻った夜、コットンにたっぷり含ませて頬や額に5分ほどパックすると、冷房や外気による乾燥ダメージを素早くリセットでき、べたつかないので脂性肌〜混合肌にも使いやすい名品です。同じラインのアンプルやシートマスクと併用すれば、旅先の硬水や環境変化で敏感になった肌も翌朝にはふっくら落ち着きます。無印やドラッグストアで買える大判コットンを持参しておくと現地でのケアがさらに快適で、瓶が重いため最終日の免税店購入も便利です。',
+          heading: '2. 失敗しない色選び：17号・21号・23号・25号を自然光で比較',
+          body: '韓国のベースメイクは日本の標準色より半トーンほど明るく作られているため、オンライン写真だけで選ぶと白浮きしやすい点に注意が必要です。透明感重視の色白肌なら17号または21号ライトベージュ、標準〜健康的・赤みを自然に消したい肌なら23号ナチュラルベージュ、日焼け肌には25号ウォームベージュが馴染みます。明洞・弘大の店舗では手の甲ではなく必ずフェイスラインに21号と23号を並べて伸ばし、店先の自然光で5分後の馴染みを確認してから選びましょう。',
         },
         {
-          heading: '3. ミシャをお得に買うタイミングと直営店チェックのポイント',
-          body: '明洞や弘大の直営路面店では、定価16,000〜18,000ウォン前後のBBクリームRXやヨモギエッセンスが1+1（1個買うと1個無料）や30〜50%オフになる会員セール・季節イベントが頻繁に開催されます。ロッテ免税店のマルチパックと路面店の1+1価格を比べつつ、店頭テスターで色味を確かめ、チューブ上部の刻印で使用期限（EXP）が十分先かも確認してからまとめ買いするのが賢い買い方です。15,000ウォン以上ならパスポート提示で即時免税も適用でき、購入額に応じた試供品パウチも旅行中のスキンケアに重宝します。なお週末は人気色21号の在庫が薄くなることがあるため、確実に揃えたい場合は午前中の来店が安心で、複数店舗を覗くのも手です。',
+          heading: '3. 江華島産ヨモギライン：ほてり・敏感肌の集中鎮静ケア',
+          body: '韓国・江華島産のヨモギを甕で二重発酵させた「アルテミシア トリートメントエッセンス」（150mL）は、アルコールフリーのシンプル処方で、長時間のフライトや日差し・空調による赤みや熱感を穏やかに整えます。ホテルに戻った夜、薄手コットンに含ませて頬に5分ほどパックすると乾燥ダメージを素早く落ち着かせることができ、脂性肌や混合肌にも使いやすい名品です。',
         },
         {
-          heading: '4. 失敗しない21号・23号の色選びガイド',
-          body: '韓国のベースメイクは日本の標準色より半トーン〜1トーンほど明るめに作られていることが多いため、色白〜明るい標準肌なら「21号 ライトベージュ」、健康的な標準肌や黄み寄りの肌・首元との境目を自然に見せたい方には「23号 ナチュラルベージュ」が馴染みやすい傾向があります。手の甲は顔より日焼けしていることが多いため、必ずフェイスラインに少量を伸ばし、5分ほど置いて馴染み具合を確認しましょう。もし21号と23号で迷った場合は、明るすぎると夕方白浮きしやすいため、首の色に近い23号を基準にハイライトで立体感を足す方法が失敗しにくいです。また2色購入して季節や日焼け具合で混ぜて調整する上級者も少なくなく、店外の自然光で確認するとより正確です。',
+          heading: '4. プライムステム100・超拱辰シリーズ（〜55,000ウォン帯）の実力',
+          body: 'ミシャはプチプラBBクリームだけでなく、最大55,000ウォン帯の高機能スキンケアも充実しています。週間ランキングでも上位に入る「タイムレボリューション プライムステム100」シリーズのセラム・クリーム・アイクリームは、ハリ不足や目元の乾燥に密着する本格処方で百貨店ブランド並みの手応えを半額近い価格で試せる点が支持されています。贈答用には韓国伝統成分配合の「超拱辰（チョゴンジン）」ラインも人気です。',
         },
         {
-          heading: '5. ヨモギ化粧水×BBクリームRXの崩れにくい朝ルーティン',
-          body: '冬の乾燥した朝でもヨレずに仕上げるには、まずヨモギエッセンスを2回に分けてハンドプレスでしっかり入れ込み、軽い水分クリームを薄く塗ってから2分ほど置いて表面を落ち着かせます。その後、パール粒大のBBクリームRXを水で濡らして固く絞ったスポンジで頬から外側へ薄く叩き込むと、厚塗り感や小鼻の毛穴落ちを防ぎつつ夕方まで均一なツヤ肌が続きます。最後にTゾーンやマスクが擦れる部分だけ透明なルースパウダーをブラシで軽くのせておけば、長時間の屋外観光でもテカリと色移りを最小限に抑えられます。メイク直しの際はミストを軽く吹きかけてティッシュオフしてから重ねると綺麗に復活し、写真映えも夕方までしっかり保てます。',
+          heading: '5. 路面店の1+1セール＋即時免税 vs 免税店セットのお得な買い方',
+          body: '明洞や弘大の直営路面店では1+1（1個買うと1個無料）や30〜50%オフの会員セールが頻繁に開催されます。定価16,000〜18,000ウォンのBBクリームRXも1+1期間なら実質半額になり、15,000ウォン以上かつ対象店ならパスポート提示でその場から即時還付を受けられるため非常に高コスパです。重い150mL瓶の化粧水はロッテ免税店セットの空港受取と比較しながら、チューブ上部の使用期限（까지）も忘れず確認してください。',
+        },
+        {
+          heading: '6. ヨモギ化粧水×BBクリームRXの崩れにくい朝ルーティン',
+          body: '忙しい朝でもヨレずに仕上げるには、まずヨモギエッセンスを2回に分けてハンドプレスで入れ込み、軽い水分クリームで整えてから2分ほど表面を落ち着かせます。その後、パール粒大のBBクリームRXを水を含ませて固く絞ったスポンジで頬から外側へ叩き込むと、小鼻落ちを防ぎながら夕方まで均一なツヤ肌が続きます。',
+        },
+        {
+          heading: '7. 空港パッキング区分と8,000ウォン台の人気アイメイク品',
+          body: 'BBクリームRXは50mLプラスチックチューブのため、1L透明袋に入れればそのまま機内持ち込みが可能です。あわせて人気のウルトラパワープルーフ ペンライナーや極細マスカラ（8,000〜14,000ウォン前後）も軽量で持ち帰りやすくお土産向き。反対に150mLガラス瓶のヨモギエッセンスやトナーパッド容器は100mL超となるため、必ず破損防止の衣類で包んで受託手荷物へ入れましょう。',
         },
       ],
       'zh-CN': [
         {
-          heading: '1. 升级版大红BB霜 RX：高遮瑕与长效保湿兼备',
-          body: '作为谜尚最具代表性的底妆单品，升级版 RX（50ml）在保留一贯高遮瑕力的同时，加入了 8 重玻尿酸、胶原蛋白与神经酰胺，上脸更加润泽服帖不易卡粉。相比老版更容易发灰的缺点，RX 版的 21 号与 23 号经过调色优化后，在室外暴走六小时也不易暗沉发灰，且自带 SPF42/PA+++ 防晒值，非常适合旅行早起 3 分钟快速完成出门底妆。加上细口软管设计能精准控制用量、放包里补妆也不漏液，一直是口碑常青树；而且延展性极佳，每次只需黄豆大小就能涂满全脸，一支 50ml 足够日常用上好几个月，综合性价比在同类底妆中非常突出。哪怕平时习惯用高端粉底液的人，也常备一支作为通勤或旅游便携底妆，实用性几乎无可替代，长期稳居销量榜前列。',
+          heading: '1. 升级版大红 BB 霜 RX：兼顾高遮瑕与长效保湿的常青王牌',
+          body: '作为谜尚最具代表性的底妆明星，升级版 RX（50mL）在保留遮瑕力的同时融合了 8 重玻尿酸、胶原蛋白与神经酰胺，并带有 SPF42/PA+++ 防晒指数。新版对色素配方进行了暖调净化优化，大幅改善旧款到了下午发灰暗沉的问题，外出暴走八小时仍能紧贴肌肤、不易在鼻翼卡粉，是周榜稳居前列的高性价比之选。',
         },
         {
-          heading: '2. 强化岛艾草舒缓系列：敏感泛红肌的维稳主力',
-          body: '采用韩国江华岛三年陈艾草经陶罐二次自然发酵制成的艾草神仙水（150ml），配方极简温和，专门针对换季敏感、日晒泛红、空调房干燥与水油失衡。晚上回酒店后用化妆棉倒满精华水湿敷两颊五分钟，能迅速给发热泛红的皮肤降温舒缓，水感质地清爽不黏腻，混合肌与油敏肌在春夏季节使用也毫无闷痘负担。若叠加同系列艾草安瓶或贴片面膜使用，哪怕遇到异地水质偏硬导致的突发闭口，第二天也能平稳不少。由于瓶身采用磨砂玻璃质感较重，如果是乘廉航出行，建议在最后一天免税店提货或用气泡膜仔细包裹后再装箱，也可以顺便带几片艾草独立面膜在飞机上敷，下机时皮肤依然水润透亮，完全不惧干燥机舱，还能省下不少修护精华的用量，长途旅行尤其省心。',
+          heading: '2. 21 号与 23 号色号怎么挑？#17 到 #25 日光试色指南',
+          body: '韩系底妆整体比欧美专柜色号偏亮约半阶，切忌仅凭网上图片盲选过白色号。冷白一白肌适合 #17 亮白米或亚洲最畅销的 #21 浅米色；自然黄皮、脸颊带红血丝或追求零色差裸妆感更推荐 #23 自然米色；小麦肤色或偏深脖子则优先考虑 #25 暖小麦色。试色时务必涂在下颌线处，走出门店站在自然光下静候 5 分钟再决定屯几支。',
         },
         {
-          heading: '3. 首尔门店选购与优惠活动实用建议',
-          body: '明洞和弘大的谜尚直营专卖店经常推出“买一送一（1+1）”或全场 5–7 折会员周活动，原价约 16,000–18,000 韩元的大红 BB 霜在折扣期入手性价比极高。下单前建议先对比街头门店 1+1 活动价与乐天免税店多支装套盒价格，并在结账前顺手检查管尾钢印的生产日期或到期日（EXP），同时别忘了出示护照办理门店即时退税。通常满额还会额外赠送不少片装精华与洁面小样，正好留着旅途换洗或分装携带；此外部分热门门店周末下午容易断货热门色号，若想一次性买齐多支送人，尽量挑工作日上午进店挑选。进店前也可以留意门口海报是否标明当月主打折扣或限定礼盒，避免错过隐藏满赠福利，把每分预算都花在刀刃上，还能顺手凑满额赠品带回家慢慢试用。',
+          heading: '3. 江华岛艾草舒缓系列：晒后泛红与机舱干燥急救主力',
+          body: '如果来首尔逛街容易因冷热交替或机舱干燥出现双颊发烫泛红，江华岛三年陈艾草双重自然发酵制成的艾草精华水（150mL）是非常稳妥的选择。无酒精单一舒缓配方清爽水感，回酒店后浸湿化妆棉局部湿敷五分钟就能迅速降温安抚躁动肌，搭配艾草修护霜或贴片面膜连混油肌在春夏也能轻松驾驭。',
         },
         {
-          heading: '4. 21号与23号色号到底怎么选才不踩雷',
-          body: '韩系底妆整体色调通常比欧美粉底偏白净半个色号，因此偏白皙、冷调一白或习惯提亮妆效的肤色适合选择 21 号亮肤色；自然黄皮、轻微痘印较多或追求与脖子零色差的女生更建议选 23 号自然色。试色时千万不要只涂在肤色偏深的手背上，建议点涂在脸颊与下颌线交界处，等待 5 分钟氧化后再看自然贴合度。如果在这两个色号之间犹豫不决，优先选接近脖子肤色的 23 号再局部提亮会比死白更自然；趁着 1+1 活动时也可以各带一支 21 号与 23 号，回家根据冬夏肤色变化按比例调和，上妆精准度更高。门店灯光通常偏冷白，试完后最好走到店门口自然光下再照一下镜子确认，这样才不会买错色号留遗憾，也能更放心一次囤够半年用量并送给闺蜜。',
+          heading: '4. 进阶抗初老优选：Primestem100 与超拱辰高端系列（最高 55,000 韩元）',
+          body: '除了两万韩元档的明星底妆，谜尚线下门店还覆盖至 55,000 韩元价格档位的深度抗皱修护产品。榜单热卖的 Time Revolution Primestem100 紧致精华、面霜及眼霜主打植物干细胞精粹与屏障脂质补给，质地浓润弹滑却只有专柜品牌约半价成本；偏爱韩方高定礼盒送长辈的旅客也可留意超拱辰亮肤霜。',
         },
         {
-          heading: '5. 艾草打底 + 大红BB霜的服帖妆前公式',
-          body: '早起时间紧又怕卡粉起皮时，可以先用艾草精华水轻拍两遍充分软化角质层，再薄涂一层清爽型保湿凝霜并静待两分钟成膜；接着挤出黄豆大小的大红 BB 霜 RX，用打湿挤干的美妆蛋少量多次从面中向四周拍开。这套“水润打底+薄拍遮瑕”公式既能遮住泛红瑕疵，又能防止鼻翼、法令纹处积线斑驳。最后用散粉刷在容易出油的 T 区和鼻侧轻扫一层透明定妆粉，逛街一整天都不容易脱妆暗沉；到了傍晚若觉得鼻翼微脱妆，只需先喷一层保湿喷雾再用纸巾按压吸油，随后补拍极少量 BB 霜即可恢复清透感，拍照依然自然服帖不显假面，特别适合全天户外行程，新手也能轻松驾驭不失手，哪怕带妆逛到深夜也依然清透自然，早晚温差大也不易起皮浮粉，补妆省时又自然，出游拍照格外上镜，非常实用。',
+          heading: '5. 街头专卖店 1+1 买赠与即买即退 vs 免税双支装比价',
+          body: '原价约 16,000–18,000 韩元的大红 BB 霜 RX 在明洞或弘大直营店 1+1 促销周期间折算半价十分划算，若单笔满 15,000 韩元还可在支持门店直接刷护照即时退税，往往伴随丰富旅行小样赠送。入手前记得核对软管尾端“까지”截止效期，购买大瓶玻璃艾草水时也可顺手对比乐天免税店多支套盒总价。',
+        },
+        {
+          heading: '6. 不卡粉不搓泥的晨间护肤 + BB 霜服帖上妆步骤',
+          body: '早起赶行程怕底妆搓泥时，洁面后先用艾草精华水轻拍两遍充分补水软化角质，接着薄涂一层轻质保湿凝乳或 Primestem100 乳液并静待两分钟成膜。最后挤出黄豆大小 BB 霜 RX，用打湿挤干的美妆蛋从面中少量多次拍开，仅在易出油的 T 区和鼻翼轻扫透明散粉即可整天持久清透。',
+        },
+        {
+          heading: '7. 随身登机与行李打包清单：顺带入手 8,000 韩元档极细眼妆',
+          body: '50mL 软管包装的大红 BB 霜 RX 不仅耐摔而且刚好符合机场 100mL 以内随身液体规定，搭配同店 8,000–14,000 韩元档热销极细防水眼线液笔与纤长睫毛膏都可随身带走。唯有 150mL 磨砂玻璃瓶艾草精华水与超大容量玻尿酸爽肤棉罐必须用厚毛衣包裹防撞后放入托运行李。',
         },
       ],
       'zh-TW': [
         {
-          heading: '1. 升級版完美 BB 霜 RX：高遮瑕又不易暗沉發灰',
-          body: 'MISSHA 最具代表性的紅管 BB 霜升級 RX 版（50ml）結合 8 重玻尿酸、膠原蛋白與神經醯胺保濕成分，具備高遮瑕力卻不會厚重卡粉。熱門色號 21 號與 23 號在調色上大幅改善舊款放久容易發灰暗沉的問題，並附帶 SPF42/PA+++ 防曬係數，對旅遊期間想快速完妝、減少瓶瓶罐罐的旅客來說非常實用。加上細口軟管設計好控制用量又耐摔不滲漏，塞進隨身化妝包補妝也相當方便；而且膏體延展性極佳，每次只需一顆黃豆大小就能推勻全臉，一條 50ml 可以使用好幾個月，性價比相當出色。就連平常習慣使用專櫃粉底液的人，也常會帶一條當作通勤或出國用的高機能底妝，實用性幾乎無可取代，回購率始終居高不下。',
+          heading: '1. 升級版完美 BB 霜 RX：兼具高遮瑕力與保濕續航的長紅冠軍',
+          body: 'MISSHA 最具代表性的紅管完美 BB 霜升級 RX 版（50mL）融合 8 重玻尿酸、膠原蛋白與神經醯胺修護因子，同時配備 SPF42/PA+++ 日常防曬保護。配方經過暖淨調色改良，大幅降低舊版午後氧化暗沉發灰的困擾，戶外逛街八小時依然潤澤不卡紋，長期位居韓國周榜冠軍絕非偶然。',
         },
         {
-          heading: '2. 江華島艾草舒緩系列：穩定泛紅與乾燥不適',
-          body: '嚴選韓國江華島艾草並經陶甕雙重發酵的艾草神仙水（150ml），主打溫和單純配方，能有效安撫日曬泛紅、機艙乾燥與環境溫差引起的肌膚躁動。旅途中睡前以化妝棉局部濕敷兩頰五分鐘，即可迅速補水降溫並舒緩緊繃感，清爽水感質地就連混油肌在春夏使用也完全不覺得黏膩悶熱。若搭配同系列艾草安瓶或片狀面膜一起使用，就算換了水土引起短暫膚況不穩也能在隔天明顯回穩；不過因玻璃瓶身較有份量，若要放進託運行李，記得請店員多包幾層氣泡紙防撞，也可以順便入手幾片艾草獨立包裝面膜在長途搭機時敷用，下機時肌膚依然水潤穩定，完全不怕乾燥機艙考驗，同時幫後續保養提升吸收效率，早晚搭配使用更能維持柔嫩細緻的膚觸與穩定度，敏感肌也能安心。',
+          heading: '2. 拒絕盲買色差：#17、#21、#23 與 #25 自然光精準挑色法則',
+          body: '韓系底妝通常較歐美系明亮半階，只看螢幕圖片很容易挑到太白的面具色號。極白瓷肌可選 #17 或 #21 亮膚米色，而 #21 是亞洲人氣最高的明亮中性調；一般自然黃肌、希望自然修飾雙頰泛紅與痘印則鎖定 #23 自然米色；健康小麥肌推薦 #25 暖麥色。進門市時務必點在下顎線交界，走到店外自然光觀察五分鐘後再下決定。',
         },
         {
-          heading: '3. 韓國門市入手時機與試色挑選技巧',
-          body: '明洞與弘大直營門市常舉辦買一送一（1+1）或 5～7 折優惠檔期，原價約 16,000～18,000 韓元的 BB 霜 RX 趁活動帶兩條最划算。採買前可先比較街邊門市折扣與樂天免稅店多入組價格，結帳前記得確認軟管尾端鋼印的有效期限（EXP），並出示護照正本辦理單筆滿 15,000 韓元現場退稅。門市店員通常還會依消費金額加贈多包潔面與精華試用包，拿來應付剩餘幾天的旅行過夜非常剛好；另外週末下午熱門色號偶爾會被掃空，想大量囤貨送人建議趁平日上午造訪門市，進店前也可先留意門口的當月促銷立牌確認優惠品項，才不會錯過隱藏版滿額贈禮與限定組合，讓整趟採買更加物超所值，省下的金額也能順便多帶幾片面膜送親友，滿載而歸又超划算。',
+          heading: '3. 江華島雙重發酵艾草系列：換季敏弱與冷熱躁動肌神隊友',
+          body: '赴韓旅行常因長途乾燥機艙或溫差導致臉部泛紅發熱，MISSHA 江華島艾草神仙水（150mL）採無酒精極簡發酵配方，水感輕透好吸收。回飯店睡前倒在化妝棉上局部濕敷五分鐘就能迅速降溫安撫不適，油肌與混合肌在濕熱季節使用同樣零悶痘負擔。',
         },
         {
-          heading: '4. 21 號與 23 號色號挑選與自然光對比建議',
-          body: '韓系底妝通常較歐美系明亮半階，白皙膚色或習慣偏亮透妝感者適合 21 號亮膚色；自然黃肌、臉頰容易泛紅或希望完美銜接脖子色差的人則推薦 23 號自然色。現場試色時建議不要只抹在手背上，而是點在臉頰與下顎線交界處等候數分鐘，確認與脖頸過渡自然後再決定囤貨數量。若在兩個色號之間舉棋不定，選擇貼近頸部膚色的 23 號再搭配局部提亮，通常比盲選過白色號更耐看；趁著買一送一活動時也可以 21 號與 23 號各帶一條，依照冬夏膚色深淺彈性調色使用。由於店內燈光普遍偏白，試擦後走到門口自然光下再確認一次會更準確，避免買錯色號而閒置，帶回家天天都能安心派上用場，妝效更自然服貼不顯假白，輕鬆挑對色號不踩雷，出國送禮也很實用。',
+          heading: '4. 進階抗老與緊緻實力派：Primestem100 與超拱辰（最高 55,000 韓元）',
+          body: '除了親民底妝，MISSHA 直營專櫃也提供延伸至 55,000 韓元價位的高機能保養。熱銷排行常見的 Time Revolution Primestem100 緊緻精華、乳霜與眼霜主打植萃再生與彈力屏障配方，只需百貨專櫃一半左右的預算即可入手；若想挑選質感體面的長輩禮盒，亦可關注韓方超拱辰修護乳霜。',
         },
         {
-          heading: '5. 艾草精華打底搭配 BB 霜 RX 的不卡粉上妝法',
-          body: '早晨趕行程怕底妝起屑時，清潔後先以艾草神仙水輕拍兩層補水，擦上輕質保濕凝露靜待兩分鐘吸收成膜；接著取一顆黃豆大小的 BB 霜 RX，搭配微濕美妝蛋少量多次從臉頰中央向外拍開，就能輕鬆打造高遮瑕卻透氣服貼、鼻翼與眼下都不易卡紋的旅途底妝。完妝後只要用蜜粉刷於容易出油的 T 字部位輕掃一層透明蜜粉定妝，就能大幅延長在戶外走跳一整天的持妝度；傍晚若需要補妝，先用面紙輕壓吸除多餘油光再局部補拍一點點就會非常服貼，整天拍照都能維持自然乾淨的微光澤妝感，完全不顯厚重假面，新手也能輕鬆上手不失誤，從早逛到晚都不怕暗沉脫妝，即使長時間在外奔波也能保持好氣色與水潤光澤感，回購率超高，旅途補妝也超輕鬆，四季皆宜。',
+          heading: '5. 實體門市 1+1 促銷加退稅 vs 免稅雙入組的精明比價術',
+          body: '明洞與弘大直營店經常推出買一送一或 5～7 折季節活動，原價約 16,000–18,000 韓元的 BB 霜 RX 趁活動一次帶兩條特別超值，且合作分店單筆滿 15,000 韓元刷護照即可享現場即時退稅與滿額試用包。結帳時務必檢查軟管尾端「까지」有效期限，購買大瓶玻璃艾草水也可順道對照免稅店多入組合價差。',
+        },
+        {
+          heading: '6. 艾草打底搭配 BB 霜 RX：全日服貼不卡粉的上妝 SOP',
+          body: '晨間趕著出門又擔心底妝起屑時，清潔後先拍上兩層艾草神仙水軟化表層，擦上清爽保濕凝乳或 Primestem100 乳液靜待兩分鐘成膜；隨後取一顆黃豆大小 BB 霜 RX，配合微濕美妝蛋從臉頰中央向外少量多次輕拍延展，僅於 T 字部位薄刷透明蜜粉定妝即可維持一整天微霧光澤。',
+        },
+        {
+          heading: '7. 登機分類與伴手禮加購：順手帶齊 8,000 韓元檔超細眼妝神器',
+          body: '50mL 軟管裝 BB 霜 RX 完全符合機場 100mL 手提液體上限，再加購門市暢銷 8,000～14,000 韓元級距的極細防水眼線液筆與纖長睫毛膏，全數可放隨身行李帶上飛機。唯有 150mL 厚玻璃瓶艾草神仙水與大容量玻尿酸爽膚棉片罐須以衣物包覆防撞後放入託運行李箱。',
         },
       ],
     },
@@ -462,8 +632,10 @@ export const GUIDE_ARTICLES_PART1: GuideArticle[] = [
   {
     slug: 'lotte-duty-free-top-skincare-duo-sets',
     publishedAt: '2026-11-03',
+    updatedAt: '2026-12-03',
+    sources: [LOTTE_DFS_BEAUTY_SOURCE, INCHEON_DUTY_FREE_SOURCE],
     category: 'Product Review',
-    readingMinutes: 2,
+    readingMinutes: 4,
     title: {
       en: 'Top 5 Skincare Duo Sets at Lotte Duty Free Worth Buying in Korea',
       ja: 'ロッテ免税店で買うべきスキンケア・デュオセットTOP5',
@@ -476,27 +648,101 @@ export const GUIDE_ARTICLES_PART1: GuideArticle[] = [
       'zh-CN': '从 AESTURA 保湿霜双支装到雪花秀第六代润燥精华双瓶装，盘点榜单中性价比最高的免税套盒。',
       'zh-TW': '從 AESTURA 保濕霜雙入組到雪花秀第六代潤燥精華雙瓶組，盤點榜單中性價比最高的免稅禮盒。',
     },
+    keyTakeaways: {
+      en: [
+        'Compare total full-size milliliters inside duty-free duo boxes against street-shop 1+1 promotions rather than counting bonus cardboard sample tubes.',
+        'Lock in passport numbers, daily Lotte Duty Free points, and eligible card coupons before midnight on the evening prior to your departure flight.',
+        'Pick heavy glass serum duos such as Sulwhasoo First Care VI (90 mL x 2) for airside airport pickup so you save checked-baggage weight.',
+        'Check international layover STEB liquid bag rules before ordering oversized toners or duo sets on connecting itineraries outside Korea.',
+      ],
+      ja: [
+        '免税店デュオセットは試供品のオマケではなく「現品ボトルの総mL数」で路面店セールと単価を比較するのがコツ。',
+        'パスポート番号・会員ポイント・カード優待クーポンは帰国前日の夜までに登録し、締切前にオンライン決済を完了する。',
+        'ソルファス潤燥エッセンス第6世代（90mL×2）など重いガラス瓶セットは出国後受取にすると受託手荷物重量を節約できる。',
+        '第三国での乗り継ぎ便がある場合は、STEB袋に入った免税品液体でも持ち込めるか事前に航空会社へ確認しておく。',
+      ],
+      'zh-CN': [
+        '对比免税双支装与街头大促时，先按“正装总毫升数”换算每毫升净价，不被赠品小样数量误导。',
+        '出发前提前绑定护照与航班号并领齐会员现金积分及支付立减券，最迟于离境前一晚锁单付款。',
+        '雪花秀第六代润燥精华 90mL×2 等玻璃重瓶优先选择机场隔离区提货，彻底省下托运行李额度与防摔担忧。',
+        '若有境外中转联程航班，购买大容量液体双支套盒前须提前确认中转安检的 STEB 密封袋认可规定。',
+      ],
+      'zh-TW': [
+        '比對免稅雙入組與門市促銷時，先依「正貨總毫升數」換算每毫升單價，不因試用包數量混淆判斷。',
+        '返程前請預先綁定護照與班機資訊並領齊會員點數與刷卡優惠券，最遲於起飛前一晚完成線上下單。',
+        '雪花秀第六代潤燥精華 90mL×2 等沉重玻璃瓶優先選擇出境管制區領貨，大幅省去託運公斤數。',
+        '若行程須經由第三地轉機，下單大容量液體雙入組前務必先查明中轉安檢的 STEB 保安袋規定。',
+      ],
+    },
+    comparisonTable: {
+      heading: {
+        en: 'Top 5 Lotte Duty Free Skincare Duo & Multi-Pack Sets',
+        ja: 'ロッテ免税店 定番スキンケア・デュオセット比較表',
+        'zh-CN': '乐天免税店五大热门护肤双支装/组合对照表',
+        'zh-TW': '樂天免稅店五大熱門護膚雙入／多入組比較表',
+      },
+      columns: {
+        en: ['Duo / Multi-Pack Set', 'Volume / Count', 'Best Skin Goal', 'Duty-Free Pickup Advantage'],
+        ja: ['セット名', '容量・入り数', '主なスキンケア目的', '空港免税受取のメリット'],
+        'zh-CN': ['套盒名称', '正装容量 / 规格', '核心护肤诉求', '免税与提货优势'],
+        'zh-TW': ['禮盒名稱', '正貨容量 / 規格', '核心保養目標', '免稅與領貨優勢'],
+      },
+      rows: {
+        en: [
+          ['Sulwhasoo First Care Serum VI Duo', '90 mL x 2 glass bottles', 'Pre-serum glow & barrier prep', 'Saves >600 g glass weight from hotel suitcase'],
+          ['AESTURA Atobarrier365 Cream Twin', '80 mL x 2 tubes', 'Daily winter ceramide moisture', 'High per-mL savings + compact 80 mL tubes'],
+          ['Kiehl’s Ultra Facial Cream Duo', '125 mL x 2 jars', 'Featherlight AM hydration', 'Substantial duty-free price gap vs. local retail'],
+          ['La Roche-Posay Cicaplast B5+ Twin', '100 mL x 2 tubes', 'Windburn & sensitive SOS care', 'Lower twin unit cost + sealed shareable boxes'],
+          ['AROCELL Collagen Mask Multi-Pack', '8–12 hydrogel sheets', 'Overnight plump hydration', 'Packed flat airside without crushing suitcase corners'],
+        ],
+        ja: [
+          ['雪花秀 潤燥エッセンス 第6世代 デュオ', '90mL×2本（ガラス瓶）', '導入保湿・ツヤ・ハリ土台', '重いガラス瓶を保安検査後に受け取れる'],
+          ['エストラ アトバリア365 クリーム デュオ', '80mL×2本', '冬の日常セラミド保湿', '1本単価を抑えつつ個別箱で分けやすい'],
+          ['キールズ クリーム UFC デュオ', '125mL×2個', '朝用みずみずしい水分補給', '大容量ジャーの現地定価差が大きい'],
+          ['ラ ロッシュ ポゼ B5+ ツイン', '100mL×2本', '赤み・乾燥の集中保護', 'まとめ買い割引＆個包装で家族とシェア可'],
+          ['アロセル コラーゲンゲルマスクセット', '8〜12枚入セット', '睡眠中の集中ツヤパック', '折れずにフラットな状態で持ち帰れる'],
+        ],
+        'zh-CN': [
+          ['雪花秀 第六代润燥精华双瓶装', '90mL × 2 玻璃瓶', '洁面后前导打底、去黄提亮', '免去沉重玻璃瓶占用托运额度与磕碰风险'],
+          ['AESTURA 365 舒缓保湿霜双支装', '80mL × 2 软管', '日常神经酰胺长效修护维稳', '折合单支省幅大、附带独立内盒好拆送'],
+          ['科颜氏 高保湿面霜双罐装', '125mL × 2 大罐', '晨间轻盈水润保湿不搓泥', '大容量双罐免税差价较常规专柜尤为明显'],
+          ['理肤泉 B5+ 全面修护霜双支装', '100mL × 2 大支', '秋冬泛红起皮急救厚敷保护', '单支折算性价比高，家庭常备易分装'],
+          ['AROCELL 胶原蛋白凝胶面膜多盒装', '8–12 片大盒装', '夜间深层补水与弹性提拉', '隔离区提货平整不易在托运箱中被压皱'],
+        ],
+        'zh-TW': [
+          ['雪花秀 第六代潤燥養膚精華雙瓶組', '90mL × 2 玻璃瓶', '前導吸收打底與彈亮光澤', '省下沉重玻璃瓶託運重量與摔破風險'],
+          ['AESTURA 365 每日保濕霜雙入組', '80mL × 2 軟管', '日常神經醯胺溫和修護鎖水', '單條均價大幅降低且附獨立內盒好分享'],
+          ['契爾氏 冰河醣蛋白保濕霜雙罐組', '125mL × 2 大罐', '白天妝前輕爽水潤保濕', '大容量雙罐免稅價差較專櫃零售尤為突出'],
+          ['理膚泉 B5+ 全面修復霜雙入組', '100mL × 2 大支', '冷風泛紅脫皮與敏弱肌急救', '雙入組攤提單價優、適合全家常備'],
+          ['AROCELL 膠原蛋白水凝膠面膜組', '8–12 片大包裝', '夜間長效密集澎潤水光敷膜', '出境後取貨保持平整不遭行李箱擠壓變形'],
+        ],
+      },
+    },
     sections: {
       en: [
         {
           heading: '1. Why Duo Sets Beat Single Bottles at Duty-Free',
-          body: 'Duty-free skincare duo sets typically cut the per-milliliter cost by 25–35% compared to buying individual bottles at regular retail, while often bundling deluxe travel miniatures inside the box. Because sets come factory-sealed, they also make impressive gifts that look substantial without needing extra wrapping.',
+          body: 'Duty-free skincare duo sets typically cut the per-milliliter cost by 25–35% compared to buying individual bottles at regular domestic retail, while frequently bundling deluxe travel miniatures inside the presentation box. Because sets ship factory-sealed with two intact inner sleeves, they look substantial as prestige gifts for parents or partners without needing extra wrapping paper—and picking them up airside removes fragile glass weight from checked luggage.',
         },
         {
-          heading: '2. Ranking Highlights: AESTURA, Sulwhasoo & La Roche-Posay',
-          body: 'Consistent top performers in Lotte Duty Free’s weekly ranking include the AESTURA Atobarrier365 Cream Duo for barrier repair, Sulwhasoo First Care Activating Serum VI 90ml Duo for anti-aging prep, and La Roche-Posay Cicaplast Baume B5+ Twin Pack. Rounding out the top five are Kiehl’s Ultra Facial Cream 125ml Duo and Torridens Dive-In Serum sets.',
+          heading: '2. Ranking Highlights: Sulwhasoo VI, AESTURA, and Cicaplast Twins',
+          body: 'Consistent top performers in Lotte Duty Free’s weekly ranking include the AESTURA Atobarrier365 Cream Duo (80 mL x 2) for daily ceramide barrier repair, Sulwhasoo First Care Activating Serum VI 90 mL Duo for post-cleanse anti-aging prep, and La Roche-Posay Cicaplast Baume B5+ Twin Pack (100 mL x 2) for SOS winter redness relief. Rounding out the top five are Kiehl’s Ultra Facial Cream 125 mL Duo and AROCELL or Torriden multi-pack hydration sets.',
         },
         {
-          heading: '3. How to Stack Duty-Free Points & Card Discounts',
-          body: 'Before finalizing your cart at Lotte Duty Free online, link your passport number early and collect daily member points, welcome coupons, and eligible overseas card promotions. Checking USD-to-home-currency rates on the morning of purchase ensures you lock in the lowest effective price before airport pickup.',
+          heading: '3. How to Stack Member Points and Eligible Card Discounts',
+          body: 'Before finalizing your cart at Lotte Duty Free online, link your exact passport number and departure flight early so you can collect daily login points, tier-linked coupons, and seasonal payment partner markdowns. Compare net USD checkout totals in your own card currency and pay directly rather than relying on dynamic terminal conversions, especially during holiday sale weeks when multi-pack icons turn scarce by Friday afternoon.',
         },
         {
-          heading: '4. Splitting Duo Boxes for Friends & Personal Use',
-          body: 'One clever benefit of buying duo packs is flexibility: keep one full-size jar or serum bottle for your own vanity and gift the second factory-sealed unit to a sister, mother, or close friend. Even when split in half, each piece costs significantly less than buying a single unit back home.',
+          heading: '4. Splitting Duo Boxes for Friends While Protecting Packaging',
+          body: 'One practical advantage of duty-free twin packs is easy split gifting: keep one factory-sealed full-size jar or tube on your own vanity and hand the second boxed unit to a sister, parent, or colleague back home. Even divided in half, unit prices stay comfortably lower than domestic department stores. Remember not to break any outer STEB security seal until reaching your final arrival airport if flying on a connecting ticket.',
         },
         {
-          heading: '5. Order Cutoff Deadlines Before Flying Out of Korea',
-          body: 'Do not wait until you reach the airport departure gate to order online duty-free sets—most airlines and terminals enforce a cutoff window 3 to 5 hours prior to boarding depending on your carrier and brand warehouse. Placing your order the evening before departure keeps inventory locked and pickup stress-free.',
+          heading: '5. Comparing Duty-Free Twins Against Olive Young Seasonal Bundles',
+          body: 'Do not buy blindly without a thirty-second unit check: while Lotte Duty Free dominates heavy prestige serums like Sulwhasoo and jumbo Kiehl’s jars, street chains such as Olive Young occasionally release seasonal award boxes containing one bottle plus a full refill pouch with immediate passport VAT refund at checkout. Count total full-size milliliters on both screens so every twin pack earns its spot in your airport pickup tote.',
+        },
+        {
+          heading: '6. Order Cutoff Deadlines and Terminal Pickup Timing at Incheon',
+          body: 'Do not wait until you board the AREX airport train to finalize online duty-free sets—most airlines and warehouses enforce a strict order cutoff 3 to 5 hours prior to departure depending on Terminal 1, Concourse, Terminal 2, or Gimpo departures. Finalize checkout the night before departure, screenshot your exchange QR voucher offline, clear immigration 50 minutes before boarding, and inspect every twin box at the pickup desk.',
         },
       ],
       ja: [
@@ -570,8 +816,10 @@ export const GUIDE_ARTICLES_PART1: GuideArticle[] = [
   {
     slug: 'winter-barrier-creams-aestura-larocheposay-kiehls',
     publishedAt: '2026-11-01',
+    updatedAt: '2026-12-03',
+    sources: [LOTTE_DFS_BEAUTY_SOURCE, INCHEON_DUTY_FREE_SOURCE],
     category: 'Skin Concern',
-    readingMinutes: 2,
+    readingMinutes: 7,
     title: {
       en: 'Best Barrier Creams in Korea for Dry & Sensitive Skin (AESTURA vs. Cicaplast)',
       ja: '乾燥・敏感肌向け韓国人気バリアクリーム比較：エストラ vs シカプラスト',
@@ -584,93 +832,199 @@ export const GUIDE_ARTICLES_PART1: GuideArticle[] = [
       'zh-CN': '对比乐天免税店畅销的三大保湿修护面霜质地、神经酰胺配方与适用肤质，帮你选对冬季面霜。',
       'zh-TW': '比較樂天免稅店暢銷的三大保濕修護乳霜質地、神經醯胺配方與適用膚質，幫你選對冬季乳霜。',
     },
+    keyTakeaways: {
+      en: [
+        'Use AESTURA Atobarrier365 Cream (80 mL) as your everyday ceramide moisturizer and carry it straight onto the plane under the 100 mL cabin liquid cap.',
+        'Save La Roche-Posay Cicaplast Baume B5+ (100 mL) for evening windburn or flaky-patch recovery over compromised skin rather than heavy morning T-zone wear.',
+        'Pair Kiehl’s Ultra Facial Cream during dry Seoul mornings under sunscreen and makeup, checking Lotte Duty Free 50 mL or 125 mL twin jars to cut unit cost.',
+        'Compare Olive Young award refill bundles against Lotte Duty Free USD duo boxes on total milliliters rather than counting free bonus sample tubes.',
+      ],
+      ja: [
+        '毎日のセラミド保湿にはエストラ アトバリア365（80mL）が最適で、100mL以下のため機内持ち込み用にもそのまま入れられる。',
+        'ラ ロッシュ ポゼ B5+（100mL）は朝のTゾーン全体ではなく、夜の赤みや皮むけ部位への集中保護バームとして使うのが快適。',
+        'キールズ クリーム UFCは朝のメイク前用として使い、免税店の50mLや125mLデュオセットと街中の価格を比べて選ぶ。',
+        'オリーブヤングの限定企画セットと免税店デュオは、おまけの試供品ではなく現品＋リフィルの総mL単価で比較する。',
+      ],
+      'zh-CN': [
+        '日常神经酰胺长效维稳首选 AESTURA 365（80mL 软管），刚好符合 100mL 以内随身登机规定，可直接带进干燥机舱补涂。',
+        '理肤泉 B5+（100mL）更适合夜间在两颊泛红或脱皮处局部厚敷急救，早晨避开 T 区大面积揉搓以免防晒搓泥。',
+        '白天化妆前优先选用吸收快的科颜氏高保湿霜，在乐天免税店对比 50mL 或 125mL 双罐装通常比单罐更具单价优势。',
+        '将 Olive Young 企划套盒与免税店双支装按正装总毫升数折算对比，避免只看赠品小样数量做决定。',
+      ],
+      'zh-TW': [
+        '日常神經醯胺穩膚首選 AESTURA 365 每日保濕霜（80mL 軟管），低於 100mL 限制可直接帶上飛機對抗機艙乾燥。',
+        '理膚泉 B5+（100mL）封閉修復力高，留到夜間局部厚敷於泛紅或乾燥起屑處最服貼，避免白天大面積塗抹造成搓泥。',
+        '白天妝前保濕搭配吸收迅速的契爾氏冰河醣蛋白霜，於樂天免稅店比對 50mL 與 125mL 雙入組往往能大幅壓低每毫升成本。',
+        '跨通路比較時請將 Olive Young 獲獎禮盒與免稅店雙入組依正貨加補充蕊總容量精算，不盲看試用包贈品數量。',
+      ],
+    },
+    comparisonTable: {
+      heading: {
+        en: 'Korea Winter Barrier Creams Comparison (Textures, Actives & Carry-On Rules)',
+        ja: '韓国冬用バリアクリーム徹底比較（成分・質感・機内持ち込み可否）',
+        'zh-CN': '韩国冬季热门修护面霜横评表（核心成分、妆效与登机限制）',
+        'zh-TW': '韓國冬季熱銷修護乳霜比較表（核心成分、妝效與登機限制）',
+      },
+      columns: {
+        en: ['Barrier Cream', 'Core Actives', 'Texture & Makeup Layering', 'Best Skin State', 'Best Channel & Carry-On Note'],
+        ja: ['製品名・容量', '注目成分', '質感とメイク相性', 'おすすめの肌状態', '買い方と機内ルール'],
+        'zh-CN': ['产品 / 常见规格', '核心修护成分', '肤感与上妆服帖度', '最佳适用肤况', '渠道与随身携带提示'],
+        'zh-TW': ['產品 / 常見規格', '核心修護成分', '質地與妝前表現', '最佳適用膚況', '採購通路與登機提示'],
+      },
+      rows: {
+        en: [
+          ['AESTURA Atobarrier365 Cream (80 mL)', 'Ceramide, cholesterol, fatty acid capsules', 'Soft satin balm; layers cleanly under SPF', 'Daily dry or sensitive combination barrier care', 'Lotte Duty Free duo; 80 mL fits cabin 1 L zip bag'],
+          ['La Roche-Posay Cicaplast B5+ (100 mL)', '5% panthenol, madecassoside, Tribioma', 'Thick protective ointment; spot-use at night', 'Windburn, retinoid flaking, red cheeks', 'Lotte Duty Free twin pack; 100 mL fits cabin bag cleanly'],
+          ['Kiehl’s Ultra Facial Cream (50 / 125 mL)', 'Glacial glycoprotein, olive squalane', 'Whipped fast-absorbing lotion cream; no pilling', 'Dehydrated morning skin under cushions', 'Lotte Duty Free airside pickup (50 mL cabin / 125 mL airside)'],
+          ['Illiyoon Ceramide Ato Cream (200 mL)', 'Encapsulated ceramides, ginseng water', 'Cushioning everyday body & face cream', 'Full-family dry winter budget barrier care', 'Olive Young street stores; 200 mL must go in checked bag'],
+        ],
+        ja: [
+          ['エストラ アトバリア365（80mL）', 'セラミド・コレステロール・脂肪酸', '体温で溶けメイク前もヨレにくい', '通年の乾燥・インナードライ肌', 'ロッテ免税店2本組／80mLで機内持込可'],
+          ['ラ ロッシュ ポゼ B5+（100mL）', 'パンテノール5%・マデカッソシド', '濃厚な保護膜・夜のスポット使用推奨', '冷風による赤み・レチノール皮むけ', '免税店ツイン／100mLちょうどで機内可'],
+          ['キールズ クリーム UFC（50/125mL）', 'スクワラン・氷河性糖タンパク', '軽やかな水分感・下地と喧嘩しにくい', '朝のメイク崩れ防止・混合肌', '免税店受取が快適（125mLは出国後受取）'],
+          ['イリユン セラミド アト（200mL）', 'セラミドカプセル・高麗人参水', '全身にも使える優しいしっとり感', '家族用・コスパ重視の冬保湿', 'オリーブヤング等／200mLは受託手荷物必須'],
+        ],
+        'zh-CN': [
+          ['AESTURA 365 修护霜 (80mL)', '三重模拟皮脂微囊（神经酰胺/胆固醇/脂肪酸）', '半哑光融肤微膜，妆前极少搓泥', '干敏肌日常维稳与外油内干混合肌', '乐天免税双支装更省；80mL 可随身登机'],
+          ['理肤泉 B5+ 全面修护霜 (100mL)', '5% 泛醇、羟基积雪草苷、益生元', '厚润封闭防护膜，夜间点涂按压', '冬风冻伤泛红、刷酸蜕皮急救', '免税双支装优惠大；刚好符合 100mL 登机线'],
+          ['科颜氏 高保湿霜 (50/125mL)', '冰川保护蛋白、角鲨烷', '鲜奶油般迅速吸收，防晒不打架', '晨间赶时间快速妆前水润打底', '免税店提货最省重量（125mL 仅限托运或机上提）'],
+          ['一理润 神经酰胺保湿霜 (200mL)', '植物胶囊神经酰胺、人参水精华', '温和延展易推开，脸部身体通用', '全家冬季日常大碗性价比屏障护理', 'Olive Young 线下多见；200mL 须放入托运'],
+        ],
+        'zh-TW': [
+          ['AESTURA 365 每日保濕霜 (80mL)', '模擬皮脂微囊（神經醯胺／膽固醇／脂肪酸）', '絲滑緞面成膜，白天搭氣墊不搓泥', '乾敏肌全年穩膚與混油冬日主霜', '樂天免稅雙入最划算；80mL 可進機艙'],
+          ['理膚泉 B5+ 全面修復霜 (100mL)', '5% 維他命原 B5、積雪草苷、益生元', '濃潤修護封膜，睡前局部按壓厚敷', '冷風刺痛泛紅、煥膚期起屑救急', '免稅雙入單價優；恰好壓在 100mL 登機規範內'],
+          ['契爾氏 冰河醣蛋白霜 (50/125mL)', '冰河醣蛋白、橄欖角鯊烷', '水感輕乳霜速吸收，最襯底妝防曬', '乾燥早晨妝前打底與混偏油肌', '免稅店機場取貨最省力（125mL 不佔託運重）'],
+          ['Illiyoon 溫和神經醯胺霜 (200mL)', '專利神經醯胺微囊、人參萃取', '柔和不黏膩，臉部身體一瓶搞定', '全家共用的高 CP 值冬季大容量保濕', 'Olive Young 等門市；200mL 須放託運'],
+        ],
+      },
+    },
     sections: {
       en: [
         {
-          heading: '1. AESTURA Atobarrier365 Cream: Derma-Grade Ceramide Capsules',
-          body: 'Originally developed for Korean dermatology clinics, AESTURA uses visible lipid capsules packed with ceramides, cholesterol, and fatty acids that melt on contact with body warmth. It delivers long-lasting hydration without suffocating pores, making it the top everyday barrier cream for combination-to-dry skin in cold Seoul winters.',
+          heading: '1. AESTURA Atobarrier365 Cream: Clinical Ceramides in Skin-Identical Ratios',
+          body: 'Originally formulated exclusively for Korean dermatology clinics before crossing over into mainstream Olive Young and Lotte Duty Free bestseller charts, AESTURA Atobarrier365 Cream (80 mL) centers on patented visible lipid capsules suspended inside a calm, fragrance-free emulsion. Rather than overloading skin with heavy petroleum waxes, each micro-capsule combines ceramides, cholesterol, and free fatty acids in ratios calibrated to mimic the human stratum corneum, melting smoothly on fingertip warmth. That balanced lipid film delivers multi-hour relief for combination, sensitized, and dry-winter skin without suffocating pores along the nose or chin—making AESTURA the easiest all-weather daily barrier moisturizer to recommend first.',
         },
         {
-          heading: '2. La Roche-Posay Cicaplast Baume B5+: SOS Redness Relief',
-          body: 'With 5% panthenol and madecassoside, Cicaplast B5+ is thicker and richer than AESTURA, acting almost like a protective balm over flaky patches, windburned cheeks, or retinoid irritation. Many travelers use it as an overnight spot mask on dry areas rather than applying a heavy layer all over the T-zone.',
+          heading: '2. La Roche-Posay Cicaplast Baume B5+: Targeted SOS Recovery Balm',
+          body: 'With 5% panthenol, madecassoside, zinc gluconate, and a prebiotic Tribioma complex, La Roche-Posay Cicaplast Baume B5+ (100 mL) works in a completely different weight class from AESTURA. Its dense balm texture builds a semi-occlusive shield over windburned cheeks, chafed nostrils, compromised barrier patches after retinoid nights, or raw cold irritation experienced outdoors in Seoul between December and February. Because high-occlusivity balms naturally sit thicker over sebum-heavy zones, oily-combination skin travelers usually get the cleanest results by reserving B5+ as an overnight spot compress strictly on dry perimeter zones rather than smoothing a heavy blanket over the forehead before morning sunscreen.',
         },
         {
-          heading: '3. Kiehl’s Ultra Facial Cream vs. Korean Options',
-          body: 'Kiehl’s Ultra Facial Cream remains a duty-free bestseller in Korea thanks to its whipped, fast-absorbing squalane texture that layers effortlessly under sunscreen and cushion foundation. If you prefer a featherlight morning moisturizer, pair Kiehl’s during the day with AESTURA or Cicaplast at night.',
+          heading: '3. Kiehl’s Ultra Facial Cream vs. Illiyoon: Comparing Weightless AM Hydration & Budget Value',
+          body: 'While AESTURA and Cicaplast dominate recovery routines, two adjacent favorites regularly sit alongside them in Korean ranking snapshots: Kiehl’s Ultra Facial Cream (50 mL or 125 mL) and Illiyoon Ceramide Ato Concentrate Cream (200 mL). Kiehl’s pairs glacial glycoprotein with olive-derived squalane in a whipped water-retaining cream that sinks cleanly inside two minutes, ensuring liquid sunscreens and BB cushions glide smoothly without pilling on rushed sightseeing mornings. Illiyoon—made under the same Korean parent conglomerate as AESTURA—packs encapsulated ceramides into generous 200 mL family tubes at low KRW shelf prices, serving cold-weather travelers who want a single affordable barrier lotion for face, neck, and wind-chapped hands.',
         },
         {
-          heading: '4. Texture & Finish Comparison Under Makeup',
-          body: 'Because AESTURA melts cleanly into a soft-satin finish, it rarely pills under silicone primers or cushion puffs. Cicaplast B5+, by contrast, leaves a slight white protective sheen if rubbed too fast, so warm a pea-sized dab between your fingertips before pressing it gently onto irritated skin only in the evening.',
+          heading: '4. Texture Test Under Korean Sunscreen and Cushion Foundation',
+          body: 'Barrier creams fail most often not from poor hydration, but because incompatible silicones or waxes pill into gray eraser crumbs the moment you press a cushion puff or liquid SPF across your cheeks. AESTURA melts into a soft-satin seal within three minutes and pairs seamlessly with both chemical Korean sun fluids and MISSHA M Perfect Cover BB Cream RX. Kiehl’s disappears fastest of all three hero moisturizers, making it safest when you have zero waiting time before applying makeup. By contrast, Cicaplast B5+ leaves a temporary white mineral-soothing veil if rubbed briskly; warm a pea-sized dab between clean fingertips first, press gently only where skin is flaking, and let it settle five full minutes before daytime SPF.',
         },
         {
-          heading: '5. Quick Decision Rule Based on Skin Condition',
-          body: 'Choose AESTURA Atobarrier365 Cream if you want one reliable daily barrier moisturizer from autumn through spring. Pick Cicaplast B5+ as a targeted SOS ointment when your barrier is actively stinging, flaking, or recovering from cold winds. Grab Kiehl’s Ultra Facial Cream if lightweight daytime comfort under makeup is your top priority.',
+          heading: '5. The AM/PM Winter Split Routine for Flights and Freezing Seoul Walks',
+          body: 'Traveling across pressurized aircraft cabins (often below 20% humidity) into Seoul winter winds puts far more stress on skin barriers than everyday home climates. Split your barrier routine by time of day rather than relying on one heavy jar morning and night: apply one quick layer of hydrating toner plus Kiehl’s Ultra Facial Cream or a thin AESTURA coat every morning before chemical sunscreen so makeup stays breathable indoors across heated cafes and subway cars. At night—and especially on flight-day evenings—apply calming essence followed by a generous coat of AESTURA across the full face, sealing visibly reddened cheeks or peeled corners around the nose with a thin dab of Cicaplast B5+.',
+        },
+        {
+          heading: '6. Duty-Free Twin Packs vs. Olive Young Award Sets: Per-Milliliter Value',
+          body: 'All three hero creams frequently appear in deep Lotte Duty Free promotional bundles alongside seasonal Olive Young award boxes, so verify net volume carefully before tapping checkout. On Lotte Duty Free online, twin 80 mL AESTURA tubes, twin 100 mL Cicaplast tubes, and jumbo 125 mL Kiehl’s duo jars routinely drop unit prices sharply via USD duty-free rates plus flight-linked coupon deductions—all delivered past immigration without adding weight to hotel suitcases. Meanwhile, Olive Young quarterly sales occasionally bundle one 80 mL AESTURA tube with an extra 30–80 mL refill plus passport instant tax deduction on 15,000+ KRW receipts. Compare total full-product milliliters rather than miniature giveaway cartons.',
+        },
+        {
+          heading: '7. Carry-On 100 mL Limits and Quick Skin-State Selector',
+          body: 'One hidden logistical win sets AESTURA and Cicaplast apart at Incheon airport screening: AESTURA’s standard 80 mL squeeze tube and Cicaplast’s 100 mL tube both sit inside international 100 mL (3.4 oz) carry-on liquid thresholds, letting light-packing travelers keep an unopened barrier shield right inside their 1-liter cabin zip bag (whereas 125 mL Kiehl’s jars and 200 mL Illiyoon tubs must go in checked bags or airside duty-free pickup). Pick AESTURA Atobarrier365 Cream as your single all-rounder daily moisturizer; add Cicaplast Baume B5+ as an emergency night balm for stinging winter windburn; and choose Kiehl’s Ultra Facial Cream if ultra-fast daytime makeup prep sits at the top of your checklist.',
+        },
+        {
+          heading: '8. Lotion vs. Cream vs. Hydrogel: Pairing Barrier Creams With Travel Toners',
+          body: 'Even the richest ceramide moisturizer underperforms if applied over bone-dry, stripped skin after an overnight flight. Before sealing your face with AESTURA Atobarrier365 Cream or Cicaplast B5+, flood dehydrated skin with one alcohol-free hydrating layer—such as low-molecular hyaluronic serum, Ganghwa Artemisia essence, or a chilled collagen hydrogel sheet mask—so moisture locks underneath the lipid barrier rather than sitting passively on top. If you wear active retinoids or exfoliating toner pads during winter trips, alternate treatment nights with simple soothing barrier-only nights using lukewarm water rinsing and ceramide cream alone to keep stinging or redness from compounding before departure.',
+        },
+        {
+          heading: '9. Swatching Safely at Seoul Counters Without Irritating Sensitive Skin',
+          body: 'When testing barrier creams inside heated Olive Young or Lotte counters, smear all three textures onto the inside of your clean wrist rather than testing unfamiliar counter jars straight onto flushed cheeks. Check after five minutes for lingering tackiness, shine, or fragrance sensitivity—remembering that true barrier repair formulas should calm tightness rapidly without tight waxiness or heavy perfume.',
         },
       ],
       ja: [
         {
-          heading: '1. エストラ アトバリア365 クリーム：毎日使えるセラミドカプセル',
-          body: '韓国の皮膚科ケア発想から生まれたエストラ（80ml）は、セラミド・コレステロール・脂肪酸をバランス良く配合した目に見える高密度保湿カプセルが体温でとろける設計です。オリーブヤングの定番1位常連でありながらロッテ免税店では2本組デュオが割安に買えるのも魅力。重すぎず肌にぴたっと密着してうるおいを長時間キープできるため、乾燥肌だけでなく混合肌の冬用デイリークリームとしても高く評価されています。さらに無香料・低刺激処方でチューブタイプのため衛生的かつ旅行時のポーチにも収まりやすく、初めての韓国保湿クリームとしても選ばれています。塗った直後から肌のキメがふっくら整う感覚があり、冬の機内持ち込み用にも適した80mlサイズです。',
+          heading: '1. エストラ アトバリア365 クリーム：毎日使える皮膚科発セラミド保湿',
+          body: '韓国の皮膚科ケア発想から生まれたエストラ（80mL）は、人間の皮脂構成に近いセラミド・コレステロール・脂肪酸を配合した目に見える保湿カプセルが体温でとろける設計です。重すぎるワックス膜を作らず、乾燥肌はもちろんインナードライの混合肌にも通年で使いやすく、メイク前にもモロモロが出にくい万能なデイリーバリアクリームとして圧倒的な支持を得ています。',
         },
         {
-          heading: '2. ラ ロッシュ ポゼ シカプラスト バーム B5+：レスキュー用濃厚バーム',
-          body: 'パンテノール5%とマデカッソシド、独自成分トリビオマを高配合したB5+（100ml）は、エストラよりもこっくりとした保護膜を作るテクスチャーが特徴です。ソウルの厳しい冷風による頬の赤みや、レチノール・ピーリング使用後の皮むけ部分を集中保護する夜のレスキュークリームとして非常に優秀で、Tゾーンを避けて乾燥が気になる箇所にだけ部分使いするとベタつきを抑えながらしっかり鎮静できます。100mlの大容量チューブは免税店のツインパックでまとめ買いすると1本あたりの価格が大きく下がり、家族でシェアする常備薬的な一本としても人気です。さらに子どもから大人まで使いやすい低刺激設計なので、冬場の乾燥によるかゆみ対策にも重宝します。',
+          heading: '2. ラ ロッシュ ポゼ シカプラスト バーム B5+：夜の集中SOS保護バーム',
+          body: 'パンテノール5%とマデカッソシド、独自複合成分トリビオマを高配合したB5+（100mL）は、エストラよりもこっくりとした保護膜を形成するのが特徴です。ソウルの厳しい冷風による頬の赤みや、レチノール・ピーリング使用後の皮むけ箇所を保護する夜のレスキューケアとして優秀で、Tゾーンを避けて乾燥部位に部分使いすると心地よく使えます。',
         },
         {
-          heading: '3. キールズ クリーム UFC との使い分けテクニック',
-          body: 'ロッテ免税店で根強い人気を誇るキールズ クリーム UFC（50ml・125ml大容量デュオ）は、氷河由来の糖タンパクとスクワラン配合のみずみずしいホイップ質感で、朝のメイク前でもヨレにくいのが最大の強みです。日中の日焼け止めやクッションファンデーションの前には軽やかなキールズ、夜のバリア補修にはエストラやB5+と朝晩で役割を分けると、真冬の乾燥とメイク崩れを同時に防げます。特に暖房が効いた室内と氷点下の屋外を行き来する冬旅では、朝にキールズで水分を補給し夜にセラミド系で蓋をする二段構えが快適です。ジャー容器が重いため、旅行の荷物を減らしたい時は50mlサイズか免税店の空港受け取りを活用するのが賢明です。',
+          heading: '3. キールズ クリーム UFC & イリユンとの使い分けポイント',
+          body: '免税店定番のキールズ クリーム UFC（50mL・125mL）はスクワラン配合のみずみずしい質感で塗布後すぐ日焼け止めやクッションファンデへ移れるため、忙しい朝の時短保湿に強みを発揮します。またエストラと同グループ発のイリユン セラミド アト クリーム（200mL）は、顔にも体にも惜しみなく使える大容量と手頃な価格でファミリー層から根強い人気を誇ります。',
         },
         {
-          heading: '4. テクスチャーとメイク前の馴染みやすさ比較',
-          body: 'エストラは肌に伸ばすとカプセルが溶けてセミマット〜自然なツヤの中間に馴染むため、シリコン系プライマーやクッションパフと重ねてもモロモロ（カス）が出にくいのが長所です。一方B5+は密閉力が高く、急いで擦り込むと白残りしやすい性質があるため、朝ではなく夜のスキンケアの最後にパール1〜2粒分を手のひらで温めてから、赤みの気になる部分に優しくハンドプレスで密着させるのがコツです。もし乾燥がひどい日にB5+を朝使いたい場合は、極少量を乾燥部位だけに馴染ませて5分ほど置いてから下地を塗るとヨレにくくなります。キールズは塗布後1〜2分で表面がさらっと落ち着くため、忙しい朝でもすぐ日焼け止めに進めるのが強みです。',
+          heading: '4. 日焼け止め・ファンデ前の馴染みやすさと白浮き防止テク',
+          body: '保湿クリームの失敗で多いのが日焼け止めやクッションパフとの摩擦によるモロモロ（カス）発生です。エストラは3分ほどでセミマットな保湿膜へ落ち着くためBBクリームRXとも相性抜群。B5+は密閉力が高く擦ると白残りしやすいため、朝は控えめにするか夜の最後にパール粒分を手のひらで温めてからハンドプレスで優しく押さえるのが綺麗に使うコツです。',
         },
         {
-          heading: '5. 今の肌状態に合わせた選び方まとめ',
-          body: '秋〜春先まで朝晩問わず毎日使える万能なセラミド保湿クリームを1本選ぶなら「エストラ アトバリア365」、冷風や乾燥でヒリつき・皮むけが出ている緊急時の集中ケアには「シカプラスト B5+」、朝のメイクノリと軽い水分感を最優先するなら「キールズ クリーム UFC」を選ぶと失敗がありません。旅行中は免税店のデュオセットで夜用と朝用をまとめ買いしておくのも賢い選択です。自分の肌質が季節によって揺らぎやすい方は、普段使いのエストラに加えてレスキュー用のB5+を1本常備しておくと安心です。迷ったらまずはオリーブヤングの店頭テスターで手の甲に3種類を並べて伸ばし、5分後のベタつき具合や香りの有無を比べてみるのもおすすめで、肌馴染みの違いが一目で分かります。',
+          heading: '5. 乾燥機内と真冬のソウルを乗り切る朝晩スイッチ習慣',
+          body: '機内の湿度20%前後の環境と暖房の効いた屋内・氷点下の屋外を行き来する冬旅では、朝と夜で重さを分けるのが快適です。朝は化粧水後にキールズまたは薄めのエストラで軽く水分を閉じ込め日焼け止めのヨレを防ぎ、夜やフライト日はエストラを顔全体に重ねたうえ、刺激を感じる小鼻や頬にB5+をポイント重ねして睡眠中に立て直します。',
+        },
+        {
+          heading: '6. ロッテ免税店デュオ vs オリーブヤング限定セットの単価比較',
+          body: 'エストラ80mL 2本組やB5+ 100mLツイン、キールズ125mLデュオは、ロッテ免税店のUSD建て会員割引＋クーポンで1本あたり単価が大きく下がり出国後受取で荷物にもなりません。一方オリーブヤングのアワード限定箱（本品＋追加リフィル付き）＋即時免税も非常に強いため、付属の紙箱試供品ではなく現品の総容量で比較して選びましょう。',
+        },
+        {
+          heading: '7. 空港100mLルールと肌状態別・迷わない1行セレクト基準',
+          body: 'エストラ（80mL）とB5+（100mL）はいずれもチューブ記載容量が100mL以下のため、1L透明袋に入れれば機内持ち込み用にもそのまま携行できます（125mLキールズと200mLイリユンは受託手荷物か空港免税受取へ）。通年の日常セラミド保湿には「エストラ」、赤み・皮むけの夜用応急保護には「B5+」、朝のメイク前快適さ最優先なら「キールズ」を選べば間違いありません。',
         },
       ],
       'zh-CN': [
         {
-          heading: '1. AESTURA 365 舒缓保湿霜：韩系院线级神经酰胺修护',
-          body: '源自韩国皮肤科医院渠道的 AESTURA（80ml）最大的特色，就是乳霜中肉眼可见的高浓度脂质微囊，上脸接触体温后一抹即化，能精准补充接近人体皮脂结构的神经酰胺、胆固醇与脂肪酸。它在 Olive Young 单支售价约 3 万韩元出头，而在乐天免税店买双支装更划算；保湿续航极佳却不闷痘搓泥，无论干皮还是外油内干混合肌都能当作秋冬主力面霜早晚使用。加上无香精、低刺激的软管包装设计既卫生又方便塞进随身行李，是许多游客初试韩系修护霜的首选；而且 80ml 软管容量刚好低于 100ml 随身登机液体限制，带去长途飞行机舱内随时补涂保湿也非常方便，涂抹后皮肤立刻显得细腻柔软有弹性，长效锁水可达一整天。',
+          heading: '1. AESTURA 365 修护霜：贴近人体皮脂比例的院线级神经酰胺',
+          body: '出身韩国皮肤科医院体系的 AESTURA 365 舒缓保湿霜（80mL）以肉眼可见的三重脂质微囊闻名，将神经酰胺、胆固醇与脂肪酸按温和比例融入无香精乳液基底中，轻推即随体温融化吸收。保湿续航力足以应对零下冬风，同时却不闷痘堵毛孔，是干皮、敏弱肌乃至外油内干混合肌一年四季都能安心盲入的主力屏障面霜。',
         },
         {
-          heading: '2. 理肤泉 B5+ 全面修护霜：泛红蜕皮的厚敷急救膏',
-          body: '升级版 B5+（100ml）含有 5% 高浓度泛醇、羟基积雪草苷以及复合益生元精粹，膏体明显比 AESTURA 更厚实丰润，涂抹后会在脆弱表皮形成一层温和的封闭保护膜。遇到首尔冬季干冷大风吹到两颊泛红刺痛，或者刷酸、做完医美项目后局部起皮时，非常适合当作夜间急救修护膏局部厚敷，油性肌建议避开出油较多的 T 区点涂即可。100ml 大支装在免税店买双支组合单价折合相当优惠，很适合作为家庭常备修护膏一起囤货；配方温和到连儿童干燥泛红或冬季手肘起皮都能安心涂抹，出差旅行带一支能解决多种皮肤小状况，堪称秋冬洗漱包里的定心丸，敷完一觉醒来泛红就会退去大半，修复力十分可靠，家里常备两支才安心。',
+          heading: '2. 理肤泉 B5+ 全面修护霜：泛红蜕皮时的封闭急救厚敷膏',
+          body: '含有 5% 高浓度泛醇、羟基积雪草苷与益生元精粹的理肤泉 B5+（100mL）质感明显更浓稠厚实，专为表皮受刺激时提供封闭防护。面对首尔干冷寒风吹红的两颊、刷酸或光电术后局部脱皮，非常建议留作夜间护肤最后一步在患处点涂按压厚敷，偏油 T 区避开点涂即可防止次日闷出粉刺。',
         },
         {
-          heading: '3. 科颜氏高保湿面霜的早晚搭配策略',
-          body: '科颜氏高保湿面霜在韩国免税店同样常年位居销量前列，125ml 大罐双支装性价比非常突出。它依靠冰川保护蛋白与角鲨烷带来如绵密鲜奶油般的清爽水润肤感，吸收速度极快，白天后续叠加化学防晒和气垫粉底完全不打架搓泥。预算充足时可以用科颜氏负责晨间妆前轻盈保湿，晚上换用 AESTURA 或 B5+ 集中修护皮肤屏障。尤其是冬天频繁进出暖气房与零下室外时，这种“早补水、晚锁水”的搭配比单靠一瓶厚面霜更舒适透气；不过由于 125ml 玻璃大罐自重较沉，建议直接选机场免税提货省得占行李箱重量，日常也可以顺手买一瓶 50ml 轻便装随身携带，方便随时补充水分，四季都能稳定派上用场，全家共用也很合适，送礼也很体面大方，实用度极高。',
+          heading: '3. 科颜氏高保湿霜 & 一理润（Illiyoon）的差异化分工',
+          body: '除了双雄之外，韩国免税店常青冠军科颜氏高保湿霜（50/125mL）依靠冰川保护蛋白与角鲨烷带来迅速渗入感，晨间护肤后无需漫长等待即可直接涂防晒上气垫，完全不打架搓泥。而同属韩国大厂的一理润神经酰胺修护霜（200mL）则凭借大碗容量与亲民定价，成为全家脸部与身体共用的秋冬高性价比备选。',
         },
         {
-          heading: '4. 上妆服帖度与肤感细节横评',
-          body: 'AESTURA 的脂质微囊融化后会呈柔软的半哑光水润膜感，很少与硅感妆前乳或粉扑产生搓泥现象；相比之下，理肤泉 B5+ 封闭性强且富含氧化锌等舒缓成分，如果白天直接大面积揉搓上脸容易泛白卡粉，因此更推荐放到晚间护肤最后一步，先挤黄豆大小在指腹温热乳化，再轻轻按压在干燥泛红部位。如果极端干燥的日子白天也想用 B5+，建议只取米粒大小按压在起皮处并等待五分钟吸收后再上防晒。而科颜氏通常涂完一两分钟表面就会变成清爽微润感，赶时间出门时几乎不需要等待成膜就能直接抹防晒，底妆全天都不易斑驳卡纹，尤其适合需要快速出门的旅行早晨，上镜服帖度明显提升，补妆也更服帖自然不易浮粉，拍照效果更好，上妆体验非常省心又持久。',
+          heading: '4. 妆前服帖度实测：避开防晒与气垫搓泥的关键手法',
+          body: '很多旅客以为面霜搓泥是因为保湿度不够，实际上往往是高封闭成分遇到粉扑摩擦所致。AESTURA 微囊融化后呈清爽半哑光膜感，搭配 MISSHA 大红 BB 霜或水感防晒很少搓泥；而理肤泉 B5+ 含有一定比例氧化锌防护颗粒，白天大面积反复揉搓易泛白起泥，务必先在指腹乳化温热后再极少量按压到干燥脱屑处。',
         },
         {
-          heading: '5. 一句话选品结论：按肤况对号入手',
-          body: '想买一瓶从深秋用到开春、早晚都能稳定使用的全能屏障保湿霜，闭眼入 AESTURA 365 保湿霜最省心；遇到皮肤屏障受损、刺痛脱皮急需夜间厚敷镇静时，备一支理肤泉 B5+ 当急救备品；如果最看重白天快速吸收和妆前轻盈不黏腻的体验，免税店入手科颜氏高保湿面霜双罐装依然是最稳妥的决定。对于换季容易敏感的混合肌来说，日常主力用 AESTURA 搭配一支 B5+ 应急就是最安心的冬季组合；逛街时不妨先在 Olive Young 试抹在手背上感受五分钟后的吸收黏腻度，再决定线上免税下单哪一款，选对质地就能轻松度过干燥冬季，回程也不用再额外买其他乳霜，省钱又省心，预算分配也更合理实用，轻松养出稳定好肤质，秋冬护肤不再踩雷、四季都好用，早晚都能安心维稳。',
+          heading: '5. 应对干燥机舱与首尔寒风的“早轻晚护”分段策略',
+          body: '湿度低于 20% 的长途机舱和室内强暖气、室外寒风的大幅温差最易击穿角质屏障。最舒适的搭配是在白天只拍一层保湿水加吸收迅速的科颜氏（或薄涂一层 AESTURA）打底防晒；到了晚上回酒店及乘机当天，先用艾草或积雪草精华打底，再全脸涂抹 AESTURA，并在鼻翼、苹果肌干燥泛红点加厚一层 B5+ 夜间集中修护。',
+        },
+        {
+          heading: '6. 乐天免税店双支装 vs Olive Young 企划套盒单价对比',
+          body: '这几款热门面霜均是免税店与 Olive Young 大促的常客：在乐天免税店线上下单 80mL AESTURA 双支装、100mL B5+ 双支装或 125mL 科颜氏双罐礼盒，叠加满减券后每毫升单价通常极具优势且出境后轻松提货；而遇到 Olive Young 年度大赏送正装替换管并配合即买即退，也可比对净含量后再择优购买。',
+        },
+        {
+          heading: '7. 随身 100mL 登机上限与一句话按需挑选指南',
+          body: '一项常被忽视的出行细节是：AESTURA 标准 80mL 软管与理肤泉 B5+ 100mL 管装恰好均未超过国际航线 100mL 随身液体单瓶限额，能够放进透明 1L 自封袋直接随身带上飞机应对机舱干燥（125mL 科颜氏与 200mL 一理润须托运或机场免税区提货）。日常全年稳肤选 AESTURA，泛红起皮急救备 B5+，晨间追求快速水润上妆选科颜氏即可精准到位。',
         },
       ],
       'zh-TW': [
         {
-          heading: '1. AESTURA 每日保濕霜：皮膚科等級神經醯胺微囊',
-          body: '出身韓國皮膚科體系的 AESTURA（80ml）主打乳霜中肉眼可見的脂質保濕微囊，接觸膚溫後迅速融化吸收，能溫和補足與肌膚相近的神經醯胺、膽固醇與脂肪酸。在 Olive Young 單條定價約 3 萬韓元出頭，於樂天免稅店買雙入組更實惠；保濕續航力出色卻不易致痘或厚重黏膩，非常適合作為乾肌與混合肌在秋冬季節的日常主力乳霜。加上無香料、低敏的軟管包裝設計既衛生又好帶出國，是許多人入手韓系修護霜的首選；而且 80ml 容量剛好在 100ml 隨身登機液體限制內，長途飛行的乾燥機艙裡也能隨時拿出來補擦保濕，擦完後肌膚馬上呈現飽滿柔嫩的觸感，隔天上妝也更服貼不易卡粉，整天都不容易緊繃。',
+          heading: '1. AESTURA 365 每日保濕霜：貼近皮脂比例的皮膚科神經醯胺微囊',
+          body: '源於韓國專業皮膚科通路的 AESTURA 365 保濕霜（80mL），將神經醯胺、膽固醇與脂肪酸包裹於肉眼可見的脂質微囊中，接觸手溫即化為柔滑緞面保護層。它的潤澤鎖水力足以對付韓國乾冷冬風，卻絲毫不顯黏膩厚悶，無論乾敏肌或外油內乾混合肌都能當作全年主力保濕霜安心使用。',
         },
         {
-          heading: '2. 理膚泉 B5+ 全面修復霜：泛紅脫皮急救厚敷神隊友',
-          body: '蘊含 5% 維他命原 B5、積雪草苷與益生元複合成分的 B5+（100ml），質地明顯比 AESTURA 更加濃潤厚實，塗抹後就像在乾燥受損部位蓋上一層溫和保護膜。旅途中遇到首爾乾冷寒風吹拂導致兩頰泛紅、或局部乾燥脫皮時，睡前局部厚敷能大幅加速穩定修護，偏油肌建議避開容易出油的 T 字部位單點使用即可。100ml 大容量在免稅店購買雙入組換算單價非常划算，很適合當作全家日常常備的急救修護霜；溫和低刺激的配方就連冬季手肘乾裂或換季局部乾癢也能放心塗抹，實用度極高，是秋冬出國必備的安心備品，敷完睡醒就能明顯感覺膚況穩定許多，乾燥緊繃感一掃而空，家裡常備兩條最放心，敏感期也能安心度過，修護效果有感。',
+          heading: '2. 理膚泉 B5+ 全面修復霜：冷風刺痛與脫皮期專屬夜間急救膏',
+          body: '蘊含 5% 維他命原 B5、積雪草苷與益生元的理膚泉 B5+（100mL）屬於濃潤封閉型修復軟膏，專門安撫首爾冬風吹襲後的雙頰泛紅、鼻翼脫皮或煥膚受損期微刺不適。因保護膜封閉性極強，建議留到夜間保養最後步驟於局部乾燥區域輕壓厚敷，偏油 T 字部位避開單點擦拭最不易致痘。',
         },
         {
-          heading: '3. 搭配契爾氏冰河醣蛋白保濕霜的早晚分工法',
-          body: '契爾氏高保濕霜憑藉冰河醣蛋白與角鯊烷的輕盈水潤質地，在韓國免稅店始終名列熱銷前茅，125ml 大容量雙罐組換算單價非常划算。因為它吸收快又不黏膩，白天妝前擦也不易與防曬乳或氣墊底妝打架。建議白天用契爾氏快速打底保濕，夜晚再交給 AESTURA 或 B5+ 進行深層修護，兼顧服貼妝感與穩定膚況。尤其冬季頻繁進出暖氣室內與冷風戶外時，這種早晚分流保養法能同時避免出油脫妝與乾燥緊繃；不過 125ml 雙罐組頗有重量，建議直接在機場免稅領貨最省託運額度，平時出遊也可搭配 50ml 輕巧罐裝方便攜帶，隨時幫雙頰補充水份，一年四季都能穩定派上用場，全家共用也很適合，出差旅行都很方便，完全不佔隨身空間。',
+          heading: '3. 契爾氏冰河醣蛋白保濕霜與 Illiyoon 的互補分工角色',
+          body: '在機場免稅銷售榜上始終名列前茅的契爾氏冰河醣蛋白霜（50/125mL）依靠冰河醣蛋白與橄欖角鯊烷，呈現一擦秒吸收的輕盈水感質地，趕時間出門直接擦防曬或氣墊也不易起屑。同集團平價實惠的 Illiyoon 一理潤神經醯胺霜（200mL）則以家庭號大瓶規格成為臉部與身體共用的冬季高 CP 值護膚後援。',
         },
         {
-          heading: '4. 質地吸收度與後續上妝表現比較',
-          body: 'AESTURA 推開後會轉為柔和不黏膩的緞面觸感，白天搭配防曬或粉撲拍打底妝也不易起屑；理膚泉 B5+ 則因修護封閉性強、膏體偏厚且推開後略帶微白保護層，直接上妝較容易卡粉或泛白，因此建議留到夜間保養最後一步，先取適量於指腹溫熱乳化後輕壓在泛紅乾燥區，吸收效果最好。若寒流來襲白天也想局部救急使用 B5+，只需取米粒大小按壓在脫皮處並等五分鐘吸收即可。至於契爾氏通常塗抹一兩分鐘就會呈現清爽柔嫩觸感，趕著出門化妝時幾乎不必等待成膜就能直接擦防曬，持妝表現更加穩定，特別適合早晨時間緊湊的旅人，整天下來都不易斑駁脫妝，補妝也更加輕鬆服貼又自然，上鏡妝感更持久，拍起照來也更透亮自然、不顯乾紋，早晚都好用。',
+          heading: '4. 妝前防曬與氣墊粉餅實測：零起屑搓泥的塗抹小細節',
+          body: '冬季底妝起屑常源於高封閉乳霜與粉撲摩擦打架。AESTURA 微囊融化後貼膚性極高，早上搭配水感防曬或 MISSHA 完美 BB 霜 RX 表現穩定；契爾氏吸收速度最快，最不易延誤早起化妝節奏；至於 B5+ 若白天急用僅需取米粒大小在指腹推勻溫熱後輕按脫皮點，等待五分鐘完全貼合再進行防曬才不會泛白搓泥。',
         },
         {
-          heading: '5. 依照肌膚需求快速決定入手哪一款',
-          body: '需要一罐從秋天用到春天、早晚都能安心擦的日常神經醯胺修護霜，首選 AESTURA 每日保濕霜最不挑膚質；若是皮膚正在泛紅刺痛或局部脫皮需要急救厚敷，必備理膚泉 B5+；若重視白天上妝前的輕盈水感打底與快速吸收，在免稅店帶走契爾氏冰河醣蛋白保濕霜雙罐組最為適合。對換季容易不穩定的混合肌而言，平常擦 AESTURA 再常備一條 B5+ 應急就是最實用的冬季組合；逛街時也可以先到 Olive Young 試用區把三款並排抹在手背上，觀察五分鐘後的吸收與黏膩度再下決定，挑對質地就能輕鬆養出穩定水光肌，回國後也不用再額外花錢補買其他乳霜，預算配置更聰明，日常保養更省心又有效率，冬季出遊也能維持水潤好膚況，買對一次用到春天，四季備著都安心。',
+          heading: '5. 克服機艙低濕與首爾寒冬的「早輕爽、晚厚護」雙軌公式',
+          body: '穿梭在乾燥機艙、室內暖氣房與零下街道之間，白天與夜晚採分流保濕遠比一整天擦同一罐厚霜更舒服。早晨洗臉後拍完保濕水，薄擦契爾氏或少量 AESTURA 打底就足夠撐起全天妝感；夜間返飯店或搭機當晚，先拍上舒緩精華再用 AESTURA 塗滿全臉，乾燥紅腫處最後再疊點 B5+ 鎖水修護隔天特別柔亮。',
+        },
+        {
+          heading: '6. 樂天免稅店雙入旅組 vs Olive Young 年度組合的容量精算',
+          body: '上述明星乳霜在兩大通路經常祭出大力度特價：於樂天免稅店線上購買 80mL AESTURA 雙條裝、100mL B5+ 雙入或 125mL 契爾氏雙罐，疊加會員券與免稅美元定價後單位成本通常非常亮眼且不佔託運公斤數；逛 Olive Young 若碰上大獎禮盒直接多贈大ml補充條並搭配現場護照退稅，也相當值得按正貨總容量比對搶購。',
+        },
+        {
+          heading: '7. 隨身 100mL 登機規範與依膚況快速挑選一句話總結',
+          body: '許多旅人容易忽略的亮點是：AESTURA 標準 80mL 軟管與理膚泉 B5+ 100mL 條裝剛好都在 100mL 手提液體門檻內，放入 1L 透明夾鏈袋即可直接隨身帶上飛機對抗機艙乾燥（125mL 契爾氏與 200mL Illiyoon 則放託運或過安檢後免稅櫃檯領取）。穩膚日常選 AESTURA、夜間泛紅急救必備 B5+、早晨快速水潤上妝鎖定契爾氏最精準不踩雷。',
         },
       ],
     },

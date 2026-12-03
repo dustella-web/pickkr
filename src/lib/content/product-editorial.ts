@@ -14,10 +14,14 @@ type ProductKind =
 type ChannelCue = 'dutyFreeSale' | 'dutyFree' | 'budgetPick' | 'roadshopSale' | 'standard';
 
 const PRODUCT_KIND_RULES: Array<{ kind: ProductKind; pattern: RegExp }> = [
+  {
+    kind: 'makeup',
+    pattern:
+      /\b(bb|cc|cushion|sun|sunscreen|spf|foundation|concealer|tint|blush|powder|primer|liner|eyeliner|mascara|eyeshadow)\b|glossy\s*eyes|비비|쿠션|선크림|파운데이션|틴트|파우더|라이너|마스카라|아이즈|아이섀도우/i,
+  },
   { kind: 'lipEye', pattern: /\b(lip|eye)\b|립|아이|입술|눈가/i },
   { kind: 'mask', pattern: /\b(mask|pad|pads|patch|patches|sheet)\b|마스크|패드|패치|팩/i },
   { kind: 'cleansing', pattern: /\b(cleans|foam|wash|peel|sponge|puff|brush|scrub|exfoliat)\b|클렌징|폼|스펀지|퍼프|브러시|필링/i },
-  { kind: 'makeup', pattern: /\b(bb|cc|cushion|sun|sunscreen|spf|foundation|concealer|tint|blush|powder|primer)\b|비비|쿠션|선크림|파운데이션|틴트|파우더/i },
   { kind: 'serum', pattern: /\b(serum|essence|ampoule|concentrate|toner|mist|treatment)\b|세럼|에센스|앰플|토너|미스트/i },
   { kind: 'cream', pattern: /\b(cream|balm|lotion|emulsion|moisturizer|gel|ointment)\b|크림|밤|로션|에멀전/i },
   { kind: 'duo', pattern: /\b(duo|set|sets|twin|double|kit|pack|2\+|3\+)\b|듀오|세트|기획|2개/i },
@@ -392,6 +396,32 @@ function formatSizeBadge(sizeToken: string | null, locale: PublicLocale): string
 const PROMO_PREFIX_RE =
   /^(?:\[[^\]]*(?:%|\d+\s*(?:件|개|点)[^\]]*折|\d+折)[^\]]*\]\s*)+/u;
 const INTERNAL_REGION_TAG_RE = /\s*[(\uFF08]CN[)\uFF09]\s*$/i;
+const MULTIBUY_PREFIX_RE = /\[[^\]]*?(\d+)\s*(?:\+|개\s*이상|点以上|件以上)[^\]]*\]/u;
+
+/**
+ * Extracts a localized multi-buy minimum quantity badge (e.g. "2+ Multi-buy") from promo prefixes.
+ */
+export function extractMultiBuyBadge(
+  item: Pick<RankingItem, 'name'>,
+  locale: PublicLocale
+): string | null {
+  const haystack = `${item.name.en ?? ''} ${item.name.ko ?? ''}`;
+  const match = haystack.match(MULTIBUY_PREFIX_RE);
+  if (!match) return null;
+  const count = Number(match[1]);
+  if (!Number.isFinite(count) || count < 2) return null;
+
+  switch (locale) {
+    case 'ja':
+      return `${count}点〜割引`;
+    case 'zh-CN':
+    case 'zh-TW':
+      return `${count}件起享折`;
+    case 'en':
+    default:
+      return `${count}+ Multi-buy`;
+  }
+}
 
 /**
  * Removes store promotional discount prefixes and internal region codes for cleaner display.
@@ -428,4 +458,32 @@ export function getProductEditorialNote(
   const focusNote = ingredient ? INGREDIENT_NOTES[ingredient][locale] : KIND_NOTES[kind][locale];
 
   return `${formatRankAndBrandLead(item, locale)}${sizeBadge} ${focusNote} ${getChannelCueNote(cue, locale, discountPct)}`;
+}
+
+const EDITORIAL_DISCLOSURE: Record<PublicLocale, string> = {
+  en: 'Independent editorial curation — no sponsored ranking placements. Outbound links open official Korean stores directly.',
+  ja: '独立した編集キュレーション（広告による順位操作なし）。外部リンクは韓国公式ストアへ直接遷移します。',
+  'zh-CN': '独立编辑榜单（无品牌付费干预排名），外部链接直达韩国官方商城供比价参考。',
+  'zh-TW': '獨立編輯榜單（無品牌付費干預排名），外部連結直達韓國官方商城供參考比價。',
+};
+
+const INSTORE_KR_LABEL: Record<PublicLocale, string> = {
+  en: 'Show in-store (KR)',
+  ja: '現地店舗提示用 (韓国語)',
+  'zh-CN': '门店出示韩文名',
+  'zh-TW': '門市出示韓文名',
+};
+
+/**
+ * Returns localized independent curation & affiliate-neutral disclosure copy.
+ */
+export function getEditorialDisclosure(locale: PublicLocale): string {
+  return EDITORIAL_DISCLOSURE[locale] ?? EDITORIAL_DISCLOSURE.en;
+}
+
+/**
+ * Returns the localized label introducing a Korean SKU string for in-store shopping.
+ */
+export function getInStoreLabel(locale: PublicLocale): string {
+  return INSTORE_KR_LABEL[locale] ?? INSTORE_KR_LABEL.en;
 }

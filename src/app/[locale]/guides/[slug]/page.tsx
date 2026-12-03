@@ -10,7 +10,7 @@ import {
   getLocalizedCategory,
   getRelatedGuides,
 } from '@/lib/content/guides';
-import { buildBreadcrumbJsonLd, buildPageMetadata, getSiteBaseUrl } from '@/lib/seo/metadata';
+import { buildBreadcrumbJsonLd, buildPageMetadata, formatSeoTitle, getSiteBaseUrl } from '@/lib/seo/metadata';
 import { PublicShell } from '@/components/ranking-view';
 
 export function generateStaticParams() {
@@ -67,7 +67,7 @@ export async function generateMetadata({
   return buildPageMetadata({
     locale,
     subPath: `/guides/${slug}`,
-    title: `${article.title[locale]} | ${t.siteTitle}`,
+    title: formatSeoTitle(article.title[locale], t.siteTitle, 60),
     description: article.summary[locale],
     type: 'article',
     image: getGuideCoverImage(slug),
@@ -106,10 +106,11 @@ export default async function GuideDetailPage({
     author: {
       '@type': 'Organization',
       name: 'PickKR Editorial Team',
-      url: baseUrl,
+      url: `${baseUrl}/${locale}/legal/about`,
     },
     publisher: {
       '@type': 'Organization',
+      '@id': `${baseUrl}/#organization`,
       name: t.siteTitle,
       url: baseUrl,
     },
@@ -136,6 +137,10 @@ export default async function GuideDetailPage({
           <img
             src={coverImage}
             alt={article.title[locale]}
+            width={1200}
+            height={630}
+            decoding="async"
+            fetchPriority="high"
             referrerPolicy="no-referrer"
             className="absolute inset-0 h-full w-full object-cover"
           />
@@ -303,6 +308,10 @@ export default async function GuideDetailPage({
                   <img
                     src={getGuideCoverImage(guide.slug)}
                     alt={guide.title[locale]}
+                    width={1200}
+                    height={630}
+                    loading="lazy"
+                    decoding="async"
                     referrerPolicy="no-referrer"
                     className="absolute inset-0 h-full w-full object-cover"
                   />

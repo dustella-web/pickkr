@@ -9,6 +9,7 @@ import { getExchangeRates } from '@/lib/i18n/exchange-rates';
 import {
   buildCrossChannelPool,
   extractTopDeals,
+  serializeCrossChannelItems,
 } from '@/lib/content/cross-channel-insights';
 import {
   buildFaqJsonLd,
@@ -27,7 +28,7 @@ import {
 } from '@/lib/content/channel-editorial';
 import { RANKING_SOURCES_LABEL, RANKING_SOURCES_SECTION } from '@/lib/content/legal-pages';
 import { cleanDisplayProductName } from '@/lib/content/product-editorial';
-import { buildPageMetadata, buildProductImageAlt, getSiteBaseUrl } from '@/lib/seo/metadata';
+import { buildOrganizationJsonLd, buildPageMetadata, buildProductImageAlt, getSiteBaseUrl } from '@/lib/seo/metadata';
 import { BrandLogo } from '@/components/brand-logo';
 import { ProductImage } from '@/components/product-image';
 import { PublicShell, RankingGrid } from '@/components/ranking-view';
@@ -53,7 +54,7 @@ export async function generateMetadata({
     locale,
     subPath: '',
     title: `${t.siteTitle} | ${t.siteSubtitle}`,
-    description: t.siteSubtitle,
+    description: t.homeMetaDescription,
   });
 }
 
@@ -83,24 +84,37 @@ export default async function LocaleHomePage({
     channel,
     items: snapshot?.items.slice(0, 20) ?? [],
   }));
-  const crossChannelPool = buildCrossChannelPool(channelInputs);
-  const topDeals = extractTopDeals(channelInputs, 4);
+  const crossChannelPool = serializeCrossChannelItems(
+    buildCrossChannelPool(channelInputs),
+    locale
+  );
+  const topDeals = serializeCrossChannelItems(extractTopDeals(channelInputs, 4), locale);
   const comparison = getChannelComparisonData(locale);
   const faqItems = getTravelerFaqItems(locale);
   const faqHeading = getFaqSectionHeading(locale);
   const faqJsonLd = buildFaqJsonLd(locale);
 
+  const baseUrl = getSiteBaseUrl();
+  const organizationJsonLd = buildOrganizationJsonLd();
   const websiteJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
+    '@id': `${baseUrl}/#website`,
     name: t.siteTitle,
     description: t.siteSubtitle,
-    url: `${getSiteBaseUrl()}/${locale}`,
+    url: `${baseUrl}/${locale}`,
     inLanguage: locale,
+    publisher: {
+      '@id': `${baseUrl}/#organization`,
+    },
   };
 
   return (
     <PublicShell locale={locale}>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
+      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd) }}
@@ -140,7 +154,7 @@ export default async function LocaleHomePage({
               <div className="rounded-[24px] border border-[#dee3e9] bg-white p-5">
                 <h2 className="text-xs font-bold text-[#5d6c7b]">{t.heroHighlightTitle}</h2>
                 <div className="mt-3 divide-y divide-[#dee3e9]">
-                  {snapshots.map(({ channel, snapshot }) => {
+                  {snapshots.map(({ channel, snapshot }, idx) => {
                     const topItem = snapshot?.items?.[0];
                     if (!topItem) return null;
                     const itemBrand = topItem.brand[locale]?.trim() || topItem.brand.ko;
@@ -157,6 +171,9 @@ export default async function LocaleHomePage({
                             alt={buildProductImageAlt(itemBrand, itemName)}
                             fallbackLabel={itemBrand}
                             loading="eager"
+                            fetchPriority={idx === 0 ? 'high' : undefined}
+                            width={56}
+                            height={56}
                           />
                         </div>
                         <div className="min-w-0 flex-1">
@@ -231,6 +248,7 @@ export default async function LocaleHomePage({
                 variant="compact"
                 exchangeRates={exchangeRates}
                 exchangeUpdatedAt={exchangeSnapshot.updatedAt}
+                channelId={channel}
               />
             ) : (
               <div className="rounded-[24px] border border-dashed border-[#ced0d4] bg-white p-10 text-center text-sm text-[#8595a4]">
@@ -267,6 +285,10 @@ export default async function LocaleHomePage({
                   <img
                     src={getGuideCoverImage(article.slug)}
                     alt={article.title[locale]}
+                    width={1200}
+                    height={630}
+                    loading="lazy"
+                    decoding="async"
                     referrerPolicy="no-referrer"
                     className="absolute inset-0 h-full w-full object-cover"
                   />
@@ -331,12 +353,16 @@ export default async function LocaleHomePage({
                 {comparison.rows.map((row) => (
                   <tr key={row.channel} className="align-top">
                     <td className="py-4 pr-4 font-bold text-[#0a1317]">
-                      <Link
-                        href={`/${locale}/channel/${row.channel}`}
-                        className="text-[#0064e0] hover:underline"
-                      >
-                        {t.channels[row.channel]}
-                      </Link>
+                      {row.isTrackedChannel && row.channel !== 'oliveyoung' ? (
+                        <Link
+                          href={`/${locale}/channel/${row.channel}`}
+                          className="text-[#0064e0] hover:underline"
+                        >
+                          {t.channels[row.channel]}
+                        </Link>
+                      ) : (
+                        <span className="text-[#0a1317]">{row.label}</span>
+                      )}
                     </td>
                     <td className="py-4 pr-4 whitespace-nowrap font-medium tabular-nums text-[#0a1317]">
                       {row.priceTier}

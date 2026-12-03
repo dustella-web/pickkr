@@ -12,9 +12,15 @@ import {
   getProductPriceDisplay,
 } from '@/lib/i18n/format-price';
 import { getUiMessages, type PublicLocale } from '@/lib/i18n/messages';
-import { cleanDisplayProductName, getProductEditorialNote } from '@/lib/content/product-editorial';
+import {
+  cleanDisplayProductName,
+  extractMultiBuyBadge,
+  getEditorialDisclosure,
+  getInStoreLabel,
+  getProductEditorialNote,
+} from '@/lib/content/product-editorial';
 import { buildTaxRefundNotice } from '@/lib/content/tax-refund-estimator';
-import { buildProductImageAlt } from '@/lib/seo/metadata';
+import { buildProductImageAlt, sanitizeExternalUrl } from '@/lib/seo/metadata';
 import { ProductImage } from '@/components/product-image';
 
 type FilterMode = 'all' | 'sale' | 'budget';
@@ -260,15 +266,17 @@ export function InteractiveRankingExplorer({
           {filteredItems.map((item) => {
             const displayBrand = item.brand[locale]?.trim() || item.brand.ko;
             const displayName = cleanDisplayProductName(item.name[locale]?.trim() || item.name.ko);
+            const koreanStoreName = cleanDisplayProductName(item.name.ko || '');
             const { displayPrice, regularPrice, discountPct, originalPrice } =
               getProductPriceDisplay(item, locale, exchangeRates);
             const editorialNote = getProductEditorialNote(item, locale, 'full');
+            const multiBuyBadge = extractMultiBuyBadge(item, locale);
             const isSelected = selectedIds.includes(item.source_product_id);
 
             return (
               <article
                 key={`${item.rank}-${item.source_product_id}`}
-                id={`rank-${item.rank}`}
+                id={`${channel}-rank-${item.rank}`}
                 className={`flex flex-col rounded-[24px] border bg-white p-4 transition-colors ${
                   isSelected
                     ? 'border-[#0064e0] ring-1 ring-[#0064e0]/20'
@@ -296,6 +304,11 @@ export function InteractiveRankingExplorer({
                         {item.rank_delta > 0
                           ? `▲${item.rank_delta}`
                           : `▼${Math.abs(item.rank_delta)}`}
+                      </span>
+                    )}
+                    {multiBuyBadge && (
+                      <span className="rounded-full bg-[#fef3c7] px-2 py-0.5 text-[11px] font-bold text-[#92400e]">
+                        {multiBuyBadge}
                       </span>
                     )}
                     {discountPct !== null && discountPct > 0 && (
@@ -329,6 +342,16 @@ export function InteractiveRankingExplorer({
                   <p className="mt-1.5 mb-3 line-clamp-2 text-xs leading-5 text-[#4b4c4f]">
                     {editorialNote}
                   </p>
+                  {koreanStoreName && (
+                    <div className="mb-3 rounded-[12px] border border-[#eef1f5] bg-[#f8fafc] px-2.5 py-1.5 text-[11px]">
+                      <span className="block font-bold text-[#5d6c7b]">
+                        {getInStoreLabel(locale)}
+                      </span>
+                      <span lang="ko" className="block truncate font-medium text-[#1c1e21]">
+                        {koreanStoreName}
+                      </span>
+                    </div>
+                  )}
 
                   <div className="mt-auto flex items-center justify-between gap-2 border-t border-[#dee3e9] pt-3.5">
                     <div className="min-w-0">
@@ -354,7 +377,7 @@ export function InteractiveRankingExplorer({
                       )}
                     </div>
                     <a
-                      href={item.product_url}
+                      href={sanitizeExternalUrl(item.product_url)}
                       target="_blank"
                       rel="nofollow noopener noreferrer"
                       className="whitespace-nowrap rounded-full bg-[#0064e0] px-3.5 py-1.5 text-xs font-bold text-white transition-colors hover:bg-[#0457cb] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0064e0]"
@@ -373,9 +396,10 @@ export function InteractiveRankingExplorer({
         </div>
       )}
 
-      <p className="text-xs text-[#5d6c7b]">
+      <p className="text-xs leading-5 text-[#5d6c7b]">
         {t.exchangeRateNotice}
-        {formattedUpdatedAt ? ` (${formattedUpdatedAt})` : ''}
+        {formattedUpdatedAt ? ` (${formattedUpdatedAt})` : ''}{' '}
+        {getEditorialDisclosure(locale)}
       </p>
     </div>
   );

@@ -51,8 +51,12 @@ export function formatByCurrency(amount: number, currency: SupportedCurrency): s
   const rule = CURRENCY_FORMAT_RULES[currency];
   const factor = 10 ** rule.maximumFractionDigits;
   const rounded = Math.round(amount * factor) / factor;
+  const minFractionDigits =
+    rule.maximumFractionDigits > 0 && !Number.isInteger(rounded)
+      ? rule.maximumFractionDigits
+      : 0;
   const formattedNumber = rounded.toLocaleString('en-US', {
-    minimumFractionDigits: 0,
+    minimumFractionDigits: minFractionDigits,
     maximumFractionDigits: rule.maximumFractionDigits,
   });
   return `${rule.prefix}${formattedNumber}${rule.suffix}`;
@@ -63,7 +67,10 @@ function getEffectivePrice(item: { price: number; sale_price: number | null }): 
 }
 
 function formatRawPrice(amount: number, currency: Currency): string {
-  return currency === 'USD' ? `$${amount}` : `${amount.toLocaleString()}원`;
+  if (currency === 'USD') {
+    return Number.isInteger(amount) ? `$${amount}` : `$${amount.toFixed(2)}`;
+  }
+  return `${amount.toLocaleString()}원`;
 }
 
 /**

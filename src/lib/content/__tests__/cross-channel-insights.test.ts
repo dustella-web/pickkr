@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import {
   buildCrossChannelPool,
   extractTopDeals,
+  serializeCrossChannelItems,
   type ChannelSnapshotInput,
 } from '../cross-channel-insights';
 import type { RankingItem } from '@/types/ranking';
@@ -61,5 +62,59 @@ describe('cross-channel-insights', () => {
     expect(pool).toHaveLength(2);
     expect(pool[0].channel).toBe('missha');
     expect(pool[1].channel).toBe('daisomall');
+  });
+
+  it('serializes only active locale fields and strips editorial_summary and control characters', () => {
+    const richItem: RankingItem = {
+      rank: 2,
+      rank_delta: 1,
+      source_product_id: 'm-cn',
+      product_url: 'https://www.mynunc.com/product/goods/view-goods?goodsId=\tBO00112475&amp;amp;dspCateId=',
+      image_url: 'https://example.com/liner.jpg',
+      currency: 'KRW',
+      price: 12000,
+      sale_price: 9600,
+      brand: { ko: '미샤', en: 'MISSHA', ja: 'ミシャ', 'zh-CN': '谜尚', 'zh-TW': 'MISSHA' },
+      name: {
+        ko: '울트라 라이너 (CN)',
+        en: 'MISSHA Ultra Thin Pen Liner (CN)',
+        ja: 'ミシャ ライナー (CN)',
+        'zh-CN': '谜尚 眼线液笔 (CN)',
+        'zh-TW': 'MISSHA 眼線液筆 (CN)',
+      },
+      category: 'makeup',
+      editorial_summary: {
+        ko: '한국어 요약',
+        en: 'Long English summary',
+        ja: '日本語の長い要約テキスト',
+        'zh-CN': '简体中文长摘要',
+        'zh-TW': '繁體中文長摘要',
+      },
+    };
+
+    const pool = buildCrossChannelPool([{ channel: 'missha', items: [richItem] }]);
+    const serialized = serializeCrossChannelItems(pool, 'en');
+
+    expect(serialized).toEqual([
+      {
+        channel: 'missha',
+        discountPct: 20,
+        rank: 2,
+        source_product_id: 'm-cn',
+        image_url: 'https://example.com/liner.jpg',
+        product_url: 'https://www.mynunc.com/product/goods/view-goods?goodsId=BO00112475&dspCateId=',
+        price: 12000,
+        sale_price: 9600,
+        currency: 'KRW',
+        displayBrand: 'MISSHA',
+        displayName: 'MISSHA Ultra Thin Pen Liner',
+        searchText: 'missha 미샤 missha ultra thin pen liner (cn) 울트라 라이너 (cn)',
+      },
+    ]);
+    const json = JSON.stringify(serialized[0]);
+    expect(json).not.toContain('editorial_summary');
+    expect(json).not.toContain('日本語');
+    expect(json).not.toContain('眼线液笔');
+    expect(json).not.toContain('眼線液筆');
   });
 });

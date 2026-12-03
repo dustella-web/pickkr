@@ -4,8 +4,7 @@ import { useMemo, useState } from 'react';
 import type { ExchangeRateMap } from '@/lib/i18n/currency';
 import { convertPrice, getProductPriceDisplay } from '@/lib/i18n/format-price';
 import { getUiMessages, type PublicLocale } from '@/lib/i18n/messages';
-import type { CrossChannelItem } from '@/lib/content/cross-channel-insights';
-import { cleanDisplayProductName } from '@/lib/content/product-editorial';
+import type { SerializedCrossChannelItem } from '@/lib/content/cross-channel-insights';
 import { buildProductImageAlt } from '@/lib/seo/metadata';
 import { ProductImage } from '@/components/product-image';
 
@@ -78,8 +77,8 @@ export function CrossChannelFinder({
   locale,
   exchangeRates,
 }: {
-  pool: CrossChannelItem[];
-  topDeals: CrossChannelItem[];
+  pool: SerializedCrossChannelItem[];
+  topDeals: SerializedCrossChannelItem[];
   locale: PublicLocale;
   exchangeRates: ExchangeRateMap;
 }) {
@@ -97,20 +96,9 @@ export function CrossChannelFinder({
     }
 
     const q = query.trim().toLowerCase();
-    let matched = pool.filter(({ item }) => {
+    let matched = pool.filter((entry) => {
       if (!q) return true;
-      const haystack = [
-        item.brand.en,
-        item.brand.ko,
-        item.brand[locale],
-        item.name.en,
-        item.name.ko,
-        item.name[locale],
-      ]
-        .filter(Boolean)
-        .join(' ')
-        .toLowerCase();
-      return haystack.includes(q);
+      return entry.searchText.includes(q);
     });
 
     if (preset === 'deals') {
@@ -119,17 +107,17 @@ export function CrossChannelFinder({
         .sort((a, b) => b.discountPct - a.discountPct);
     } else if (preset === 'budget') {
       matched = matched
-        .filter(({ item }) => {
+        .filter((entry) => {
           const effective =
-            item.sale_price !== null && item.sale_price > 0 ? item.sale_price : item.price;
-          const krw = convertPrice(effective, item.currency, 'KRW', exchangeRates);
+            entry.sale_price !== null && entry.sale_price > 0 ? entry.sale_price : entry.price;
+          const krw = convertPrice(effective, entry.currency, 'KRW', exchangeRates);
           return krw > 0 && krw <= 5000;
         })
-        .sort((a, b) => a.item.rank - b.item.rank);
+        .sort((a, b) => a.rank - b.rank);
     }
 
     return matched.slice(0, 8);
-  }, [isFiltering, query, preset, pool, topDeals, locale, exchangeRates]);
+  }, [isFiltering, query, preset, pool, topDeals, exchangeRates]);
 
   return (
     <section className="rounded-[28px] border border-[#dee3e9] bg-[#f8fafc] p-6 md:p-8">
@@ -141,13 +129,18 @@ export function CrossChannelFinder({
       </div>
 
       {/* Search & Quick Chips */}
-      <div className="mt-5 flex flex-col gap-3">
+      <div role="search" className="mt-5 flex flex-col gap-3">
         <div className="flex flex-wrap items-center gap-2">
+          <label htmlFor="cross-channel-search" className="sr-only">
+            {labels.placeholder}
+          </label>
           <input
+            id="cross-channel-search"
             type="search"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder={labels.placeholder}
+            aria-label={labels.placeholder}
             className="min-w-[240px] flex-1 rounded-full border border-[#ced0d4] bg-white px-4 py-2.5 text-sm text-[#0a1317] placeholder:text-[#8595a4] focus:border-[#0064e0] focus:outline-none"
           />
           {isFiltering && (
@@ -167,8 +160,9 @@ export function CrossChannelFinder({
         <div className="flex flex-wrap items-center gap-2">
           <button
             type="button"
+            aria-pressed={preset === 'deals'}
             onClick={() => setPreset((prev) => (prev === 'deals' ? 'none' : 'deals'))}
-            className={`rounded-full px-3.5 py-1 text-xs font-bold transition-colors ${
+            className={`rounded-full px-3.5 py-1.5 text-xs font-bold transition-colors ${
               preset === 'deals'
                 ? 'bg-[#e11d48] text-white'
                 : 'border border-[#dee3e9] bg-white text-[#4b4c4f] hover:text-[#0a1317]'
@@ -178,8 +172,9 @@ export function CrossChannelFinder({
           </button>
           <button
             type="button"
+            aria-pressed={preset === 'budget'}
             onClick={() => setPreset((prev) => (prev === 'budget' ? 'none' : 'budget'))}
-            className={`rounded-full px-3.5 py-1 text-xs font-bold transition-colors ${
+            className={`rounded-full px-3.5 py-1.5 text-xs font-bold transition-colors ${
               preset === 'budget'
                 ? 'bg-[#0a1317] text-white'
                 : 'border border-[#dee3e9] bg-white text-[#4b4c4f] hover:text-[#0a1317]'
@@ -193,8 +188,9 @@ export function CrossChannelFinder({
               <button
                 key={kw}
                 type="button"
+                aria-pressed={active}
                 onClick={() => setQuery(active ? '' : kw)}
-                className={`rounded-full px-3.5 py-1 text-xs font-bold transition-colors ${
+                className={`rounded-full px-3.5 py-1.5 text-xs font-bold transition-colors ${
                   active
                     ? 'bg-[#0064e0] text-white'
                     : 'border border-[#dee3e9] bg-white text-[#4b4c4f] hover:text-[#0a1317]'
@@ -219,23 +215,26 @@ export function CrossChannelFinder({
       {/* Cards */}
       {displayedItems.length > 0 ? (
         <div className="mt-3 grid grid-cols-1 gap-4 md:grid-cols-3 lg:grid-cols-4">
-          {displayedItems.map(({ channel, item }) => {
-            const displayBrand = item.brand[locale]?.trim() || item.brand.ko;
-            const displayName = cleanDisplayProductName(item.name[locale]?.trim() || item.name.ko);
+          {displayedItems.map((entry) => {
+            const { displayBrand, displayName } = entry;
             const { displayPrice, regularPrice, discountPct, originalPrice } =
-              getProductPriceDisplay(item, locale, exchangeRates);
+              getProductPriceDisplay(
+                { currency: entry.currency, price: entry.price, sale_price: entry.sale_price },
+                locale,
+                exchangeRates
+              );
 
             return (
               <a
-                key={`${channel}-${item.source_product_id}`}
-                href={item.product_url}
+                key={`${entry.channel}-${entry.source_product_id}`}
+                href={entry.product_url}
                 target="_blank"
                 rel="nofollow noopener noreferrer"
                 className="flex items-center gap-3 rounded-[18px] border border-[#dee3e9] bg-white p-3 transition-colors hover:border-[#0064e0]"
               >
                 <div className="relative h-16 w-16 shrink-0 overflow-hidden rounded-[12px] bg-[#f1f4f7]">
                   <ProductImage
-                    src={item.image_url}
+                    src={entry.image_url}
                     alt={buildProductImageAlt(displayBrand, displayName)}
                     fallbackLabel={displayBrand}
                     className="h-full w-full object-cover"
@@ -244,10 +243,10 @@ export function CrossChannelFinder({
                 <div className="min-w-0 flex-1">
                   <div className="flex items-center gap-1.5">
                     <span className="truncate text-[11px] font-bold text-[#0064e0]">
-                      {t.channels[channel]}
+                      {t.channels[entry.channel]}
                     </span>
                     <span className="shrink-0 text-[11px] font-bold text-[#5d6c7b]">
-                      #{item.rank}
+                      #{entry.rank}
                     </span>
                   </div>
                   <p className="mt-0.5 truncate text-xs font-bold text-[#0a1317]">

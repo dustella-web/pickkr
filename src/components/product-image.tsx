@@ -10,12 +10,18 @@ export function ProductImage({
   alt,
   fallbackLabel,
   loading = 'lazy',
+  fetchPriority,
+  width = 400,
+  height = 400,
   className = 'absolute inset-0 h-full w-full object-cover',
 }: {
   src?: string | null;
   alt: string;
   fallbackLabel: string;
   loading?: 'lazy' | 'eager';
+  fetchPriority?: 'high' | 'low' | 'auto';
+  width?: number;
+  height?: number;
   className?: string;
 }) {
   const [failed, setFailed] = useState(false);
@@ -38,7 +44,11 @@ export function ProductImage({
     <img
       src={src}
       alt={alt}
+      width={width}
+      height={height}
       loading={loading}
+      fetchPriority={fetchPriority}
+      decoding="async"
       referrerPolicy="no-referrer"
       onError={() => setFailed(true)}
       className={className}

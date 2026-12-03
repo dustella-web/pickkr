@@ -1,11 +1,20 @@
 import type { GuideArticle } from './guides';
+import {
+  DAISO_BEAUTY_SOURCE,
+  INCHEON_LIQUID_SOURCE,
+  KOREA_TAX_REFUND_SOURCE,
+  LOTTE_DFS_BEAUTY_SOURCE,
+  MISSHA_SKINCARE_SOURCE,
+} from './guide-sources';
 
 export const GUIDE_ARTICLES_PART3: GuideArticle[] = [
   {
     slug: 'pdrn-and-peptide-skincare-guide',
     publishedAt: '2026-10-21',
+    updatedAt: '2026-12-03',
+    sources: [DAISO_BEAUTY_SOURCE, LOTTE_DFS_BEAUTY_SOURCE],
     category: 'Ingredient Guide',
-    readingMinutes: 2,
+    readingMinutes: 4,
     title: {
       en: 'PDRN & Multi-Peptides in K-Beauty: Affordable Firming Care Explained',
       ja: '韓国で話題の「PDRN」＆「ペプチド」配合コスメ：プチプラから高機能まで解説',
@@ -18,27 +27,101 @@ export const GUIDE_ARTICLES_PART3: GuideArticle[] = [
       'zh-CN': '从大创热卖的 VT PDRN 爽肤水到伊思七重胜肽安瓶，了解韩国平价高机能抗老成分趋势。',
       'zh-TW': '從大創熱賣的 VT PDRN 化妝水到伊思七重胜肽安瓶，了解韓國平價高機能彈潤成分趨勢。',
     },
+    keyTakeaways: {
+      en: [
+        'Choose multi-peptide complexes instead of harsh retinoids during dry winter travel so skin stays bouncy without flaking.',
+        'Compare rich salmon-derived PDRN (overnight glow) with lighter ginseng or lotus phyto-PDRN (daytime layering under SPF).',
+        'Pair a 3,000–5,000 KRW DAISO PDRN trial pouch with a full-size peptide serum from Lotte Duty Free to keep routines under $35.',
+        'Protect newly nourished elasticity every morning using SPF50+ PA++++ sunscreen plus portable peptide multi-balm touch-ups.',
+      ],
+      ja: [
+        '乾燥しやすい冬旅では刺激の出やすい高濃度レチノールではなく、穏やかなマルチペプチド処方でハリと保湿を守る。',
+        '濃密なツヤ重視の「サーモン由来PDRN」と、朝のメイク前にも使いやすい軽やかな「植物性（高麗人参等）PDRN」を目的に合わせて選ぶ。',
+        'ダイソーの3,000〜5,000ウォンのPDRN小容量と免税・路面店のペプチド美容液を組み合わせれば約35ドル以下で本格ケアが組める。',
+        '日中はSPF50+ PA++++の日焼け止めでコラーゲン分解を防ぎつつ、ペプチドマルチバームで乾燥小じわをこまめに保護する。',
+      ],
+      'zh-CN': [
+        '干冷旅行期间皮肤耐受度易下降，优先选用温和的多重胜肽复合物替代强刺激 A 醇，避免蜕皮影响上妆。',
+        '夜间修护弹亮选润泽度较高的三文鱼来源 PDRN，日间防晒打底或偏油肤质优先选人参/莲花植物源 PDRN。',
+        '用大创 3,000–5,000 韩元的 PDRN 便携试用搭配免税店或品牌店胜肽精华，整套抗初老流程不到 35 美元即可拿下。',
+        '白天坚持涂抹高倍 SPF50+ PA++++ 防晒护住胶原蛋白，并随身携带胜肽保湿棒随时抚平干纹。',
+      ],
+      'zh-TW': [
+        '秋冬乾燥旅途中可優先挑選溫和的多重胜肽複合物代替強效 A 醇，兼顧緊緻彈潤又不必擔心起屑脫皮。',
+        '夜間深層彈亮主打滋潤型鮭魚 PDRN；白天妝前打底或偏油膚質則推薦質感清爽的人參／蓮花植物性 PDRN。',
+        '結合大創 3,000～5,000 韓元的 PDRN 試用裝與免稅店勝肽精華，預算約 35 美元內就能建構高機能抗初老組合。',
+        '早晨務必搭配高倍防曬阻擋紫外線分解膠原，出門再帶一支胜肽保濕棒隨時輕塗眼下與法令紋乾燥區。',
+      ],
+    },
+    comparisonTable: {
+      heading: {
+        en: 'Firming K-Beauty Actives Compared: PDRN vs. Peptides vs. Retinol',
+        ja: '韓国ハリケア主要成分の比較（PDRN・ペプチド・低刺激レチノール）',
+        'zh-CN': '韩系热门紧致抗初老成分对比表（PDRN / 胜肽 / 温和 A 醇）',
+        'zh-TW': '韓系熱門緊緻抗初老成分比較表（PDRN／胜肽／溫和 A 醇）',
+      },
+      columns: {
+        en: ['Active Ingredient', 'Primary Skin Role', 'Travel Sensitivity Risk', 'Typical Seoul Price Tier'],
+        ja: ['注目成分', '主なアプローチ', '旅先の刺激リスク', 'ソウル店頭価格目安'],
+        'zh-CN': ['核心成分', '主要修护方向', '旅途敏感风险', '首尔常见价格带'],
+        'zh-TW': ['核心成分', '主要修護方向', '旅途敏感風險', '首爾常見價位帶'],
+      },
+      rows: {
+        en: [
+          ['Salmon PDRN (Sodium DNA)', 'Clinic-inspired elasticity & glow recovery', 'Very low; soothing barrier feel', '3,000–5,000 KRW (DAISO) to $28+ (DFS)'],
+          ['Vegan Phyto-PDRN (Ginseng/Lotus)', 'Lightweight watery firmness & radiance', 'Very low; comfortable AM layering', '3,000–5,000 KRW (DAISO) to 28,000 KRW'],
+          ['Multi-Peptide Complex', 'Surface bounce & fine-line smoothing', 'Low; layers calmly with Cica & HA', '12,000–25,000 KRW (Road Shop / DFS)'],
+          ['Gentle Bakuchiol / Retinol', 'Pore texture & overnight cell turnover', 'Moderate; avoid mixing with AHA/BHA', '5,000 KRW trial to 38,000 KRW full'],
+        ],
+        ja: [
+          ['サーモン由来PDRN（DNA-Na）', 'ハリ・ツヤ・ゆらぎ後コンディション回復', '非常に低い（保湿・鎮静向き）', '3,000〜5,000ウォン（ダイソー）〜免税店価格'],
+          ['植物性PDRN（高麗人参・蓮など）', '軽やかな水分ハリ感・くすみケア', '非常に低い（朝のベース前も快適）', '3,000〜5,000ウォン〜28,000ウォン前後'],
+          ['マルチペプチド複合成分', '目元・口元のふっくら感＆乾燥小じわ', '低い（シカやヒアルロン酸と好相性）', '12,000〜25,000ウォン前後'],
+          ['低濃度レチノール・バクチオール', '毛穴のキメ・夜間の肌表面なめらかケア', '中程度（酸類や乾燥時は回数調整）', '5,000ウォン試用〜38,000ウォン前後'],
+        ],
+        'zh-CN': [
+          ['三文鱼来源 PDRN（DNA-Na）', '仿院线肌底焕活、提升饱满与光泽', '极低（主打舒缓水润）', '大创 3,000–5,000 韩元起至免税套装'],
+          ['植物源 PDRN（人参/莲花）', '清爽型弹性打底与提亮肤色', '极低（白天妆前叠涂无负担）', '3,000–5,000 韩元起至 28,000 韩元'],
+          ['多重胜肽复合物（Multi-Peptide）', '淡化表情干纹与增强表皮韧性', '低（可与积雪草、玻尿酸安心叠涂）', '12,000–25,000 韩元（门店/免税）'],
+          ['温和 A 醇 / 补骨脂酚', '细腻毛孔纹理与夜间角质代谢', '中等（干冷旅途避开同晚叠加酸类）', '5,000 韩元小样至 38,000 韩元正装'],
+        ],
+        'zh-TW': [
+          ['鮭魚萃取 PDRN（DNA-Na）', '院線級彈潤修護、改善疲態暗沉', '極低（質地溫和保濕）', '大創 3,000～5,000 韓元起至免稅套組'],
+          ['植物性 PDRN（人參／蓮花）', '水感清爽緊緻與透亮妝前打底', '極低（油肌與日間保養皆適用）', '3,000～5,000 韓元起至 28,000 韓元'],
+          ['多重胜肽複合物', '維持表層飽滿度並平滑乾燥細紋', '低（可輕鬆搭配積雪草與玻尿酸）', '12,000～25,000 韓元（門市／免稅）'],
+          ['溫和 A 醇／補骨脂酚', '改善毛孔紋理與夜間平滑角質', '中等（乾冷期避免同晚疊加酸類）', '5,000 韓元小樣至 38,000 韓元正裝'],
+        ],
+      },
+    },
     sections: {
       en: [
         {
           heading: '1. What Is PDRN & Why Is It Everywhere in Korea?',
-          body: 'Originally popularized in Seoul dermatology clinics for post-procedure skin recovery, PDRN (polydeoxyribonucleotide) helps support elasticity, smooth texture, and a healthy glow. Today, Korean brands formulate both salmon-derived and vegan ginseng-derived PDRN into daily toners, essences, and budget DAISO ampoules.',
+          body: 'Originally popularized inside Gangnam dermatology clinics as post-laser skin recovery infusions, PDRN (polydeoxyribonucleotide, often listed as Sodium DNA on INCI labels) helps restore skin bounce, calm roughness, and build translucent glow. Today, Korean brands formulate gentle daily PDRN into watery toners, collagen gel masks, and budget 3,000–5,000 KRW DAISO collaborations—turning high-end clinic terminology into everyday preventive skincare.',
         },
         {
-          heading: '2. Multi-Peptides for Gentle Early Anti-Aging',
-          body: 'Unlike strong retinoids that can cause peeling during dry winter travel, multi-peptide complexes—such as It’S SKIN’s Seven Peptide formulas—signal skin to stay plump and resilient without irritation. They layer smoothly with niacinamide, hyaluronic acid, and soothing Cica products.',
+          heading: '2. Multi-Peptides for Sensitive, No-Peeling Elasticity Care',
+          body: 'Starting strong prescription retinoids right before cold Seoul flights frequently leaves cheeks flaking under cushion compacts. Multi-peptide complexes—such as multi-chain signal peptides and copper-free barrier peptides found in popular road-shop serums and MISSHA’s Time Revolution Primestem100 line—promote resilient elasticity without stinging or peeling, and mix calmly alongside hyaluronic acid, niacinamide, and panthenol morning and evening.',
         },
         {
-          heading: '3. Pairing Firming Actives With Daily Sunscreen',
-          body: 'To protect newly supported collagen and prevent UV breakdown, always seal morning peptide or PDRN routines with broad-spectrum SPF50+ PA++++ sunscreen. For convenience on the go, multi-balm peptide sticks let you touch up dry smile lines or under-eyes over makeup throughout the day.',
+          heading: '3. Pairing Firming Actives With Daily Sunscreen and Balm Sticks',
+          body: 'Supporting natural collagen means little if midday ultraviolet light accelerates structural breakdown. Seal morning peptide or PDRN layers daily under broad-spectrum SPF50+ PA++++ sun fluid before sightseeing. During brisk walks through Myeongdong or Seongsu cafes, swipe a pocket-sized peptide multi-balm stick gently over smile lines and under-eye creases over makeup for instant crease smoothing.',
         },
         {
-          heading: '4. Salmon PDRN vs. Vegan Phyto-PDRN: Which Fits You?',
-          body: 'Traditional salmon-derived PDRN is prized for rich barrier recovery and bouncy glow, especially in overnight ampoules and masks. Vegan phyto-PDRN—extracted from Korean wild ginseng or lotus—offers an even lighter, fragrance-minimal texture that appeals to sensitive or vegan-conscious shoppers looking for daytime layering.',
+          heading: '4. Salmon PDRN vs. Vegan Phyto-PDRN: Which Fits Your Skin?',
+          body: 'Classic marine salmon-derived PDRN typically pairs with richer ceramides or squalane, delivering noticeable cushioned radiance overnight—ideal for dry skin or post-flight recovery masks. Vegan phyto-PDRN, distilled from Korean ginseng roots or lotus extracts, tends to feel weightless, herbal-clean, and nearly odorless, making it an easy favorite for combination or fragrance-wary daytime routines.',
         },
         {
-          heading: '5. How to Build an Affordable Firming Routine Under $35',
-          body: 'You do not need luxury department-store prices to try firming K-Beauty. Combine a 3,000 KRW PDRN toner or ampoule pouch from DAISO with a full-size multi-peptide serum or cream from a road-shop or duty-free duo, keeping your entire elasticity routine well under $35 while still delivering visible morning bounce and hydration.',
+          heading: '5. Quick Label & Concentration Checklist Before Buying',
+          body: 'Scan back boxes cleanly before grabbing viral shelves: confirm whether Sodium DNA or Hydrolyzed DNA sits above pure synthetic fragrance, check open-jar PAO icons (usually 6M–12M for fermented peptide ampoules), and avoid mixing strong peeling pads on the exact same night you layer concentrated firming actives until skin acclimates smoothly.',
+        },
+        {
+          heading: '6. Building a Complete Firming Routine Under $35 in Seoul',
+          body: 'You do not need luxury department-store prices to assemble a clinic-inspired elasticity stack. Start with a 3,000 KRW DAISO PDRN sachet box or 5,000 KRW glow toner to verify tolerance, pair it with an affordable multi-peptide serum or eye cream from MISSHA or Lotte Duty Free (~$15–$25), and lock everything under a lightweight barrier cream—keeping the entire travel-friendly routine comfortably under $35.',
+        },
+        {
+          heading: '7. Carry-On Limits & Tax-Refund Notes for PDRN Serums',
+          body: 'Before heading to Incheon Airport, remember most multi-peptide ampoules sit neatly at 30–50 mL inside drop-safe plastic or coated glass vials that slip cleanly into 1-liter carry-on liquid zip bags, whereas oversized 200 mL PDRN toners must ride inside your checked bag. Check batch timestamps ending in 까지 and present your physical passport at MISSHA counters on receipts of 15,000 KRW or more.',
         },
       ],
       ja: [
@@ -112,8 +195,10 @@ export const GUIDE_ARTICLES_PART3: GuideArticle[] = [
   {
     slug: 'cleansing-balm-vs-foam-for-travelers',
     publishedAt: '2026-10-19',
+    updatedAt: '2026-12-03',
+    sources: [INCHEON_LIQUID_SOURCE, DAISO_BEAUTY_SOURCE],
     category: 'Skin Concern',
-    readingMinutes: 2,
+    readingMinutes: 4,
     title: {
       en: 'Double Cleansing on Vacation: Cleansing Balm vs. Pack Foam Cleanser',
       ja: '旅行中のダブル洗顔ガイド：クレンジングバーム vs パックフォーム',
@@ -126,27 +211,101 @@ export const GUIDE_ARTICLES_PART3: GuideArticle[] = [
       'zh-CN': '对比芭妮兰旅行装卸妆膏、软管卸妆膏与艾草/大米洁面乳的便携度与卸妆力。',
       'zh-TW': '比較 BANILA CO 旅行組卸妝霜、軟管卸妝膏與艾草/米萃潔顏乳的便攜度與清潔力。',
     },
+    keyTakeaways: {
+      en: [
+        'Use solid capsule pods or squeeze-tube cleansing balms instead of screw-top oil bottles that leak in pressurized aircraft cabins.',
+        'Emulsify balm thoroughly with lukewarm water for 15 seconds until milky white before rinsing so pores stay clear.',
+        'Follow evening makeup removal with a mild acidic foam or rice/mugwort pack cleanser to lift urban dust gently.',
+        'Skip the first balm step on sunscreen-free bare-skin days to avoid stripping lipids in dry heated hotel rooms.',
+      ],
+      ja: [
+        '機内の気圧変化で液漏れしやすいオイルボトルではなく、個包装カプセルやチューブ型のクレンジングバームを選ぶ。',
+        'バームを乾いた肌になじませた後、必ず少量のぬるま湯で15秒ほど白く乳化させてからすすぐと毛穴詰まりを防げる。',
+        '夜のメイク落とし後は弱酸性フォームや米ぬか・ヨモギのパックフォームで微細なほこりと皮脂を優しく洗い流す。',
+        '日焼け止め・メイクをほとんど塗らなかった日はバームを省き、泡洗顔のみで保湿バリアを守る。',
+      ],
+      'zh-CN': [
+        '乘机优先带单颗胶囊或挤管装固态卸妆膏，彻底避开液体卸妆油受高空气压泄漏弄脏衣物的风险。',
+        '卸妆膏充分融妆后务必加温水轻揉乳化 15 秒至乳白色，再冲净以免残留蜡膜闷出闭口。',
+        '夜间卸完防晒彩妆后搭配弱酸性洁面或大米/艾草洁面乳二次清洁，洗净首尔街头灰尘且不拔干。',
+        '未涂防水彩妆或仅待在室内时可跳过卸妆膏直接温和洁面，减少对干燥皮肤屏障的过度清洗。',
+      ],
+      'zh-TW': [
+        '搭機請以單顆膠囊或軟管固態卸妝膏取代瓶裝卸妝油，免於機艙氣壓變化滲漏弄髒行李箱衣物。',
+        '膏體溶妝後務必沾取微溫清水乳化 15 秒至完全轉白再沖洗，才能避免蠟質殘留堵塞毛孔。',
+        '夜間卸除防水彩妝後接續弱酸性洗面乳或米萃／艾草潔顏乳溫和洗淨微塵與多餘油脂。',
+        '整天未上防曬與底妝的休息日可省略第一步卸妝膏，僅用溫和泡洗保留健康皮脂膜。',
+      ],
+    },
+    comparisonTable: {
+      heading: {
+        en: 'Travel Double-Cleansing Formats Compared (Leak Risk & Cabin Rules)',
+        ja: '旅行用クレンジング・洗顔フォーム比較表（液漏れ・機内制限）',
+        'zh-CN': '旅途卸妆洁面形态对比表（防漏性与登机液体规定）',
+        'zh-TW': '旅途卸妝潔顏型態比較表（防漏性與登機液體規範）',
+      },
+      columns: {
+        en: ['Cleanser Format', 'Waterproof SPF / Makeup Removal', 'Suitcase Leak Risk', 'Carry-On 100 mL Rule'],
+        ja: ['形状・タイプ', '日焼け止め・メイク落ち', '荷物での液漏れリスク', '機内持ち込み制限'],
+        'zh-CN': ['产品形态', '防水防晒与彩妆卸除力', '行李漏液风险', '机场 100mL 随身规定'],
+        'zh-TW': ['產品型態', '防水防曬與彩妝卸除力', '行李漏液風險', '機場 100mL 隨身規範'],
+      },
+      rows: {
+        en: [
+          ['Single-Use Balm Pods (3–7 mL)', 'High; dissolves waterproof mascara', 'Near zero (sealed foil pods)', 'Fits easily inside 1 L cabin zip bag'],
+          ['Liquid Cleansing Oil Bottles', 'High; fast rinse on heavy makeup', 'High unless tape-sealed upright', 'Must stay <=100 mL for cabin bag'],
+          ['Enzyme Wash Powder', 'Low (second-step cleanser only)', 'Zero (dry powder packets)', 'Not counted toward liquid allowance'],
+          ['Travel Pack Foam Tube (30–50 mL)', 'Low–medium; great second cleanse', 'Very low with flip-cap tube', 'Fits easily inside 1 L cabin zip bag'],
+        ],
+        ja: [
+          ['個包装バームカプセル（3〜7mL）', '高い（ウォータープルーフも対応）', 'ほぼゼロ（密封ポッド）', '1L透明袋に余裕で収納可能'],
+          ['液体クレンジングオイル', '高い（濃密メイクも素早くオフ）', '高い（気圧差で漏れやすい）', '100mL以下かつ透明袋が必須'],
+          ['酵素洗顔パウダー', '低い（ダブル洗顔2段階目専用）', 'ゼロ（完全ドライ粉末）', '液体物制限の対象外で持ち込み自由'],
+          ['ミニパックフォームチューブ（30〜50mL）', '中程度（日焼け止め軽い日や2度洗い向け）', '低い（密閉スクリュー/キャップ）', '1L透明袋に問題なく収納可能'],
+        ],
+        'zh-CN': [
+          ['单次胶囊卸妆膏 (3–7mL)', '强；可溶解防水防晒与睫毛膏', '极低（独立密封锡纸盖）', '可轻松装入 1 升透明随身袋'],
+          ['按压式液体卸妆油', '强；适合浓妆快速乳化', '高（易受颠簸与气压差渗漏）', '单瓶须 <=100mL 且计入液体袋'],
+          ['独立条装酵素洁颜粉', '弱（仅作二次洁面步骤）', '零风险（纯干粉小包）', '不占任何机场液体额度'],
+          ['便携装泥膜洁面软管 (30–50mL)', '中；适合日常二次清洁与淡防晒', '极低（拧紧翻盖软管）', '可直接装入 1 升透明随身袋'],
+        ],
+        'zh-TW': [
+          ['單次膠囊卸妝膏 (3–7mL)', '高；輕鬆溶除防水睫毛膏與防曬', '極低（獨立鋁箔密封）', '可輕鬆收入 1 公升透明登機袋'],
+          ['壓頭瓶裝液體卸妝油', '高；濃妝快速溶解好沖洗', '高（高空壓差極易沿壓頭滲漏）', '須 <=100mL 並計入液體袋'],
+          ['獨立包裝酵素潔顏粉', '弱（僅作為溫和二次洗臉用）', '零風險（乾燥粉末條裝）', '完全不計入液體隨身限額'],
+          ['隨身泥膜潔顏軟管 (30–50mL)', '中；適合二次潔面與淡妝日清潔', '極低（緊密軟管蓋設計）', '符合 1 公升透明液體袋規範'],
+        ],
+      },
+    },
     sections: {
       en: [
         {
-          heading: '1. Solid & Capsule Balms Never Spill in Luggage',
-          body: 'Liquid cleansing oils are notorious for leaking inside pressurized airplane cabins. Single-use 3ml capsules—such as the BANILA CO Clean It Zero Travel Kit—or compact squeeze-tube balms melt waterproof sunscreen and eyeliner on dry skin without any risk of oily spills ruining your clothes.',
+          heading: '1. Solid & Capsule Balms Never Spill Inside Cabin Luggage',
+          body: 'Screw-top liquid cleansing oils are notorious for seeping onto packed sweaters when airline cargo holds change cabin pressure. Compact 3 mL to 7 mL single-dose balm capsules—such as BANILA CO Clean It Zero Travel Kits—or tight-cap squeeze balms keep formulas solid until fingertip warmth melts them on dry cheeks, eliminating oily luggage accidents completely.',
         },
         {
-          heading: '2. Follow With a Mild Acidic or Pack Foam Cleanser',
-          body: 'After emulsifying and rinsing away makeup balm, follow with a gentle pH-balanced foam or pack cleanser infused with rice or mugwort extract. This second step clears leftover fine urban dust and sebum after a long day walking through Seoul without stripping your moisture barrier.',
+          heading: '2. Follow With a Mild Acidic Foam or Rice Pack Cleanser',
+          body: 'After rinsing away dissolved SPF and cushion pigments, follow at night with a skin-friendly pH ~5.5 gentle cleanser or a 2-in-1 rice/mugwort pack foam sold across DAISO and MISSHA stores. A gentle second cleanse clears fine Seoul street dust and urban grime without stripping protective lipids that keep cheeks comfortable indoors.',
         },
         {
-          heading: '3. Minimalist 3-Night Packing Checklist',
-          body: 'For short weekend trips, you do not need full-size tubs: pack four single-dose cleansing balm pods, one 30ml travel foam tube from DAISO or a duty-free gift set, and a lightweight microfiber headband. Everything fits in a palm-sized pouch and leaves plenty of room for new purchases.',
+          heading: '3. Why Proper 15-Second Emulsification Prevents Breakouts',
+          body: 'The most frequent reason travelers blame cleansing balms for post-trip congestion is rinsing straight off dry oil without proper emulsification. Massage the melted balm over unwashed dry face for thirty seconds, add a splash of lukewarm water with wet fingertips for fifteen seconds until the slick turns completely milky white, then rinse cleanly with abundant water.',
         },
         {
-          heading: '4. Proper Emulsification Technique Prevents Clogged Pores',
-          body: 'The most common mistake with cleansing balms is rinsing too early before adding a splash of lukewarm water. Massage the melted balm over dry skin for 30 seconds, wet your fingertips to turn the oil milky white for another 15 seconds, and then rinse thoroughly so zero waxy film remains.',
+          heading: '4. Matching Balm Variants to Sensitive, Dry, or Oily Skin',
+          body: 'Classic original pink balms tackle stubborn waterproof lip stains and heavy mascara rapidly, whereas reactive or blemish-prone travelers fare better switching to Cica, purifying green-tea, or minimal-fragrance rice-bran tubes. On rest days spent solely indoors with hydrating moisturizer and zero waterproof SPF, wash once cleanly with your gentle water-based cleanser alone.',
         },
         {
-          heading: '5. Matching Balm Formulas to Skin Sensitivity',
-          body: 'Classic pink-jar balms handle heavy waterproof mascara well, while sensitive or acne-prone travelers should look for soothing Cica, green-tea, or unscented rice-bran balms. On makeup-free days when you only wore light moisturizer, skip the balm and wash once with your gentle foam cleanser to keep your lipid barrier calm during dry hotel stays and long winter flights.',
+          heading: '5. Airport Liquid-Bag Tricks: Dry Powder Cleansers & DAISO Tubes',
+          body: 'Flying carry-on only on a weekend hop? Pair dry single-use enzyme wash powder packets (exempt from airport 100 mL liquid rules) with four 3 mL balm capsules tucked cleanly inside your 1-liter transparent zip pouch. If your tube runs low mid-trip, replenish 30 mL travel pack cleansers at multi-floor DAISO Korea branches for 3,000 KRW.',
+        },
+        {
+          heading: '6. Minimalist 3-Night Packing Blueprint Under 150 Grams',
+          body: 'Leave 180 mL jars in your home bathroom and pack cleanly under 150 grams: pack one balm capsule per vacation night plus one extra backup, one 30–50 mL pack foam tube, and a lightweight microfiber headband to keep bangs dry. You start every hotel morning fresh while reserving full suitcase capacity for sealed K-Beauty haul items.',
+        },
+        {
+          heading: '7. Re-Balancing Moisture After Evening Double Cleansing',
+          body: 'Double cleansing only works comfortably when followed within sixty seconds by gentle hydration, especially in dry winter air or heavily heated hotel rooms. Avoid harsh towel rubbing: pat damp cheeks softly, press two palm layers of soothing mugwort or Cica essence immediately over skin, and top with barrier moisturizer so morning cushion foundation glides smoothly without catching dry flakes.',
         },
       ],
       ja: [
@@ -220,8 +379,10 @@ export const GUIDE_ARTICLES_PART3: GuideArticle[] = [
   {
     slug: 'seoul-in-flight-and-post-trip-skincare',
     publishedAt: '2026-10-18',
+    updatedAt: '2026-12-03',
+    sources: [INCHEON_LIQUID_SOURCE, LOTTE_DFS_BEAUTY_SOURCE],
     category: 'Travel Guide',
-    readingMinutes: 2,
+    readingMinutes: 4,
     title: {
       en: 'In-Flight & Post-Trip K-Beauty Routine: Beat Cabin Dryness & Jet Lag',
       ja: '機内乾燥＆時差ボケ対策！韓国旅行前後のレスキュースキンケア',
@@ -234,27 +395,101 @@ export const GUIDE_ARTICLES_PART3: GuideArticle[] = [
       'zh-CN': '利用喷雾精华、睡眠唇膜与玻尿酸爽肤棉片，打造从机舱到酒店的 3 步急救护肤流程。',
       'zh-TW': '運用噴霧精華、晚安唇膜與玻尿酸爽膚棉片，打造從機艙到飯店的 3 步驟急救保養流程。',
     },
+    keyTakeaways: {
+      en: [
+        'Pack 5–6 pre-soaked hyaluronic toner pads inside a clean zip bag instead of bulky glass toner jars for effortless in-flight hydration.',
+        'Always seal facial mist spritzes under an immediate layer of ceramide barrier cream so dry cabin air does not evaporate skin moisture.',
+        'Apply thick honey or berry lip sleeping mask before cabin sleep and avoid wearing cotton paper sheet masks longer than 15 minutes aloft.',
+        'Use calming Cica masks on Night 1 in your Seoul hotel and reserve strong AHA/retinol exfoliants strictly for post-trip recovery at home.',
+      ],
+      ja: [
+        '機内では重いガラス化粧水ではなく、ジッパー袋に入れたヒアルロン酸トナーパッド5〜6枚で拭き取り＆潤い補給を行う。',
+        'ミスト化粧水だけを吹きかけると気化熱でかえって乾燥するため、必ず少量のセラミドクリームですぐにフタをする。',
+        '機内仮眠前はリップマスクを厚めに塗り、乾きやすい不織布シートマスクの長時間使用はホテル到着後に回すのが快適。',
+        '到着初日の夜はCICAシートマスクで鎮静を優先し、ピーリング酸や強めのレチノールは帰宅後の肌リセットに取り入れる。',
+      ],
+      'zh-CN': [
+        '登机无需带大瓶玻璃水，在密封袋分装 5–6 片湿润的玻尿酸爽肤棉片即可轻松应对机舱擦拭与湿敷补水。',
+        '喷雾补水后务必立刻轻涂一层神经酰胺面霜锁水，防止干燥机舱空气在水分蒸发时带走皮肤原本水份。',
+        '起飞小睡前厚敷睡眠唇膜防止干裂；传统棉纸面膜在低湿机舱极易反干，建议留到落地酒店洗漱后再敷。',
+        '首尔入住首晚以积雪草舒缓维稳为主，高浓度酸类与强效 A 醇等焕肤操作建议留到回家稳定后再进行。',
+      ],
+      'zh-TW': [
+        '搭機時不必攜帶玻璃化妝水，於乾淨夾鏈袋分裝 5～6 片保濕玻尿酸爽膚棉片即可兼顧清潔與快速濕敷。',
+        '機艙補噴保濕噴霧後一定要緊接著塗抹神經醯胺乳霜封鎖水份，避免乾燥氣流蒸發反吸肌底水潤。',
+        '小睡前厚塗蜂蜜或莓果晚安唇膜預防脫皮；傳統紙質面膜在機上極易乾透，留回首爾飯店泡澡或洗顏後敷最舒服。',
+        '抵達第一晚先用積雪草面膜降溫修護旅途疲憊，強效酸類或高濃度 A 醇留到返國作息恢復後再展開。',
+      ],
+    },
+    comparisonTable: {
+      heading: {
+        en: '4-Phase Travel Skincare Blueprint: Pre-Flight to Post-Trip',
+        ja: '渡韓前後 4フェーズ別スキンケア＆機内ルール表',
+        'zh-CN': '赴韩旅行四阶段急救护肤与携物对照表',
+        'zh-TW': '訪韓旅程四階段急救保養與攜帶對照表',
+      },
+      columns: {
+        en: ['Travel Phase', 'Core Skin Focus', 'Recommended Product Formats', 'Carry-On / Logistics Note'],
+        ja: ['フェーズ', 'スキンケアの目的', 'おすすめアイテム形式', '持ち込み・実践ポイント'],
+        'zh-CN': ['行程阶段', '核心护肤重点', '推荐产品形式', '随身携带与实操提示'],
+        'zh-TW': ['旅程階段', '核心保養重點', '推薦產品形態', '隨身攜帶與實操提示'],
+      },
+      rows: {
+        en: [
+          ['Pre-Flight Prep', 'Calm barrier hydration; zero harsh acids', 'Watery serum + fragrance-free barrier cream', 'Skip strong retinol 24h before takeoff'],
+          ['Mid-Flight Cabin Care', 'Prevent 20% humidity water loss', '5–6 toner pads in zip bag, <=100 mL cream & lip mask', 'All items <=100 mL inside 1 L clear pouch'],
+          ['Seoul Hotel Night 1', 'Reduce travel flush & urban dust', 'Cica sheet mask or mugwort compress + ceramide', 'Hold heavy peel pads until night 3'],
+          ['Post-Trip Reset', 'Clear congested SPF pores gently', 'Rice pack cleanser + collagen hydrogel mask', 'Unpack duty-free duos only at home arrival'],
+        ],
+        ja: [
+          ['出発前夜〜搭乗前', 'バリア保湿重視・角質ケア休み', '低刺激トナー＋セラミドクリーム', '搭乗24時間前は強めのレチノールを控える'],
+          ['フライト中（機内）', '湿度20%以下の蒸発乾燥ガード', 'トナーパッド5枚・80g以下クリーム・リップマスク', '100mL以下サイズで1L透明ジッパー袋へ'],
+          ['ソウル到着1日目の夜', '移動ストレス＆外気ほてりの鎮静', 'CICAシートマスクまたはヨモギパック＋保湿膜', '刺激の強い角質ケアは滞在後半に回す'],
+          ['帰国後リセットケア', '毛穴の皮脂・日焼け止め残りの整頓', 'お米パックフォーム＋コラーゲンゲルマスク', '免税店購入品は帰宅後に開封・管理'],
+        ],
+        'zh-CN': [
+          ['登机出发前', '温和充盈水份、停用高刺激焕肤', '玻尿酸精华 + 无香修护屏障霜', '起飞前 24 小时暂停强酸和浓 A 醇'],
+          ['长途机舱内', '对抗 20% 低湿度导致的隐形拔干', '分装爽肤棉片、80mL 霜、睡眠唇膜', '全品单件不超过 100mL 且装入 1L 透明袋'],
+          ['首尔酒店首夜', '缓解温差与水土引起的暗沉泛红', '积雪草面膜或艾草湿敷 + 神经酰胺霜', '洁面力强但偏干燥的泥膜延至第 3 晚再用'],
+          ['回国后收尾修护', '温和疏通多日带妆毛孔与补弹', '大米泥膜洁面 + 胶原蛋白凝胶面膜', '防拆免税袋落地拆封后核对批次日期'],
+        ],
+        'zh-TW': [
+          ['起飛出發前', '穩定肌底水份、暫停高刺激成分', '補水精華＋無香精修護乳霜', '起飛前 24 小時避開強酸或高濃度 A 醇'],
+          ['機艙高空中', '阻擋 20% 低濕空氣吸走表皮水潤', '夾鏈袋分裝棉片、80mL 霜、晚安唇膜', '全數單件低於 100mL 並放入 1L 透明袋'],
+          ['首爾飯店首夜', '安撫日夜溫差與異地水質造成泛紅', '積雪草敷膜或艾草濕敷＋神經醯胺霜', '去角質產品留待行程中後段再視情況使用'],
+          ['返國後收尾 reset', '溫和清空連日防曬底妝負擔與提亮', '米萃潔顏泥膜＋膠原蛋白水凝膠面膜', 'STEB 免稅袋於返抵家中後拆封清點效期'],
+        ],
+      },
+    },
     sections: {
       en: [
         {
-          heading: '1. Step 1: Wipe & Hydrate With Hyaluronic Toner Pads',
-          body: 'Cabin humidity frequently drops below 20%, causing tight cheeks and flaky makeup. Instead of carrying heavy glass toner bottles, pack a zip pouch with five or six pre-soaked hyaluronic toner pads (such as MISSHA Super Aqua) to gently sweep away oil and boost hydration mid-flight.',
+          heading: '1. Step 1: Wipe & Re-Hydrate With Pre-Soaked Toner Pads',
+          body: 'Pressurized airplane cabins routinely drop humidity below 20%, pulling natural moisture straight out of cheeks and tightening under-eyes even on short two-hour hops into Incheon. Rather than dedicating half your 1-liter carry-on liquid zip allowance to a heavy serum flask, seal five or six hyaluronic toner pads—such as MISSHA Super Aqua Hyalron pads—inside a clean mini zip pouch to refresh bare skin comfortably at your seat.',
         },
         {
-          heading: '2. Step 2: Mist Essence + Barrier Cream Seal',
-          body: 'After refreshing with a toner pad, spritz a fine calming mist such as an Artemisia essence mist, then immediately press in a pea-sized layer of ceramide cream. Sealing moisture before sleeping on the plane prevents evaporative dehydration when cabin air circulates.',
+          heading: '2. Step 2: Mist Gently & Lock Moisture Under Barrier Cream',
+          body: 'Spritzing facial mist repeatedly without moisturizing sealants cools cheeks temporarily yet speeds evaporative dryness once cabin vents blow over damp skin. After swiping cleanly with a toner pad or spritzing calming Artemisia mist, immediately press a pea-sized coat of ceramide cream—like AESTURA’s 80 mL cabin-friendly tube—over dry zones so moisture stays locked comfortably beneath a breathable lipid shield.',
         },
         {
-          heading: '3. Step 3: Lip Sleeping Mask & Post-Arrival Recovery',
-          body: 'Apply a generous coat of honey or berry lip sleeping mask before putting on your eye mask—lips have no oil glands and crack fastest in dry cabins. Once you check into your Seoul hotel, spend ten minutes with a soothing Cica sheet mask to calm travel stress before heading out.',
+          heading: '3. Step 3: Lip Sleeping Mask & Night-1 Hotel Recovery',
+          body: 'Because lips possess virtually no protective oil glands, chapping strikes fastest at cruising altitude before arrival tints can even come out of your makeup case. Smooth a thick glaze of honey or berry lip sleeping mask across lips before putting on sleep shades. After checking into your Seoul hotel, wind down with ten cool minutes under an alcohol-free Cica or panthenol mask to calm post-transit redness.',
         },
         {
-          heading: '4. Why Heavy Sheet Masks Mid-Flight Can Backfire',
-          body: 'While sheet masks look relaxing on airplanes, dry recycled cabin air dries out cotton sheets twice as fast as a humid bathroom, leaving your cheeks cooler at first and tighter later. Pre-soaked toner pads or a quick mist-plus-cream seal work much more reliably at 35,000 feet.',
+          heading: '4. Why Traditional Cotton Sheet Masks Mid-Flight Often Backfire',
+          body: 'While lounging with a wet cotton sheet mask looks photogenic above the clouds, dry air circulation evaporates sheet serum nearly twice as quickly as an enclosed bathroom—causing paper fibers to turn tacky and draw hydration back out of your stratum corneum. Stick to low-evaporation toner pads and rich gel-cream layers in flight, saving multi-essence sheet masks for your post-shower hotel routine.',
         },
         {
-          heading: '5. Post-Flight Morning Glow Reset Before Sightseeing',
-          body: 'On your first morning in Seoul, splash cool water over your face, place two chilled hyaluronic toner pads on puffy cheekbones for three minutes while getting dressed, and finish with a lightweight hydrating sunscreen so you look fresh in cafe and palace photos. Keeping a pocket-sized lip balm and soothing facial mist in your daypack also helps your barrier stay comfortable through windy subway transfers, dry outdoor walks, and heated indoor shopping malls.',
+          heading: '5. Morning Cafe Reset: Clearing Under-Eye Puffiness Quickly',
+          body: 'Late airport arrivals and sodium-rich evening meals frequently show up as dull morning cheekbones on Day 1 in Myeongdong or Seongsu. Rinse your face gently with cool tap water, stick two chilled hyaluronic toner pads across upper cheeks for three minutes while brewing tea, press leftover essence onto your neck, and follow immediately with a hydrating chemical SPF that layers smoothly under cushion base.',
+        },
+        {
+          heading: '6. Post-Trip Home Reset Without Triggering Irritation',
+          body: 'Returning home into dry climate shifts or jet-lagged sleep schedules calls for gradual recovery rather than harsh scrubbing on Day 1 back. Unpack your Seoul beauty purchases calmly, use a single 60-second rice pack cleanse to clear residual travel sunscreen, apply an overnight collagen hydrogel mask to rebound luminosity, and introduce new active ampoules one at a time across separate evenings.',
+        },
+        {
+          heading: '7. Quick Return-Flight Liquid Packing Reminder Before Checkout',
+          body: 'On your final night in Seoul, empty leftover single-use toner pads cleanly before packing return bags so wet pouches do not dampen clothes, move street-shop essences exceeding 100 mL inside cushioned checked bags prior to Incheon bag drop, and keep all duty-free liquids purchased airside strictly sealed inside intact STEB security bags until clearing your final home airport arrival.',
         },
       ],
       ja: [
@@ -328,8 +563,10 @@ export const GUIDE_ARTICLES_PART3: GuideArticle[] = [
   {
     slug: 'kbeauty-eye-cream-and-neck-care-picks',
     publishedAt: '2026-10-16',
+    updatedAt: '2026-12-03',
+    sources: [LOTTE_DFS_BEAUTY_SOURCE, MISSHA_SKINCARE_SOURCE],
     category: 'Product Review',
-    readingMinutes: 2,
+    readingMinutes: 4,
     title: {
       en: 'Korean Eye Creams Worth Packing: Collagen vs. EGF Repair Formulas',
       ja: '韓国免税店で人気のアイクリーム比較：コラーゲン vs EGFリペア',
@@ -342,27 +579,97 @@ export const GUIDE_ARTICLES_PART3: GuideArticle[] = [
       'zh-CN': '聚焦乐天免税店热卖的 PRRETI 眼霜与谜尚 Primestem100 眼霜，解析不同年龄层的眼周护理选择。',
       'zh-TW': '聚焦樂天免稅店熱賣的 PRRETI 眼霜與 MISSHA Primestem100 眼霜，解析不同需求的眼周保養選擇。',
     },
+    keyTakeaways: {
+      en: [
+        'Use lightweight gel-cream formulas such as PRRETI Biome Collagen (30 mL) in the morning so concealer settles smoothly without creasing.',
+        'Save concentrated EGF and stem-cell creams like MISSHA Primestem100 for bedtime orbital-bone massage and dry smile lines.',
+        'Apply strictly a rice-grain portion per eye along the bony orbital rim—never up against lash roots—to prevent milia bumps.',
+        'Take advantage of generous Korean 30–50 mL squeeze tubes for full face-and-neck anti-aging care while packing just one tube.',
+      ],
+      ja: [
+        '朝のメイク前は軽やかなジェル設計のPRRETI（30mL）を使い、目元のコンシーラー崩れや乾燥小じわを防ぐ。',
+        '濃厚なEGF・プライムステム100系アイクリームは夜専用にし、眼窩骨やほうれい線を引き上げるように使う。',
+        '白いポツポツ（稗粒腫）を防ぐため、使用量は片目米粒大を守りまつ毛の際ギリギリは避けて優しく叩き込む。',
+        '30〜50mLの大容量韓国アイクリームなら1本で首の横ジワや口元までケアでき、旅行中の荷物削減に最適。',
+      ],
+      'zh-CN': [
+        '晨间妆前优先擦清爽凝胶型胶原眼霜（如 PRRETI 30mL），等待 2 分钟吸收再上遮瑕最不易卡纹晕妆。',
+        '丰润的 EGF 与 MISSHA Primestem100 抗老眼霜留到睡前沿着眼眶骨与法令纹轻柔点涂按摩。',
+        '每只眼睛只需米粒大小即可，涂抹时避开睫毛根部边缘以防止油脂过重闷出脂肪粒。',
+        '韩系 30–50mL 大容量软管眼霜普遍支持眼颈全脸兼顾，出国只需带一支就能包办眼霜与颈霜。',
+      ],
+      'zh-TW': [
+        '早晨上妝前先薄拍清爽凝膠型 PRRETI 膠原眼霜（30mL），等兩分鐘吸收再補遮瑕可顯著減少眼下卡紋。',
+        '濃潤滋養的 EGF 與 MISSHA Primestem100 緊緻眼霜留至睡前使用，順帶照顧乾燥法令紋與頸部橫紋。',
+        '雙眼每次僅取米粒大小並輕點於眼眶骨外緣，避開睫毛根部邊界即可大幅降低悶出脂肪粒機率。',
+        '韓系 30～50mL 大容量眼頸兼用軟管性價比極高，旅遊一管抵兩瓶，兼顧免稅組合折扣更超值。',
+      ],
+    },
+    comparisonTable: {
+      heading: {
+        en: 'Korean Eye & Neck Care Creams Compared by Texture & Age Tier',
+        ja: '韓国アイクリーム・ネックケア テクスチャー＆価格帯比較表',
+        'zh-CN': '韩系热门眼霜与眼颈双用霜肤感对比表',
+        'zh-TW': '韓系熱銷眼霜與眼頸雙用霜質地比較表',
+      },
+      columns: {
+        en: ['Product Tier', 'Core Actives', 'Texture & Milia Risk', 'Best Channel & Time of Day'],
+        ja: ['製品タイプ', '主な美容成分', '質感・稗粒腫リスク', 'おすすめ時間帯・購入先'],
+        'zh-CN': ['产品档位', '核心活性成分', '质地与脂肪粒风险', '推荐早晚时段与渠道'],
+        'zh-TW': ['產品定位', '核心有效成分', '質地與脂肪粒風險', '建議早晚時段與通路'],
+      },
+      rows: {
+        en: [
+          ['PRRETI Biome Collagen (30 mL)', 'Probiotic biome + marine collagen', 'Light gel-cream; very low milia risk', 'Morning under concealer; Lotte Duty Free'],
+          ['PRRETI EGF+ Repair Cream (20 mL)', 'Synthetic EGF + peptide complex', 'Balanced moisture lotion; low risk', 'Night recovery & travel pouches; DFS multi-packs'],
+          ['MISSHA Primestem100 Eye (30–50 mL)', 'Angelica stem extract + ceramides', 'Rich elastic balm; moderate if over-applied', 'PM orbital & neck massage / elder gifts; MISSHA'],
+        ],
+        ja: [
+          ['PRRETI バイオームコラーゲン（30mL）', 'バイオーム・低分子コラーゲン', 'みずみずしいジェル・極低リスク', '朝のメイク前用／ロッテ免税店まとめ買い'],
+          ['PRRETI EGF+ リペア（20mL）', 'EGF・複合ペプチド', '程よいしっとり乳液感・低リスク', '夜のポイントケア／免税店セット'],
+          ['MISSHA プライムステム100（30〜50mL）', 'アンジェリカ幹細胞由来・セラミド', '濃厚密着クリーム（米粒量推奨）', '夜の目元＆首ケア・母へのギフト／MISSHA路面店'],
+        ],
+        'zh-CN': [
+          ['PRRETI 益生菌胶原眼霜 (30mL)', '乳酸菌发酵精粹 + 海洋胶原蛋白', '轻透凝霜，极低脂肪粒风险', '晨间遮瑕打底 / 乐天免税店双支或多支组'],
+          ['PRRETI EGF+ 修护眼霜 (20mL)', 'EGF 修护因子 + 多重胜肽', '柔润乳霜质地，吸收快不油腻', '夜间眼周初老与旅行便携 / 免税店组合'],
+          ['MISSHA Primestem100 眼霜', '植物干细胞精华 + 神经酰胺', '浓润高弹霜体（严格控制用量）', '睡前全脸抗老兼颈纹 / MISSHA 专卖店送长辈'],
+        ],
+        'zh-TW': [
+          ['PRRETI 益生菌膠原眼霜 (30mL)', '益生菌發酵液＋海洋膠原蛋白', '清爽水凝霜，極不易悶出脂肪粒', '早晨遮瑕前打底／樂天免稅店多入組'],
+          ['PRRETI EGF+ 修護眼霜 (20mL)', 'EGF 修護因子＋複合胜肽', '滑順細緻乳霜，潤而不膩', '夜間眼尾細紋與隨身攜帶／免稅店優惠'],
+          ['MISSHA Primestem100 眼霜', '植物幹細胞萃取＋神經醯胺', '豐潤彈力膏體（取米粒量即可）', '睡前眼周與頸部拉提・長輩禮盒／MISSHA 門市'],
+        ],
+      },
+    },
     sections: {
       en: [
         {
           heading: '1. Lightweight Biome Collagen for Early Prevention',
-          body: 'Korean eye creams like PRRETI Biome Collagen focus on lightweight gel-cream hydration that absorbs cleanly in seconds without causing milia around thin under-eye skin. Generous 30ml–50ml tubes also make them affordable enough to smooth over neck lines and dry forehead areas before morning makeup.',
+          body: 'Korean eye creams led by PRRETI Biome Collagen (featured frequently in weekly Lotte Duty Free rankings) rely on fast-absorbing gel-cream emulsions that cool puffy skin within seconds without feeling greasy underneath cushion foundation. Generous 30 mL tubes priced affordably enough to sweep down horizontal neck lines make them an effortless daily staple for travelers in their twenties and thirties.',
         },
         {
           heading: '2. EGF & Stem-Cell Lifting Formulas for Richer Night Care',
-          body: 'For deeper dehydration lines or gifting to parents, concentrated formulas such as MISSHA Primestem100 and EGF repair eye creams deliver richer peptide and botanical oil nourishment. Applying a small amount with your ring finger around both the orbital bone and smile lines helps boost overnight elasticity.',
+          body: 'When deeper fine lines, crepey dry corners, or prestige parent gifting sit at the top of your list, look toward peptide-dense creams such as PRRETI EGF+ Repair (20 mL) and MISSHA Time Revolution Primestem100 Eye Cream. Blending growth-factor peptides with rich barrier ceramides softens dry creases overnight along orbital bones, laugh lines, and dry cold cheeks.',
         },
         {
-          heading: '3. Smart Application Habits That Prevent Eye Irritation',
-          body: 'More product does not mean better results around the eyes—use a grain-of-rice amount per eye and tap gently along the bone rather than rubbing right up against the lash line. Storing your tube upright away from hot bathroom steam keeps active peptides stable until the last drop.',
+          heading: '3. Smart Application Habits That Prevent Milia Bumps',
+          body: 'Smearing heavy scoops straight under lower lashes is the fastest trigger for tiny white milia bumps and smudged mascara. Measure strictly a single rice-grain dab per eye, pat gently along the firm bony orbital ridge using your softest ring finger rather than dragging delicate eyelid tissue, and store tubes upright outside steamy hotel showers.',
         },
         {
-          heading: '4. Why Korean Eye Creams Double as Full-Face Neck Creams',
-          body: 'Unlike Western brands that sell tiny 15ml eye jars at high markups, Korean skincare popularized oversized 30ml to 50ml “face-and-eye” tubes. Travelers love using one tube across under-eyes, nasolabial folds, and horizontal neck creases so they pack fewer bottles without skipping targeted anti-aging care.',
+          heading: '4. Why Oversized Korean Eye Creams Double as Full-Face Neck Care',
+          body: 'Whereas Western luxury counters routinely charge steep prices for tiny 15 mL eye jars, Korea popularized full-face and neck-compatible 30 mL to 50 mL squeeze tubes. Packing one tube covers delicate eye hollows, dry marionette lines around the mouth, and horizontal smartphone neck creases cleanly without carrying three bulky jars.',
         },
         {
-          heading: '5. Morning Concealer Prep vs. Overnight Barrier Seal',
-          body: 'If under-eye concealer creases by midday, tap a thin film of gel-type collagen eye cream two minutes before makeup instead of heavy oil balms. Reserve thicker EGF or peptide-rich eye creams for bedtime so delicate skin recovers overnight without disturbing daytime cosmetics, mascara, or causing foundation pilling.',
+          heading: '5. AM Concealer Prep vs. PM Barrier Seal Split',
+          body: 'Does concealer cake under your eyes halfway through cold walks around Bukchon or Hongdae? Swap heavy overnight eye balms out of your daytime bag and tap a water-light film of Biome Collagen eye gel two minutes before concealer application instead. Reserve occlusive EGF and Primestem100 formulas strictly for bedtime massage.',
+        },
+        {
+          heading: '6. Duty-Free Bundles, Airport Rules & Parent Gifting Tips',
+          body: 'Wait to verify whether a travel-friendly 20 mL or 30 mL tube counts cleanly toward your 1-liter carry-on zip bag—both fit effortlessly below international 100 mL cabin thresholds. Multi-buy duty-free deals (such as PRRETI 2+ markdowns) drive per-tube prices down substantially for sharing, while boxed MISSHA Primestem100 sets qualify cleanly for 15,000+ KRW immediate road-shop refunds.',
+        },
+        {
+          heading: '7. Date Stamps & Storage Checkpoints on Gifted Eye Creams',
+          body: 'Because peptide and EGF actives lose potency faster than basic mineral ointments when stored warm, inspect crimped tube seams carefully for expiration stamps ending in 까지 rather than 제조 manufacturing dates before wrapping gifts. Choose rear-shelf boxes with at least twelve to eighteen months of remaining life so family members enjoy peak elasticity.',
         },
       ],
       ja: [
@@ -436,8 +743,10 @@ export const GUIDE_ARTICLES_PART3: GuideArticle[] = [
   {
     slug: 'kbeauty-gift-etiquette-and-korean-makeup-trends',
     publishedAt: '2026-10-15',
+    updatedAt: '2026-12-03',
+    sources: [MISSHA_SKINCARE_SOURCE, DAISO_BEAUTY_SOURCE, KOREA_TAX_REFUND_SOURCE],
     category: 'Trend Report',
-    readingMinutes: 2,
+    readingMinutes: 4,
     title: {
       en: '2026 Korean Makeup Trends: Dewy Glow Cushions & Featherlight Lash Fixers',
       ja: '2026年韓国メイクトレンド：ツヤ肌グロウクッション＆束感まつ毛マスカラ',
@@ -450,27 +759,101 @@ export const GUIDE_ARTICLES_PART3: GuideArticle[] = [
       'zh-CN': '解析水光轻透气垫与超细刷头防水睫毛膏成为本季热门的原因，教你打造自然韩系清透妆。',
       'zh-TW': '解析水光輕透氣墊與極細刷頭防水睫毛膏成為本季熱門的原因，教你打造自然韓系清透妝容。',
     },
+    keyTakeaways: {
+      en: [
+        'Keep sheer Glow Cushion foundations radiant by powdering strictly the T-zone and nasal folds rather than dusting matte powder over cheekbones.',
+        'Use a 2 mm micro-wand waterproof mascara and clean tweezers to shape light Seoul idol-style lash clusters cleanly without clumping.',
+        'Avoid guessing foundation shades when shopping K-Beauty gifts for recipients unless you confirm their #21 or #23 match first.',
+        'Confirm bonus refill cartridges inside cushion compacts at MISSHA road shops before leaving, and carry compact powders inside cabin totes.',
+      ],
+      ja: [
+        'グロウクッションの自然なツヤを生かすため、パウダーはTゾーン・小鼻周り・目元だけに絞ってのせる。',
+        '2mm極細ブラシの防水マスカラを一度塗りし、清潔なピンセットで軽く毛先をまとめると韓国風の束感まつ毛が簡単に作れる。',
+        'お土産用のファンデやクッションは色外れリスクが高いため、本人に21号・23号の希望を確認できた場合以外はリップやマスカラ等を選ぶ。',
+        'クッションファンデ購入時は「レフィル付き（リフィル同梱）」か会計時に確認し、割れやすいコンパクト類は機内手荷物で運ぶ。',
+      ],
+      'zh-CN': [
+        '保留水光气垫原生光泽感的关键，在于散粉只轻定易出油的 T 区和鼻翼，留出颧骨饱满光感。',
+        '用 2mm 超细防水睫毛膏从根部单刷一遍并用小镊子轻夹聚拢，即可快速画出干净透亮的韩系太阳花睫毛。',
+        '给亲友买伴手礼若未能提前确认对方是 21 号还是 23 号，尽量改送细管睫毛膏、唇膜或护手霜避免色差浪费。',
+        '专卖店结账时记得核对气垫外盒内是否附带正装替换芯；粉饼类易碎彩妆尽量放入随身登机包防摔。',
+      ],
+      'zh-TW': [
+        '維持水光氣墊清透感的小技巧在於只替易出油的 T 字部位與鼻翼掃蜜粉，刻意保留顴骨自然微光澤。',
+        '使用 2mm 極細防水睫毛膏打底一次並以乾淨小夾子輕收尾端，就能呈現乾淨俐落的韓系太陽花束感睫毛。',
+        '替親友挑美妝禮物時除非已確認對方適用 #21 或 #23 色號，否則改送細管睫毛膏、護唇膜等無色差品項最零失誤。',
+        '專賣店結帳時務必現場確認氣墊組合是否內含補充蕊；粉狀眼影盤與餅狀彩妝建議改放隨身登機行李保護防碎。',
+      ],
+    },
+    comparisonTable: {
+      heading: {
+        en: '2026 Korean Makeup & Gift Etiquette Selection Matrix',
+        ja: '2026年韓国メイク＆ギフト相手別 失敗しない選び方表',
+        'zh-CN': '2026 韩系热门彩妆与送礼对象避雷对照表',
+        'zh-TW': '2026 韓系熱門彩妝與贈禮對象避雷對照表',
+      },
+      columns: {
+        en: ['Recipient / Goal', 'Top Safe Picks', 'Typical Seoul Budget', 'Shade & Packing Tip'],
+        ja: ['相手・目的', '外さないおすすめ品', '予算の目安', '色選び・パッキング注意点'],
+        'zh-CN': ['送礼对象 / 妆容诉求', '不易出错首选单品', '首尔单份参考预算', '色差风险与携物提示'],
+        'zh-TW': ['贈禮對象 / 妝容需求', '低失誤首選品項', '首爾單份預算參考', '色差風險與攜帶提示'],
+      },
+      rows: {
+        en: [
+          ['Coworkers / Group Gifts', 'DAISO tools, lip balms, soothing masks', '2,000–5,000 KRW each', 'Zero shade guesswork; super lightweight'],
+          ['Close Makeup Friends', 'MISSHA Ultra Thin Pen Liner & Mascara', '8,000–15,000 KRW', 'Choose dark brown/black; fits cabin 1 L bag'],
+          ['Pre-Matched Base Gift', 'MISSHA Glow Cushion Light + refill', '18,000–28,000 KRW', 'Confirm #21 vs. #23; verify refill sealed inside'],
+          ['Parents / Elders', 'Boxed Primestem100 or Sulwhasoo Serum', '38,000–55,000+ KRW', 'Zero shade risk; check duty-free vs. 1+1 math'],
+        ],
+        ja: [
+          ['職場・グループ配り土産', 'ダイソー洗顔パフ、スポットパッチ、リップ', '1人 2,000〜5,000ウォン', '色選び不要で誰にでも渡しやすく軽量'],
+          ['コスメ好きの友人', 'MISSHA 極細ペンライナー・薄型マスカラ', '8,000〜15,000ウォン', 'ブラック・ブラウン定番色なら外れにくく持込可'],
+          ['リクエスト済みのベースギフト', 'MISSHA グロウクッションライト（レフィル付）', '18,000〜28,000ウォン', '21/23号事前確認＋レフィル同梱チェック'],
+          ['母・目上の家族向け', 'プライムステム100・雪花秀導入エッセンス箱', '38,000〜55,000ウォン〜', '色悩みゼロ・空港受取なら箱潰れなし'],
+        ],
+        'zh-CN': [
+          ['同事 / 批量伴手礼', '大创洁面海绵、痘痘贴、润唇膜', '人均 2,000–5,000 韩元', '无色号踩雷烦恼、轻量极易分装'],
+          ['爱化妆的闺蜜好友', 'MISSHA 极细防水眼线笔 / 细刷睫毛膏', '8,000–15,000 韩元', '选黑或深棕最百搭，可直接放进 1L 登机袋'],
+          ['明确要色号的底妆礼', 'MISSHA 轻透气垫（含替换芯礼盒）', '18,000–28,000 韩元', '先核对 21/23 号，结账确认内附替换芯'],
+          ['长辈 / 重要亲友礼盒', 'Primestem100 面霜或雪花秀润燥礼盒', '38,000–55,000+ 韩元', '免试色体面大盒，免税自提防挤压盒角'],
+        ],
+        'zh-TW': [
+          ['同事／群體感謝伴手禮', '大創潔顏海綿、隱形痘痘貼、護唇膜', '每人 2,000～5,000 韓元', '零色差風險且輕巧極好收納分送'],
+          ['熱愛彩妝的閨蜜摯友', 'MISSHA 極細防水眼線筆／超細睫毛膏', '8,000～15,000 韓元', '深棕與純黑色最百搭、直接收進 1L 透明袋'],
+          ['已確認色號的底妝禮物', 'MISSHA 光透輕氣墊（含補充蕊組）', '18,000～28,000 韓元', '先確認 #21 或 #23，當場檢查盒內補充蕊'],
+          ['媽媽／長輩體面禮盒', 'Primestem100 乳霜或雪花秀經典禮盒', '38,000～55,000+ 韓元', '無須煩惱色號・免稅取貨盒角挺括不受損'],
+        ],
+      },
+    },
     sections: {
       en: [
         {
-          heading: '1. Glow Cushion Light: Glass-Skin Finish Without Heavy Layers',
-          body: 'Heavy full-coverage matte foundations have stepped back in Seoul in favor of ultra-thin glow cushions such as MISSHA’s Glow Cushion Light. By pressing small amounts onto the center of the face and blending outward with a fine puff, skin keeps a natural radiant bounce that blurs pores without caking around the nose.',
+          heading: '1. Glow Cushion Light: Glass-Skin Radiance Without Caking',
+          body: 'Heavy matte foundations have ceded center stage across Seoul boutiques to ultra-sheer, bouncy cushions such as MISSHA Glow Cushion Light and Stay Cushion. Instead of stamping thick pigment straight onto dry cheekbones, press a clean puff into the mesh, tap off excess inside the compact lid, and blend from the center nose bridge outward so pores look softly diffused with natural hydration.',
         },
         {
-          heading: '2. Ultra-Thin Waterproof Mascaras & Precision Pen Liners',
-          body: 'Korean eye makeup focuses on clean definition rather than thick smoky shadows. Micro-slim mascara wands (around 2–2.5mm wide) let you coat root-to-tip and reach lower lashes effortlessly, while waterproof brush-tip liners create crisp puppy-eye or lifted tails that resist humidity all day.',
+          heading: '2. Ultra-Thin Waterproof Mascaras & Precision Brush Liners',
+          body: 'Current Korean eye makeup emphasizes clean, open lash visibility rather than thick smoky shadows. Micro-slim 2 to 2.5 mm wands—featured prominently in MISSHA’s bestselling Ultra Powerproof Thin Mascara and Curl Up Fixer—sweep cleanly through sparse corner lashes and delicate lower roots without smearing. Pair with waterproof fine brush-tip pen liners along the tightline for subtle smudge-proof lift.',
         },
         {
-          heading: '3. Pairing Soft Lip Blurs With Hydrating Base Prep',
-          body: 'To keep thin glow base makeup looking fresh from morning cafe stops to evening dinner in Hongdae, lightly set only the T-zone and under-eyes with translucent powder, leaving the tops of your cheekbones dewy. Finish with a blurred velvet or glossy peptide lip tint for an effortless everyday Seoul look.',
+          heading: '3. How Seoul Artists Shape Soft Idol-Style Lash Clusters',
+          body: 'Rather than gluing stiff strip falsies before a long day out in Hongdae, Korean makeup artists curl clean dry lashes firmly from the root, apply one smooth coat of slim fixer mascara upward, and pinch three or four damp tips gently together using rounded clean tweezers before the wax dries. This creates airy, star-like separation that brightens eyes naturally in daylight selfies.',
         },
         {
-          heading: '4. Creating Clean Idol-Style Lash Clusters With a Micro Wand',
-          body: 'Instead of heavy false lash strips, Seoul makeup artists curl lashes from the root, sweep a single thin coat of waterproof fixer mascara upward, and gently pinch adjacent tips with clean tweezers for airy separation. A thin 2mm wand prevents clumping so eyes look bright and wide even with minimal eyeshadow.',
+          heading: '4. Targeted Setting Powder & Lip Blur Pairing for All-Day Wear',
+          body: 'Preserving dewy cheek sheen without turning shiny along the forehead means ditching all-over powder puffs. Sweep invisible loose translucent powder strictly across oily T-zones, around nasal wings, and lightly over lid creases before liner—leaving upper cheekbones glowing freely. Top everything off with a blurred velvet lip tint or peptide gloss for comfortable hydration through cafe stops.',
         },
         {
-          heading: '5. Cushion Refill Buying Tips Before Leaving Korea',
-          body: 'Before checking out at a brand flagship, check whether your glow cushion box includes a bonus refill cartridge inside—many Korean compacts bundle a main case plus refill at road-shop prices. Picking up one extra shade-matched refill keeps your everyday Seoul base routine stocked for six months back home.',
+          heading: '5. K-Beauty Gift Etiquette: Avoiding Shade & Sensitivity Missteps',
+          body: 'Buying cosmetics for friends back home comes with polite unspoken rules: never guess someone’s cushion or BB cream number blindly unless you know whether they wear Korean #21 Light Beige or #23 Natural Beige, and skip heavy fragrances or peel-strong acids for unfamiliar skin types. Slim mascaras, neutral brown pen liners, soothing Cica patches, and honey lip masks deliver thoughtful Seoul trend appeal with zero shade mismatch.',
+        },
+        {
+          heading: '6. Refill Box Verification, Fragile Compacts & Airport Packing',
+          body: 'Before stepping away from any Myeongdong or duty-free register, check cushion cartons carefully—many Korean sets bundle a full-size refill cartridge tucked beside the mirror compact inside one sealed box. At packing time, remember dry pressed palettes and powder compacts suffer zero cabin liquid restrictions yet shatter easily inside checked luggage belts, so carry fragile compacts padded inside your cabin tote while packing sealed mascara tubes comfortably in your 1-liter zip bag.',
+        },
+        {
+          heading: '7. Mixing Budgets Smoothly Across DAISO & MISSHA Counters',
+          body: 'Combining shade-free trend items from DAISO with precision eye liners and glow cushions at MISSHA keeps gift shopping stress low and totals modest. Pair 1,000–3,000 KRW silicone brush cleaners or soothing masks cleanly with a 12,000 KRW dark brown thin mascara—and bring your physical passport to apply instant road-shop VAT deductions on 15,000+ KRW receipts.',
         },
       ],
       ja: [

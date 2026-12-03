@@ -1,6 +1,6 @@
 import type { MetadataRoute } from 'next';
 import { PUBLIC_LOCALES, type PublicLocale } from '@/lib/i18n/messages';
-import { buildLocaleAlternates } from '@/lib/seo/metadata';
+import { buildLocaleAlternates, escapeXmlUrl } from '@/lib/seo/metadata';
 import { getChannelEditorial, HOME_EDITORIAL_UPDATED_AT } from '@/lib/content/channel-editorial';
 import { GUIDE_ARTICLES, getGuideCoverImage } from '@/lib/content/guides';
 import { getLegalPage, LEGAL_SLUGS } from '@/lib/content/legal-pages';
@@ -24,7 +24,7 @@ function buildSitemapEntry(
     changeFrequency,
     priority,
     alternates: { languages: alternates.languages },
-    ...(images && images.length > 0 ? { images } : {}),
+    ...(images && images.length > 0 ? { images: images.map(escapeXmlUrl) } : {}),
   };
 }
 

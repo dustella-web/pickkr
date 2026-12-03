@@ -5,19 +5,42 @@
 PickKR tracks weekly best-selling Korean beauty and skincare products across major traveler shopping channels and publishes practical shopping, tax-refund, and airport carry-on guides in four languages (`en`, `ja`, `zh-CN`, `zh-TW`).
 
 ## Supported Locales
-- English: `/en`
-- Japanese: `/ja`
-- Simplified Chinese: `/zh-CN`
-- Traditional Chinese: `/zh-TW`
+
+- [English](https://pickkr.vercel.app/en): Overview, 3-channel comparison, and weekly Top 20 beauty picks in English
+- [Japanese](https://pickkr.vercel.app/ja): Overview and weekly Korean beauty rankings in Japanese
+- [Simplified Chinese](https://pickkr.vercel.app/zh-CN): Overview and weekly Korean beauty rankings in Simplified Chinese
+- [Traditional Chinese](https://pickkr.vercel.app/zh-TW): Overview and weekly Korean beauty rankings in Traditional Chinese
 
 ## Weekly Top 20 Rankings
-- Lotte Duty Free Best Sellers: `/en/channel/lottedfs`, `/ja/channel/lottedfs`, `/zh-CN/channel/lottedfs`, `/zh-TW/channel/lottedfs`
-- MISSHA Korea Best Sellers: `/en/channel/missha`, `/ja/channel/missha`, `/zh-CN/channel/missha`, `/zh-TW/channel/missha`
-- DAISO Korea Beauty Best Sellers: `/en/channel/daisomall`, `/ja/channel/daisomall`, `/zh-CN/channel/daisomall`, `/zh-TW/channel/daisomall`
+
+- [Lotte Duty Free Best Sellers (EN)](https://pickkr.vercel.app/en/channel/lottedfs): Weekly Top 20 USD duty-free skincare sets for airport pickup ([JA](https://pickkr.vercel.app/ja/channel/lottedfs), [zh-CN](https://pickkr.vercel.app/zh-CN/channel/lottedfs), [zh-TW](https://pickkr.vercel.app/zh-TW/channel/lottedfs))
+- [MISSHA Korea Best Sellers (EN)](https://pickkr.vercel.app/en/channel/missha): Weekly Top 20 KRW road-shop classics and cushions ([JA](https://pickkr.vercel.app/ja/channel/missha), [zh-CN](https://pickkr.vercel.app/zh-CN/channel/missha), [zh-TW](https://pickkr.vercel.app/zh-TW/channel/missha))
+- [DAISO Korea Beauty Best Sellers (EN)](https://pickkr.vercel.app/en/channel/daisomall): Weekly Top 20 under-5,000 KRW beauty tools and mini skincare ([JA](https://pickkr.vercel.app/ja/channel/daisomall), [zh-CN](https://pickkr.vercel.app/zh-CN/channel/daisomall), [zh-TW](https://pickkr.vercel.app/zh-TW/channel/daisomall))
 
 ## Travel Shopping Guides
-- Guides Index: `/en/guides`, `/ja/guides`, `/zh-CN/guides`, `/zh-TW/guides`
 
-## Sitemaps & Policies
-- XML Sitemap: `/sitemap.xml`
-- Robots: `/robots.txt`
+- [Shopping Guides Index (EN)](https://pickkr.vercel.app/en/guides): Editorial Korean skincare guides and reviews ([JA](https://pickkr.vercel.app/ja/guides), [zh-CN](https://pickkr.vercel.app/zh-CN/guides), [zh-TW](https://pickkr.vercel.app/zh-TW/guides))
+- [Where to Buy K-Beauty in Korea (Duty-Free vs. DAISO vs. Brand Stores)](https://pickkr.vercel.app/en/guides/seoul-kbeauty-shopping-channels-compared): Channel pricing, tax-free perks, and flagship comparison
+- [DAISO Korea Beauty Must-Buys Under $5](https://pickkr.vercel.app/en/guides/daiso-korea-beauty-under-5-dollars): Breakdown of 1,000-5,000 KRW tools and skincare favorites
+- [Korean Skincare Ingredients Explained](https://pickkr.vercel.app/en/guides/kbeauty-skincare-ingredients-guide): Cica, mugwort, and low-molecular hyaluronic acid guide
+- [Seoul K-Beauty Shopping Districts (Myeongdong vs. Hongdae vs. Seongsu)](https://pickkr.vercel.app/en/guides/seoul-beauty-districts-myeongdong-hongdae-seongsu): District comparison for travelers
+- [Korea Duty-Free & Instant Tax-Refund Tips](https://pickkr.vercel.app/en/guides/korea-duty-free-and-tax-refund-tips): Instant VAT refund rules and airport pickup tips
+- [MISSHA Bestsellers Review (BB Cream vs. Artemisia)](https://pickkr.vercel.app/en/guides/missha-bestsellers-bb-cream-vs-artemisia): M Perfect Cover BB Cream RX vs. Artemisia line
+- [Lotte Duty Free Top Skincare Duo Sets](https://pickkr.vercel.app/en/guides/lotte-duty-free-top-skincare-duo-sets): Best-value duty-free skincare duo sets
+- [Winter Barrier Creams (AESTURA vs. Cicaplast vs. Kiehl's)](https://pickkr.vercel.app/en/guides/winter-barrier-creams-aestura-larocheposay-kiehls): Barrier cream comparison for dry and sensitive skin
+- [DAISO Cleansing Tools & Rice Cleansers](https://pickkr.vercel.app/en/guides/daiso-cleansing-tools-and-rice-cleansers): Usage guide for cleansing sponges and rice pack cleansers
+- [How to Read Korean Cosmetic Labels](https://pickkr.vercel.app/en/guides/how-to-read-korean-cosmetic-labels): Expiration dates and key Korean label terms
+- [K-Beauty Souvenir Bundle Under 100,000 KRW](https://pickkr.vercel.app/en/guides/kbeauty-souvenir-bundle-under-100000-krw): Budget gift haul planning guide
+- [Airport Liquid Rules & Packing K-Beauty](https://pickkr.vercel.app/en/guides/airport-liquid-rules-and-packing-kbeauty): 100ml carry-on limits and duty-free STEB rules
+- [Collagen Hydrogel Masks Trend 2026](https://pickkr.vercel.app/en/guides/collagen-hydrogel-masks-trend-2026): Overnight collagen hydrogel mask comparison
+- [PDRN & Peptide Skincare Guide](https://pickkr.vercel.app/en/guides/pdrn-and-peptide-skincare-guide): Accessible firming skincare ingredients explained
+- [Cleansing Balm vs. Foam for Travelers](https://pickkr.vercel.app/en/guides/cleansing-balm-vs-foam-for-travelers): Travel double-cleansing format guide
+- [Seoul In-Flight & Post-Trip Skincare](https://pickkr.vercel.app/en/guides/seoul-in-flight-and-post-trip-skincare): Routine for cabin dryness and jet lag
+- [K-Beauty Eye Cream & Neck Care Picks](https://pickkr.vercel.app/en/guides/kbeauty-eye-cream-and-neck-care-picks): Collagen vs. EGF repair eye creams
+- [K-Beauty Gift Etiquette & Korean Makeup Trends](https://pickkr.vercel.app/en/guides/kbeauty-gift-etiquette-and-korean-makeup-trends): Glow cushions and featherlight lash fixers
+
+## Methodology, Sitemaps & Policies
+
+- [Ranking Sources & Methodology](https://pickkr.vercel.app/en/legal/about#ranking-sources): Editorial methodology and official ranking sources
+- [XML Sitemap](https://pickkr.vercel.app/sitemap.xml): Full multilingual URL index
+- [Robots Policy](https://pickkr.vercel.app/robots.txt): Crawler access policy

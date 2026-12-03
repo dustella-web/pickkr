@@ -1,12 +1,22 @@
 import type { GuideArticle } from './guides';
-import { INCHEON_LIQUID_SOURCE, INCHEON_TAX_REFUND_SOURCE, INCHEON_TRANSFER_SOURCE } from './guide-sources';
+import {
+  DAISO_BEAUTY_SOURCE,
+  INCHEON_LIQUID_SOURCE,
+  INCHEON_TAX_REFUND_SOURCE,
+  INCHEON_TRANSFER_SOURCE,
+  KOREA_TAX_REFUND_SOURCE,
+  LOTTE_DFS_BEAUTY_SOURCE,
+  MISSHA_SKINCARE_SOURCE,
+} from './guide-sources';
 
 export const GUIDE_ARTICLES_PART2: GuideArticle[] = [
   {
     slug: 'daiso-cleansing-tools-and-rice-cleansers',
     publishedAt: '2026-10-30',
+    updatedAt: '2026-12-03',
+    sources: [DAISO_BEAUTY_SOURCE],
     category: 'Product Review',
-    readingMinutes: 2,
+    readingMinutes: 4,
     title: {
       en: 'DAISO Korea’s Viral Cleansing Sponges & Rice Pack Cleansers Explained',
       ja: '韓国ダイソーでバズり中！洗顔スポンジ＆お米パッククレンザーの使い方',
@@ -19,27 +29,97 @@ export const GUIDE_ARTICLES_PART2: GuideArticle[] = [
       'zh-CN': '解析大创榜单霸榜的硅胶洗脸刷与大米面膜洁面乳搭配用法，温和清洁不伤角质。',
       'zh-TW': '解析大創榜單霸榜的矽膠洗臉刷與米萃面膜潔顏乳搭配用法，溫和清潔不傷角質。',
     },
+    keyTakeaways: {
+      en: [
+        'Check the Hangul label for 클렌징 퍼프 (washable cleansing sponge) so you do not mistake a cushion makeup puff for a wet rinsing tool.',
+        'Limit teardrop sponge wiping and silicone pore brushing strictly to 2–4 evenings per week to keep your skin barrier calm.',
+        'Apply 2-in-1 rice or mugwort pack foam onto dry skin for 60 seconds, then add lukewarm water to emulsify into rich lather before rinsing.',
+        'Pack dry DAISO sponges and suction silicone brushes freely in carry-on luggage—they have zero liquid restrictions.',
+      ],
+      ja: [
+        'ファンデーション用パフと間違えないよう「클렌징 퍼프（洗顔スポンジ）」の表示を確認して購入する。',
+        '涙型スポンジやシリコン洗顔ブラシの摩擦ケアは毎日朝晩ではなく週2〜4回の夜だけにとどめる。',
+        '2WAYパックフォームは乾いた肌に60秒のせたあと、ぬるま湯を足して濃密泡にしてから洗い流す。',
+        '乾燥した洗顔ツールは液体制限の対象外のため、LCCの手荷物のみでも機内持ち込みで持ち帰れる。',
+      ],
+      'zh-CN': [
+        '挑选水滴洁面扑时注意包装上的“클렌징 퍼프”字样，避免误买成干用底妆气垫粉扑。',
+        '海绵擦拭与硅胶刷清理毛孔每周限制在 2–4 次晚间使用，切勿早晚高频率摩擦破坏屏障。',
+        '二合一米萃/艾草泥膜洁面先在干脸薄敷 60 秒软化角质，再加水搓出绵密泡沫洗净，温和不紧绷。',
+        '干燥密封袋装的洁面海绵和硅胶刷不受 100mL 液体限制，可直接放进随身登机箱带走。',
+      ],
+      'zh-TW': [
+        '購買水滴潔顏海綿時認明韓文「클렌징 퍼프」標示，以免和乾用底妝氣墊粉撲混淆。',
+        '海綿擦拭與矽膠刷溫和去角質建議每週控制在夜間 2～4 次以內，避免頻繁摩擦造成泛紅緊繃。',
+        '二合一米萃／艾草面膜潔顏乳先乾敷 60 秒軟化角栓，再沾水起泡按摩沖淨最為溫和服貼。',
+        '乾燥工具類配件完全不受機場 100mL 液體規定限制，無須託運即可直接隨身登機帶回家。',
+      ],
+    },
+    comparisonTable: {
+      heading: {
+        en: 'DAISO Korea Top Cleansing Tools & Pack Foams Compared',
+        ja: '韓国ダイソー 人気洗顔ツール＆パックフォーム比較',
+        'zh-CN': '韩国大创热门洁面工具与泥膜洁面对比表',
+        'zh-TW': '韓國大創熱門潔顏工具與泥膜潔顏比較表',
+      },
+      columns: {
+        en: ['Item', 'Fixed Price', 'Ideal Frequency', 'Best Skin Type & Zone'],
+        ja: ['アイテム', '価格', 'おすすめ頻度', '向いている肌質・部位'],
+        'zh-CN': ['热门单品', '大创均一价', '建议频率', '适合肤质与部位'],
+        'zh-TW': ['熱門單品', '大創均一價', '建議頻率', '適合膚質與部位'],
+      },
+      rows: {
+        en: [
+          ['Teardrop Cellulose Sponge', '1,000 KRW', '3–4 evenings / week', 'All skin types; rinsing sunscreen or clay masks cleanly'],
+          ['Suction Silicone Pore Brush', '2,000 KRW', '2–3 times / week (15 sec)', 'Oily T-zone, nose wings, blackhead-prone chin'],
+          ['Rice Pack Foam Cleanser', '3,000 KRW', '2–3 evenings / week', 'Dull, combination skin needing smooth radiance'],
+          ['Mint / Mugwort Clay Pack Cleanser', '3,000 KRW', '1–2 evenings / week', 'Blemish-prone, heated T-zone excess sebum care'],
+        ],
+        ja: [
+          ['涙型セルロース洗顔スポンジ', '1,000ウォン', '週3〜4回（夜）', '全肌質・日焼け止めやクレイパックの優しい拭き取り'],
+          ['吸盤付きシリコン洗顔ブラシ', '2,000ウォン', '週2〜3回（15秒以内）', '脂性肌・小鼻やアゴの毛穴・皮脂ケア'],
+          ['お米パックフォームクレンザー', '3,000ウォン', '週2〜3回（夜）', 'くすみ・ゴワつきが気になる混合肌'],
+          ['ミント・ヨモギパックフォーム', '3,000ウォン', '週1〜2回（夜）', '皮脂・Tゾーンのベタつきやほてり肌'],
+        ],
+        'zh-CN': [
+          ['水滴天然纤维洁面海绵', '1,000 韩元', '每周 3–4 次晚间', '全肤质适用的防晒或泥膜温和洗卸擦拭'],
+          ['吸盘食品级硅胶洗脸刷', '2,000 韩元', '每周 2–3 次（每次 15 秒）', '油性肌、黑头易发鼻翼与下巴 T 区'],
+          ['大米精粹二合一泥膜洁面', '3,000 韩元', '每周 2–3 次晚间', '肤色暗沉、角质粗糙的混合性肤质'],
+          ['薄荷 / 艾草清洁泥膜洁面', '3,000 韩元', '每周 1–2 次晚间', '易出油爆痘部位与夏季 T 区净澈舒缓'],
+        ],
+        'zh-TW': [
+          ['水滴形植物纖維潔顏海綿', '1,000 韓元', '每週 3～4 次夜間', '全膚質適用的防曬或泥膜溫和洗卸擦拭'],
+          ['吸盤式細軟矽膠洗臉刷', '2,000 韓元', '每週 2～3 次（限 15 秒）', '偏油肌、鼻翼與下巴粉刺 T 字部位'],
+          ['米萃二合一面膜潔顏乳', '3,000 韓元', '每週 2～3 次夜間', '膚色略顯暗沉、表層粗糙的混合肌'],
+          ['薄荷／艾草泥膜潔顏乳', '3,000 韓元', '每週 1～2 次夜間', '容易出油長痘或泛紅躁動的 T 字區域'],
+        ],
+      },
+    },
     sections: {
       en: [
         {
           heading: '1. Teardrop Cleansing Sponges: Soft, Hygienic & 1,000 KRW',
-          body: 'Unlike rough kitchen-style scrubbers, DAISO Korea’s teardrop cleansing sponges swell into a silky, bouncy cushion once soaked in warm water. Using the rounded base for cheeks and the pointed tip around the nose helps lift clay masks and sunscreen residue gently without tugging sensitive skin.',
+          body: 'Unlike rough kitchen-style scrubbers, DAISO Korea’s teardrop cleansing sponges swell into a silky, bouncy cellulose cushion once soaked in warm water for ten seconds. Using the broad rounded base across cheeks and the tapered tip around the nose helps lift clay masks and water-resistant sunscreen cleanly in thirty seconds without turning hotel towels gray. Look for the Hangul tag 클렌징 퍼프 on shelves so you grab rinsing sponges rather than dry cushion applicators.',
         },
         {
           heading: '2. 2-in-1 Rice & Mugwort Pack Foam Cleansers',
-          body: 'Pack-to-foam cleansers combine fine rice bran or mugwort powder with a mild surfactant base. Apply an even layer onto dry skin as a 60-second wash-off mask, then wet your hands to massage it into dense foam—leaving pores cleaner and skin noticeably brighter without tight dryness.',
+          body: 'Pack-to-foam cleansers combine milled rice bran or mugwort powder with a mild cream surfactant base in convenient 3,000 KRW travel pouches or squeeze tubes. Spread a thin layer over dry skin—avoiding eyes and lips—as a 60-second wash-off purifying mask, then wet your palms with lukewarm water and massage gently into soft lather for twenty seconds. Follow immediately with a hydrating Cica or hyaluronic essence to lock in bright, smooth comfort.',
         },
         {
-          heading: '3. Care Tips to Prevent Over-Exfoliation',
-          body: 'Even gentle sponges and rice grains can irritate your barrier if used aggressively twice a day. Limit physical sponge wiping to three or four evenings a week, rinse the sponge thoroughly after every use, and hang it to dry in an airy spot so it stays fresh throughout your trip.',
+          heading: '3. Care Tips to Prevent Over-Exfoliation During Travel',
+          body: 'Even buttery sponges and micronized rice grains will weaken your lipid barrier if pressed aggressively twice daily, especially alongside AHAs, BHAs, or micro-spicule Reedle Shot serums. Restrict physical sponge wiping to three or four evenings per week, use light fingertip contact alone on dry mornings, rinse sponges with mild soap after each night, squeeze gently in a towel without twisting seams, and dry them in an airy mesh pouch outside sealed hotel toiletry bags.',
         },
         {
-          heading: '4. Pairing Silicone Pore Brushes With Nose Sebum Care',
-          body: 'Alongside teardrop sponges, DAISO stocks palm-sized suction silicone brushes (2,000 KRW) with ultra-fine soft bristles on one side and gentle nubs on the other. Use the fine bristle side with rice foam strictly on oily T-zones or blackhead-prone chins for 15 seconds rather than scrubbing delicate cheeks.',
+          heading: '4. Pairing Silicone Pore Brushes Safely With Nose Sebum Care',
+          body: 'Ranked right next to teardrop sponges, DAISO’s palm-sized suction silicone brushes (2,000 KRW) feature soft 0.5 mm bristles on one side and gentle massage nubs on the back. Wipe mirror tiles dry before pressing the suction cup so the brush dries effortlessly overnight. Limit brushing strictly to 15-second circles around oily nose wings and chin creases two or three times weekly, sparing sensitive cheek capillaries from unnecessary friction.',
         },
         {
-          heading: '5. Replacement Schedule & Packing Tips for Home',
-          body: 'Because sponges and silicone brushes cost only 1,000 to 2,000 KRW, treat sponges like hygienic consumables and replace them every three to four weeks at home. Pick up two or three multi-packs at DAISO while in Seoul so you always have fresh, individually sealed backups ready in your bathroom drawer, and pack a small breathable mesh pouch so damp tools can dry between hotel stays.',
+          heading: '5. Spot-Checking Authentic Packs at Tourist Flagships Before Buying Bulk',
+          body: 'Smaller neighborhood subway stalls often stock only basic hair brushes, whereas multi-floor flagships at Myeongdong Station (12 stories) and Hongdae Entrance dedicate whole racks to cleansing tools, foaming mesh nets, and 4 g pack-cleanser sachets. Shop between 10:00 and 11:30 AM before late-afternoon restock shortages, and match 15,000+ KRW baskets with staffed tourist counters to confirm tax-refund eligibility if buying coworker gifts.',
+        },
+        {
+          heading: '6. Replacement Hygiene Cadence & Carry-On Packing Rules',
+          body: 'Treat damp cellulose sponges as hygienic consumables and swap in a fresh pad every three to four weeks at home, whereas soap-washed silicone brushes easily stay clean for three to six months. Because unopened 2-pack or 4-pack sponges weigh under 50 grams and contain zero liquid, tuck several sealed packs anywhere inside cabin backpacks—while grouping 4 g liquid cleanser sachets neatly inside your transparent 1-liter airport zip bag.',
         },
       ],
       ja: [
@@ -113,8 +193,10 @@ export const GUIDE_ARTICLES_PART2: GuideArticle[] = [
   {
     slug: 'how-to-read-korean-cosmetic-labels',
     publishedAt: '2026-10-28',
+    updatedAt: '2026-12-03',
+    sources: [MISSHA_SKINCARE_SOURCE, DAISO_BEAUTY_SOURCE],
     category: 'Travel Guide',
-    readingMinutes: 2,
+    readingMinutes: 4,
     title: {
       en: 'How to Read Korean Skincare Labels: Expiration Dates & Key Terms',
       ja: '韓国コスメのパッケージ表示ガイド：使用期限（까지）と製造日の見分け方',
@@ -127,27 +209,105 @@ export const GUIDE_ARTICLES_PART2: GuideArticle[] = [
       'zh-CN': '赴韩扫货必看：快速识别包装上的“까지（有效期至）”、“제조（生产日期）”以及“약산성（弱酸性）”等关键韩文。',
       'zh-TW': '訪韓掃貨必看：快速辨識包裝上的「까지（有效期限至）」、「제조（製造日期）」及「약산성（弱酸性）」等韓文標示。',
     },
+    keyTakeaways: {
+      en: [
+        'Check the Hangul characters right after YYYY.MM.DD dates: 까지 marks the expiration deadline, whereas 제조 indicates the manufacturing date.',
+        'Look for the open-jar PAO icon (6M / 12M) on high-active Vitamin C or retinol serums before hoarding large multipack quantities.',
+        'Learn quick shelf filter keywords: 민감성 (sensitive), 약산성 (mild acidic pH), 진정 (calming), 무기자차 (mineral SPF), and 유기자차 (chemical SPF).',
+        'Aim phone camera translation at 전성분 (full ingredients) and 사용법 (usage instructions) whenever rinse-off vs. leave-on timing is unclear.',
+      ],
+      ja: [
+        '日付（YYYY.MM.DD）の後ろの文字を確認し、「까지（使用期限）」と「제조（製造日）」を取り違えないようにする。',
+        '純粋ビタミンCやレチノール系は開封後期限（6M・12MのPAOアイコン）が短いため、使うペースに合わせてまとめ買い量を調整する。',
+        '「민감성（敏感肌）」「약산성（弱酸性）」「진정（鎮静）」「무기자차（ノンケミカルUV）」「유기자차（ケミカルUV）」を覚えておくと店頭で迷わない。',
+        '洗い流すか塗ったままにするか迷う製品は、翻訳カメラで「전성분（全成分）」と「사용법（使用方法）」を先に確認する。',
+      ],
+      'zh-CN': [
+        '核对 YYYY.MM.DD 日期后的两个韩文：“까지”表示到期截止日，“제조”则仅代表生产日期，别误把新货当过期品。',
+        '高活性原型维 C、视黄醇与低防腐精华多标注 6M 开盖保质期图标，切忌盲目一次囤积过多大瓶装。',
+        '记住核心货架筛选词：민감성（敏感肌）、약산성（弱酸性）、진정（舒缓）、무기자차（纯物理防晒）、유기자차（化学防晒）。',
+        '拿不准面膜或洁面是水洗还是免洗时，优先用拍照翻译查看包装背面的“전성분（全成分）”与“사용법（使用方法）”。',
+      ],
+      'zh-TW': [
+        '檢查 YYYY.MM.DD 日期後方印字：「까지」代表有效期限截止日，「제조」僅代表出廠製造日，別誤判剛出廠的新鮮貨。',
+        '高活性維他命 C、A 醇與低防腐精華常標示 6M 開封後效期圖示，囤貨前先評估實際消耗速度以免氧化浪費。',
+        '熟記貨架常用字詞：민감성（敏感肌）、약산성（弱酸性）、진정（舒緩）、무기자차（物理性防曬）與 유기자차（化學性防曬）。',
+        '遇到不確定停敷時間的面膜泥膜，優先以手機翻譯掃描背面的「전성분（全成分）」與「사용법（使用方式）」。',
+      ],
+    },
+    comparisonTable: {
+      heading: {
+        en: 'Essential Korean Cosmetic Label Terms & Symbols',
+        ja: '韓国コスメ買い物でよく使うラベル記号・用語早見表',
+        'zh-CN': '韩文化妆品常见日期图标与核心标签词对照表',
+        'zh-TW': '韓文美妝品常見效期圖示與核心標籤詞對照表',
+      },
+      columns: {
+        en: ['Hangul / Symbol', 'English Meaning', 'Where Usually Printed', 'Smart Buying Tip'],
+        ja: ['ハングル・記号', '日本語の意味', '主な記載場所', '店頭での見分けポイント'],
+        'zh-CN': ['韩文 / 图标', '中文含义', '常见印刷位置', '选购实用建议'],
+        'zh-TW': ['韓文 / 圖示', '中文含義', '常見印刷位置', '選購實用建議'],
+      },
+      rows: {
+        en: [
+          ['까지 (kkaji)', 'Expiration / Valid until', 'Box bottom or tube crimp', 'Check for >=12 months remaining on promo packs'],
+          ['제조 (jejo)', 'Manufactured on date', 'Bottle base or batch ink stamp', 'New date means fresh batch (unopened typically 24–36m)'],
+          ['6M / 12M Jar Icon', 'Months usable after opening (PAO)', 'Back carton near barcode', 'Avoid hoarding >2 Vitamin C bottles marked 6M'],
+          ['진정 / 장벽 / 약산성', 'Calming / Barrier / Mild pH', 'Front banner or shelf card', 'Top filter words for sensitive or windburned travelers'],
+          ['미백 / 주름개선', 'MFDS brightening / anti-wrinkle', 'Front corner or back spec box', 'Confirms regulated levels of niacinamide or adenosine'],
+          ['전성분 / 사용법', 'Full ingredients / How to use', 'Upper back instruction panel', 'Always scan 사용법 to confirm rinse-off wait times'],
+        ],
+        ja: [
+          ['까지（カジ）', '使用期限（〜まで有効）', '外箱底面・チューブ圧着部', 'セール品は期限が1年以上残っているか確認'],
+          ['제조（チェジョ）', '製造年月日', 'ボトル底・ロット印字部', '2026年製ならできたての新鮮ロットという目印'],
+          ['6M / 12M アイコン', '開封後の推奨使用期限', '裏面バーコード付近', '6MのビタミンCは買いだめしすぎに注意'],
+          ['진정 / 장벽 / 약산성', '鎮静 / バリア / 弱酸性', '正面パッケージ・店頭POP', '乾燥や赤みが出やすい敏感肌の安心キーワード'],
+          ['미백 / 주름개선', '美白 / シワ改善（機能性表示）', '正面下部・裏面記載欄', 'ナイアシンアミドやアデノシン基準配合の証'],
+          ['전성분 / 사용법', '全成分 / 使用方法', '裏面説明書の上部', '泥パックやゲルマスクの放置時間を要チェック'],
+        ],
+        'zh-CN': [
+          ['까지', '有效期截止日', '外盒底部、软管压边封尾', '促销买一送一套盒务必确认剩余有效期超过 1 年'],
+          ['제조', '出厂生产日期', '瓶底喷码或批次印章', '印有近期日期说明批次很新（未开封一般 24–36 个月）'],
+          ['6M / 12M 图标', '开封后建议使用月数', '背面条形码旁开盖罐图标', '标有 6M 的高活性维 C 精华不宜过量囤货'],
+          ['진정 / 장벽 / 약산성', '舒缓 / 屏障修护 / 弱酸性', '正面广告贴或货架价格牌', '冷风泛红或敏弱肌快速筛品的核心词'],
+          ['미백 / 주름개선', '韩方认证提亮 / 淡纹功效', '正面或背面功效框', '代表烟酰胺、腺苷等达到食药处官方规定浓度'],
+          ['전성분 / 사용법', '全成分表 / 使用方法', '背面说明上半部分', '选购泥膜或睡眠面膜前务必看清是否需水洗'],
+        ],
+        'zh-TW': [
+          ['까지', '有效期限截止日', '外盒底部、軟管封口處', '購買促銷特惠組時先確認剩餘效期尚有一年以上'],
+          ['제조', '出廠製造日期', '瓶身底部噴碼或批號章', '接近當下年份代表剛出廠不久（未開封多為 24–36 個月）'],
+          ['6M / 12M 圖示', '開封後建議使用月數', '背面條碼附近開蓋小罐圖示', '標註 6M 的純維他命 C 或 A 醇別一次買太多瓶'],
+          ['진정 / 장벽 / 약산성', '舒緩／屏障／弱酸性', '正面標籤貼或貨架價卡', '乾燥換季或冷風泛紅肌優先篩選的指標關鍵字'],
+          ['미백 / 주름개선', '食藥處認證亮白／撫紋', '正面角落或背面規格說明', '代表菸鹼醯胺或腺苷成分達官方核可認證標準'],
+          ['전성분 / 사용법', '全成分表／使用方式', '背面說明欄上半部', '泥膜與凝膠貼膜務必看清建議停敷與沖洗時間'],
+        ],
+      },
+    },
     sections: {
       en: [
         {
           heading: '1. Expiration Date (까지) vs. Manufacturing Date (제조)',
-          body: 'Korean bottles print dates in YYYY.MM.DD format, usually stamped on the bottom or tube crimp. Look carefully at the two characters right after the digits: “까지” (kkaji) means “valid until / expiration date,” whereas “제조” (jejo) means “manufactured on.” Confusing the two could make you think a brand-new product is expired!',
+          body: 'Korean bottles print dates in YYYY.MM.DD format, stamped into bottom plastic seams or ink-jetted near barcodes. Check the two Hangul characters right after the digits carefully: 까지 (kkaji) means valid until / expiration deadline, whereas 제조 (jejo) means manufactured on. Spot a fresh date followed by 제조 and you are holding a brand-new factory batch rather than old stock—whereas on seasonal 1+1 clearance tables, always verify that 까지 dates still allow at least twelve months of comfortable home use.',
         },
         {
-          heading: '2. PAO Symbol (6M / 12M) & Storage Advice',
-          body: 'Next to the printed date, check for the open-jar icon reading 6M or 12M, which indicates how many months the formula stays potent after opening. Vitamin C serums and preservative-light natural toners often carry 6M icons, so avoid buying huge bulk backups unless you plan to share them quickly.',
+          heading: '2. Open-Jar PAO Symbols (6M / 12M) & Active Ingredient Stability',
+          body: 'Right beside expiry stamps sits an open-jar PAO icon reading 6M or 12M, showing how many months the formula remains stable once unsealed. Basic cream cleansers and barrier lotions carry 12M periods, whereas potent Vitamin C drops, pure retinol tubes, and preservative-light herbal essences frequently carry short 6M clocks and turn amber when exposed to steamy hotel bathrooms. Buy one or two bottles of 6M actives at a time and store unopened spares inside cool dark drawers.',
         },
         {
-          heading: '3. Useful Skin-Type & Formula Words on Boxes',
-          body: 'Scanning a few Hangul keywords makes shelf browsing much faster: “건성” means dry skin, “지성” means oily skin, “민감성” means sensitive skin, and “약산성” indicates a skin-friendly mild acidic pH. For sun protection, “무기자차” refers to mineral/physical sunscreen, while “유기자차” means chemical sunscreen.',
+          heading: '3. Fast Shelf Filter Words: Skin Type, pH Balance, and Sunscreen Type',
+          body: 'Memorizing a handful of front-box Hangul keywords shrinks drugstore guesswork immediately: 건성 flags dry skin, 지성 flags oily skin, 복합성 marks combination balance, 민감성 signals sensitive testing, and 약산성 indicates a barrier-respecting mild acidic cleanser pH. At sunscreen shelves, 무기자차 denotes pure mineral zinc/titanium UV filters suited to stinging eyes, 유기자차 indicates clear chemical filters free of heavy white cast, and 백탁 없음 promises zero white cast under photography.',
         },
         {
-          heading: '4. Spotting Functional Claims (Whitening & Wrinkle Care)',
-          body: 'Korean Ministry of Food and Drug Safety (MFDS) regulations require functional cosmetics to print clear Hangul labels such as “미백” (brightening/whitening) and “주름개선” (wrinkle improvement), or “이중기능성” for dual-function formulas. Seeing those words confirms the product contains approved concentrations of actives like niacinamide or adenosine.',
+          heading: '4. Regulated MFDS Functional Claims vs. Marketing Copy',
+          body: 'Under Korea’s Ministry of Food and Drug Safety oversight, products making official brightening or anti-aging promises display boxed functional claims reading 미백 (brightening), 주름개선 (wrinkle improvement), 이중기능성 (dual functional), or 삼중기능성 (triple functional when adding SPF/PA UV protection). Seeing those regulated words confirms active concentrations of ingredients like niacinamide, arbutin, or adenosine meet statutory thresholds rather than relying purely on vague marketing slogans.',
         },
         {
-          heading: '5. Quick Phone Translation Tip in Busy Stores',
-          body: 'When a crowded shelf has small Korean ingredient tables, point your phone camera translator at the back panel for “전성분” (full ingredients) and “사용법” (how to use). Pay extra attention to “사용법” on pack cleansers and hydrogel masks, since wait times vary widely from 60 seconds to 3 hours.',
+          heading: '5. Quick Fragrance, Alcohol, and Allergy Checks Under 전성분',
+          body: 'Even calming Cica creams occasionally include botanical fragrance oils for sensory appeal. Scan the bottom third of the 전성분 (full ingredients) panel for words such as 향료 (fragrance/parfum) or 에탄올 (alcohol) if you experience reactive flushing, or prioritize shelves labeled 무향료 (fragrance-free) and 저자극 테스트 완료 (hypoallergenic tested). For acne-prone travelers, 논코메도제닉 signals non-comedogenic pore-safe testing.',
+        },
+        {
+          heading: '6. Smartphone Camera Translation Tips in Busy Subways and Drugstores',
+          body: 'Download Korean offline language packs inside camera translators like Papago before boarding subways where basement data reception drops. On unfamiliar bottles, point the viewfinder squarely at two lines first: 사용법 (how to apply—critical when distinguishing 60-second pack cleansers from overnight hydrogel sleeping masks) and 용량 (mL or g net volume) so every serum stays inside international 100 mL carry-on liquid thresholds.',
         },
       ],
       ja: [
@@ -221,8 +381,10 @@ export const GUIDE_ARTICLES_PART2: GuideArticle[] = [
   {
     slug: 'kbeauty-souvenir-bundle-under-100000-krw',
     publishedAt: '2026-10-26',
+    updatedAt: '2026-12-03',
+    sources: [DAISO_BEAUTY_SOURCE, MISSHA_SKINCARE_SOURCE, KOREA_TAX_REFUND_SOURCE],
     category: 'Shopping Guide',
-    readingMinutes: 2,
+    readingMinutes: 4,
     title: {
       en: 'Build a Complete K-Beauty Gift Haul Under 100,000 KRW (~$75)',
       ja: '予算10万ウォン（約1万円）で作る韓国コスメお土産ベストセット',
@@ -235,27 +397,93 @@ export const GUIDE_ARTICLES_PART2: GuideArticle[] = [
       'zh-CN': '结合大创平价好物、谜尚经典单品与免税店唇膜组合，轻松带回高质感韩国伴手礼。',
       'zh-TW': '結合大創平價好物、MISSHA 經典單品與免稅店唇膜組，輕鬆打包高質感韓國伴手禮。',
     },
+    keyTakeaways: {
+      en: [
+        'Use a 20 / 40 / 40 split across DAISO, MISSHA, and Lotte Duty Free to assemble 15–20 gifts under 100,000 KRW (~$75).',
+        'Favor dry DAISO cleansing tools and spot patches over heavy glass liquids to keep checked suitcase weight under 1.5 kilograms.',
+        'Target MISSHA 1+1 weeks and bring your physical passport for immediate VAT refunds on receipts of 15,000 KRW or more.',
+        'Reserve Lotte Duty Free lip mask bundles or eye cream twins for airside airport pickup so prestige gifts stay crease-free.',
+      ],
+      ja: [
+        'ダイソー2万・MISSHA 4万・免税店4万ウォンの配分で、10万ウォン以内に15〜20点分のばらまき〜本命土産を揃える。',
+        '洗顔スポンジやニキビパッチなど乾燥アイテムを中心にすれば受託荷物の総重量を約1.5kg以内に抑えられる。',
+        'MISSHA路面店では1+1イベントを活用し、15,000ウォン以上でパスポート原本による即時還付が受けられるか確認する。',
+        '本命用リップマスクやアイクリームセットは免税店オンラインで予約し、出国後受取できれいな外箱のまま持ち帰る。',
+      ],
+      'zh-CN': [
+        '按大创 2 万、谜尚 4 万、乐天免税店 4 万韩元分配预算，约 10 万韩元可购齐 15–20 份各档伴手礼。',
+        '多挑大创洗脸海绵与痘痘贴等干用好物，能将托运行李增量稳妥控制在 1.5 公斤以内。',
+        '逛 MISSHA 门店紧盯买一送一活动，单笔满 15,000 韩元出示护照原件核实即买即退优惠。',
+        '将免税店唇膜或眼霜双支礼盒留到机场隔离区提货，既保盒身整洁又不占酒店箱子重量。',
+      ],
+      'zh-TW': [
+        '以大創 2 萬、MISSHA 4 萬、免稅店 4 萬韓元的三路配比，用 10 萬韓元買齊 15～20 份從同事到親友的伴手禮。',
+        '優先挑選大創洗臉海綿與痘痘貼等輕巧乾物，可把新增行李重量控制在 1.5 公斤以內。',
+        '在 MISSHA 門市把握 1+1 促銷並攜帶護照正本確認滿 15,000 韓元的現場退稅資格。',
+        '高單價唇膜組與眼霜禮盒交由樂天免稅店機場管制區提貨，盒裝挺括体面又不壓壞行李箱角落。',
+      ],
+    },
+    comparisonTable: {
+      heading: {
+        en: '100,000 KRW (~$75) 3-Channel Gift Haul Allocation Blueprint',
+        ja: '予算10万ウォン 3チャネル別お土産配分プラン',
+        'zh-CN': '10 万韩元三渠道伴手礼预算分配方案表',
+        'zh-TW': '10 萬韓元三通路伴手禮預算配置方案表',
+      },
+      columns: {
+        en: ['Store Tier', 'Budget Share', 'Sample Haul Items', 'Tax & Luggage Note'],
+        ja: ['購入チャネル', '予算配分', '代表的な構成例', '免税・パッキングの目安'],
+        'zh-CN': ['采购渠道', '预算占比', '推荐组合单品', '退税与行李提示'],
+        'zh-TW': ['採購通路', '預算配置', '推薦搭配品項', '退稅與行李提示'],
+      },
+      rows: {
+        en: [
+          ['DAISO Korea', '20,000 KRW (~$15)', '3x hydrocolloid patch packs, 3x teardrop sponges, 2x Cica sachet strips, zip pouches', 'Ask flagship branch about 15k+ refund; <300 g total'],
+          ['MISSHA Road Shop', '40,000 KRW (~$30)', '1+1 BB Cream RX or 10+10 Airy Sheet Mask bundle + Artemisia travel tube', 'Instant passport refund (15,000+ KRW) + free samples'],
+          ['Lotte Duty Free', '40,000 KRW (~$30)', 'Lip Sleeping Mask duo or PRRETI eye cream / hydrogel mask multi-pack', 'Tax-free upfront USD; airside pickup past security'],
+        ],
+        ja: [
+          ['ダイソー韓国', '20,000ウォン', 'ニキビパッチ3袋、涙型パフ3袋、CICA小袋2個、ギフト用ジッパー袋', '観光大型店は還付可否確認／総重量300g未満'],
+          ['MISSHA路面店', '40,000ウォン', 'BBクリームRX（1+1活用）またはマスクシート大量セット＋ヨモギ試用サイズ', '15,000ウォン〜即時還付対象＆試供品パウチ同梱'],
+          ['ロッテ免税店', '40,000ウォン', 'リップマスク2個セットまたはPRRETIアイクリーム／ゲルマスクパック', 'USD事前免税＆空港保安検査後の制限エリア受取'],
+        ],
+        'zh-CN': [
+          ['韩国大创', '20,000 韩元', '痘痘贴 3 包、水滴扑 3 袋、积雪草安瓶条 2 盒、礼物分装袋', '大型门店可问满 1.5 万退税；总重不到 300 克'],
+          ['MISSHA 专卖店', '40,000 韩元', '1+1 大红 BB 霜或贴片面膜大礼包 + 艾草水便携装', '满 15,000 韩元支持护照即买即退，常赠小样'],
+          ['乐天免税店', '40,000 韩元', '睡眠唇膜双支装或 PRRETI 眼霜 / 胶原凝胶面膜礼盒', '结账直接美元免税，离境隔离区自提零占地'],
+        ],
+        'zh-TW': [
+          ['韓國大創', '20,000 韓元', '痘痘貼 3 包、水滴海綿 3 袋、積雪草小樣條 2 盒、禮物夾鏈袋', '大型觀光分店可確認退稅；總重不到 300 克'],
+          ['MISSHA 門市', '40,000 韓元', '1+1 完美 BB 霜或片狀面膜組合＋艾草隨身瓶', '滿 15,000 韓元確認護照即時退稅並附贈品小樣'],
+          ['樂天免稅店', '40,000 韓元', '晚安唇膜雙入組或 PRRETI 眼霜／膠原面膜禮盒', '美元預先免稅、出境管制區領貨省託運空間'],
+        ],
+      },
+    },
     sections: {
       en: [
         {
-          heading: '1. Allocate 30,000 KRW to DAISO for Coworker Gifts',
-          body: 'With 30,000 KRW at DAISO Korea, you can easily pick up ten to twelve 2,000–3,000 KRW items—such as hydrocolloid spot patches, teardrop cleansing sponges, hand creams, and mini Cica ampoules. Individually packaged and lightweight, they make thoughtful office souvenirs without blowing your budget.',
+          heading: '1. Allocate 20,000 KRW to DAISO for Casual Coworker Sets',
+          body: 'With just 20,000 KRW (~$15) at a flagship DAISO Korea beauty floor, you can assemble eight to ten practical coworker bundles built around 1,000–3,000 KRW favorites: hydrocolloid spot patches, teardrop cellulose cleansing sponges, suction pore brushes, and small 6-pouch strips of Cica or rice pack cleansers. Spend 1,000 KRW on clear zip pouches from the stationery floor so small items sort neatly without rattling inside bags.',
         },
         {
-          heading: '2. Spend 40,000 KRW at MISSHA for Close Friends & Family',
-          body: 'Use roughly 40,000 KRW at a MISSHA flagship (eligible for instant tax refund over 15,000 KRW) on sheet-mask multi-packs, Artemisia mini sets, or a bestselling BB cream. Taking advantage of 1+1 promotions effectively doubles the number of full-size gifts you bring home.',
+          heading: '2. Spend 40,000 KRW at MISSHA Flagships for Close Friends',
+          body: 'Bring 40,000 KRW (~$30) plus your physical passport to a Myeongdong or Hongdae MISSHA branch to maximize street-shop immediate tax refunds (starting at 15,000 KRW). Target rotating 1+1 promotions on Airy Fit sheet-mask packs, M Perfect Cover BB Cream RX tubes, or Time Revolution Artemisia travel sets so your unit count stretches nearly double while maintaining full brand-counter gift credibility.',
         },
         {
-          heading: '3. Reserve 30,000 KRW for One Hero Duty-Free Treat',
-          body: 'Put your remaining ~30,000 KRW ($20–$22 USD) toward a duty-free gift duo like a Laneige Lip Sleeping Mask pack or PRRETI eye cream twin set. Keeping the hero gift sealed for airport pickup rounds out a balanced 100,000 KRW haul covering casual coworkers, close friends, and a treat for yourself.',
+          heading: '3. Reserve 40,000 KRW for One Sealed Duty-Free Hero Treat',
+          body: 'Channel the final ~40,000 KRW (~$28–$30 USD) into an online Lotte Duty Free multi-pack or gift duo—such as a Laneige Lip Sleeping Mask twin, a PRRETI Collagen Eye Cream bundle, or a multi-sheet collagen hydrogel pack. Because airport duty-free orders stay sealed until departure, prestige outer cartons arrive home crisp and never eat into downtown shopping stamina or hotel packing allowances.',
         },
         {
-          heading: '4. Packaging & Gift-Bag Presentation Tips',
-          body: 'Ask MISSHA staff politely for a few extra paper gift sleeves or travel sample sachets when checking out—Korean brand flagships are generous with complimentary pouches on multi-item purchases. Pairing one DAISO sponge or lip balm with two sample masks inside a small ribbon pouch instantly turns budget picks into polished gifts.',
+          heading: '4. Matching Gifts Safely Without Guessing Foundation Shades',
+          body: 'The quickest way to create gift waste is guessing darker or fairer foundation numbers for friends you have not seen in months. Unless someone explicitly texts you their preferred BB shade (#21 or #23), stick strictly to shade-free crowd-pleasers across all three tiers: overnight lip masks, soothing Artemisia masks, collagen eye creams, and dry silicone skincare tools suit virtually any skin tone cleanly.',
         },
         {
-          heading: '5. Checking Luggage Weight & Total Gift Count',
-          body: 'Following this 30/40/30 budget split yields roughly 15 to 20 individual gifts while keeping total checked weight under 1.5 kilograms—since most DAISO picks are ultralight tools and the duty-free hero set is collected past airport security. Keeping liquid cleansers and glass serums safely wrapped inside your checked bag while carrying sealed duty-free sets onboard prevents airport liquid-limit headaches.',
+          heading: '5. Low-Cost Gift Wrapping & Sample-Pairing Hacks',
+          body: 'Ask MISSHA cashiers politely for extra paper brand gift bags and complimentary toner or cleanser foils during checkout—tourist branches routinely supply tidy envelopes when buying multi-item gifts. Back at your hotel, pair one wrapped MISSHA sheet mask or hand cream alongside one DAISO cleansing sponge inside a zip pouch to elevate humble travel minis into thoughtful thank-you bundles.',
+        },
+        {
+          heading: '6. Managing Weight, Liquids & Receipts Before Airport Screening',
+          body: 'Splitting 100,000 KRW cleanly across 20 / 40 / 40 tiers delivers 15 to 20 distinct gifts while adding roughly 1.2–1.5 kilograms of checked weight. Keep dry DAISO tools in your carry-on backpack, cushion road-shop sheet masks and glass tubes between folded clothes inside checked baggage, verify any tax-refund receipts before baggage drop, and collect your final duty-free treats past security.',
         },
       ],
       ja: [
@@ -505,8 +733,10 @@ export const GUIDE_ARTICLES_PART2: GuideArticle[] = [
   {
     slug: 'collagen-hydrogel-masks-trend-2026',
     publishedAt: '2026-10-23',
+    updatedAt: '2026-12-03',
+    sources: [LOTTE_DFS_BEAUTY_SOURCE, DAISO_BEAUTY_SOURCE],
     category: 'Trend Report',
-    readingMinutes: 2,
+    readingMinutes: 4,
     title: {
       en: '2026 K-Beauty Trend: Why Collagen Hydrogel Masks Are Replacing Sheet Masks',
       ja: '2026年韓国コスメトレンド：次世代「コラーゲン・ゲルマスク」が人気の理由',
@@ -519,27 +749,93 @@ export const GUIDE_ARTICLES_PART2: GuideArticle[] = [
       'zh-CN': '解析 AROCELL、Ariul 等免税店热销胶原凝胶面膜的“变透明吸收”技术与夜间用法。',
       'zh-TW': '解析 AROCELL、Ariul 等免税店熱銷膠原蛋白水凝膠面膜的「變透明吸收」技術與夜間敷法。',
     },
+    keyTakeaways: {
+      en: [
+        'Hydrogel masks consist of solidified collagen and peptide essence rather than cotton fibers, avoiding reverse-drying evaporation.',
+        'Wear two-piece gel sheets for 2–3 hours during evening wind-down until translucent, or sleep overnight if you stay on your back.',
+        'Prep skin with watery hydrating toner and pat sealed barrier cream over cheek edges once peeled off for lasting glass-skin glow.',
+        'Buy heavier 4-to-12 sheet hydrogel multi-boxes via Lotte Duty Free airside pickup to spare checked suitcase weight limits.',
+      ],
+      ja: [
+        '不織布シートを使わず美容成分そのものを固めたハイドロゲル設計のため、長時間貼っても逆乾燥しにくい。',
+        'マスクが白から透明へ変わる2〜3時間を目安に夜のくつろぎ時間に貼るのが失敗しにくく、仰向け寝なら就寝中パックも可能。',
+        '貼る前に化粧水で潤し、剥がした後は薄いバリアクリームで蓋をすると翌朝のツヤとハリが長持ちする。',
+        '1箱が重くなりやすいゲルマスクのまとめ買いはロッテ免税店の空港受取を活用するとスーツケース重量を抑えられる。',
+      ],
+      'zh-CN': [
+        '胶原凝胶面膜将低分子胶原与胜肽直接凝成固态膜布，无无纺布纤维吸走水分，敷久不易倒拔干。',
+        '睡前放松阶段敷贴 2–3 小时待膜片彻底变透明即可揭下；习惯仰睡也可整夜过夜使用。',
+        '贴敷前先拍爽肤水打底，揭下后以轻薄屏障霜锁水，能最大化隔天玻璃肌水润透亮感。',
+        '凝胶面膜单盒分量较沉，多人份礼盒推荐通过乐天免税店隔离区提货，避免占据托运重量。',
+      ],
+      'zh-TW': [
+        '水凝膠面膜直接把低分子膠原與胜肽精華凝結成凍膜，不倚靠棉質面膜紙載體，長時間貼敷不易反吸肌底水份。',
+        '晚上休息時貼上 2～3 小時待乳白膜片轉為完全透明即可取下；仰睡習慣者也可安心敷著過夜。',
+        '貼敷前先拍化妝水打底，撕除後補上一層薄型屏障乳霜鎖水，隔天妝前保水度大幅提升。',
+        '多片裝水凝膠盒裝較佔重量，整盒採買建議搭配樂天免稅店出境後領貨最輕鬆不超重。',
+      ],
+    },
+    comparisonTable: {
+      heading: {
+        en: 'Hydrogel Collagen Mask vs. Cotton Sheet vs. Sleeping Cream',
+        ja: 'コラーゲンゲル・不織布シート・スリーピングマスク比較表',
+        'zh-CN': '胶原凝胶面膜、传统棉纸面膜与免洗睡眠面膜对比表',
+        'zh-TW': '膠原水凝膠面膜、傳統布膜與晚安凍膜比較表',
+      },
+      columns: {
+        en: ['Mask Format', 'Recommended Wear Time', 'Key Skin Benefit', 'Best Travel Scenario'],
+        ja: ['マスク形式', '推奨使用時間', '主なメリット', '向いている旅行シーン'],
+        'zh-CN': ['面膜形态', '建议敷贴时间', '核心护肤优势', '最适合的旅行场景'],
+        'zh-TW': ['面膜型態', '建議使用時間', '核心保養優勢', '最適合的旅途情境'],
+      },
+      rows: {
+        en: [
+          ['Collagen Hydrogel Mask', '2–3 hours (until clear) or overnight', 'Zero serum drip; intense plump radiance', 'Hotel evening packing or long-haul flight recovery'],
+          ['Traditional Cotton Sheet Mask', '10–20 minutes strictly', 'Quick surface cooling; lightweight pouches', 'Quick 15-minute morning prep under makeup'],
+          ['Overnight Gel Sleeping Mask', 'Leave on until morning rinse', 'Lowest effort; barrier moisture seal', 'Exhausted late nights after Seoul shopping walks'],
+        ],
+        ja: [
+          ['コラーゲンハイドロゲルマスク', '2〜3時間（透明化まで）または一晩', '液垂れゼロ＆密着ハリツヤ集中補修', '荷造り中のながらケア・フライト後の集中回復'],
+          ['従来型シートマスク', '10〜20分厳守（乾く前に外す）', '手軽なクールダウン＆薄型でばらまき向き', '朝のメイク前の15分水分チャージ'],
+          ['塗るスリーピングマスク', '朝まで塗ったまま就寝', '工程最小限で睡眠中の乾燥をブロック', '深夜まで歩いて疲れたホテルの就寝前'],
+        ],
+        'zh-CN': [
+          ['胶原蛋白水凝胶面膜', '2–3 小时（敷至完全透明）或整夜', '不滴落精华液，高效饱满淡纹光泽感', '酒店收拾行李同步敷或长途飞行后急救'],
+          ['传统无纺布贴片面膜', '严格控制 10–20 分钟', '平价轻薄好塞行李，适合快速降温舒缓', '早起妆前 15 分钟快速补水贴合底妆'],
+          ['涂抹式免洗睡眠面膜', '整夜留存至次晨洗净', '省去撕贴步骤，轻柔封闭锁水防干燥', '逛到深夜精疲力尽时的零负担晚安修护'],
+        ],
+        'zh-TW': [
+          ['膠原蛋白水凝膠面膜', '2～3 小時（待轉透明）或敷整夜', '精華不滴落且極致服貼、提亮澎潤有感', '飯店整理戰利品同步保養或下機乾燥急救'],
+          ['傳統不織布片狀面膜', '嚴格 10～20 分鐘內取下', '平價輕薄好帶、適合快速補水降溫', '早晨上妝前 15 分鐘快速喚醒肌底保水度'],
+          ['塗抹式晚安凍膜', '塗抹過夜至隔晨洗淨', '步驟最少、形成透氣鎖水膜減少流失', '暴走逛街後累到秒睡的飯店極簡保養'],
+        ],
+      },
+    },
     sections: {
       en: [
         {
-          heading: '1. Solidified Essence That Melts Into Skin',
-          body: 'Unlike cotton sheet masks that dry out and pull moisture back after 20 minutes, modern Korean collagen hydrogel masks are made of solidified active essence. As the mask warms against your face, low-molecular collagen and peptides absorb gradually, turning the milky sheet completely transparent after two to three hours.',
+          heading: '1. Solidified Essence That Melts Gradually Into Skin',
+          body: 'Conventional cotton or microfiber sheet masks risk pulling moisture backward once ambient air dries their edges after twenty minutes. By contrast, modern Korean collagen hydrogel masks solidify low-molecular collagen, peptides, and niacinamide directly into a supple elastic gel sheet with zero woven fabric. As body warmth reacts with the gel across two to three hours, the opaque milky surface visibly clears into an ultra-thin film as hydration absorbs cleanly.',
         },
         {
-          heading: '2. Top Brands Leading the Category in Korea',
-          body: 'AROCELL’s Super Collagen Mask and Ariul’s Collagen PDRN Gel Mask regularly climb Lotte Duty Free’s bestseller list thanks to their two-piece upper-and-lower facial fit. Because the gel clings smoothly without dripping serum down your neck, travelers can wear them while reading, packing suitcases, or sleeping overnight.',
+          heading: '2. Top Brands Leading the Category in Korea (AROCELL & Ariul)',
+          body: 'AROCELL’s Super Collagen Mask 2.0 and Ariul’s Collagen PDRN Gel Mask regularly climb weekly Lotte Duty Free bestseller charts thanks to split upper-and-lower facial contours plus bonus lip and eye-cutout discs you can place across smile lines or neck creases. Because solidified gel clings smoothly without dripping liquid down pajamas, travelers routinely wear these sheets while packing suitcases or catching up on reading in Seoul hotels.',
         },
         {
-          heading: '3. Best Application Routine for Maximum Glass-Skin Glow',
-          body: 'Apply your hydrating toner and a light serum first, then press the textured side of the hydrogel mask snugly onto your skin. Remove it once it turns clear and seal everything with a pea-sized dab of barrier cream—ideal the night before an important event or long-haul flight.',
+          heading: '3. Best Layering Routine for Maximum Glass-Skin Radiance',
+          body: 'Never slap hydrogel directly over bare flaky skin after cold winter walks. Swipe one gentle hydrating toner layer and pat two drops of watery hyaluronic or PDRN serum first, then press the subtly textured side of the mask flat against cheeks, nose bridge, and forehead. Once the gel clears transparent, lift it cleanly and seal remaining bounce beneath a pea-sized coat of ceramide cream.',
         },
         {
-          heading: '4. Two-Hour Express vs. Overnight Sleeping Wear',
-          body: 'If you are a restless side sleeper, wearing the hydrogel mask for two to three hours during your evening wind-down achieves almost the full transparent absorption effect without risking creases on your pillowcase. Back sleepers who want deeper intensive plumping can keep it on overnight and peel off the thin clear film in the morning.',
+          heading: '4. Two-Hour Express Wear vs. Overnight Sleeping Option',
+          body: 'Side sleepers who toss frequently often find edges roll slightly against cotton pillowcases before morning. Wearing your hydrogel sheet for two to three awake hours between dinner and bedtime captures nearly the full transparent absorption glow safely without laundry residue, whereas steady back sleepers can leave fresh sheets on overnight and gently peel off the thin clear film after breakfast.',
         },
         {
-          heading: '5. Buying Multi-Box Sets for Weight & Value',
-          body: 'Single boxes usually hold four or five gel masks, making them heavier per sheet than thin paper masks. Picking up duty-free multi-box sets at Lotte Duty Free lets you carry them home airside without adding suitcase weight while enjoying lower per-mask pricing.',
+          heading: '5. Budget Hydrogels at DAISO vs. Duty-Free Multi-Boxes',
+          body: 'Curious whether hydrogel suits sensitive skin before committing 30 USD to an eight-sheet carton? Stop by multi-floor DAISO Korea branches to test single collagen or PDRN gel patches priced cleanly between 2,000 and 5,000 KRW first. Once verified in your hotel mirror, order four-to-twelve sheet duty-free cartons online with member coupons to slash unit sheet pricing substantially.',
+        },
+        {
+          heading: '6. Managing Weight, Storage Heat & Airline Rules When Packing Hydrogel Boxes',
+          body: 'Solidified essence makes every four-pack or eight-pack hydrogel carton noticeably heavier than dry paper masks, adding weight rapidly inside luggage limits. Keep sealed packs flat inside shaded hard compartments away from hot hotel radiators so delicate collagen sheets keep their uniform shape, check date stamps ending in 까지 before buying multiple gift boxes, avoid exceeding airport carry-on liquid guidelines with bulky bulk boxes, and order multi-box duty-free packs at Lotte Duty Free for calm airside departure pickup.',
         },
       ],
       ja: [

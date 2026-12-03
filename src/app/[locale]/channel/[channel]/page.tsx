@@ -56,7 +56,7 @@ export async function generateMetadata({
   return buildPageMetadata({
     locale,
     subPath: `/channel/${ch}`,
-    title: `${t.channels[ch]} Top 20 | ${t.siteTitle}`,
+    title: `${t.channels[ch]} ${t.weeklyTop20Badge} | ${t.siteTitle}`,
     description: editorialCopy.intro,
   });
 }
@@ -99,7 +99,7 @@ export default async function ChannelTop20Page({
       '@type': 'ListItem',
       position: item.rank,
       name: item.name[locale]?.trim() || item.name.ko,
-      url: `${baseUrl}/${locale}/channel/${ch}#rank-${item.rank}`,
+      url: `${baseUrl}/${locale}/channel/${ch}#${ch}-rank-${item.rank}`,
       ...(item.image_url ? { image: item.image_url } : {}),
     })),
   };
@@ -222,6 +222,10 @@ export default async function ChannelTop20Page({
                     <img
                       src={getGuideCoverImage(guide.slug)}
                       alt={guide.title[locale]}
+                      width={1200}
+                      height={630}
+                      loading="lazy"
+                      decoding="async"
                       referrerPolicy="no-referrer"
                       className="absolute inset-0 h-full w-full object-cover"
                     />

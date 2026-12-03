@@ -2,7 +2,11 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { PUBLIC_LOCALES } from '@/lib/i18n/messages';
-import { cleanDisplayProductName, getProductEditorialNote } from '../product-editorial';
+import {
+  cleanDisplayProductName,
+  extractMultiBuyBadge,
+  getProductEditorialNote,
+} from '../product-editorial';
 import type { ChannelSnapshot, RankingItem } from '@/types/ranking';
 
 const baseItem: RankingItem = {
@@ -165,5 +169,68 @@ describe('product editorial notes', () => {
       '[Quick Hydration] VT PDRN Glow Toner 200ml'
     );
     expect(cleanDisplayProductName('  [47% Off 2+]  ')).toBe('[47% Off 2+]');
+  });
+
+  it('classifies eyeliner, mascara, and glossy eyes as makeup editorial notes', () => {
+    const penLiner: RankingItem = {
+      ...baseItem,
+      rank: 2,
+      currency: 'KRW',
+      price: 12000,
+      sale_price: null,
+      brand: { ko: '미샤', en: 'MISSHA', ja: 'ミシャ', 'zh-CN': '谜尚', 'zh-TW': 'MISSHA' },
+      name: {
+        ko: '울트라 파워프루프 씬 펜 라이너',
+        en: 'MISSHA Ultra Powerproof Thin Pen Liner',
+        ja: 'ミシャ ウルトラパワープルーフ シン ペンライナー',
+        'zh-CN': '谜尚 超强防水极细眼线液笔',
+        'zh-TW': 'MISSHA 超強防水極細眼線液筆',
+      },
+    };
+
+    expect(getProductEditorialNote(penLiner, 'en', 'compact')).toContain('Seoul counter');
+    expect(getProductEditorialNote(penLiner, 'en', 'full')).toContain('Natural tone coverage');
+  });
+
+  it('extracts localized multi-buy minimum quantity badges and ignores regular or 1+1 items', () => {
+    const twoPlusItem: RankingItem = {
+      ...baseItem,
+      name: {
+        ko: '[2개 이상 47%] 프레티 입술 허니앤베리 립 슬리핑 마스크 15g',
+        en: '[47% Off 2+] PRRETI Honey & Berry Lip Sleeping Mask 15g',
+        ja: '[2点以上47%OFF] プレティ ハニー＆ベリー リップスリーピングマスク 15g',
+        'zh-CN': '[2件以上47折] PRRETI 蜂蜜浆果睡眠唇膜 15g',
+        'zh-TW': '[2件以上47折] PRRETI 蜂蜜漿果睡眠唇膜 15g',
+      },
+    };
+    expect(extractMultiBuyBadge(twoPlusItem, 'en')).toBe('2+ Multi-buy');
+    expect(extractMultiBuyBadge(twoPlusItem, 'ja')).toBe('2点〜割引');
+    expect(extractMultiBuyBadge(twoPlusItem, 'zh-CN')).toBe('2件起享折');
+    expect(extractMultiBuyBadge(twoPlusItem, 'zh-TW')).toBe('2件起享折');
+
+    const threePlusItem: RankingItem = {
+      ...baseItem,
+      name: {
+        ko: '[3개 이상 30%] 샘플',
+        en: '[3+ 30% Off] Sample',
+        ja: '[3点以上30%OFF] サンプル',
+        'zh-CN': '[3件以上7折] 样品',
+        'zh-TW': '[3件以上7折] 樣品',
+      },
+    };
+    expect(extractMultiBuyBadge(threePlusItem, 'en')).toBe('3+ Multi-buy');
+
+    const onePlusOneItem: RankingItem = {
+      ...baseItem,
+      name: {
+        ko: '듀이셀 마스크 1+1',
+        en: 'DEWYCEL Mask Pack 1+1',
+        ja: 'デューイセル 1+1',
+        'zh-CN': '1+1 买一送一面膜',
+        'zh-TW': '1+1 買一送一面膜',
+      },
+    };
+    expect(extractMultiBuyBadge(onePlusOneItem, 'en')).toBeNull();
+    expect(extractMultiBuyBadge(baseItem, 'en')).toBeNull();
   });
 });

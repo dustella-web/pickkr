@@ -9,7 +9,11 @@ import {
   getLocalizedCategory,
 } from '@/lib/content/guides';
 import { getGuidesIndexEditorial } from '@/lib/content/channel-editorial';
-import { buildBreadcrumbJsonLd, buildPageMetadata } from '@/lib/seo/metadata';
+import {
+  buildBreadcrumbJsonLd,
+  buildGuidesCollectionJsonLd,
+  buildPageMetadata,
+} from '@/lib/seo/metadata';
 import { PublicShell } from '@/components/ranking-view';
 
 export function generateStaticParams() {
@@ -27,8 +31,8 @@ export async function generateMetadata({
   return buildPageMetadata({
     locale,
     subPath: '/guides',
-    title: `${t.guidesTitle} | ${t.siteTitle}`,
-    description: t.guidesSubtitle,
+    title: `${t.guidesMetaTitle} | ${t.siteTitle}`,
+    description: t.guidesMetaDescription,
   });
 }
 
@@ -47,9 +51,22 @@ export default async function GuidesIndexPage({
     { name: t.siteTitle, path: `/${locale}` },
     { name: t.guidesTitle, path: `/${locale}/guides` },
   ]);
+  const collectionJsonLd = buildGuidesCollectionJsonLd(
+    locale,
+    t.guidesMetaTitle,
+    t.guidesMetaDescription,
+    GUIDE_ARTICLES.map((article) => ({
+      name: article.title[locale],
+      slug: article.slug,
+    }))
+  );
 
   return (
     <PublicShell locale={locale} activeSection="guides" subPath="/guides">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(collectionJsonLd) }}
+      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
@@ -68,7 +85,7 @@ export default async function GuidesIndexPage({
       </div>
 
       <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
-        {GUIDE_ARTICLES.map((article) => (
+        {GUIDE_ARTICLES.map((article, idx) => (
           <article
             key={article.slug}
             className="flex flex-col justify-between overflow-hidden rounded-[32px] border border-[#dee3e9] bg-white transition-colors hover:border-[#ced0d4]"
@@ -81,6 +98,10 @@ export default async function GuidesIndexPage({
                 <img
                   src={getGuideCoverImage(article.slug)}
                   alt={article.title[locale]}
+                  width={1200}
+                  height={630}
+                  loading={idx < 2 ? 'eager' : 'lazy'}
+                  decoding="async"
                   referrerPolicy="no-referrer"
                   className="absolute inset-0 h-full w-full object-cover"
                 />

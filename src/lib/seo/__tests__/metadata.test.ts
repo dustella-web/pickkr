@@ -1,13 +1,19 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { renderToStaticMarkup } from 'react-dom/server';
 import { describe, it, expect, vi } from 'vitest';
 import {
   buildBreadcrumbJsonLd,
+  buildGuidesCollectionJsonLd,
+  buildLegalPageJsonLd,
   buildLocaleAlternates,
+  buildOrganizationJsonLd,
   buildPageMetadata,
   buildProductImageAlt,
   DEFAULT_OG_IMAGE,
+  formatSeoTitle,
   getSiteBaseUrl,
+  sanitizeExternalUrl,
   toOpenGraphLocale,
 } from '../metadata';
 import { buildAdSenseMetaOther, buildAdsTxtContent, getAdSenseClientId, getAdSenseScriptClientId } from '@/lib/seo/adsense';
@@ -16,11 +22,14 @@ import { metadata as adminMetadata } from '@/app/admin/layout';
 import { metadata as rootLayoutMetadata } from '@/app/layout';
 import LocaleLayout from '@/app/[locale]/layout';
 import { Analytics } from '@vercel/analytics/next';
-import { metadata as rootPageMetadata } from '@/app/page';
 import { generateMetadata as generateHomeMetadata } from '@/app/[locale]/page';
+import ChannelTop20Page, { generateMetadata as generateChannelMetadata } from '@/app/[locale]/channel/[channel]/page';
+import { generateMetadata as generateGuidesIndexMetadata } from '@/app/[locale]/guides/page';
+import { generateMetadata as generateGuideDetailMetadata } from '@/app/[locale]/guides/[slug]/page';
+import { GUIDE_ARTICLES } from '@/lib/content/guides';
 import nextConfig from '../../../../next.config';
 import { getUiMessages, PUBLIC_LOCALES } from '@/lib/i18n/messages';
-import { getLegalPage } from '@/lib/content/legal-pages';
+import { LEGAL_SLUGS, getLegalPage } from '@/lib/content/legal-pages';
 import * as snapshotStore from '@/lib/storage/json-store';
 import sitemap from '@/app/sitemap';
 
@@ -264,10 +273,11 @@ describe('seo metadata helpers', () => {
     });
   });
 
-  it('should serve root page directly without 307 redirect and keep canonical metadata', async () => {
+  it('should not configure a temporary 307 redirect on / and keeps canonical metadata on /en', async () => {
     const redirects = (await nextConfig.redirects?.()) ?? [];
     expect(redirects.some((r) => r.source === '/')).toBe(false);
-    expect(rootPageMetadata?.alternates?.canonical).toBe(`${getSiteBaseUrl()}/en`);
+    const enMeta = await generateHomeMetadata({ params: Promise.resolve({ locale: 'en' }) });
+    expect(enMeta?.alternates?.canonical).toBe(`${getSiteBaseUrl()}/en`);
   });
 
   it('should include naver-site-verification meta tag in root layout metadata', () => {
@@ -284,7 +294,7 @@ describe('seo metadata helpers', () => {
     expect(content).toBe('google-site-verification: googlea554b8885522e5b6.html');
   });
 
-  it('should render Vercel Analytics inside locale layout body', async () => {
+  it('should render Vercel Analytics inside locale layout body and CDN preconnect links in head', async () => {
     const tree = (await LocaleLayout({
       children: 'test-child',
       params: Promise.resolve({ locale: 'en' }),
@@ -298,6 +308,21 @@ describe('seo metadata helpers', () => {
         (child as { type: unknown }).type === Analytics
     );
     expect(hasAnalytics).toBe(true);
+
+    const html = renderToStaticMarkup(
+      await LocaleLayout({
+        children: 'test-child',
+        params: Promise.resolve({ locale: 'en' }),
+      })
+    );
+    for (const origin of [
+      'https://static.lottedfs.com',
+      'https://missha.com',
+      'https://cdn.daisomall.co.kr',
+      'https://images.unsplash.com',
+    ]) {
+      expect(html).toContain(`<link rel="preconnect" href="${origin}"`);
+    }
   });
 
   it('should build product image alt text including brand without duplication', () => {
@@ -324,5 +349,165 @@ describe('seo metadata helpers', () => {
     expect(content).toContain('PickKR');
     expect(content).toContain('/en/channel/lottedfs');
     expect(content).toContain('/en/guides');
+  });
+
+  it('should configure baseline HTTP security headers in next.config.ts', async () => {
+    const headerRules = (await nextConfig.headers?.()) ?? [];
+    const globalRule = headerRules.find((rule) => rule.source === '/:path*');
+    expect(globalRule).toBeDefined();
+
+    const headerMap = new Map(
+      (globalRule?.headers ?? []).map((h) => [h.key.toLowerCase(), h.value])
+    );
+    expect(headerMap.get('x-content-type-options')).toBe('nosniff');
+    expect(headerMap.get('x-frame-options')).toBe('DENY');
+    expect(headerMap.get('referrer-policy')).toBe('strict-origin-when-cross-origin');
+    expect(headerMap.get('permissions-policy')).toBe('camera=(), microphone=(), geolocation=()');
+
+    const csp = headerMap.get('content-security-policy') ?? '';
+    expect(csp).toContain("frame-ancestors 'none'");
+    expect(csp).toContain("object-src 'none'");
+    expect(csp).toContain("base-uri 'self'");
+  });
+
+  it('should format SEO titles cleanly within maxLength without cutting words', () => {
+    expect(formatSeoTitle('Short Title', 'PickKR', 60)).toBe('Short Title | PickKR');
+    const formatted = formatSeoTitle(
+      'Korean Skincare Ingredients Explained: Cica, Mugwort & Low-Molecular Hyaluronic Acid',
+      'PickKR',
+      60
+    );
+    expect(formatted.length).toBeLessThanOrEqual(60);
+    expect(formatted.endsWith(' | PickKR')).toBe(true);
+    expect(formatted).not.toMatch(/\s{2,}\| PickKR$/);
+  });
+
+  it('should optimize home, channel, guide, and legal metadata lengths across locales', async () => {
+    for (const locale of PUBLIC_LOCALES) {
+      const homeMeta = await generateHomeMetadata({ params: Promise.resolve({ locale }) });
+      const guidesMeta = await generateGuidesIndexMetadata({ params: Promise.resolve({ locale }) });
+      const minDesc = locale === 'en' ? 120 : 60;
+      const maxDesc = locale === 'en' ? 160 : 120;
+
+      expect(String(homeMeta.description).length, `${locale} home desc`).toBeGreaterThanOrEqual(minDesc);
+      expect(String(homeMeta.description).length, `${locale} home desc`).toBeLessThanOrEqual(maxDesc);
+      expect(String(guidesMeta.description).length, `${locale} guides desc`).toBeGreaterThanOrEqual(minDesc);
+      expect(String(guidesMeta.description).length, `${locale} guides desc`).toBeLessThanOrEqual(maxDesc);
+      expect(String(guidesMeta.title).length, `${locale} guides title`).toBeGreaterThanOrEqual(25);
+
+      const misshaMeta = await generateChannelMetadata({
+        params: Promise.resolve({ locale, channel: 'missha' }),
+      });
+      expect(String(misshaMeta.title).length, `${locale} missha title`).toBeGreaterThanOrEqual(25);
+    }
+
+    for (const article of GUIDE_ARTICLES) {
+      const meta = await generateGuideDetailMetadata({
+        params: Promise.resolve({ locale: 'en', slug: article.slug }),
+      });
+      expect(String(meta.title).length, `${article.slug} en title`).toBeLessThanOrEqual(60);
+    }
+
+    for (const slug of LEGAL_SLUGS) {
+      expect(getLegalPage(slug, 'en').paragraphs[0].length, `legal/${slug} en desc`).toBeLessThanOrEqual(160);
+    }
+  });
+
+  it('should build Organization JSON-LD with canonical @id, logo, publishingPrinciples, and contactPoint', () => {
+    const baseUrl = getSiteBaseUrl();
+    const org = buildOrganizationJsonLd();
+    expect(org).toEqual({
+      '@context': 'https://schema.org',
+      '@type': 'Organization',
+      '@id': `${baseUrl}/#organization`,
+      name: 'PickKR',
+      url: baseUrl,
+      logo: `${baseUrl}/icon.svg`,
+      description: 'Korea Travel Beauty Guide & Weekly Top 20 Best Sellers',
+      publishingPrinciples: `${baseUrl}/en/legal/about`,
+      contactPoint: {
+        '@type': 'ContactPoint',
+        contactType: 'editorial',
+        url: `${baseUrl}/en/legal/contact`,
+        availableLanguage: ['en', 'ja', 'zh-CN', 'zh-TW'],
+      },
+    });
+  });
+
+  it('should build AboutPage, ContactPage, and Guides CollectionPage JSON-LD referencing #organization', () => {
+    const baseUrl = getSiteBaseUrl();
+    expect(buildLegalPageJsonLd('about', 'en', 'About PickKR', 'Editorial guide')).toEqual({
+      '@context': 'https://schema.org',
+      '@type': 'AboutPage',
+      name: 'About PickKR',
+      description: 'Editorial guide',
+      url: `${baseUrl}/en/legal/about`,
+      inLanguage: 'en',
+      mainEntity: { '@id': `${baseUrl}/#organization` },
+    });
+    expect(buildLegalPageJsonLd('contact', 'ja', 'お問い合わせ', 'Contact info')).toEqual({
+      '@context': 'https://schema.org',
+      '@type': 'ContactPage',
+      name: 'お問い合わせ',
+      description: 'Contact info',
+      url: `${baseUrl}/ja/legal/contact`,
+      inLanguage: 'ja',
+      mainEntity: { '@id': `${baseUrl}/#organization` },
+    });
+    expect(buildLegalPageJsonLd('privacy', 'en', 'Privacy Policy', 'Privacy')).toBeNull();
+
+    const collection = buildGuidesCollectionJsonLd(
+      'en',
+      'Shopping Guides',
+      'K-Beauty guides',
+      [
+        { name: 'Guide 1', slug: 'guide-1' },
+        { name: 'Guide 2', slug: 'guide-2' },
+      ]
+    );
+    expect(collection).toEqual({
+      '@context': 'https://schema.org',
+      '@type': 'CollectionPage',
+      name: 'Shopping Guides',
+      description: 'K-Beauty guides',
+      url: `${baseUrl}/en/guides`,
+      inLanguage: 'en',
+      publisher: { '@id': `${baseUrl}/#organization` },
+      mainEntity: {
+        '@type': 'ItemList',
+        numberOfItems: 2,
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Guide 1', url: `${baseUrl}/en/guides/guide-1` },
+          { '@type': 'ListItem', position: 2, name: 'Guide 2', url: `${baseUrl}/en/guides/guide-2` },
+        ],
+      },
+    });
+  });
+
+  it('aligns ChannelTop20Page ItemList JSON-LD URL fragments with scoped product DOM IDs', async () => {
+    const tree = await ChannelTop20Page({
+      params: Promise.resolve({ locale: 'en', channel: 'missha' }),
+    });
+    const html = renderToStaticMarkup(tree);
+    expect(html).toContain('/en/channel/missha#missha-rank-1');
+    expect(html).not.toContain('/en/channel/missha#rank-1');
+  });
+
+  it('should list all guide article URLs and ranking methodology in public/llms.txt', () => {
+    const llmsPath = join(process.cwd(), 'public', 'llms.txt');
+    const content = readFileSync(llmsPath, 'utf8');
+    expect(content).toContain('/en/legal/about#ranking-sources');
+    for (const article of GUIDE_ARTICLES) {
+      expect(content, `llms.txt missing ${article.slug}`).toContain(`/en/guides/${article.slug}`);
+    }
+  });
+
+  it('sanitizes external product URLs by decoding repeated &amp; entities and removing control whitespace', () => {
+    expect(
+      sanitizeExternalUrl('https://www.mynunc.com/product/goods/view-goods?goodsId=BO00112475&amp;amp;dspCateId=')
+    ).toBe('https://www.mynunc.com/product/goods/view-goods?goodsId=BO00112475&dspCateId=');
+    expect(
+      sanitizeExternalUrl('https://www.mynunc.com/product/goods/view-goods?goodsId=\tBO00112426\n')
+    ).toBe('https://www.mynunc.com/product/goods/view-goods?goodsId=BO00112426');
   });
 });

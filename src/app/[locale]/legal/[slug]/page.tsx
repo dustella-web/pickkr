@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { PUBLIC_LOCALES, getUiMessages, isPublicLocale, type PublicLocale } from '@/lib/i18n/messages';
 import { LEGAL_LABELS, LEGAL_SLUGS, RANKING_SOURCES_SECTION, getLegalPage, isLegalSlug } from '@/lib/content/legal-pages';
-import { buildBreadcrumbJsonLd, buildPageMetadata } from '@/lib/seo/metadata';
+import { buildBreadcrumbJsonLd, buildLegalPageJsonLd, buildPageMetadata } from '@/lib/seo/metadata';
 import { PublicShell } from '@/components/ranking-view';
 
 const LAST_UPDATED_LABELS: Record<PublicLocale, string> = {
@@ -53,9 +53,16 @@ export default async function LegalPage({
     { name: t.siteTitle, path: `/${locale}` },
     { name: page.title, path: `/${locale}/legal/${slug}` },
   ]);
+  const legalPageJsonLd = buildLegalPageJsonLd(slug, locale, page.title, page.paragraphs[0]);
 
   return (
     <PublicShell locale={locale} activeSection="legal" subPath={`/legal/${slug}`}>
+      {legalPageJsonLd && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(legalPageJsonLd) }}
+        />
+      )}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}

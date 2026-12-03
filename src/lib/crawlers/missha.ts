@@ -1,4 +1,6 @@
 import type { LocalizedText, RankingItem } from '@/types/ranking';
+import { cleanDisplayProductName } from '@/lib/content/product-editorial';
+import { sanitizeExternalUrl } from '@/lib/seo/metadata';
 
 export interface MisshaRawProduct {
   prdmCd?: string;
@@ -31,6 +33,19 @@ function emptyLocalized(ko: string): LocalizedText {
 }
 
 /**
+ * Infers storefront taxonomy from Korean product titles before publishing.
+ */
+export function inferMisshaCategory(nameKo: string): string {
+  if (/비비|쿠션|라이너|마스카라|아이즈|섀도우|틴트|선크림|BB/i.test(nameKo)) {
+    return 'makeup';
+  }
+  if (/클렌저|폼|워시|클렌징/.test(nameKo)) {
+    return 'cleansing';
+  }
+  return 'skincare';
+}
+
+/**
  * Parses Missha product list JSON response into normalized RankingItem entries.
  */
 export function parseMisshaProductList(
@@ -43,15 +58,15 @@ export function parseMisshaProductList(
   for (const raw of list) {
     if (items.length >= limit) break;
     const code = raw.prdmCd?.trim();
-    const nameKo = raw.prdmNm?.trim();
+    const nameKo = cleanDisplayProductName(raw.prdmNm ?? '');
     if (!code || !nameKo) continue;
 
     const imageUrl = raw.prdmRepImgFileNm
       ? `https://missha.com/upload/product/productmanage/${raw.prdmRepImgFileNm}`
       : '';
-    const productUrl =
-      raw.prdmLinkUrl?.trim() ||
-      `https://missha.com/kr/skincare/product_detail?prdmCd=${code}`;
+    const productUrl = sanitizeExternalUrl(
+      raw.prdmLinkUrl?.trim() || `https://missha.com/kr/skincare/product_detail?prdmCd=${code}`
+    );
 
     items.push({
       rank: items.length + 1,
@@ -70,7 +85,7 @@ export function parseMisshaProductList(
         'zh-TW': 'MISSHA 謎尚',
       },
       name: emptyLocalized(nameKo),
-      category: 'skincare',
+      category: inferMisshaCategory(nameKo),
       editorial_summary: emptyLocalized(''),
     });
   }

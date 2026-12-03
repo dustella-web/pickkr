@@ -1,0 +1,117 @@
+import { createElement } from 'react';
+import { renderToStaticMarkup } from 'react-dom/server';
+import { describe, expect, it } from 'vitest';
+import { RankingGrid } from '../ranking-view';
+import { InteractiveRankingExplorer } from '../interactive-ranking';
+import LocaleHomePage from '@/app/[locale]/page';
+import type { RankingItem } from '@/types/ranking';
+
+const SAMPLE_RANKING_ITEM: RankingItem = {
+  rank: 1,
+  rank_delta: 0,
+  source_product_id: 'BO00112475',
+  brand: { ko: '미샤', en: 'MISSHA', ja: 'MISSHA', 'zh-CN': '谜尚', 'zh-TW': 'MISSHA' },
+  name: { ko: '테스트', en: 'Test BB Cream', ja: 'Test', 'zh-CN': 'Test', 'zh-TW': 'Test' },
+  price: 18000,
+  sale_price: null,
+  currency: 'KRW',
+  image_url: 'https://example.com/bb.jpg',
+  product_url: 'https://www.mynunc.com/product/goods/view-goods?goodsId=\tBO00112475&amp;amp;dspCateId=',
+  category: 'makeup',
+  editorial_summary: { ko: '요약', en: 'Summary', ja: '要約', 'zh-CN': '摘要', 'zh-TW': '摘要' },
+};
+
+describe('RankingGrid DOM IDs & URL hygiene', () => {
+  it('scopes article id by channelId and sanitizes outbound product href', () => {
+    const html = renderToStaticMarkup(
+      createElement(RankingGrid, {
+        items: [SAMPLE_RANKING_ITEM],
+        locale: 'en',
+        channelId: 'missha',
+      })
+    );
+
+    expect(html).toContain('id="missha-rank-1"');
+    expect(html).toContain('href="https://www.mynunc.com/product/goods/view-goods?goodsId=BO00112475&amp;dspCateId="');
+    expect(html).not.toContain('&amp;amp;');
+    expect(html).not.toContain('\t');
+  });
+
+  it('emits unique DOM id attributes on LocaleHomePage across all 3 channel sections', async () => {
+    const tree = await LocaleHomePage({ params: Promise.resolve({ locale: 'en' }) });
+    const html = renderToStaticMarkup(tree);
+    const idMatches = [...html.matchAll(/\bid="([^"]+)"/g)].map((m) => m[1]);
+    const uniqueIds = new Set(idMatches);
+    expect(idMatches.length).toBeGreaterThan(0);
+    expect(uniqueIds.size).toBe(idMatches.length);
+  });
+
+  it('sanitizes outbound product href and scopes article id in InteractiveRankingExplorer', () => {
+    const html = renderToStaticMarkup(
+      createElement(InteractiveRankingExplorer, {
+        channel: 'missha',
+        items: [SAMPLE_RANKING_ITEM],
+        locale: 'en',
+        exchangeRates: { KRW: 1, USD: 0.00072, JPY: 0.11, CNY: 0.0052, TWD: 0.023 },
+      })
+    );
+
+    expect(html).toContain('id="missha-rank-1"');
+    expect(html).toContain('href="https://www.mynunc.com/product/goods/view-goods?goodsId=BO00112475&amp;dspCateId="');
+    expect(html).not.toContain('&amp;amp;');
+    expect(html).not.toContain('\t');
+  });
+
+  it('renders multi-buy badge and independent editorial disclosure in RankingGrid', () => {
+    const multiBuyItem: RankingItem = {
+      ...SAMPLE_RANKING_ITEM,
+      name: {
+        ko: '[2개 이상 47%] 프레티 립 슬리핑 마스크 15g',
+        en: '[47% Off 2+] PRRETI Lip Sleeping Mask 15g',
+        ja: '[2点以上47%OFF] プレティ リップマスク',
+        'zh-CN': '[2件以上47折] 睡眠唇膜',
+        'zh-TW': '[2件以上47折] 睡眠唇膜',
+      },
+    };
+
+    const html = renderToStaticMarkup(
+      createElement(RankingGrid, {
+        items: [multiBuyItem],
+        locale: 'en',
+        channelId: 'lottedfs',
+      })
+    );
+
+    expect(html).toContain('2+ Multi-buy');
+    expect(html).toContain('Independent editorial curation');
+  });
+
+  it('renders multi-buy badge, cleaned Korean in-store SKU cue, and editorial disclosure in InteractiveRankingExplorer', () => {
+    const multiBuyItem: RankingItem = {
+      ...SAMPLE_RANKING_ITEM,
+      name: {
+        ko: '[2개 이상 47%] 프레티 립 슬리핑 마스크 15g',
+        en: '[47% Off 2+] PRRETI Lip Sleeping Mask 15g',
+        ja: '[2点以上47%OFF] プレティ リップマスク',
+        'zh-CN': '[2件以上47折] 睡眠唇膜',
+        'zh-TW': '[2件以上47折] 睡眠唇膜',
+      },
+    };
+
+    const html = renderToStaticMarkup(
+      createElement(InteractiveRankingExplorer, {
+        channel: 'lottedfs',
+        items: [multiBuyItem],
+        locale: 'en',
+        exchangeRates: { KRW: 1, USD: 0.00072, JPY: 0.11, CNY: 0.0052, TWD: 0.023 },
+      })
+    );
+
+    expect(html).toContain('2+ Multi-buy');
+    expect(html).toContain('Show in-store (KR)');
+    expect(html).toContain('lang="ko"');
+    expect(html).toContain('프레티 립 슬리핑 마스크 15g');
+    expect(html).not.toContain('>[2개 이상 47%]');
+    expect(html).toContain('Independent editorial curation');
+  });
+});

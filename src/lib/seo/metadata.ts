@@ -111,6 +111,108 @@ export function buildProductImageAlt(brand: string, name: string): string {
   return `${cleanBrand} ${cleanName}`;
 }
 
+/**
+ * Formats an SEO `<title>` with `| siteTitle` within `maxLength` without splitting words mid-token.
+ */
+export function formatSeoTitle(
+  baseTitle: string,
+  siteTitle: string,
+  maxLength = 60
+): string {
+  const cleanTitle = baseTitle.trim();
+  const suffix = ` | ${siteTitle.trim()}`;
+  const full = `${cleanTitle}${suffix}`;
+  if (full.length <= maxLength) {
+    return full;
+  }
+
+  const budget = Math.max(10, maxLength - suffix.length);
+  const sliced = cleanTitle.slice(0, budget);
+  const lastSpace = sliced.lastIndexOf(' ');
+  const boundary = lastSpace >= Math.floor(budget * 0.5) ? sliced.slice(0, lastSpace) : sliced;
+  const trimmed = boundary.replace(/[\s:,\-–—&]+$/, '').trim();
+  return `${trimmed || cleanTitle.slice(0, budget).trim()}${suffix}`;
+}
+
+export function buildOrganizationJsonLd() {
+  const baseUrl = getSiteBaseUrl();
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    '@id': `${baseUrl}/#organization`,
+    name: 'PickKR',
+    url: baseUrl,
+    logo: `${baseUrl}/icon.svg`,
+    description: 'Korea Travel Beauty Guide & Weekly Top 20 Best Sellers',
+    publishingPrinciples: `${baseUrl}/en/legal/about`,
+    contactPoint: {
+      '@type': 'ContactPoint',
+      contactType: 'editorial',
+      url: `${baseUrl}/en/legal/contact`,
+      availableLanguage: [...PUBLIC_LOCALES],
+    },
+  };
+}
+
+/**
+ * Builds AboutPage or ContactPage JSON-LD linked to the site Organization node.
+ */
+export function buildLegalPageJsonLd(
+  slug: string,
+  locale: PublicLocale,
+  title: string,
+  description: string
+) {
+  if (slug !== 'about' && slug !== 'contact') {
+    return null;
+  }
+  const baseUrl = getSiteBaseUrl();
+  return {
+    '@context': 'https://schema.org',
+    '@type': slug === 'about' ? 'AboutPage' : 'ContactPage',
+    name: title,
+    description,
+    url: `${baseUrl}/${locale}/legal/${slug}`,
+    inLanguage: locale,
+    mainEntity: {
+      '@id': `${baseUrl}/#organization`,
+    },
+  };
+}
+
+/**
+ * Builds CollectionPage + ItemList JSON-LD for the localized shopping guides index.
+ */
+export function buildGuidesCollectionJsonLd(
+  locale: PublicLocale,
+  title: string,
+  description: string,
+  items: Array<{ name: string; slug: string }>
+) {
+  const baseUrl = getSiteBaseUrl();
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: title,
+    description,
+    url: `${baseUrl}/${locale}/guides`,
+    inLanguage: locale,
+    publisher: {
+      '@id': `${baseUrl}/#organization`,
+    },
+    mainEntity: {
+      '@type': 'ItemList',
+      numberOfItems: items.length,
+      itemListElement: items.map((item, idx) => ({
+        '@type': 'ListItem',
+        position: idx + 1,
+        name: item.name,
+        url: `${baseUrl}/${locale}/guides/${item.slug}`,
+      })),
+    },
+  };
+}
+
 export function buildBreadcrumbJsonLd(items: Array<{ name: string; path: string }>) {
   const baseUrl = getSiteBaseUrl();
   return {
@@ -123,4 +225,27 @@ export function buildBreadcrumbJsonLd(items: Array<{ name: string; path: string 
       item: `${baseUrl}${item.path.startsWith('/') ? item.path : `/${item.path}`}`,
     })),
   };
+}
+
+/**
+ * Escapes XML entities in sitemap URLs without double-escaping existing entities.
+ */
+export function escapeXmlUrl(url: string): string {
+  return url
+    .replace(/&(?!amp;|lt;|gt;|quot;|apos;)/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&apos;');
+}
+
+/**
+ * Decodes repeated &amp; HTML entities and strips control/tab whitespace from external store URLs.
+ */
+export function sanitizeExternalUrl(url: string): string {
+  let clean = url.replace(/[\u0000-\u001F\u007F]+/g, '').trim();
+  while (clean.includes('&amp;')) {
+    clean = clean.replace(/&amp;/g, '&');
+  }
+  return clean;
 }
