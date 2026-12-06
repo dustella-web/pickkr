@@ -5,7 +5,7 @@ import {
   TARGET_CURRENCIES,
   type ExchangeRateMap,
   type SupportedCurrency,
-} from './currency';
+} from './currency.ts';
 
 export {
   FALLBACK_EXCHANGE_RATES,

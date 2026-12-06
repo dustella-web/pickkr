@@ -1,3 +1,4 @@
+import { execFileSync } from 'node:child_process';
 import { describe, it, expect, vi, beforeEach } from 'vitest';
 import {
   EXCHANGE_RATE_TTL_MS,
@@ -11,6 +12,17 @@ import {
 describe('exchange-rates', () => {
   beforeEach(() => {
     vi.restoreAllMocks();
+  });
+
+  it('loads the exchange rate module in native Node.js for the snapshot script', () => {
+    const moduleUrl = new URL('../exchange-rates.ts', import.meta.url).href;
+
+    execFileSync(process.execPath, [
+      '--experimental-strip-types',
+      '--input-type=module',
+      '--eval',
+      `await import(${JSON.stringify(moduleUrl)});`,
+    ]);
   });
 
   it('should treat snapshot as fresh within 12 hours and stale at or after 12 hours', () => {
