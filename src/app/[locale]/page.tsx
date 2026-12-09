@@ -28,7 +28,7 @@ import {
 } from '@/lib/content/channel-editorial';
 import { RANKING_SOURCES_LABEL, RANKING_SOURCES_SECTION } from '@/lib/content/legal-pages';
 import { cleanDisplayProductName } from '@/lib/content/product-editorial';
-import { buildOrganizationJsonLd, buildPageMetadata, buildProductImageAlt, getSiteBaseUrl } from '@/lib/seo/metadata';
+import { buildOrganizationJsonLd, buildPageMetadata, buildProductImageAlt, buildUnsplashSrcSet, getSiteBaseUrl } from '@/lib/seo/metadata';
 import { BrandLogo } from '@/components/brand-logo';
 import { ProductImage } from '@/components/product-image';
 import { PublicShell, RankingGrid } from '@/components/ranking-view';
@@ -130,10 +130,13 @@ export default async function LocaleHomePage({
               <div className="mt-5">
                 <BrandLogo size="lg" />
               </div>
-              <h1 className="mt-4 max-w-xl text-base font-medium text-[#4b4c4f] md:text-lg">
+              <h1 className="mt-4 max-w-xl text-xl font-bold tracking-tight text-[#0a1317] md:text-2xl">
                 <span className="sr-only">{t.siteTitle} — </span>
                 {t.siteSubtitle}
               </h1>
+              <p className="mt-2.5 max-w-xl text-sm leading-6 text-[#4b4c4f]">
+                {t.homeMetaDescription}
+              </p>
               <div className="mt-8 flex flex-wrap items-center gap-3">
                 <Link
                   href={`/${locale}/channel/lottedfs`}
@@ -170,7 +173,7 @@ export default async function LocaleHomePage({
                             src={topItem.image_url}
                             alt={buildProductImageAlt(itemBrand, itemName)}
                             fallbackLabel={itemBrand}
-                            loading="eager"
+                            loading={idx === 0 ? 'eager' : 'lazy'}
                             fetchPriority={idx === 0 ? 'high' : undefined}
                             width={56}
                             height={56}
@@ -190,7 +193,7 @@ export default async function LocaleHomePage({
                             return (
                               <>
                                 {priceInfo.regularPrice && (
-                                  <span className="block text-[11px] font-medium tabular-nums text-[#8595a4] line-through">
+                                  <span className="block text-[11px] font-medium tabular-nums text-[#5d6c7b] line-through">
                                     {priceInfo.regularPrice}
                                   </span>
                                 )}
@@ -229,7 +232,7 @@ export default async function LocaleHomePage({
                 </p>
                 {snapshot && (
                   <p className="mt-1 text-xs font-bold tabular-nums text-[#5d6c7b]">
-                    {t.weeklyUpdate}: {snapshot.snapshot_id}
+                    {t.weeklyUpdate}: {snapshot.snapshot_id} ({snapshot.collected_at.slice(0, 10)})
                   </p>
                 )}
               </div>
@@ -251,7 +254,7 @@ export default async function LocaleHomePage({
                 channelId={channel}
               />
             ) : (
-              <div className="rounded-[24px] border border-dashed border-[#ced0d4] bg-white p-10 text-center text-sm text-[#8595a4]">
+              <div className="rounded-[24px] border border-dashed border-[#ced0d4] bg-white p-10 text-center text-sm text-[#5d6c7b]">
                 {t.emptyChannel}
               </div>
             )}
@@ -284,6 +287,8 @@ export default async function LocaleHomePage({
                 <div className="relative aspect-[16/10] w-full shrink-0 overflow-hidden bg-[#f1f4f7]">
                   <img
                     src={getGuideCoverImage(article.slug)}
+                    srcSet={buildUnsplashSrcSet(getGuideCoverImage(article.slug))}
+                    sizes="(max-width: 768px) 100vw, 33vw"
                     alt={article.title[locale]}
                     width={1200}
                     height={630}
@@ -298,7 +303,7 @@ export default async function LocaleHomePage({
                     <span className="inline-block rounded-full bg-[#f1f4f7] px-3 py-1 text-xs font-bold text-[#4b4c4f]">
                       {getLocalizedCategory(article.category, locale)}
                     </span>
-                    <span className="text-xs tabular-nums text-[#8595a4]">
+                    <span className="text-xs tabular-nums text-[#5d6c7b]">
                       {article.publishedAt}
                     </span>
                   </div>

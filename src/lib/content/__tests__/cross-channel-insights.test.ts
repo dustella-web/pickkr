@@ -99,6 +99,7 @@ describe('cross-channel-insights', () => {
       {
         channel: 'missha',
         discountPct: 20,
+        multiBuyBadge: null,
         rank: 2,
         source_product_id: 'm-cn',
         image_url: 'https://example.com/liner.jpg',

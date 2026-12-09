@@ -1,6 +1,8 @@
 import { describe, it, expect } from 'vitest';
 import {
+  calculateDiscountPct,
   convertPrice,
+  formatByCurrency,
   formatOriginalPrice,
   formatProductPrice,
   getProductPriceDisplay,
@@ -91,5 +93,12 @@ describe('getProductPriceDisplay', () => {
     expect(display.regularPrice).toBeNull();
     expect(display.discountPct).toBeNull();
     expect(display.originalPrice).toBe('18,000원');
+  });
+
+  it('avoids IEEE-754 float truncation in calculateDiscountPct and formats trailing decimals cleanly', () => {
+    expect(calculateDiscountPct(2, 1.11)).toBe(45);
+    expect(calculateDiscountPct(13, 6.86)).toBe(47);
+    expect(formatByCurrency(29.6, 'USD')).toBe('$29.60');
+    expect(formatByCurrency(6.1, 'USD')).toBe('$6.10');
   });
 });

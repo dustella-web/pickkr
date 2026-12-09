@@ -21,8 +21,8 @@ const PRODUCT_KIND_RULES: Array<{ kind: ProductKind; pattern: RegExp }> = [
       /\b(bb|cc|cushion|sun|sunscreen|spf|foundation|concealer|tint|blush|powder|primer|liner|eyeliner|mascara|eyeshadow)\b|glossy\s*eyes|비비|쿠션|선크림|파운데이션|틴트|파우더|라이너|마스카라|아이즈|아이섀도우/i,
   },
   { kind: 'lipEye', pattern: /\b(lip|eye)\b|립|아이|입술|눈가/i },
-  { kind: 'mask', pattern: /\b(mask|pad|pads|patch|patches|sheet)\b|마스크|패드|패치|팩/i },
   { kind: 'cleansing', pattern: /\b(cleans|foam|wash|peel|sponge|puff|brush|scrub|exfoliat)\b|클렌징|폼|스펀지|퍼프|브러시|필링/i },
+  { kind: 'mask', pattern: /\b(mask|pad|pads|patch|patches|sheet)\b|마스크|패드|패치|팩/i },
   { kind: 'serum', pattern: /\b(serum|essence|ampoule|concentrate|toner|mist|treatment)\b|세럼|에센스|앰플|토너|미스트/i },
   { kind: 'cream', pattern: /\b(cream|balm|lotion|emulsion|moisturizer|gel|ointment)\b|크림|밤|로션|에멀전/i },
   { kind: 'duo', pattern: /\b(duo|set|sets|twin|double|kit|pack|2\+|3\+)\b|듀오|세트|기획|2개/i },
@@ -441,8 +441,12 @@ export function getProductEditorialNote(
   variant: 'full' | 'compact' = 'full'
 ): string {
   const kind = detectProductKind(item);
+  const ingredient = detectIngredientFocus(item);
+  const sizeBadge = formatSizeBadge(extractSizeToken(item), locale);
+
   if (variant === 'compact') {
-    return `${formatCompactLead(item, locale)} ${COMPACT_KIND_NOTES[kind][locale]}`;
+    const note = ingredient ? INGREDIENT_NOTES[ingredient][locale] : COMPACT_KIND_NOTES[kind][locale];
+    return `${formatCompactLead(item, locale)}${sizeBadge} ${note}`;
   }
 
   const custom = item.editorial_summary?.[locale]?.trim();
@@ -451,8 +455,6 @@ export function getProductEditorialNote(
   }
 
   const { cue, discountPct } = detectChannelCue(item);
-  const ingredient = detectIngredientFocus(item);
-  const sizeBadge = formatSizeBadge(extractSizeToken(item), locale);
   const focusNote = ingredient ? INGREDIENT_NOTES[ingredient][locale] : KIND_NOTES[kind][locale];
 
   return `${formatRankAndBrandLead(item, locale)}${sizeBadge} ${focusNote} ${getChannelCueNote(cue, locale, discountPct)}`;

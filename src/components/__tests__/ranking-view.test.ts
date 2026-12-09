@@ -1,7 +1,7 @@
 import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { describe, expect, it } from 'vitest';
-import { RankingGrid } from '../ranking-view';
+import { PublicShell, RankingGrid } from '../ranking-view';
 import { InteractiveRankingExplorer } from '../interactive-ranking';
 import LocaleHomePage from '@/app/[locale]/page';
 import type { RankingItem } from '@/types/ranking';
@@ -113,5 +113,46 @@ describe('RankingGrid DOM IDs & URL hygiene', () => {
     expect(html).toContain('프레티 립 슬리핑 마스크 15g');
     expect(html).not.toContain('>[2개 이상 47%]');
     expect(html).toContain('Independent editorial curation');
+    expect(html).toContain('Copy KR');
+  });
+
+  it('renders discount percentage once per discounted card without duplicate image pill', () => {
+    const discountedItem: RankingItem = {
+      ...SAMPLE_RANKING_ITEM,
+      currency: 'USD',
+      price: 2,
+      sale_price: 1.11,
+    };
+
+    const gridHtml = renderToStaticMarkup(
+      createElement(RankingGrid, {
+        items: [discountedItem],
+        locale: 'en',
+        channelId: 'lottedfs',
+      })
+    );
+    expect(gridHtml.match(/-45%/g)?.length).toBe(1);
+
+    const explorerHtml = renderToStaticMarkup(
+      createElement(InteractiveRankingExplorer, {
+        channel: 'lottedfs',
+        items: [discountedItem],
+        locale: 'en',
+        exchangeRates: { KRW: 1, USD: 0.00072, JPY: 0.11, CNY: 0.0052, TWD: 0.023 },
+      })
+    );
+    expect(explorerHtml.match(/-45%/g)?.length).toBe(1);
+  });
+
+  it('uses WCAG AA contrast on light-background footer text and includes mobile nav scroll cue', () => {
+    const shellHtml = renderToStaticMarkup(
+      createElement(PublicShell, {
+        locale: 'en',
+        children: createElement('div', null, 'Body'),
+      })
+    );
+    expect(shellHtml).toContain('codenum404@gmail.com');
+    expect(shellHtml).not.toContain('text-xs text-[#8595a4]">codenum404@gmail.com');
+    expect(shellHtml).toContain('py-1 underline');
   });
 });

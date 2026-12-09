@@ -4,18 +4,22 @@ import { renderToStaticMarkup } from 'react-dom/server';
 import { describe, it, expect, vi } from 'vitest';
 import {
   buildBreadcrumbJsonLd,
+  buildChannelItemListJsonLd,
+  buildGuideArticleJsonLd,
   buildGuidesCollectionJsonLd,
   buildLegalPageJsonLd,
   buildLocaleAlternates,
   buildOrganizationJsonLd,
   buildPageMetadata,
   buildProductImageAlt,
+  buildUnsplashSrcSet,
   DEFAULT_OG_IMAGE,
   formatSeoTitle,
   getSiteBaseUrl,
   sanitizeExternalUrl,
   toOpenGraphLocale,
 } from '../metadata';
+import robots from '@/app/robots';
 import { buildAdSenseMetaOther, buildAdsTxtContent, getAdSenseClientId, getAdSenseScriptClientId } from '@/lib/seo/adsense';
 import { GET as getAdsTxt } from '@/app/ads.txt/route';
 import { metadata as adminMetadata } from '@/app/admin/layout';
@@ -423,15 +427,97 @@ describe('seo metadata helpers', () => {
       name: 'PickKR',
       url: baseUrl,
       logo: `${baseUrl}/icon.svg`,
+      email: 'codenum404@gmail.com',
       description: 'Korea Travel Beauty Guide & Weekly Top 20 Best Sellers',
       publishingPrinciples: `${baseUrl}/en/legal/about`,
       contactPoint: {
         '@type': 'ContactPoint',
         contactType: 'editorial',
+        email: 'codenum404@gmail.com',
         url: `${baseUrl}/en/legal/contact`,
         availableLanguage: ['en', 'ja', 'zh-CN', 'zh-TW'],
       },
     });
+  });
+
+  it('should build CollectionPage + ordered ItemList for channels and ImageObject/WebPage Article JSON-LD', () => {
+    const baseUrl = getSiteBaseUrl();
+    const channelSchema = buildChannelItemListJsonLd(
+      'en',
+      'lottedfs',
+      'Lotte Duty Free Beauty Top 20',
+      'Weekly duty-free ranking',
+      [{ rank: 1, name: '[47% Off 2+] PRRETI Lip Mask', image: 'https://example.com/1.jpg' }],
+      '2026-12-09'
+    );
+    expect(channelSchema).toEqual({
+      '@context': 'https://schema.org',
+      '@type': 'CollectionPage',
+      name: 'Lotte Duty Free Beauty Top 20',
+      description: 'Weekly duty-free ranking',
+      url: `${baseUrl}/en/channel/lottedfs`,
+      inLanguage: 'en',
+      dateModified: '2026-12-09',
+      publisher: { '@id': `${baseUrl}/#organization` },
+      mainEntity: {
+        '@type': 'ItemList',
+        name: 'Lotte Duty Free Beauty Top 20',
+        url: `${baseUrl}/en/channel/lottedfs`,
+        inLanguage: 'en',
+        itemListOrder: 'https://schema.org/ItemListOrderAscending',
+        numberOfItems: 1,
+        itemListElement: [
+          {
+            '@type': 'ListItem',
+            position: 1,
+            name: 'PRRETI Lip Mask',
+            url: `${baseUrl}/en/channel/lottedfs#lottedfs-rank-1`,
+            image: 'https://example.com/1.jpg',
+          },
+        ],
+      },
+    });
+
+    const articleSchema = buildGuideArticleJsonLd({
+      locale: 'en',
+      slug: 'sample-guide',
+      headline: 'Sample Guide',
+      description: 'Guide summary',
+      image: 'https://images.unsplash.com/photo-1554310603-d39d43033735?auto=format&fit=crop&w=1200&h=630&q=80',
+      datePublished: '2026-11-13',
+      dateModified: '2026-12-10',
+      siteTitle: 'PickKR',
+    });
+    expect(articleSchema.image).toEqual({
+      '@type': 'ImageObject',
+      url: 'https://images.unsplash.com/photo-1554310603-d39d43033735?auto=format&fit=crop&w=1200&h=630&q=80',
+      width: 1200,
+      height: 630,
+    });
+    expect(articleSchema.mainEntityOfPage).toEqual({
+      '@type': 'WebPage',
+      '@id': `${baseUrl}/en/guides/sample-guide`,
+    });
+  });
+
+  it('builds responsive Unsplash srcSet strings and leaves non-Unsplash URLs undefined', () => {
+    const unsplash = 'https://images.unsplash.com/photo-1554310603-d39d43033735?auto=format&fit=crop&w=1200&h=630&q=80';
+    const srcSet = buildUnsplashSrcSet(unsplash);
+    expect(srcSet).toContain('w=400');
+    expect(srcSet).toContain('400w');
+    expect(srcSet).toContain('800w');
+    expect(srcSet).toContain('1200w');
+    expect(buildUnsplashSrcSet('https://static.lottedfs.com/item.jpg')).toBeUndefined();
+  });
+
+  it('declares explicit AI search crawler allow rules alongside wildcard in robots.ts', () => {
+    const config = robots();
+    const rules = Array.isArray(config.rules) ? config.rules : [config.rules];
+    const agents = rules.flatMap((r) => (Array.isArray(r.userAgent) ? r.userAgent : [r.userAgent]));
+    expect(agents).toContain('*');
+    expect(agents).toContain('OAI-SearchBot');
+    expect(agents).toContain('Claude-SearchBot');
+    expect(agents).toContain('PerplexityBot');
   });
 
   it('should build AboutPage, ContactPage, and Guides CollectionPage JSON-LD referencing #organization', () => {

@@ -10,7 +10,7 @@ import {
   getLocalizedCategory,
   getRelatedGuides,
 } from '@/lib/content/guides';
-import { buildBreadcrumbJsonLd, buildGuideArticleJsonLd, buildPageMetadata, formatSeoTitle } from '@/lib/seo/metadata';
+import { buildBreadcrumbJsonLd, buildGuideArticleJsonLd, buildPageMetadata, buildUnsplashSrcSet, formatSeoTitle } from '@/lib/seo/metadata';
 import { PublicShell } from '@/components/ranking-view';
 
 export function generateStaticParams() {
@@ -123,6 +123,8 @@ export default async function GuideDetailPage({
         <div className="relative aspect-[21/9] w-full overflow-hidden bg-[#f1f4f7]">
           <img
             src={coverImage}
+            srcSet={buildUnsplashSrcSet(coverImage)}
+            sizes="(max-width: 896px) 100vw, 896px"
             alt={article.title[locale]}
             width={1200}
             height={630}
@@ -140,7 +142,7 @@ export default async function GuideDetailPage({
             >
               {t.guidesTitle}
             </Link>
-            <span className="text-[#8595a4]">/</span>
+            <span className="text-[#5d6c7b]">/</span>
             <span className="font-bold text-[#4b4c4f]">
               {getLocalizedCategory(article.category, locale)}
             </span>
@@ -150,7 +152,7 @@ export default async function GuideDetailPage({
                 · {EDITORIAL_BYLINE[locale].updated} <time dateTime={article.updatedAt}>{article.updatedAt}</time>
               </span>
             )}
-            <span className="text-[#8595a4]">
+            <span className="text-[#5d6c7b]">
               · {formatReadingTime(article.readingMinutes, locale)}
             </span>
           </div>
@@ -294,6 +296,8 @@ export default async function GuideDetailPage({
                 <div className="relative aspect-[16/9] w-full shrink-0 overflow-hidden bg-[#f1f4f7]">
                   <img
                     src={getGuideCoverImage(guide.slug)}
+                    srcSet={buildUnsplashSrcSet(getGuideCoverImage(guide.slug))}
+                    sizes="(max-width: 768px) 100vw, 33vw"
                     alt={guide.title[locale]}
                     width={1200}
                     height={630}

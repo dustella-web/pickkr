@@ -1,7 +1,7 @@
 import type { ChannelId, Currency, RankingItem } from '@/types/ranking';
 import type { PublicLocale } from '@/lib/i18n/messages';
 import { calculateDiscountPct } from '@/lib/i18n/format-price';
-import { cleanDisplayProductName } from '@/lib/content/product-editorial';
+import { cleanDisplayProductName, extractMultiBuyBadge } from '@/lib/content/product-editorial';
 import { sanitizeExternalUrl } from '@/lib/seo/metadata';
 
 export interface ChannelSnapshotInput {
@@ -27,6 +27,7 @@ export interface SerializedCrossChannelItem {
   currency: Currency;
   displayBrand: string;
   displayName: string;
+  multiBuyBadge: string | null;
   searchText: string;
 }
 
@@ -93,6 +94,7 @@ export function serializeCrossChannelItems(
       currency: item.currency,
       displayBrand: item.brand[locale]?.trim() || item.brand.ko,
       displayName: cleanDisplayProductName(item.name[locale]?.trim() || item.name.ko),
+      multiBuyBadge: extractMultiBuyBadge(item, locale),
       searchText: searchTokens.join(' '),
     };
   });

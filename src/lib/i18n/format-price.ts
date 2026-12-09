@@ -114,7 +114,8 @@ export function calculateDiscountPct(price: number, salePrice: number | null): n
   if (salePrice === null || salePrice <= 0 || price <= 0 || salePrice >= price) {
     return null;
   }
-  return Math.max(1, Math.round(((price - salePrice) / price) * 100));
+  const ratio = Number(((price - salePrice) / price).toFixed(4));
+  return Math.max(1, Math.round(ratio * 100));
 }
 
 export interface ProductPriceDisplay {

@@ -13,6 +13,7 @@ import {
   buildBreadcrumbJsonLd,
   buildGuidesCollectionJsonLd,
   buildPageMetadata,
+  buildUnsplashSrcSet,
 } from '@/lib/seo/metadata';
 import { PublicShell } from '@/components/ranking-view';
 
@@ -97,6 +98,8 @@ export default async function GuidesIndexPage({
               >
                 <img
                   src={getGuideCoverImage(article.slug)}
+                  srcSet={buildUnsplashSrcSet(getGuideCoverImage(article.slug))}
+                  sizes="(max-width: 768px) 100vw, 50vw"
                   alt={article.title[locale]}
                   width={1200}
                   height={630}

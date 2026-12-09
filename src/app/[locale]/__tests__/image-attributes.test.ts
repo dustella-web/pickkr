@@ -14,6 +14,9 @@ interface ImgProps {
   height?: number | string;
   loading?: string;
   decoding?: string;
+  srcSet?: string;
+  sizes?: string;
+  fetchPriority?: string;
 }
 
 function collectImgs(node: ReactNode, results: ImgProps[] = []): ImgProps[] {
@@ -36,6 +39,9 @@ function collectImgs(node: ReactNode, results: ImgProps[] = []): ImgProps[] {
         height: props.height,
         loading: props.loading,
         decoding: props.decoding,
+        srcSet: props.srcSet,
+        sizes: props.sizes,
+        fetchPriority: props.fetchPriority,
       });
     }
     if (props.children !== undefined) {
@@ -76,13 +82,14 @@ describe('public image dimensions and loading attributes', () => {
     expect(customHtml).toMatch(/fetchpriority="high"/i);
   });
 
-  it('sets fetchPriority="high" on the first hero #1 product image in LocaleHomePage', async () => {
+  it('sets fetchPriority="high" only on the first hero #1 image and lazy-loads secondary hero thumbnails', async () => {
     const homeTree = await LocaleHomePage({ params: Promise.resolve({ locale: 'en' }) });
     const html = renderToStaticMarkup(homeTree);
-    expect(html).toMatch(/fetchpriority="high"/i);
+    expect(html.match(/<img[^>]*fetchpriority="high"/gi)?.length).toBe(1);
+    expect(html.match(/<img[^>]*loading="eager"/gi)?.length).toBe(1);
   });
 
-  it('adds width, height, decoding, and lazy loading to guide cover images across public pages', async () => {
+  it('adds width, height, decoding, srcSet, and lazy loading to guide cover images across public pages', async () => {
     const homeTree = await LocaleHomePage({ params: Promise.resolve({ locale: 'en' }) });
     const homeImgs = collectImgs(homeTree);
     expect(homeImgs.length).toBeGreaterThan(0);
@@ -91,6 +98,8 @@ describe('public image dimensions and loading attributes', () => {
       expect(img.height).toBe(630);
       expect(img.loading).toBe('lazy');
       expect(img.decoding).toBe('async');
+      expect(img.srcSet).toContain('400w');
+      expect(img.sizes).toBeTruthy();
     }
 
     const guidesTree = await GuidesIndexPage({ params: Promise.resolve({ locale: 'en' }) });

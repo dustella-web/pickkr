@@ -141,7 +141,7 @@ export function CrossChannelFinder({
             onChange={(e) => setQuery(e.target.value)}
             placeholder={labels.placeholder}
             aria-label={labels.placeholder}
-            className="min-w-[240px] flex-1 rounded-full border border-[#ced0d4] bg-white px-4 py-2.5 text-sm text-[#0a1317] placeholder:text-[#8595a4] focus:border-[#0064e0] focus:outline-none"
+            className="min-w-0 w-full rounded-full border border-[#ced0d4] bg-white px-4 py-2.5 text-sm text-[#0a1317] placeholder:text-[#5d6c7b] focus:border-[#0064e0] focus:outline-none sm:flex-1"
           />
           {isFiltering && (
             <button
@@ -248,6 +248,11 @@ export function CrossChannelFinder({
                     <span className="shrink-0 text-[11px] font-bold text-[#5d6c7b]">
                       #{entry.rank}
                     </span>
+                    {entry.multiBuyBadge && (
+                      <span className="shrink-0 rounded-full bg-[#fef3c7] px-1.5 py-0.5 text-[10px] font-bold text-[#92400e]">
+                        {entry.multiBuyBadge}
+                      </span>
+                    )}
                   </div>
                   <p className="mt-0.5 truncate text-xs font-bold text-[#0a1317]">
                     {displayName}
@@ -257,7 +262,7 @@ export function CrossChannelFinder({
                       {displayPrice}
                     </span>
                     {regularPrice && (
-                      <span className="text-[11px] tabular-nums text-[#8595a4] line-through">
+                      <span className="text-[11px] tabular-nums text-[#5d6c7b] line-through">
                         {regularPrice}
                       </span>
                     )}
@@ -278,7 +283,7 @@ export function CrossChannelFinder({
           })}
         </div>
       ) : (
-        <p className="mt-4 text-sm text-[#8595a4]">{labels.noMatches}</p>
+        <p className="mt-4 text-sm text-[#5d6c7b]">{labels.noMatches}</p>
       )}
     </section>
   );

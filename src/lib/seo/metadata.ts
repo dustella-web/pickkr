@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { PUBLIC_LOCALES, type PublicLocale } from '@/lib/i18n/messages';
+import { cleanDisplayProductName } from '@/lib/content/product-editorial';
 
 const DEFAULT_BASE_URL = 'https://pickkr.vercel.app';
 
@@ -143,11 +144,13 @@ export function buildOrganizationJsonLd() {
     name: 'PickKR',
     url: baseUrl,
     logo: `${baseUrl}/icon.svg`,
+    email: 'codenum404@gmail.com',
     description: 'Korea Travel Beauty Guide & Weekly Top 20 Best Sellers',
     publishingPrinciples: `${baseUrl}/en/legal/about`,
     contactPoint: {
       '@type': 'ContactPoint',
       contactType: 'editorial',
+      email: 'codenum404@gmail.com',
       url: `${baseUrl}/en/legal/contact`,
       availableLanguage: [...PUBLIC_LOCALES],
     },
@@ -214,37 +217,49 @@ export function buildGuidesCollectionJsonLd(
 }
 
 /**
- * Builds ItemList JSON-LD for a localized channel Top 20 page.
+ * Builds CollectionPage + ordered ItemList JSON-LD for a localized channel Top 20 page.
  */
 export function buildChannelItemListJsonLd(
   locale: PublicLocale,
   channel: string,
   name: string,
   description: string,
-  items: Array<{ rank: number; name: string; image?: string }>
+  items: Array<{ rank: number; name: string; image?: string }>,
+  dateModified?: string
 ) {
   const baseUrl = getSiteBaseUrl();
   const pageUrl = `${baseUrl}/${locale}/channel/${channel}`;
   return {
     '@context': 'https://schema.org',
-    '@type': 'ItemList',
+    '@type': 'CollectionPage',
     name,
     description,
     url: pageUrl,
     inLanguage: locale,
-    numberOfItems: items.length,
-    itemListElement: items.map((item) => ({
-      '@type': 'ListItem',
-      position: item.rank,
-      name: item.name,
-      url: `${pageUrl}#${channel}-rank-${item.rank}`,
-      ...(item.image ? { image: item.image } : {}),
-    })),
+    ...(dateModified ? { dateModified } : {}),
+    publisher: {
+      '@id': `${baseUrl}/#organization`,
+    },
+    mainEntity: {
+      '@type': 'ItemList',
+      name,
+      url: pageUrl,
+      inLanguage: locale,
+      itemListOrder: 'https://schema.org/ItemListOrderAscending',
+      numberOfItems: items.length,
+      itemListElement: items.map((item) => ({
+        '@type': 'ListItem',
+        position: item.rank,
+        name: cleanDisplayProductName(item.name),
+        url: `${pageUrl}#${channel}-rank-${item.rank}`,
+        ...(item.image ? { image: item.image } : {}),
+      })),
+    },
   };
 }
 
 /**
- * Builds Article JSON-LD for a localized shopping guide detail page.
+ * Builds Article JSON-LD with ImageObject and WebPage nodes for a localized shopping guide detail page.
  */
 export function buildGuideArticleJsonLd({
   locale,
@@ -266,16 +281,25 @@ export function buildGuideArticleJsonLd({
   siteTitle: string;
 }) {
   const baseUrl = getSiteBaseUrl();
+  const articleUrl = `${baseUrl}/${locale}/guides/${slug}`;
   return {
     '@context': 'https://schema.org',
     '@type': 'Article',
     headline,
     description,
-    image,
+    image: {
+      '@type': 'ImageObject',
+      url: image,
+      width: 1200,
+      height: 630,
+    },
     datePublished,
     dateModified,
     inLanguage: locale,
-    mainEntityOfPage: `${baseUrl}/${locale}/guides/${slug}`,
+    mainEntityOfPage: {
+      '@type': 'WebPage',
+      '@id': articleUrl,
+    },
     author: {
       '@type': 'Organization',
       name: 'PickKR Editorial Team',
@@ -288,6 +312,25 @@ export function buildGuideArticleJsonLd({
       url: baseUrl,
     },
   };
+}
+
+/**
+ * Generates responsive width candidates for Unsplash URLs while keeping non-Unsplash URLs untouched.
+ */
+export function buildUnsplashSrcSet(url: string): string | undefined {
+  if (!url.includes('images.unsplash.com')) {
+    return undefined;
+  }
+  const widths = [400, 800, 1200];
+  return widths
+    .map((w) => {
+      const h = Math.round((w * 630) / 1200);
+      const resized = url
+        .replace(/([?&])w=\d+/g, `$1w=${w}`)
+        .replace(/([?&])h=\d+/g, `$1h=${h}`);
+      return `${resized} ${w}w`;
+    })
+    .join(', ');
 }
 
 export function buildBreadcrumbJsonLd(items: Array<{ name: string; path: string }>) {

@@ -17,7 +17,7 @@ import {
   getGuideCoverImage,
   getLocalizedCategory,
 } from '@/lib/content/guides';
-import { buildBreadcrumbJsonLd, buildChannelItemListJsonLd, buildPageMetadata } from '@/lib/seo/metadata';
+import { buildBreadcrumbJsonLd, buildChannelItemListJsonLd, buildPageMetadata, buildUnsplashSrcSet } from '@/lib/seo/metadata';
 import { PublicShell } from '@/components/ranking-view';
 import { InteractiveRankingExplorer } from '@/components/interactive-ranking';
 
@@ -95,7 +95,8 @@ export default async function ChannelTop20Page({
       rank: item.rank,
       name: item.name[locale]?.trim() || item.name.ko,
       image: item.image_url || undefined,
-    }))
+    })),
+    snapshot?.collected_at?.slice(0, 10)
   );
 
   const breadcrumbJsonLd = buildBreadcrumbJsonLd([
@@ -134,7 +135,7 @@ export default async function ChannelTop20Page({
         </div>
         {snapshot && (
           <span className="rounded-full border border-[#dee3e9] px-4 py-1.5 text-xs font-bold tabular-nums text-[#5d6c7b]">
-            {t.weeklyUpdate}: {snapshot.snapshot_id}
+            {t.weeklyUpdate}: {snapshot.snapshot_id} ({snapshot.collected_at.slice(0, 10)})
           </span>
         )}
       </div>
@@ -185,7 +186,7 @@ export default async function ChannelTop20Page({
           />
         </section>
       ) : (
-        <div className="rounded-[24px] border border-dashed border-[#ced0d4] bg-white p-12 text-center text-sm text-[#8595a4]">
+        <div className="rounded-[24px] border border-dashed border-[#ced0d4] bg-white p-12 text-center text-sm text-[#5d6c7b]">
           {t.emptyChannel}
         </div>
       )}
@@ -215,6 +216,8 @@ export default async function ChannelTop20Page({
                   <div className="relative aspect-[16/9] w-full shrink-0 overflow-hidden bg-[#f1f4f7]">
                     <img
                       src={getGuideCoverImage(guide.slug)}
+                      srcSet={buildUnsplashSrcSet(getGuideCoverImage(guide.slug))}
+                      sizes="(max-width: 768px) 100vw, 33vw"
                       alt={guide.title[locale]}
                       width={1200}
                       height={630}

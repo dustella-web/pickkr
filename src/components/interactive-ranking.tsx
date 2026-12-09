@@ -1,6 +1,6 @@
 'use client';
 
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import type { ChannelId, RankingItem } from '@/types/ranking';
 import {
   LOCALE_CURRENCY,
@@ -39,6 +39,8 @@ interface InteractiveLabels {
   tripListTitle: string;
   itemsCountSuffix: string;
   emptyFilterResult: string;
+  copyKr: string;
+  copiedKr: string;
 }
 
 const LABELS: Record<PublicLocale, InteractiveLabels> = {
@@ -55,6 +57,8 @@ const LABELS: Record<PublicLocale, InteractiveLabels> = {
     tripListTitle: 'Trip Shopping Estimator',
     itemsCountSuffix: 'items',
     emptyFilterResult: 'No products match the selected filter.',
+    copyKr: 'Copy KR',
+    copiedKr: '✓ Copied',
   },
   ja: {
     filterAll: 'すべて',
@@ -69,6 +73,8 @@ const LABELS: Record<PublicLocale, InteractiveLabels> = {
     tripListTitle: '旅行ショッピング計算',
     itemsCountSuffix: '点',
     emptyFilterResult: '条件に一致する商品がありません。',
+    copyKr: '韓国語コピー',
+    copiedKr: '✓ コピー済',
   },
   'zh-CN': {
     filterAll: '全部',
@@ -83,6 +89,8 @@ const LABELS: Record<PublicLocale, InteractiveLabels> = {
     tripListTitle: '赴韩购物预算与退税估算',
     itemsCountSuffix: '件',
     emptyFilterResult: '当前筛选条件下暂无商品。',
+    copyKr: '复制韩文名',
+    copiedKr: '✓ 已复制',
   },
   'zh-TW': {
     filterAll: '全部',
@@ -97,6 +105,8 @@ const LABELS: Record<PublicLocale, InteractiveLabels> = {
     tripListTitle: '訪韓購物預算與退稅試算',
     itemsCountSuffix: '件',
     emptyFilterResult: '目前篩選條件下尚無商品。',
+    copyKr: '複製韓文名',
+    copiedKr: '✓ 已複製',
   },
 };
 
@@ -124,6 +134,25 @@ export function InteractiveRankingExplorer({
   const [filterMode, setFilterMode] = useState<FilterMode>('all');
   const [sortMode, setSortMode] = useState<SortMode>('rank');
   const [selectedIds, setSelectedIds] = useState<string[]>([]);
+  const [copiedId, setCopiedId] = useState<string | null>(null);
+  const copyTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  useEffect(() => {
+    return () => {
+      if (copyTimerRef.current) clearTimeout(copyTimerRef.current);
+    };
+  }, []);
+
+  const handleCopyKoreanName = async (productId: string, koreanText: string) => {
+    try {
+      await navigator.clipboard?.writeText(koreanText);
+    } catch {
+      // Clipboard may be unavailable in non-HTTPS or headless contexts
+    }
+    setCopiedId(productId);
+    if (copyTimerRef.current) clearTimeout(copyTimerRef.current);
+    copyTimerRef.current = setTimeout(() => setCopiedId(null), 1500);
+  };
 
   const filteredItems = useMemo(() => {
     const filtered = items.filter((item) => {
@@ -311,11 +340,6 @@ export function InteractiveRankingExplorer({
                         {multiBuyBadge}
                       </span>
                     )}
-                    {discountPct !== null && discountPct > 0 && (
-                      <span className="rounded-full bg-[#0064e0] px-2 py-0.5 text-[11px] font-bold tabular-nums text-white">
-                        -{discountPct}%
-                      </span>
-                    )}
                   </div>
                 </div>
 
@@ -344,9 +368,19 @@ export function InteractiveRankingExplorer({
                   </p>
                   {koreanStoreName && (
                     <div className="mb-3 rounded-[12px] border border-[#eef1f5] bg-[#f8fafc] px-2.5 py-1.5 text-[11px]">
-                      <span className="block font-bold text-[#5d6c7b]">
-                        {getInStoreLabel(locale)}
-                      </span>
+                      <div className="flex items-center justify-between gap-2">
+                        <span className="font-bold text-[#5d6c7b]">
+                          {getInStoreLabel(locale)}
+                        </span>
+                        <button
+                          type="button"
+                          onClick={() => handleCopyKoreanName(item.source_product_id, koreanStoreName)}
+                          aria-label={`${labels.copyKr}: ${koreanStoreName}`}
+                          className="rounded px-1.5 py-0.5 text-[10px] font-bold text-[#0064e0] transition-colors hover:bg-[#e8f1fd] focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-[#0064e0]"
+                        >
+                          {copiedId === item.source_product_id ? labels.copiedKr : labels.copyKr}
+                        </button>
+                      </div>
                       <span lang="ko" className="block truncate font-medium text-[#1c1e21]">
                         {koreanStoreName}
                       </span>
@@ -357,7 +391,7 @@ export function InteractiveRankingExplorer({
                     <div className="min-w-0">
                       {regularPrice && (
                         <div className="flex items-center gap-1.5">
-                          <span className="text-xs font-medium tabular-nums text-[#8595a4] line-through">
+                          <span className="text-xs font-medium tabular-nums text-[#5d6c7b] line-through">
                             {regularPrice}
                           </span>
                           {discountPct !== null && (
@@ -391,7 +425,7 @@ export function InteractiveRankingExplorer({
           })}
         </div>
       ) : (
-        <div className="rounded-[24px] border border-dashed border-[#ced0d4] bg-white p-10 text-center text-sm text-[#8595a4]">
+        <div className="rounded-[24px] border border-dashed border-[#ced0d4] bg-white p-10 text-center text-sm text-[#5d6c7b]">
           {labels.emptyFilterResult}
         </div>
       )}

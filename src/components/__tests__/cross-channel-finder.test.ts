@@ -48,5 +48,42 @@ describe('CrossChannelFinder accessibility & URL hygiene', () => {
     expect(html).toContain('href="https://www.mynunc.com/product/goods/view-goods?goodsId=BO00112475&amp;dspCateId="');
     expect(html).not.toContain('&amp;amp;');
     expect(html).not.toContain('\t');
+    expect(html).not.toContain('min-w-[240px]');
+    expect(html).toContain('min-w-0');
+    expect(html).toContain('placeholder:text-[#5d6c7b]');
+  });
+
+  it('renders localized multi-buy badge on topDeals cards when present', () => {
+    const multiBuyPool: CrossChannelItem[] = [
+      {
+        channel: 'lottedfs',
+        discountPct: 51,
+        item: {
+          ...SAMPLE_ITEMS[0].item,
+          rank: 4,
+          currency: 'USD',
+          price: 26,
+          sale_price: 12.74,
+          name: {
+            ko: '[2개 이상 51%] 듀이셀 마스크팩 1+1',
+            en: '[51% Off 2+] DEWYCEL Private Care Mask Pack 1+1',
+            ja: '[2点以上51%OFF] デューイセル マスクパック 1+1',
+            'zh-CN': '[2件以上51折] DEWYCEL 面膜 1+1',
+            'zh-TW': '[2件以上51折] DEWYCEL 面膜 1+1',
+          },
+        },
+      },
+    ];
+    const serialized = serializeCrossChannelItems(multiBuyPool, 'en');
+    const html = renderToStaticMarkup(
+      createElement(CrossChannelFinder, {
+        pool: serialized,
+        topDeals: serialized,
+        locale: 'en',
+        exchangeRates: { KRW: 1, USD: 0.00075, JPY: 0.12, CNY: 0.005, TWD: 0.024 },
+      })
+    );
+
+    expect(html).toContain('2+ Multi-buy');
   });
 });

@@ -47,7 +47,7 @@ export function PublicShell({
         <span className="mx-2 text-[#8595a4]">·</span>
         <Link
           href={`/${locale}/guides`}
-          className="underline decoration-white/50 underline-offset-4 hover:decoration-white"
+          className="inline-block py-1 underline decoration-white/50 underline-offset-4 hover:decoration-white"
         >
           {t.readGuide}
         </Link>
@@ -64,44 +64,50 @@ export function PublicShell({
             <BrandLogo size="sm" />
           </Link>
 
-          <nav
-            aria-label="Primary navigation"
-            className="order-3 flex w-full items-center gap-2 overflow-x-auto pb-1 md:order-2 md:w-auto md:pb-0"
-          >
-            <Link
-              href={`/${locale}`}
-              className={`shrink-0 rounded-full border px-4 py-2 text-sm font-bold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0a1317] ${
-                !activeChannel && !activeSection
-                  ? 'border-[#0a1317] bg-[#0a1317] text-white'
-                  : 'border-[#ced0d4] bg-white text-[#1c1e21] hover:border-[#0a1317] hover:bg-[#f1f4f7]'
-              }`}
+          <div className="relative order-3 w-full md:order-2 md:w-auto">
+            <nav
+              aria-label="Primary navigation"
+              className="flex w-full items-center gap-2 overflow-x-auto pb-1 pr-6 md:w-auto md:pb-0 md:pr-0"
             >
-              {t.allSummary}
-            </Link>
-            {CHANNEL_ORDER.map((ch) => (
               <Link
-                key={ch}
-                href={`/${locale}/channel/${ch}`}
+                href={`/${locale}`}
                 className={`shrink-0 rounded-full border px-4 py-2 text-sm font-bold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0a1317] ${
-                  activeChannel === ch
+                  !activeChannel && !activeSection
                     ? 'border-[#0a1317] bg-[#0a1317] text-white'
                     : 'border-[#ced0d4] bg-white text-[#1c1e21] hover:border-[#0a1317] hover:bg-[#f1f4f7]'
                 }`}
               >
-                {t.channels[ch]}
+                {t.allSummary}
               </Link>
-            ))}
-            <Link
-              href={`/${locale}/guides`}
-              className={`shrink-0 rounded-full border px-4 py-2 text-sm font-bold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0a1317] ${
-                activeSection === 'guides'
-                  ? 'border-[#0a1317] bg-[#0a1317] text-white'
-                  : 'border-[#ced0d4] bg-white text-[#1c1e21] hover:border-[#0a1317] hover:bg-[#f1f4f7]'
-              }`}
-            >
-              {t.guidesTitle}
-            </Link>
-          </nav>
+              {CHANNEL_ORDER.map((ch) => (
+                <Link
+                  key={ch}
+                  href={`/${locale}/channel/${ch}`}
+                  className={`shrink-0 rounded-full border px-4 py-2 text-sm font-bold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0a1317] ${
+                    activeChannel === ch
+                      ? 'border-[#0a1317] bg-[#0a1317] text-white'
+                      : 'border-[#ced0d4] bg-white text-[#1c1e21] hover:border-[#0a1317] hover:bg-[#f1f4f7]'
+                  }`}
+                >
+                  {t.channels[ch]}
+                </Link>
+              ))}
+              <Link
+                href={`/${locale}/guides`}
+                className={`shrink-0 rounded-full border px-4 py-2 text-sm font-bold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0a1317] ${
+                  activeSection === 'guides'
+                    ? 'border-[#0a1317] bg-[#0a1317] text-white'
+                    : 'border-[#ced0d4] bg-white text-[#1c1e21] hover:border-[#0a1317] hover:bg-[#f1f4f7]'
+                }`}
+              >
+                {t.guidesTitle}
+              </Link>
+            </nav>
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute inset-y-0 right-0 w-8 bg-gradient-to-l from-white to-transparent md:hidden"
+            />
+          </div>
 
           <div className="order-2 md:order-3">
             <LanguageSwitcher
@@ -163,12 +169,12 @@ export function PublicShell({
                     </Link>
                   </li>
                 ))}
-                <li className="pt-1 text-xs text-[#8595a4]">codenum404@gmail.com</li>
+                <li className="pt-1 text-xs text-[#5d6c7b]">codenum404@gmail.com</li>
               </ul>
             </div>
           </div>
 
-          <div className="mt-12 flex flex-wrap items-center justify-between gap-4 border-t border-[#dee3e9] pt-6 text-xs text-[#8595a4]">
+          <div className="mt-12 flex flex-wrap items-center justify-between gap-4 border-t border-[#dee3e9] pt-6 text-xs text-[#5d6c7b]">
             <span>© 2026 {t.siteTitle}. All rights reserved.</span>
             <div className="flex flex-wrap items-center gap-3">
               {PUBLIC_LOCALES.map((loc) => (
@@ -254,11 +260,6 @@ export function RankingGrid({
                     {multiBuyBadge}
                   </span>
                 )}
-                {discountPct !== null && discountPct > 0 && (
-                  <span className="rounded-full bg-[#0064e0] px-2 py-0.5 text-[11px] font-bold tabular-nums text-white">
-                    -{discountPct}%
-                  </span>
-                )}
               </div>
             </div>
 
@@ -277,7 +278,7 @@ export function RankingGrid({
                 <div className="min-w-0">
                   {regularPrice && (
                     <div className="flex items-center gap-1.5">
-                      <span className="text-xs font-medium tabular-nums text-[#8595a4] line-through">
+                      <span className="text-xs font-medium tabular-nums text-[#5d6c7b] line-through">
                         {regularPrice}
                       </span>
                       {discountPct !== null && (

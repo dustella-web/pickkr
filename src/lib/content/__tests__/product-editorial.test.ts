@@ -233,4 +233,55 @@ describe('product editorial notes', () => {
     expect(extractMultiBuyBadge(onePlusOneItem, 'en')).toBeNull();
     expect(extractMultiBuyBadge(baseItem, 'en')).toBeNull();
   });
+
+  it('classifies silicone cleansing brushes as cleansing rather than sheet masks', () => {
+    const brushItem: RankingItem = {
+      ...baseItem,
+      rank: 5,
+      currency: 'KRW',
+      price: 3000,
+      sale_price: null,
+      brand: { ko: '다이소', en: 'DAISO Korea', ja: 'ダイソー', 'zh-CN': '大创', 'zh-TW': '大創' },
+      name: {
+        ko: '실리콘 듀얼 팩 & 모공 클렌징 브러시',
+        en: 'Silicone Dual Pack & Pore Cleansing Brush',
+        ja: 'シリコン デュアルパック＆毛穴クレンジングブラシ',
+        'zh-CN': '硅胶双头敷膜与毛孔洁面刷',
+        'zh-TW': '矽膠雙頭敷膜與毛孔潔顏刷',
+      },
+    };
+
+    const compact = getProductEditorialNote(brushItem, 'en', 'compact');
+    expect(compact).toContain('cleansing');
+    expect(compact).not.toContain('flat pack');
+  });
+
+  it('includes product-specific ingredient or size context in compact notes to reduce repetition', () => {
+    const collagenSerum: RankingItem = {
+      ...baseItem,
+      rank: 4,
+      name: {
+        ko: '콜라겐 앰플 50ml',
+        en: 'Collagen Firming Ampoule 50ml',
+        ja: 'コラーゲン アンプル 50ml',
+        'zh-CN': '胶原蛋白安瓶 50ml',
+        'zh-TW': '膠原蛋白安瓶 50ml',
+      },
+    };
+    const cicaSerum: RankingItem = {
+      ...baseItem,
+      rank: 4,
+      name: {
+        ko: '시카 진정 앰플 30ml',
+        en: 'Cica Calming Ampoule 30ml',
+        ja: 'シカ 鎮静アンプル 30ml',
+        'zh-CN': '积雪草舒缓安瓶 30ml',
+        'zh-TW': '積雪草舒緩安瓶 30ml',
+      },
+    };
+
+    expect(getProductEditorialNote(collagenSerum, 'en', 'compact')).not.toBe(
+      getProductEditorialNote(cicaSerum, 'en', 'compact')
+    );
+  });
 });
