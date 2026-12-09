@@ -9,6 +9,7 @@ import {
 import {
   convertPrice,
   formatByCurrency,
+  getEffectivePrice,
   getProductPriceDisplay,
 } from '@/lib/i18n/format-price';
 import { getUiMessages, type PublicLocale } from '@/lib/i18n/messages';
@@ -110,10 +111,6 @@ const LABELS: Record<PublicLocale, InteractiveLabels> = {
   },
 };
 
-function getEffectiveItemPrice(item: RankingItem): number {
-  return item.sale_price !== null && item.sale_price > 0 ? item.sale_price : item.price;
-}
-
 export function InteractiveRankingExplorer({
   channel,
   items,
@@ -156,7 +153,7 @@ export function InteractiveRankingExplorer({
 
   const filteredItems = useMemo(() => {
     const filtered = items.filter((item) => {
-      const effective = getEffectiveItemPrice(item);
+      const effective = getEffectivePrice(item);
       if (filterMode === 'sale') {
         return item.sale_price !== null && item.sale_price > 0 && item.sale_price < item.price;
       }
@@ -169,8 +166,8 @@ export function InteractiveRankingExplorer({
 
     return [...filtered].sort((a, b) => {
       if (sortMode === 'rank') return a.rank - b.rank;
-      const aPrice = convertPrice(getEffectiveItemPrice(a), a.currency, 'KRW', exchangeRates);
-      const bPrice = convertPrice(getEffectiveItemPrice(b), b.currency, 'KRW', exchangeRates);
+      const aPrice = convertPrice(getEffectivePrice(a), a.currency, 'KRW', exchangeRates);
+      const bPrice = convertPrice(getEffectivePrice(b), b.currency, 'KRW', exchangeRates);
       return sortMode === 'priceAsc' ? aPrice - bPrice : bPrice - aPrice;
     });
   }, [items, filterMode, sortMode, exchangeRates]);
@@ -184,7 +181,7 @@ export function InteractiveRankingExplorer({
     let totalKrw = 0;
     let totalLocal = 0;
     for (const item of selectedItems) {
-      const effective = getEffectiveItemPrice(item);
+      const effective = getEffectivePrice(item);
       if (effective > 0) {
         totalKrw += convertPrice(effective, item.currency, 'KRW', exchangeRates);
         totalLocal += convertPrice(effective, item.currency, targetCurrency, exchangeRates);

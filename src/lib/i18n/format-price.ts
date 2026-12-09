@@ -62,7 +62,7 @@ export function formatByCurrency(amount: number, currency: SupportedCurrency): s
   return `${rule.prefix}${formattedNumber}${rule.suffix}`;
 }
 
-function getEffectivePrice(item: { price: number; sale_price: number | null }): number {
+export function getEffectivePrice(item: { price: number; sale_price: number | null }): number {
   return item.sale_price !== null && item.sale_price > 0 ? item.sale_price : item.price;
 }
 

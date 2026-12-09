@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from 'react';
 import type { ExchangeRateMap } from '@/lib/i18n/currency';
-import { convertPrice, getProductPriceDisplay } from '@/lib/i18n/format-price';
+import { convertPrice, getEffectivePrice, getProductPriceDisplay } from '@/lib/i18n/format-price';
 import { getUiMessages, type PublicLocale } from '@/lib/i18n/messages';
 import type { SerializedCrossChannelItem } from '@/lib/content/cross-channel-insights';
 import { buildProductImageAlt } from '@/lib/seo/metadata';
@@ -108,8 +108,7 @@ export function CrossChannelFinder({
     } else if (preset === 'budget') {
       matched = matched
         .filter((entry) => {
-          const effective =
-            entry.sale_price !== null && entry.sale_price > 0 ? entry.sale_price : entry.price;
+          const effective = getEffectivePrice(entry);
           const krw = convertPrice(effective, entry.currency, 'KRW', exchangeRates);
           return krw > 0 && krw <= 5000;
         })
