@@ -26,7 +26,7 @@ describe('public/llms.txt', () => {
     }
   });
 
-  it('covers all 4 locales, 3 channels, all 18 guide slugs, methodology, sitemap, and robots', () => {
+  it('covers all 4 locales, 3 channels, all 21 guide slugs, methodology, sitemap, and robots', () => {
     for (const locale of PUBLIC_LOCALES) {
       expect(content).toContain(`https://pickkr.vercel.app/${locale}`);
       expect(content).toContain(`https://pickkr.vercel.app/${locale}/guides`);
@@ -34,6 +34,7 @@ describe('public/llms.txt', () => {
     for (const ch of ['lottedfs', 'missha', 'daisomall']) {
       expect(content).toContain(`https://pickkr.vercel.app/en/channel/${ch}`);
     }
+    expect(GUIDE_ARTICLES.length).toBeGreaterThanOrEqual(21);
     for (const guide of GUIDE_ARTICLES) {
       expect(content).toContain(`https://pickkr.vercel.app/en/guides/${guide.slug}`);
     }

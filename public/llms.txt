@@ -38,6 +38,9 @@ PickKR tracks weekly best-selling Korean beauty and skincare products across maj
 - [Seoul In-Flight & Post-Trip Skincare](https://pickkr.vercel.app/en/guides/seoul-in-flight-and-post-trip-skincare): Routine for cabin dryness and jet lag
 - [K-Beauty Eye Cream & Neck Care Picks](https://pickkr.vercel.app/en/guides/kbeauty-eye-cream-and-neck-care-picks): Collagen vs. EGF repair eye creams
 - [K-Beauty Gift Etiquette & Korean Makeup Trends](https://pickkr.vercel.app/en/guides/kbeauty-gift-etiquette-and-korean-makeup-trends): Glow cushions and featherlight lash fixers
+- [Olive Young Korea Sale Guide & Smart Price Strategy](https://pickkr.vercel.app/en/guides/olive-young-korea-best-sellers-and-big-sale-guide): Quarterly Big Sale dates, 1+1 sets, and Lotte Duty Free price comparison
+- [Best Korean Sunscreens to Buy in Korea](https://pickkr.vercel.app/en/guides/best-korean-sunscreens-to-buy-in-korea): MFDS chemical, mineral, and sun-stick SPF50+ PA++++ guide
+- [VT Reedle Shot Guide (DAISO vs. Olive Young)](https://pickkr.vercel.app/en/guides/vt-reedle-shot-daiso-vs-olive-young): Comparing 3,000 KRW DAISO 6-stick packs vs. 50ml bottles and 100/300/700 strengths
 
 ## Methodology, Sitemaps & Policies
 

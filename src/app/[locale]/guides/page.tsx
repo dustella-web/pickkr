@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
-import { PUBLIC_LOCALES, getUiMessages, isPublicLocale } from '@/lib/i18n/messages';
+import { PUBLIC_LOCALES, getUiMessages, isPublicLocale, type PublicLocale } from '@/lib/i18n/messages';
 import {
   GUIDE_ARTICLES,
   formatReadingTime,
@@ -16,6 +16,48 @@ import {
   buildUnsplashSrcSet,
 } from '@/lib/seo/metadata';
 import { PublicShell } from '@/components/ranking-view';
+
+const CLUSTER_HUB_CARDS: Record<
+  PublicLocale,
+  { heading: string; hubs: Array<{ slug: string; badge: string; title: string }> }
+> = {
+  en: {
+    heading: 'Start with a Core Topic Hub',
+    hubs: [
+      { slug: 'seoul-kbeauty-shopping-channels-compared', badge: 'Channels', title: 'Duty-Free vs. Olive Young vs. DAISO' },
+      { slug: 'korea-duty-free-and-tax-refund-tips', badge: 'Tax & Airport', title: 'Instant VAT Refund & Pickup Tips' },
+      { slug: 'daiso-korea-beauty-under-5-dollars', badge: 'Under $5', title: 'DAISO Korea Beauty Must-Buys' },
+      { slug: 'kbeauty-skincare-ingredients-guide', badge: 'Ingredients', title: 'Cica, PDRN, SPF & Barrier Care' },
+    ],
+  },
+  ja: {
+    heading: '目的別の主要ガイドハブ',
+    hubs: [
+      { slug: 'seoul-kbeauty-shopping-channels-compared', badge: '購入先比較', title: '免税店 vs オリヤン vs ダイソー' },
+      { slug: 'korea-duty-free-and-tax-refund-tips', badge: '免税・空港', title: '即時還付ルールと空港受取のコツ' },
+      { slug: 'daiso-korea-beauty-under-5-dollars', badge: '5ドル以下', title: '韓国ダイソー必買コスメ500円以下' },
+      { slug: 'kbeauty-skincare-ingredients-guide', badge: '成分解説', title: 'シカ・PDRN・日焼け止め成分ガイド' },
+    ],
+  },
+  'zh-CN': {
+    heading: '按购物主题快速直达核心指南',
+    hubs: [
+      { slug: 'seoul-kbeauty-shopping-channels-compared', badge: '渠道比价', title: '免税店 vs Olive Young vs 大创' },
+      { slug: 'korea-duty-free-and-tax-refund-tips', badge: '退税登机', title: '门店即时退税与机场提货规则' },
+      { slug: 'daiso-korea-beauty-under-5-dollars', badge: '平价精选', title: '韩国大创 5000 韩元以内好物' },
+      { slug: 'kbeauty-skincare-ingredients-guide', badge: '核心成分', title: '积雪草·PDRN·韩系防晒全解析' },
+    ],
+  },
+  'zh-TW': {
+    heading: '依主題快速瀏覽核心攻略',
+    hubs: [
+      { slug: 'seoul-kbeauty-shopping-channels-compared', badge: '通路比價', title: '免稅店 vs Olive Young vs 大創' },
+      { slug: 'korea-duty-free-and-tax-refund-tips', badge: '退稅機場', title: '即時退稅門檻與離境取貨攻略' },
+      { slug: 'daiso-korea-beauty-under-5-dollars', badge: '平價必買', title: '韓國大創 5000 韓元以下必收清單' },
+      { slug: 'kbeauty-skincare-ingredients-guide', badge: '熱門成分', title: '積雪草・PDRN・防曬成分圖鑑' },
+    ],
+  },
+};
 
 export function generateStaticParams() {
   return PUBLIC_LOCALES.map((locale) => ({ locale }));
@@ -84,6 +126,28 @@ export default async function GuidesIndexPage({
           {getGuidesIndexEditorial(locale)}
         </p>
       </div>
+
+      <section aria-labelledby="guide-cluster-hubs" className="mb-8 rounded-[24px] border border-[#dee3e9] bg-[#f1f4f7] p-5">
+        <h2 id="guide-cluster-hubs" className="text-sm font-bold text-[#0a1317]">
+          {CLUSTER_HUB_CARDS[locale].heading}
+        </h2>
+        <div className="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
+          {CLUSTER_HUB_CARDS[locale].hubs.map((hub) => (
+            <Link
+              key={hub.slug}
+              href={`/${locale}/guides/${hub.slug}`}
+              className="flex flex-col rounded-[16px] border border-[#dee3e9] bg-white px-4 py-3 transition-colors hover:border-[#0064e0] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0a1317]"
+            >
+              <span className="text-[11px] font-bold uppercase tracking-wide text-[#0064e0]">
+                {hub.badge}
+              </span>
+              <span className="mt-1 text-sm font-bold leading-5 text-[#0a1317]">
+                {hub.title}
+              </span>
+            </Link>
+          ))}
+        </div>
+      </section>
 
       <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
         {GUIDE_ARTICLES.map((article, idx) => (

@@ -27,6 +27,12 @@ const PRIORITY_HUB_SLUGS = [
   'winter-barrier-creams-aestura-larocheposay-kiehls',
 ] as const;
 
+const NEW_SPOKE_SLUGS = [
+  'olive-young-korea-best-sellers-and-big-sale-guide',
+  'best-korean-sunscreens-to-buy-in-korea',
+  'vt-reedle-shot-daiso-vs-olive-young',
+] as const;
+
 describe('GUIDE_ARTICLES', () => {
   it('should keep at least 15 guides in the published collection', () => {
     expect(GUIDE_ARTICLES.length).toBeGreaterThanOrEqual(15);
@@ -324,6 +330,30 @@ describe('GUIDE_ARTICLES', () => {
         .filter(Boolean).length;
 
       expect(enWords, `${article.slug} EN word count=${enWords}`).toBeGreaterThanOrEqual(600);
+    }
+  });
+
+  it('includes the 3 Phase 3 spoke guides (21 total) with >=3 incoming cluster links to every guide', () => {
+    expect(GUIDE_ARTICLES.length).toBeGreaterThanOrEqual(21);
+    for (const slug of NEW_SPOKE_SLUGS) {
+      const article = getGuideBySlug(slug);
+      expect(article, `Missing new spoke guide ${slug}`).toBeDefined();
+    }
+
+    const incomingCounts = new Map<string, number>(
+      GUIDE_ARTICLES.map((article) => [article.slug, 0])
+    );
+    for (const article of GUIDE_ARTICLES) {
+      for (const related of getRelatedGuides(article.slug, 3)) {
+        incomingCounts.set(related.slug, (incomingCounts.get(related.slug) ?? 0) + 1);
+      }
+    }
+
+    for (const article of GUIDE_ARTICLES) {
+      expect(
+        incomingCounts.get(article.slug) ?? 0,
+        `Incoming related links to ${article.slug}`
+      ).toBeGreaterThanOrEqual(3);
     }
   });
 });

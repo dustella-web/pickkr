@@ -17,9 +17,9 @@ describe('sitemap XML safety', () => {
     );
   });
 
-  it('emits 112 sitemap entries with zero unescaped ampersands in image URLs', async () => {
+  it('emits 124 sitemap entries with zero unescaped ampersands in image URLs', async () => {
     const entries = await sitemap();
-    expect(entries).toHaveLength(112);
+    expect(entries).toHaveLength(124);
 
     const imageEntries = entries.flatMap((entry) => entry.images ?? []);
     expect(imageEntries.length).toBeGreaterThan(0);

@@ -708,6 +708,12 @@ const GUIDE_COVER_IMAGES: Record<string, string> = {
     'https://images.unsplash.com/photo-1706821722700-842cb7329a08?auto=format&fit=crop&w=1200&h=630&q=80',
   'kbeauty-gift-etiquette-and-korean-makeup-trends':
     'https://images.unsplash.com/photo-1513201099705-a9746e1e201f?auto=format&fit=crop&w=1200&h=630&q=80',
+  'olive-young-korea-best-sellers-and-big-sale-guide':
+    'https://images.unsplash.com/photo-1556228578-0d85b1a4d571?auto=format&fit=crop&w=1200&h=630&q=80',
+  'best-korean-sunscreens-to-buy-in-korea':
+    'https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=1200&h=630&q=80',
+  'vt-reedle-shot-daiso-vs-olive-young':
+    'https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1200&h=630&q=80',
 };
 
 const DEFAULT_GUIDE_COVER =
@@ -787,78 +793,78 @@ export function formatReadingTime(minutes: number, locale: PublicLocale): string
 const GUIDE_CLUSTER_LINKS: Record<string, readonly string[]> = {
   'seoul-kbeauty-shopping-channels-compared': [
     'korea-duty-free-and-tax-refund-tips',
-    'daiso-korea-beauty-under-5-dollars',
     'seoul-beauty-districts-myeongdong-hongdae-seongsu',
+    'olive-young-korea-best-sellers-and-big-sale-guide',
   ],
   'korea-duty-free-and-tax-refund-tips': [
     'seoul-kbeauty-shopping-channels-compared',
     'airport-liquid-rules-and-packing-kbeauty',
-    'lotte-duty-free-top-skincare-duo-sets',
+    'olive-young-korea-best-sellers-and-big-sale-guide',
   ],
   'daiso-korea-beauty-under-5-dollars': [
     'daiso-cleansing-tools-and-rice-cleansers',
-    'seoul-kbeauty-shopping-channels-compared',
     'kbeauty-souvenir-bundle-under-100000-krw',
+    'vt-reedle-shot-daiso-vs-olive-young',
   ],
   'missha-bestsellers-bb-cream-vs-artemisia': [
     'seoul-kbeauty-shopping-channels-compared',
-    'kbeauty-skincare-ingredients-guide',
     'kbeauty-gift-etiquette-and-korean-makeup-trends',
+    'best-korean-sunscreens-to-buy-in-korea',
   ],
   'winter-barrier-creams-aestura-larocheposay-kiehls': [
+    'kbeauty-skincare-ingredients-guide',
     'lotte-duty-free-top-skincare-duo-sets',
     'seoul-in-flight-and-post-trip-skincare',
-    'kbeauty-skincare-ingredients-guide',
   ],
   'seoul-beauty-districts-myeongdong-hongdae-seongsu': [
     'seoul-kbeauty-shopping-channels-compared',
     'korea-duty-free-and-tax-refund-tips',
-    'missha-bestsellers-bb-cream-vs-artemisia',
+    'olive-young-korea-best-sellers-and-big-sale-guide',
   ],
   'kbeauty-skincare-ingredients-guide': [
     'winter-barrier-creams-aestura-larocheposay-kiehls',
-    'missha-bestsellers-bb-cream-vs-artemisia',
     'pdrn-and-peptide-skincare-guide',
+    'best-korean-sunscreens-to-buy-in-korea',
   ],
   'airport-liquid-rules-and-packing-kbeauty': [
     'korea-duty-free-and-tax-refund-tips',
-    'seoul-in-flight-and-post-trip-skincare',
     'lotte-duty-free-top-skincare-duo-sets',
+    'seoul-in-flight-and-post-trip-skincare',
   ],
   'lotte-duty-free-top-skincare-duo-sets': [
-    'korea-duty-free-and-tax-refund-tips',
-    'seoul-kbeauty-shopping-channels-compared',
+    'airport-liquid-rules-and-packing-kbeauty',
     'winter-barrier-creams-aestura-larocheposay-kiehls',
+    'kbeauty-eye-cream-and-neck-care-picks',
   ],
   'daiso-cleansing-tools-and-rice-cleansers': [
     'daiso-korea-beauty-under-5-dollars',
+    'how-to-read-korean-cosmetic-labels',
     'cleansing-balm-vs-foam-for-travelers',
-    'kbeauty-souvenir-bundle-under-100000-krw',
   ],
   'how-to-read-korean-cosmetic-labels': [
     'daiso-korea-beauty-under-5-dollars',
-    'kbeauty-skincare-ingredients-guide',
-    'korea-duty-free-and-tax-refund-tips',
+    'daiso-cleansing-tools-and-rice-cleansers',
+    'cleansing-balm-vs-foam-for-travelers',
   ],
   'kbeauty-souvenir-bundle-under-100000-krw': [
-    'seoul-kbeauty-shopping-channels-compared',
     'daiso-korea-beauty-under-5-dollars',
-    'missha-bestsellers-bb-cream-vs-artemisia',
+    'how-to-read-korean-cosmetic-labels',
+    'kbeauty-gift-etiquette-and-korean-makeup-trends',
   ],
   'collagen-hydrogel-masks-trend-2026': [
-    'winter-barrier-creams-aestura-larocheposay-kiehls',
     'pdrn-and-peptide-skincare-guide',
     'seoul-in-flight-and-post-trip-skincare',
+    'kbeauty-eye-cream-and-neck-care-picks',
   ],
   'pdrn-and-peptide-skincare-guide': [
-    'winter-barrier-creams-aestura-larocheposay-kiehls',
     'kbeauty-skincare-ingredients-guide',
     'collagen-hydrogel-masks-trend-2026',
+    'vt-reedle-shot-daiso-vs-olive-young',
   ],
   'cleansing-balm-vs-foam-for-travelers': [
-    'daiso-cleansing-tools-and-rice-cleansers',
     'missha-bestsellers-bb-cream-vs-artemisia',
-    'daiso-korea-beauty-under-5-dollars',
+    'daiso-cleansing-tools-and-rice-cleansers',
+    'best-korean-sunscreens-to-buy-in-korea',
   ],
   'seoul-in-flight-and-post-trip-skincare': [
     'winter-barrier-creams-aestura-larocheposay-kiehls',
@@ -866,14 +872,29 @@ const GUIDE_CLUSTER_LINKS: Record<string, readonly string[]> = {
     'collagen-hydrogel-masks-trend-2026',
   ],
   'kbeauty-eye-cream-and-neck-care-picks': [
-    'winter-barrier-creams-aestura-larocheposay-kiehls',
-    'pdrn-and-peptide-skincare-guide',
     'lotte-duty-free-top-skincare-duo-sets',
+    'collagen-hydrogel-masks-trend-2026',
+    'pdrn-and-peptide-skincare-guide',
   ],
   'kbeauty-gift-etiquette-and-korean-makeup-trends': [
     'missha-bestsellers-bb-cream-vs-artemisia',
-    'seoul-kbeauty-shopping-channels-compared',
+    'seoul-beauty-districts-myeongdong-hongdae-seongsu',
     'kbeauty-souvenir-bundle-under-100000-krw',
+  ],
+  'olive-young-korea-best-sellers-and-big-sale-guide': [
+    'seoul-beauty-districts-myeongdong-hongdae-seongsu',
+    'how-to-read-korean-cosmetic-labels',
+    'vt-reedle-shot-daiso-vs-olive-young',
+  ],
+  'best-korean-sunscreens-to-buy-in-korea': [
+    'kbeauty-skincare-ingredients-guide',
+    'cleansing-balm-vs-foam-for-travelers',
+    'kbeauty-eye-cream-and-neck-care-picks',
+  ],
+  'vt-reedle-shot-daiso-vs-olive-young': [
+    'missha-bestsellers-bb-cream-vs-artemisia',
+    'kbeauty-souvenir-bundle-under-100000-krw',
+    'kbeauty-gift-etiquette-and-korean-makeup-trends',
   ],
 };
 

@@ -84,3 +84,23 @@ export const DAISO_BEAUTY_SOURCE: GuideSource = {
     'zh-TW': '韓國大創商城官方美妝專區（韓文）',
   },
 };
+
+export const OLIVE_YOUNG_GLOBAL_SOURCE: GuideSource = {
+  href: 'https://global.oliveyoung.com/',
+  label: {
+    en: 'Olive Young Global official K-Beauty catalog',
+    ja: 'オリーブヤング公式グローバルカタログ（英語）',
+    'zh-CN': 'Olive Young 全球官网美妆目录（英文）',
+    'zh-TW': 'Olive Young 全球官網美妝目錄（英文）',
+  },
+};
+
+export const MFDS_COSMETICS_SOURCE: GuideSource = {
+  href: 'https://www.mfds.go.kr/eng/index.do',
+  label: {
+    en: 'Korea Ministry of Food and Drug Safety (MFDS) functional cosmetics standards',
+    ja: '韓国食品医薬品安全処（MFDS）機能性化粧品基準（英語）',
+    'zh-CN': '韩国食品医药品安全处（MFDS）功能性化妆品标准（英文）',
+    'zh-TW': '韓國食品醫藥品安全處（MFDS）機能性化妝品標準（英文）',
+  },
+};
