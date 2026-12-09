@@ -10,7 +10,7 @@ import {
   getLocalizedCategory,
   getRelatedGuides,
 } from '@/lib/content/guides';
-import { buildBreadcrumbJsonLd, buildPageMetadata, formatSeoTitle, getSiteBaseUrl } from '@/lib/seo/metadata';
+import { buildBreadcrumbJsonLd, buildGuideArticleJsonLd, buildPageMetadata, formatSeoTitle } from '@/lib/seo/metadata';
 import { PublicShell } from '@/components/ranking-view';
 
 export function generateStaticParams() {
@@ -92,29 +92,16 @@ export default async function GuideDetailPage({
   const t = getUiMessages(locale);
   const coverImage = getGuideCoverImage(slug);
   const relatedGuides = getRelatedGuides(slug, 3);
-  const baseUrl = getSiteBaseUrl();
-  const jsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'Article',
+  const jsonLd = buildGuideArticleJsonLd({
+    locale,
+    slug,
     headline: article.title[locale],
     description: article.summary[locale],
     image: coverImage,
     datePublished: article.publishedAt,
     dateModified: article.updatedAt ?? article.publishedAt,
-    inLanguage: locale,
-    mainEntityOfPage: `${baseUrl}/${locale}/guides/${slug}`,
-    author: {
-      '@type': 'Organization',
-      name: 'PickKR Editorial Team',
-      url: `${baseUrl}/${locale}/legal/about`,
-    },
-    publisher: {
-      '@type': 'Organization',
-      '@id': `${baseUrl}/#organization`,
-      name: t.siteTitle,
-      url: baseUrl,
-    },
-  };
+    siteTitle: t.siteTitle,
+  });
 
   const breadcrumbJsonLd = buildBreadcrumbJsonLd([
     { name: t.siteTitle, path: `/${locale}` },

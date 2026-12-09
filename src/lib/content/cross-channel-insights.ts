@@ -1,5 +1,6 @@
 import type { ChannelId, Currency, RankingItem } from '@/types/ranking';
 import type { PublicLocale } from '@/lib/i18n/messages';
+import { calculateDiscountPct } from '@/lib/i18n/format-price';
 import { cleanDisplayProductName } from '@/lib/content/product-editorial';
 import { sanitizeExternalUrl } from '@/lib/seo/metadata';
 
@@ -29,18 +30,6 @@ export interface SerializedCrossChannelItem {
   searchText: string;
 }
 
-function computeDiscountPct(item: RankingItem): number {
-  if (
-    item.sale_price === null ||
-    item.sale_price <= 0 ||
-    item.price <= 0 ||
-    item.sale_price >= item.price
-  ) {
-    return 0;
-  }
-  return Math.max(1, Math.round(((item.price - item.sale_price) / item.price) * 100));
-}
-
 /**
  * Flattens ranking items from all channels with channel attribution and discount %.
  */
@@ -51,7 +40,7 @@ export function buildCrossChannelPool(
     items.map((item) => ({
       channel,
       item,
-      discountPct: computeDiscountPct(item),
+      discountPct: calculateDiscountPct(item.price, item.sale_price) ?? 0,
     }))
   );
 }

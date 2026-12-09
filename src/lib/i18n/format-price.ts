@@ -106,6 +106,17 @@ function formatAmountForLocale(
   return formatByCurrency(converted, targetCurrency);
 }
 
+/**
+ * Computes rounded integer discount percentage when salePrice is strictly below price,
+ * or null when no valid discount applies.
+ */
+export function calculateDiscountPct(price: number, salePrice: number | null): number | null {
+  if (salePrice === null || salePrice <= 0 || price <= 0 || salePrice >= price) {
+    return null;
+  }
+  return Math.max(1, Math.round(((price - salePrice) / price) * 100));
+}
+
 export interface ProductPriceDisplay {
   displayPrice: string;
   regularPrice: string | null;
@@ -132,20 +143,15 @@ export function getProductPriceDisplay(
     };
   }
 
-  const hasDiscount =
-    item.sale_price !== null &&
-    item.sale_price > 0 &&
-    item.price > 0 &&
-    item.sale_price < item.price;
+  const discountPct = calculateDiscountPct(item.price, item.sale_price);
+  const hasDiscount = discountPct !== null;
 
   return {
     displayPrice: formatAmountForLocale(effectivePrice, item.currency, locale, rates),
     regularPrice: hasDiscount
       ? formatAmountForLocale(item.price, item.currency, locale, rates)
       : null,
-    discountPct: hasDiscount
-      ? Math.max(1, Math.round(((item.price - (item.sale_price as number)) / item.price) * 100))
-      : null,
+    discountPct,
     originalPrice: rates ? formatOriginalPrice(item, locale) : null,
   };
 }

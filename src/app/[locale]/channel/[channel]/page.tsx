@@ -17,7 +17,7 @@ import {
   getGuideCoverImage,
   getLocalizedCategory,
 } from '@/lib/content/guides';
-import { buildBreadcrumbJsonLd, buildPageMetadata, getSiteBaseUrl } from '@/lib/seo/metadata';
+import { buildBreadcrumbJsonLd, buildChannelItemListJsonLd, buildPageMetadata } from '@/lib/seo/metadata';
 import { PublicShell } from '@/components/ranking-view';
 import { InteractiveRankingExplorer } from '@/components/interactive-ranking';
 
@@ -86,23 +86,17 @@ export default async function ChannelTop20Page({
   const targetCurrency = LOCALE_CURRENCY[locale];
   const insights = computeChannelInsights(topItems, exchangeSnapshot.rates, targetCurrency);
   const insightLabels = INSIGHT_LABELS[locale];
-  const baseUrl = getSiteBaseUrl();
-  const itemListJsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'ItemList',
-    name: `${t.channels[ch]} Top 20`,
-    description: editorialCopy.intro,
-    url: `${baseUrl}/${locale}/channel/${ch}`,
-    inLanguage: locale,
-    numberOfItems: topItems.length,
-    itemListElement: topItems.map((item) => ({
-      '@type': 'ListItem',
-      position: item.rank,
+  const itemListJsonLd = buildChannelItemListJsonLd(
+    locale,
+    ch,
+    `${t.channels[ch]} Top 20`,
+    editorialCopy.intro,
+    topItems.map((item) => ({
+      rank: item.rank,
       name: item.name[locale]?.trim() || item.name.ko,
-      url: `${baseUrl}/${locale}/channel/${ch}#${ch}-rank-${item.rank}`,
-      ...(item.image_url ? { image: item.image_url } : {}),
-    })),
-  };
+      image: item.image_url || undefined,
+    }))
+  );
 
   const breadcrumbJsonLd = buildBreadcrumbJsonLd([
     { name: t.siteTitle, path: `/${locale}` },

@@ -1,4 +1,5 @@
 import type { PublicLocale } from '@/lib/i18n/messages';
+import { calculateDiscountPct } from '@/lib/i18n/format-price';
 import type { RankingItem } from '@/types/ranking';
 
 type ProductKind =
@@ -234,11 +235,8 @@ function detectProductKind(item: RankingItem): ProductKind {
 }
 
 function detectChannelCue(item: RankingItem): { cue: ChannelCue; discountPct: number | null } {
-  const hasSale =
-    item.sale_price !== null && item.sale_price > 0 && item.sale_price < item.price;
-  const discountPct = hasSale
-    ? Math.max(1, Math.round(((item.price - (item.sale_price as number)) / item.price) * 100))
-    : null;
+  const discountPct = calculateDiscountPct(item.price, item.sale_price);
+  const hasSale = discountPct !== null;
   const effectivePrice = hasSale ? (item.sale_price as number) : item.price;
 
   if (item.currency === 'USD') {

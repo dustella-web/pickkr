@@ -213,6 +213,83 @@ export function buildGuidesCollectionJsonLd(
   };
 }
 
+/**
+ * Builds ItemList JSON-LD for a localized channel Top 20 page.
+ */
+export function buildChannelItemListJsonLd(
+  locale: PublicLocale,
+  channel: string,
+  name: string,
+  description: string,
+  items: Array<{ rank: number; name: string; image?: string }>
+) {
+  const baseUrl = getSiteBaseUrl();
+  const pageUrl = `${baseUrl}/${locale}/channel/${channel}`;
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name,
+    description,
+    url: pageUrl,
+    inLanguage: locale,
+    numberOfItems: items.length,
+    itemListElement: items.map((item) => ({
+      '@type': 'ListItem',
+      position: item.rank,
+      name: item.name,
+      url: `${pageUrl}#${channel}-rank-${item.rank}`,
+      ...(item.image ? { image: item.image } : {}),
+    })),
+  };
+}
+
+/**
+ * Builds Article JSON-LD for a localized shopping guide detail page.
+ */
+export function buildGuideArticleJsonLd({
+  locale,
+  slug,
+  headline,
+  description,
+  image,
+  datePublished,
+  dateModified,
+  siteTitle,
+}: {
+  locale: PublicLocale;
+  slug: string;
+  headline: string;
+  description: string;
+  image: string;
+  datePublished: string;
+  dateModified: string;
+  siteTitle: string;
+}) {
+  const baseUrl = getSiteBaseUrl();
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline,
+    description,
+    image,
+    datePublished,
+    dateModified,
+    inLanguage: locale,
+    mainEntityOfPage: `${baseUrl}/${locale}/guides/${slug}`,
+    author: {
+      '@type': 'Organization',
+      name: 'PickKR Editorial Team',
+      url: `${baseUrl}/${locale}/legal/about`,
+    },
+    publisher: {
+      '@type': 'Organization',
+      '@id': `${baseUrl}/#organization`,
+      name: siteTitle,
+      url: baseUrl,
+    },
+  };
+}
+
 export function buildBreadcrumbJsonLd(items: Array<{ name: string; path: string }>) {
   const baseUrl = getSiteBaseUrl();
   return {
