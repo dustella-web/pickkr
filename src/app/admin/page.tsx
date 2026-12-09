@@ -2,6 +2,7 @@
 
 import { useEffect, useState, useCallback } from 'react';
 import type { ChannelId, ChannelSnapshot } from '@/types/ranking';
+import { sanitizeExternalUrl } from '@/lib/seo/metadata';
 
 const CHANNELS: { id: ChannelId; label: string }[] = [
   { id: 'lottedfs', label: '롯데면세점' },
@@ -39,6 +40,8 @@ export default function AdminPage() {
       }
       setSnapshot(data.snapshot);
       setJsonText(data.snapshot ? JSON.stringify(data.snapshot, null, 2) : '');
+    } catch (err) {
+      setStatusMsg(`로드 오류: ${err instanceof Error ? err.message : '네트워크 오류'}`);
     } finally {
       setBusy(false);
     }
@@ -90,6 +93,8 @@ export default function AdminPage() {
       setSnapshot(data.snapshot);
       setJsonText(JSON.stringify(data.snapshot, null, 2));
       setStatusMsg('5개국어 자동 번역이 완료되었습니다.');
+    } catch (err) {
+      setStatusMsg(`번역 오류: ${err instanceof Error ? err.message : '네트워크 오류'}`);
     } finally {
       setBusy(false);
     }
@@ -114,6 +119,8 @@ export default function AdminPage() {
       setStatusMsg(
         `승인 완료 (${data.result.mode} 모드)${data.result.commitSha ? ` - Commit: ${data.result.commitSha}` : ''}`
       );
+    } catch (err) {
+      setStatusMsg(`승인 오류: ${err instanceof Error ? err.message : '네트워크 오류'}`);
     } finally {
       setBusy(false);
     }
@@ -131,6 +138,7 @@ export default function AdminPage() {
         <div className="flex items-center gap-2">
           <input
             type="password"
+            aria-label="Admin Secret"
             placeholder="Admin Secret (선택)"
             value={adminSecret}
             onChange={(e) => setAdminSecret(e.target.value)}
@@ -204,6 +212,7 @@ export default function AdminPage() {
             )}
           </div>
           <textarea
+            aria-label="Staging JSON 편집기"
             value={jsonText}
             onChange={(e) => setJsonText(e.target.value)}
             placeholder="아직 수집된 Staging JSON이 없습니다."
@@ -260,7 +269,7 @@ export default function AdminPage() {
                           : `${(item.sale_price ?? item.price).toLocaleString()}원`}
                       </span>
                       <a
-                        href={item.product_url}
+                        href={sanitizeExternalUrl(item.product_url)}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="text-indigo-600 hover:underline"
@@ -273,7 +282,7 @@ export default function AdminPage() {
               );
             })}
             {!snapshot && (
-              <p className="py-12 text-center text-sm text-slate-400">
+              <p className="py-12 text-center text-sm text-slate-600">
                 수집된 데이터가 없습니다. 크롤러를 실행하거나 JSON을 붙여넣어 저장하세요.
               </p>
             )}

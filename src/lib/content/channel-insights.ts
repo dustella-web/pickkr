@@ -1,4 +1,4 @@
-import { convertPrice } from '@/lib/i18n/format-price';
+import { calculateDiscountPct, convertPrice } from '@/lib/i18n/format-price';
 import type { ExchangeRateMap, SupportedCurrency } from '@/lib/i18n/exchange-rates';
 import type { PublicLocale } from '@/lib/i18n/messages';
 import type { RankingItem } from '@/types/ranking';
@@ -28,8 +28,12 @@ const CATEGORY_RULES: Array<{ key: InsightCategoryKey; pattern: RegExp }> = [
       /\b(bb|cc|cushion|sun|sunscreen|spf|foundation|concealer|tint|blush|powder|primer|liner|eyeliner|mascara|eyeshadow)\b|glossy\s*eyes|비비|쿠션|선크림|파운데이션|틴트|파우더|라이너|마스카라|아이즈|아이섀도우/i,
   },
   { key: 'lipEye', pattern: /\b(lip|eye)\b|립|아이|입술|눈가/i },
+  {
+    key: 'cleansing',
+    pattern:
+      /\b(cleans(?:ing|er|ers)?|foam|wash|peel(?:ing)?|sponge|puff|brush|scrub|exfoliat(?:ing|or|e)?)\b|클렌징|클렌저|세안|폼|스펀지|퍼프|브러시|필링/i,
+  },
   { key: 'mask', pattern: /\b(mask|pad|pads|patch|patches|sheet)\b|마스크|패드|패치|팩/i },
-  { key: 'cleansing', pattern: /\b(cleans|foam|wash|peel|sponge|puff|brush|scrub|exfoliat)\b|클렌징|폼|스펀지|퍼프|브러시|필링/i },
   { key: 'serum', pattern: /\b(serum|essence|ampoule|concentrate|toner|mist|treatment)\b|세럼|에센스|앰플|토너|미스트/i },
   { key: 'cream', pattern: /\b(cream|balm|lotion|emulsion|moisturizer|gel|ointment)\b|크림|밤|로션|에멀전/i },
 ];
@@ -93,9 +97,9 @@ export function computeChannelInsights(
       pricedCount += 1;
     }
 
-    if (hasSale && item.price > 0) {
+    const pct = calculateDiscountPct(item.price, item.sale_price);
+    if (pct !== null) {
       saleCount += 1;
-      const pct = Math.round(((item.price - (item.sale_price as number)) / item.price) * 100);
       if (pct > maxDiscountPct) {
         maxDiscountPct = pct;
       }

@@ -1,6 +1,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import type { ChannelSnapshot } from '@/types/ranking';
+import { isValidChannel, isValidSnapshotId } from '../auth/admin-guard.ts';
 import { writeChannelSnapshot } from '../storage/json-store.ts';
 
 export interface GitHubConfig {
@@ -89,6 +90,12 @@ export async function publishSnapshot(
   inputSnapshot: ChannelSnapshot,
   options: PublishOptions = {}
 ): Promise<PublishResult> {
+  if (!isValidChannel(inputSnapshot.channel)) {
+    throw new Error(`Invalid channel in snapshot: ${String(inputSnapshot.channel)}`);
+  }
+  if (!isValidSnapshotId(inputSnapshot.snapshot_id)) {
+    throw new Error(`Invalid snapshot_id in snapshot: ${String(inputSnapshot.snapshot_id)}`);
+  }
   const publishedSnapshot: ChannelSnapshot = {
     ...inputSnapshot,
     status: 'PUBLISHED',

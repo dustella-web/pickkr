@@ -85,5 +85,7 @@ describe('CrossChannelFinder accessibility & URL hygiene', () => {
     );
 
     expect(html).toContain('2+ Multi-buy');
+    expect(html).toContain('focus-visible:ring-2');
+    expect(html).not.toContain('border-[#ced0d4] bg-white px-4 py-2.5 text-sm text-[#0a1317] placeholder:text-[#5d6c7b] focus:border-[#0064e0] focus:outline-none');
   });
 });

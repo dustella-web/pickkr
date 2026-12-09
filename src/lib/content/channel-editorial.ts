@@ -235,10 +235,10 @@ const HOME_EDITORIALS: Record<PublicLocale, HomeEditorialCopy> = {
 };
 
 const GUIDES_INDEX_EDITORIAL: Record<PublicLocale, string> = {
-  en: 'Our 18 in-depth shopping guides are organized around real Seoul travel itineraries—comparing USD duty-free skincare duo sets, instant tax-refund thresholds at brand flagships like MISSHA, under-5,000 KRW DAISO Korea mini finds, Korean cosmetic label decoders, and seasonal barrier ingredients.',
-  ja: '全18本のショッピングガイドでは、ロッテ免税店のUSD建て2本組セット比較、MISSHA路面店のパスポート即時免税ルール、ダイソー韓国の5,000ウォン以下プチプラ名品、韓国語パッケージの使用期限表記や主要成分の読み方まで、訪韓旅行の動線に沿って詳しく解説しています。',
-  'zh-CN': '本专栏收录 18 篇针对赴韩自由行整理的深度购物攻略，系统对比乐天免税店美元双支装、品牌路面店满额即时退税与韩国大创平价好物，同时详解韩文化妆品生产与到期标识、热门护肤成分差异以及机场随身液体打包规范。',
-  'zh-TW': '本專欄收錄 18 篇專為訪韓自由行旅客編寫的深度採購指南，完整對比樂天免稅店美元雙入禮盒、MISSHA 路面店護照即時退稅門檻與韓國大創均一價好物，並解析韓文效期標示辨識、修護成分差異與機場隨身液體規範。',
+  en: 'Our 21 in-depth shopping guides are organized around real Seoul travel itineraries—comparing USD duty-free skincare duo sets, instant tax-refund thresholds at brand flagships like MISSHA, Olive Young Big Sales, under-5,000 KRW DAISO Korea mini finds, Korean cosmetic label decoders, and seasonal barrier ingredients.',
+  ja: '全21本のショッピングガイドでは、ロッテ免税店のUSD建て2本組セット比較、MISSHA路面店やオリーブヤングのパスポート即時免税ルール、ダイソー韓国の5,000ウォン以下プチプラ名品、日焼け止めや韓国語パッケージの読み方まで、訪韓旅行の動線に沿って詳しく解説しています。',
+  'zh-CN': '本专栏收录 21 篇针对赴韩自由行整理的深度购物攻略，系统对比乐天免税店美元双支装、Olive Young 季度大促与品牌路面店即时退税、韩国大创平价好物，同时详解韩文化妆品到期标识、防晒及热门护肤成分差异。',
+  'zh-TW': '本專欄收錄 21 篇專為訪韓自由行旅客編寫的深度採購指南，完整對比樂天免稅店美元雙入禮盒、Olive Young 大促與路面店護照即時退稅門檻、韓國大創均一價好物，並解析韓文效期標示、防曬挑選與修護成分差異。',
 };
 
 export function getChannelEditorial(channel: ChannelId): ChannelEditorial {

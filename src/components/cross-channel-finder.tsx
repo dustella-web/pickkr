@@ -140,7 +140,7 @@ export function CrossChannelFinder({
             onChange={(e) => setQuery(e.target.value)}
             placeholder={labels.placeholder}
             aria-label={labels.placeholder}
-            className="min-w-0 w-full rounded-full border border-[#ced0d4] bg-white px-4 py-2.5 text-sm text-[#0a1317] placeholder:text-[#5d6c7b] focus:border-[#0064e0] focus:outline-none sm:flex-1"
+            className="min-w-0 w-full rounded-full border border-[#ced0d4] bg-white px-4 py-2.5 text-sm text-[#0a1317] placeholder:text-[#5d6c7b] focus-visible:border-[#0064e0] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0064e0] sm:flex-1"
           />
           {isFiltering && (
             <button
@@ -149,7 +149,7 @@ export function CrossChannelFinder({
                 setQuery('');
                 setPreset('none');
               }}
-              className="rounded-full border border-[#ced0d4] bg-white px-4 py-2.5 text-xs font-bold text-[#4b4c4f] hover:text-[#0a1317]"
+              className="rounded-full border border-[#ced0d4] bg-white px-4 py-2.5 text-xs font-bold text-[#4b4c4f] hover:text-[#0a1317] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0a1317]"
             >
               {labels.clear}
             </button>
@@ -161,7 +161,7 @@ export function CrossChannelFinder({
             type="button"
             aria-pressed={preset === 'deals'}
             onClick={() => setPreset((prev) => (prev === 'deals' ? 'none' : 'deals'))}
-            className={`rounded-full px-3.5 py-1.5 text-xs font-bold transition-colors ${
+            className={`rounded-full px-3.5 py-1.5 text-xs font-bold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0a1317] ${
               preset === 'deals'
                 ? 'bg-[#e11d48] text-white'
                 : 'border border-[#dee3e9] bg-white text-[#4b4c4f] hover:text-[#0a1317]'
@@ -173,7 +173,7 @@ export function CrossChannelFinder({
             type="button"
             aria-pressed={preset === 'budget'}
             onClick={() => setPreset((prev) => (prev === 'budget' ? 'none' : 'budget'))}
-            className={`rounded-full px-3.5 py-1.5 text-xs font-bold transition-colors ${
+            className={`rounded-full px-3.5 py-1.5 text-xs font-bold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0a1317] ${
               preset === 'budget'
                 ? 'bg-[#0a1317] text-white'
                 : 'border border-[#dee3e9] bg-white text-[#4b4c4f] hover:text-[#0a1317]'
@@ -229,7 +229,7 @@ export function CrossChannelFinder({
                 href={entry.product_url}
                 target="_blank"
                 rel="nofollow noopener noreferrer"
-                className="flex items-center gap-3 rounded-[18px] border border-[#dee3e9] bg-white p-3 transition-colors hover:border-[#0064e0]"
+                className="flex items-center gap-3 rounded-[18px] border border-[#dee3e9] bg-white p-3 transition-colors hover:border-[#0064e0] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0064e0]"
               >
                 <div className="relative h-16 w-16 shrink-0 overflow-hidden rounded-[12px] bg-[#f1f4f7]">
                   <ProductImage

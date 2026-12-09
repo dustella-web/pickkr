@@ -10,7 +10,7 @@ import {
   getLocalizedCategory,
   getRelatedGuides,
 } from '@/lib/content/guides';
-import { buildBreadcrumbJsonLd, buildGuideArticleJsonLd, buildPageMetadata, buildUnsplashSrcSet, formatSeoTitle } from '@/lib/seo/metadata';
+import { buildBreadcrumbJsonLd, buildGuideArticleJsonLd, buildPageMetadata, buildUnsplashSrcSet, formatSeoTitle, safeJsonLdStringify } from '@/lib/seo/metadata';
 import { PublicShell } from '@/components/ranking-view';
 
 export function generateStaticParams() {
@@ -113,11 +113,11 @@ export default async function GuideDetailPage({
     <PublicShell locale={locale} activeSection="guides" subPath={`/guides/${slug}`}>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: safeJsonLdStringify(jsonLd) }}
       />
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: safeJsonLdStringify(breadcrumbJsonLd) }}
       />
       <article className="mx-auto max-w-4xl overflow-hidden rounded-[32px] border border-[#dee3e9] bg-white">
         <div className="relative aspect-[21/9] w-full overflow-hidden bg-[#f1f4f7]">

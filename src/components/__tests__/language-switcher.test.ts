@@ -1,5 +1,12 @@
-import { describe, expect, it } from 'vitest';
-import { buildLocalizedPath } from '@/components/language-switcher';
+import { createElement } from 'react';
+import { renderToStaticMarkup } from 'react-dom/server';
+import { describe, expect, it, vi } from 'vitest';
+
+vi.mock('next/navigation', () => ({
+  usePathname: () => '/en',
+}));
+
+import { LanguageSwitcher, buildLocalizedPath } from '@/components/language-switcher';
 
 describe('LanguageSwitcher path builder', () => {
   it('preserves guide and legal subpaths when switching locales', () => {
@@ -34,5 +41,15 @@ describe('LanguageSwitcher path builder', () => {
     expect(buildLocalizedPath(undefined, 'zh-TW', undefined, '/legal/privacy')).toBe(
       '/zh-TW/legal/privacy'
     );
+  });
+
+  it('uses disclosure navigation semantics instead of invalid listbox/option roles and supports localized aria-labels', () => {
+    const html = renderToStaticMarkup(createElement(LanguageSwitcher, { locale: 'ja' }));
+    expect(html).not.toContain('aria-haspopup="listbox"');
+    expect(html).not.toContain('role="listbox"');
+    expect(html).not.toContain('role="option"');
+    expect(html).toContain('aria-expanded="false"');
+    expect(html).toContain('aria-controls="locale-menu"');
+    expect(html).toContain('aria-label="言語を選択"');
   });
 });

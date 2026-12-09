@@ -21,7 +21,11 @@ const PRODUCT_KIND_RULES: Array<{ kind: ProductKind; pattern: RegExp }> = [
       /\b(bb|cc|cushion|sun|sunscreen|spf|foundation|concealer|tint|blush|powder|primer|liner|eyeliner|mascara|eyeshadow)\b|glossy\s*eyes|비비|쿠션|선크림|파운데이션|틴트|파우더|라이너|마스카라|아이즈|아이섀도우/i,
   },
   { kind: 'lipEye', pattern: /\b(lip|eye)\b|립|아이|입술|눈가/i },
-  { kind: 'cleansing', pattern: /\b(cleans|foam|wash|peel|sponge|puff|brush|scrub|exfoliat)\b|클렌징|폼|스펀지|퍼프|브러시|필링/i },
+  {
+    kind: 'cleansing',
+    pattern:
+      /\b(cleans(?:ing|er|ers)?|foam|wash|peel(?:ing)?|sponge|puff|brush|scrub|exfoliat(?:ing|or|e)?)\b|클렌징|클렌저|세안|폼|스펀지|퍼프|브러시|필링/i,
+  },
   { kind: 'mask', pattern: /\b(mask|pad|pads|patch|patches|sheet)\b|마스크|패드|패치|팩/i },
   { kind: 'serum', pattern: /\b(serum|essence|ampoule|concentrate|toner|mist|treatment)\b|세럼|에센스|앰플|토너|미스트/i },
   { kind: 'cream', pattern: /\b(cream|balm|lotion|emulsion|moisturizer|gel|ointment)\b|크림|밤|로션|에멀전/i },
@@ -394,7 +398,8 @@ function formatSizeBadge(sizeToken: string | null, locale: PublicLocale): string
 const PROMO_PREFIX_RE =
   /^(?:\[[^\]]*(?:%|\d+\s*(?:件|개|点)[^\]]*折|\d+折)[^\]]*\]\s*)+/u;
 const INTERNAL_REGION_TAG_RE = /\s*[(\uFF08]CN[)\uFF09]\s*$/i;
-const MULTIBUY_PREFIX_RE = /\[[^\]]*?(\d+)\s*(?:\+|개\s*이상|点以上|件以上)[^\]]*\]/u;
+const MULTIBUY_PREFIX_RE =
+  /^\s*(?:\[[^\]]+\]\s*)*?\[[^\]]*?(\d+)\s*(?:\+|개\s*이상|点以上|件以上)[^\]]*\]/u;
 
 /**
  * Extracts a localized multi-buy minimum quantity badge (e.g. "2+ Multi-buy") from promo prefixes.
@@ -403,8 +408,9 @@ export function extractMultiBuyBadge(
   item: Pick<RankingItem, 'name'>,
   locale: PublicLocale
 ): string | null {
-  const haystack = `${item.name.en ?? ''} ${item.name.ko ?? ''}`;
-  const match = haystack.match(MULTIBUY_PREFIX_RE);
+  const candidates = [item.name.en ?? '', item.name.ko ?? ''];
+  const match =
+    candidates.map((text) => text.match(MULTIBUY_PREFIX_RE)).find(Boolean) ?? null;
   if (!match) return null;
   const count = Number(match[1]);
   if (!Number.isFinite(count) || count < 2) return null;

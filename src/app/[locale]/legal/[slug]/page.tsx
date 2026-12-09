@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { PUBLIC_LOCALES, getUiMessages, isPublicLocale, type PublicLocale } from '@/lib/i18n/messages';
 import { LEGAL_LABELS, LEGAL_SLUGS, RANKING_SOURCES_SECTION, getLegalPage, isLegalSlug } from '@/lib/content/legal-pages';
-import { buildBreadcrumbJsonLd, buildLegalPageJsonLd, buildPageMetadata } from '@/lib/seo/metadata';
+import { buildBreadcrumbJsonLd, buildLegalPageJsonLd, buildPageMetadata, safeJsonLdStringify } from '@/lib/seo/metadata';
 import { PublicShell } from '@/components/ranking-view';
 
 const LAST_UPDATED_LABELS: Record<PublicLocale, string> = {
@@ -60,15 +60,15 @@ export default async function LegalPage({
       {legalPageJsonLd && (
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(legalPageJsonLd) }}
+          dangerouslySetInnerHTML={{ __html: safeJsonLdStringify(legalPageJsonLd) }}
         />
       )}
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: safeJsonLdStringify(breadcrumbJsonLd) }}
       />
       <article className="mx-auto max-w-3xl rounded-[32px] border border-[#dee3e9] bg-white p-8 md:p-12">
-        <nav aria-label="Legal navigation" className="mb-6 flex flex-wrap gap-2">
+        <nav aria-label={t.legalNavLabel} className="mb-6 flex flex-wrap gap-2">
           {LEGAL_SLUGS.map((legalSlug) => {
             const isActive = legalSlug === slug;
             return (

@@ -80,6 +80,16 @@ describe('public image dimensions and loading attributes', () => {
     expect(customHtml).toContain('height="56"');
     expect(customHtml).toContain('loading="eager"');
     expect(customHtml).toMatch(/fetchpriority="high"/i);
+
+    const fallbackHtml = renderToStaticMarkup(
+      createElement(ProductImage, {
+        src: null,
+        alt: 'Fallback Product',
+        fallbackLabel: 'PickKR Brand',
+      })
+    );
+    expect(fallbackHtml).toContain('text-[#4b4c4f]');
+    expect(fallbackHtml).not.toContain('text-[#5d6c7b]');
   });
 
   it('sets fetchPriority="high" only on the first hero #1 image and lazy-loads secondary hero thumbnails', async () => {

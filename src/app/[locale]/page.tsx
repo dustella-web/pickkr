@@ -28,7 +28,7 @@ import {
 } from '@/lib/content/channel-editorial';
 import { RANKING_SOURCES_LABEL, RANKING_SOURCES_SECTION } from '@/lib/content/legal-pages';
 import { cleanDisplayProductName } from '@/lib/content/product-editorial';
-import { buildOrganizationJsonLd, buildPageMetadata, buildProductImageAlt, buildUnsplashSrcSet, getSiteBaseUrl } from '@/lib/seo/metadata';
+import { buildOrganizationJsonLd, buildPageMetadata, buildProductImageAlt, buildUnsplashSrcSet, getSiteBaseUrl, safeJsonLdStringify } from '@/lib/seo/metadata';
 import { BrandLogo } from '@/components/brand-logo';
 import { ProductImage } from '@/components/product-image';
 import { PublicShell, RankingGrid } from '@/components/ranking-view';
@@ -113,11 +113,11 @@ export default async function LocaleHomePage({
     <PublicShell locale={locale}>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: safeJsonLdStringify(organizationJsonLd) }}
       />
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: safeJsonLdStringify(websiteJsonLd) }}
       />
       <div className="space-y-16 md:space-y-20">
         {/* Asymmetric Split Hero (unslop: text left + real #1 product highlights right) */}
@@ -386,7 +386,7 @@ export default async function LocaleHomePage({
         <section className="rounded-[32px] border border-[#dee3e9] bg-white p-6 md:p-10">
           <script
             type="application/ld+json"
-            dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+            dangerouslySetInnerHTML={{ __html: safeJsonLdStringify(faqJsonLd) }}
           />
           <h2 className="text-xl font-bold tracking-tight text-[#0a1317] md:text-2xl">
             {faqHeading}

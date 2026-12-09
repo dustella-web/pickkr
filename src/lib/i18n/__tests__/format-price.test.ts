@@ -100,5 +100,9 @@ describe('getProductPriceDisplay', () => {
     expect(calculateDiscountPct(13, 6.86)).toBe(47);
     expect(formatByCurrency(29.6, 'USD')).toBe('$29.60');
     expect(formatByCurrency(6.1, 'USD')).toBe('$6.10');
+    expect(calculateDiscountPct(Number.NaN, 10)).toBeNull();
+    expect(calculateDiscountPct(100, Number.POSITIVE_INFINITY)).toBeNull();
+    expect(calculateDiscountPct(200, 129)).toBe(36);
+    expect(calculateDiscountPct(20, 17.1)).toBe(15);
   });
 });

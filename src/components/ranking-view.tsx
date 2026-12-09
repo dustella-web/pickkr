@@ -66,7 +66,7 @@ export function PublicShell({
 
           <div className="relative order-3 w-full md:order-2 md:w-auto">
             <nav
-              aria-label="Primary navigation"
+              aria-label={t.primaryNavLabel}
               className="flex w-full items-center gap-2 overflow-x-auto pb-1 pr-6 md:w-auto md:pb-0 md:pr-0"
             >
               <Link

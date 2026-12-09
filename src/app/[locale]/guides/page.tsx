@@ -14,6 +14,7 @@ import {
   buildGuidesCollectionJsonLd,
   buildPageMetadata,
   buildUnsplashSrcSet,
+  safeJsonLdStringify,
 } from '@/lib/seo/metadata';
 import { PublicShell } from '@/components/ranking-view';
 
@@ -108,11 +109,11 @@ export default async function GuidesIndexPage({
     <PublicShell locale={locale} activeSection="guides" subPath="/guides">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(collectionJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: safeJsonLdStringify(collectionJsonLd) }}
       />
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: safeJsonLdStringify(breadcrumbJsonLd) }}
       />
       <div className="mb-8 border-b border-[#dee3e9] pb-6">
         <span className="inline-block rounded-full bg-[#f1f4f7] px-3 py-1 text-xs font-bold text-[#4b4c4f]">

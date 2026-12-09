@@ -1,9 +1,8 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { revalidatePath } from 'next/cache';
-import type { ChannelId } from '@/types/ranking';
 import { readChannelSnapshot, writeChannelSnapshot } from '@/lib/storage/json-store';
 import { publishSnapshot } from '@/lib/git/publisher';
-import { verifyAdminRequest } from '@/lib/auth/admin-guard';
+import { isValidChannel, isValidSnapshotId, verifyAdminRequest } from '@/lib/auth/admin-guard';
 
 export async function POST(req: NextRequest) {
   const auth = verifyAdminRequest(req);
@@ -11,14 +10,24 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ error: auth.error }, { status: auth.status });
   }
 
-  const { channel } = (await req.json()) as { channel?: ChannelId };
-  if (!channel) {
-    return NextResponse.json({ error: 'Channel is required' }, { status: 400 });
+  let body: { channel?: unknown };
+  try {
+    body = (await req.json()) as { channel?: unknown };
+  } catch {
+    return NextResponse.json({ error: 'Invalid JSON request body' }, { status: 400 });
   }
+
+  if (!isValidChannel(body.channel)) {
+    return NextResponse.json({ error: 'Invalid channel parameter' }, { status: 400 });
+  }
+  const channel = body.channel;
 
   const staging = await readChannelSnapshot('staging', channel);
   if (!staging) {
     return NextResponse.json({ error: `No staging snapshot found for ${channel}` }, { status: 404 });
+  }
+  if (!isValidSnapshotId(staging.snapshot_id)) {
+    return NextResponse.json({ error: 'Invalid snapshot_id in staging snapshot' }, { status: 400 });
   }
 
   const result = await publishSnapshot(staging);

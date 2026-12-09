@@ -122,4 +122,26 @@ describe('computeChannelInsights', () => {
     const insights = computeChannelInsights(items, SAMPLE_RATES, 'KRW');
     expect(insights.topCategories).toEqual([{ key: 'makeup', count: 3 }]);
   });
+
+  it('uses rounded calculateDiscountPct consistently and classifies cleansers cleanly', () => {
+    const items: RankingItem[] = [
+      makeItem({
+        rank: 1,
+        currency: 'USD',
+        price: 20,
+        sale_price: 17.1,
+        name: {
+          ko: '라이스 브라이트닝 클렌저 150ml',
+          en: 'Rice Brightening Cleanser 150ml',
+          ja: 'ライス クレンザー 150ml',
+          'zh-CN': '大米洁面乳 150ml',
+          'zh-TW': '大米潔顏乳 150ml',
+        },
+      }),
+    ];
+
+    const insights = computeChannelInsights(items, SAMPLE_RATES, 'USD');
+    expect(insights.maxDiscountPct).toBe(15);
+    expect(insights.topCategories).toEqual([{ key: 'cleansing', count: 1 }]);
+  });
 });

@@ -318,19 +318,37 @@ export function buildGuideArticleJsonLd({
  * Generates responsive width candidates for Unsplash URLs while keeping non-Unsplash URLs untouched.
  */
 export function buildUnsplashSrcSet(url: string): string | undefined {
-  if (!url.includes('images.unsplash.com')) {
+  let parsed: URL;
+  try {
+    parsed = new URL(url);
+  } catch {
+    return undefined;
+  }
+  if (parsed.hostname !== 'images.unsplash.com') {
     return undefined;
   }
   const widths = [400, 800, 1200];
   return widths
     .map((w) => {
       const h = Math.round((w * 630) / 1200);
-      const resized = url
-        .replace(/([?&])w=\d+/g, `$1w=${w}`)
-        .replace(/([?&])h=\d+/g, `$1h=${h}`);
-      return `${resized} ${w}w`;
+      const variant = new URL(parsed.toString());
+      variant.searchParams.set('w', String(w));
+      variant.searchParams.set('h', String(h));
+      return `${variant.toString()} ${w}w`;
     })
     .join(', ');
+}
+
+/**
+ * Serializes JSON-LD payloads safely for inline HTML <script> tags, neutralizing script breakout characters.
+ */
+export function safeJsonLdStringify(data: unknown): string {
+  return JSON.stringify(data)
+    .replace(/</g, '\\u003c')
+    .replace(/>/g, '\\u003e')
+    .replace(/&/g, '\\u0026')
+    .replace(/\u2028/g, '\\u2028')
+    .replace(/\u2029/g, '\\u2029');
 }
 
 export function buildBreadcrumbJsonLd(items: Array<{ name: string; path: string }>) {
@@ -367,5 +385,13 @@ export function sanitizeExternalUrl(url: string): string {
   while (clean.includes('&amp;')) {
     clean = clean.replace(/&amp;/g, '&');
   }
-  return clean;
+  try {
+    const parsed = new URL(clean);
+    if (parsed.protocol !== 'https:' && parsed.protocol !== 'http:') {
+      return '#';
+    }
+    return clean;
+  } catch {
+    return '#';
+  }
 }

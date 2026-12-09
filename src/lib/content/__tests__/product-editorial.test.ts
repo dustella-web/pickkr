@@ -284,4 +284,46 @@ describe('product editorial notes', () => {
       getProductEditorialNote(cicaSerum, 'en', 'compact')
     );
   });
+
+  it('classifies cleansers cleanly and ignores non-promo mid-title bracket quantities in extractMultiBuyBadge', () => {
+    const cleanserItem: RankingItem = {
+      ...baseItem,
+      rank: 3,
+      name: {
+        ko: '아미노 젠틀 클렌저 150ml',
+        en: 'Amino Gentle Cleanser 150ml',
+        ja: 'アミノ ジェントル クレンザー 150ml',
+        'zh-CN': '氨基酸温和洁面乳 150ml',
+        'zh-TW': '胺基酸溫和潔顏乳 150ml',
+      },
+    };
+    expect(getProductEditorialNote(cleanserItem, 'en', 'compact')).toContain('cleansing');
+    expect(getProductEditorialNote(cleanserItem, 'en', 'full')).toContain('daily wash');
+
+    const sheetItem: RankingItem = {
+      ...baseItem,
+      rank: 4,
+      name: {
+        ko: '콜라겐 마스크 [20+매]',
+        en: 'Collagen Mask [20+ Sheets]',
+        ja: 'コラーゲン マスク [20+枚]',
+        'zh-CN': '胶原蛋白面膜 [20+片]',
+        'zh-TW': '膠原蛋白面膜 [20+片]',
+      },
+    };
+    expect(extractMultiBuyBadge(sheetItem, 'en')).toBeNull();
+
+    const leadingPromoItem: RankingItem = {
+      ...baseItem,
+      rank: 5,
+      name: {
+        ko: '[올영픽][2개 이상] 히알루론 세럼',
+        en: '[Pick][2+ Multi-buy] Hyaluronic Serum',
+        ja: '[限定][2点以上] ヒアルロン酸セラム',
+        'zh-CN': '[精选][2件以上] 玻尿酸精华',
+        'zh-TW': '[精選][2件以上] 玻尿酸精華',
+      },
+    };
+    expect(extractMultiBuyBadge(leadingPromoItem, 'en')).toBe('2+ Multi-buy');
+  });
 });

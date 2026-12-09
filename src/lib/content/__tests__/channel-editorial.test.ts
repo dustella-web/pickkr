@@ -66,11 +66,13 @@ describe('channel editorial content', () => {
     }
   });
 
-  it('provides localized guides hub intro copy across all public locales', () => {
+  it('provides localized guides hub intro copy matching 21 published guides across all public locales', () => {
     for (const locale of PUBLIC_LOCALES) {
       const intro = getGuidesIndexEditorial(locale).trim();
       const minChars = locale === 'en' ? 180 : 100;
       expect(intro.length).toBeGreaterThanOrEqual(minChars);
+      expect(intro).toContain('21');
+      expect(intro).not.toContain('18');
     }
   });
 });

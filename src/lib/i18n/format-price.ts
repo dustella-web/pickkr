@@ -70,7 +70,7 @@ function formatRawPrice(amount: number, currency: Currency): string {
   if (currency === 'USD') {
     return Number.isInteger(amount) ? `$${amount}` : `$${amount.toFixed(2)}`;
   }
-  return `${amount.toLocaleString()}원`;
+  return `${amount.toLocaleString('en-US')}원`;
 }
 
 /**
@@ -111,11 +111,18 @@ function formatAmountForLocale(
  * or null when no valid discount applies.
  */
 export function calculateDiscountPct(price: number, salePrice: number | null): number | null {
-  if (salePrice === null || salePrice <= 0 || price <= 0 || salePrice >= price) {
+  if (
+    salePrice === null ||
+    !Number.isFinite(price) ||
+    !Number.isFinite(salePrice) ||
+    salePrice <= 0 ||
+    price <= 0 ||
+    salePrice >= price
+  ) {
     return null;
   }
-  const ratio = Number(((price - salePrice) / price).toFixed(4));
-  return Math.max(1, Math.round(ratio * 100));
+  const pctScaled = Number((((price - salePrice) / price) * 100).toFixed(2));
+  return Math.max(1, Math.round(pctScaled));
 }
 
 export interface ProductPriceDisplay {

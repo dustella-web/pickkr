@@ -34,6 +34,7 @@ interface InteractiveLabels {
   sortRank: string;
   sortPriceAsc: string;
   sortPriceDesc: string;
+  sortAriaLabel: string;
   addToList: string;
   savedInList: string;
   clearList: string;
@@ -52,6 +53,7 @@ const LABELS: Record<PublicLocale, InteractiveLabels> = {
     sortRank: 'Rank Order',
     sortPriceAsc: 'Price: Low → High',
     sortPriceDesc: 'Price: High → Low',
+    sortAriaLabel: 'Sort products',
     addToList: '+ Trip List',
     savedInList: '✓ Saved',
     clearList: 'Clear',
@@ -68,6 +70,7 @@ const LABELS: Record<PublicLocale, InteractiveLabels> = {
     sortRank: 'ランキング順',
     sortPriceAsc: '価格が安い順',
     sortPriceDesc: '価格が高い順',
+    sortAriaLabel: '商品を並び替え',
     addToList: '+ リストに追加',
     savedInList: '✓ 追加済み',
     clearList: 'クリア',
@@ -84,6 +87,7 @@ const LABELS: Record<PublicLocale, InteractiveLabels> = {
     sortRank: '按榜单排序',
     sortPriceAsc: '价格从低到高',
     sortPriceDesc: '价格从高到低',
+    sortAriaLabel: '排序商品',
     addToList: '+ 加入清单',
     savedInList: '✓ 已加入',
     clearList: '清空',
@@ -100,6 +104,7 @@ const LABELS: Record<PublicLocale, InteractiveLabels> = {
     sortRank: '依榜單排序',
     sortPriceAsc: '價格由低到高',
     sortPriceDesc: '價格由高到低',
+    sortAriaLabel: '排序商品',
     addToList: '+ 加入清單',
     savedInList: '✓ 已加入',
     clearList: '清空',
@@ -141,14 +146,15 @@ export function InteractiveRankingExplorer({
   }, []);
 
   const handleCopyKoreanName = async (productId: string, koreanText: string) => {
+    if (!navigator.clipboard?.writeText) return;
     try {
-      await navigator.clipboard?.writeText(koreanText);
+      await navigator.clipboard.writeText(koreanText);
+      setCopiedId(productId);
+      if (copyTimerRef.current) clearTimeout(copyTimerRef.current);
+      copyTimerRef.current = setTimeout(() => setCopiedId(null), 1500);
     } catch {
-      // Clipboard may be unavailable in non-HTTPS or headless contexts
+      // Leave copiedId unchanged when clipboard write fails
     }
-    setCopiedId(productId);
-    if (copyTimerRef.current) clearTimeout(copyTimerRef.current);
-    copyTimerRef.current = setTimeout(() => setCopiedId(null), 1500);
   };
 
   const filteredItems = useMemo(() => {
@@ -221,7 +227,7 @@ export function InteractiveRankingExplorer({
                 key={btn.id}
                 type="button"
                 onClick={() => setFilterMode(btn.id)}
-                className={`rounded-full px-4 py-1.5 text-xs font-bold transition-colors ${
+                className={`rounded-full px-4 py-1.5 text-xs font-bold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0a1317] ${
                   active
                     ? 'bg-[#0a1317] text-white'
                     : 'bg-white text-[#4b4c4f] hover:text-[#0a1317]'
@@ -235,7 +241,7 @@ export function InteractiveRankingExplorer({
 
         <div className="flex items-center gap-2">
           <select
-            aria-label="Sort products"
+            aria-label={labels.sortAriaLabel}
             value={sortMode}
             onChange={(e) => setSortMode(e.target.value as SortMode)}
             className="rounded-full border border-[#dee3e9] bg-white px-4 py-1.5 text-xs font-bold text-[#0a1317] focus:outline-none focus:ring-2 focus:ring-[#0064e0]"
@@ -269,7 +275,7 @@ export function InteractiveRankingExplorer({
             <button
               type="button"
               onClick={() => setSelectedIds([])}
-              className="rounded-full border border-[#ced0d4] bg-white px-3.5 py-1.5 text-xs font-bold text-[#4b4c4f] hover:text-[#0a1317]"
+              className="rounded-full border border-[#ced0d4] bg-white px-3.5 py-1.5 text-xs font-bold text-[#4b4c4f] hover:text-[#0a1317] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0a1317]"
             >
               {labels.clearList}
             </button>
@@ -348,7 +354,7 @@ export function InteractiveRankingExplorer({
                     <button
                       type="button"
                       onClick={() => toggleSelect(item.source_product_id)}
-                      className={`shrink-0 rounded-full px-2.5 py-0.5 text-[11px] font-bold transition-colors ${
+                      className={`inline-flex min-h-[24px] shrink-0 items-center rounded-full px-2.5 py-1 text-[11px] font-bold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0064e0] ${
                         isSelected
                           ? 'bg-[#0064e0] text-white'
                           : 'bg-[#f1f4f7] text-[#4b4c4f] hover:bg-[#e4e9ef]'
@@ -373,7 +379,7 @@ export function InteractiveRankingExplorer({
                           type="button"
                           onClick={() => handleCopyKoreanName(item.source_product_id, koreanStoreName)}
                           aria-label={`${labels.copyKr}: ${koreanStoreName}`}
-                          className="rounded px-1.5 py-0.5 text-[10px] font-bold text-[#0064e0] transition-colors hover:bg-[#e8f1fd] focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-[#0064e0]"
+                          className="inline-flex min-h-[24px] items-center rounded px-2 py-1 text-[11px] font-bold text-[#0064e0] transition-colors hover:bg-[#e8f1fd] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0064e0]"
                         >
                           {copiedId === item.source_product_id ? labels.copiedKr : labels.copyKr}
                         </button>

@@ -596,4 +596,26 @@ describe('seo metadata helpers', () => {
       sanitizeExternalUrl('https://www.mynunc.com/product/goods/view-goods?goodsId=\tBO00112426\n')
     ).toBe('https://www.mynunc.com/product/goods/view-goods?goodsId=BO00112426');
   });
+
+  it('blocks javascript:/data: URIs in sanitizeExternalUrl and escapes script breakout characters in safeJsonLdStringify', async () => {
+    const metadataMod = await import('../metadata');
+    expect(metadataMod.sanitizeExternalUrl('javascript:alert(1)')).toBe('#');
+    expect(metadataMod.sanitizeExternalUrl('java\tscript:alert(1)')).toBe('#');
+    expect(metadataMod.sanitizeExternalUrl('data:text/html,<script>alert(1)</script>')).toBe('#');
+
+    expect(typeof metadataMod.safeJsonLdStringify).toBe('function');
+    const serialized = metadataMod.safeJsonLdStringify({
+      name: '</script><script>alert(1)</script>&\u2028\u2029',
+    });
+    expect(serialized).not.toContain('</script>');
+    expect(serialized).toContain('\\u003c/script\\u003e');
+    expect(serialized).toContain('\\u0026');
+    expect(serialized).toContain('\\u2028');
+    expect(serialized).toContain('\\u2029');
+
+    expect(buildUnsplashSrcSet('https://evil.com/?ref=images.unsplash.com&w=1200&h=630')).toBeUndefined();
+    const baseOnly = buildUnsplashSrcSet('https://images.unsplash.com/photo-1554310603-d39d43033735');
+    expect(baseOnly).toContain('w=400');
+    expect(baseOnly).toContain('h=210');
+  });
 });

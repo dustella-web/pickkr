@@ -1,11 +1,10 @@
 import { NextRequest, NextResponse } from 'next/server';
-import type { ChannelId } from '@/types/ranking';
 import { readChannelSnapshot, writeChannelSnapshot } from '@/lib/storage/json-store';
 import {
   geminiTranslateProvider,
   translateRankingItems,
 } from '@/lib/translation/translator';
-import { verifyAdminRequest } from '@/lib/auth/admin-guard';
+import { isValidChannel, verifyAdminRequest } from '@/lib/auth/admin-guard';
 
 export async function POST(req: NextRequest) {
   const auth = verifyAdminRequest(req);
@@ -13,10 +12,17 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ error: auth.error }, { status: auth.status });
   }
 
-  const { channel } = (await req.json()) as { channel?: ChannelId };
-  if (!channel) {
-    return NextResponse.json({ error: 'Channel is required' }, { status: 400 });
+  let body: { channel?: unknown };
+  try {
+    body = (await req.json()) as { channel?: unknown };
+  } catch {
+    return NextResponse.json({ error: 'Invalid JSON request body' }, { status: 400 });
   }
+
+  if (!isValidChannel(body.channel)) {
+    return NextResponse.json({ error: 'Invalid channel parameter' }, { status: 400 });
+  }
+  const channel = body.channel;
 
   const snapshot = await readChannelSnapshot('staging', channel);
   if (!snapshot) {

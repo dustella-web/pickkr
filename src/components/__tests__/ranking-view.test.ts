@@ -154,5 +154,45 @@ describe('RankingGrid DOM IDs & URL hygiene', () => {
     expect(shellHtml).toContain('codenum404@gmail.com');
     expect(shellHtml).not.toContain('text-xs text-[#8595a4]">codenum404@gmail.com');
     expect(shellHtml).toContain('py-1 underline');
+
+    const jaShellHtml = renderToStaticMarkup(
+      createElement(PublicShell, {
+        locale: 'ja',
+        children: createElement('div', null, 'Body'),
+      })
+    );
+    expect(jaShellHtml).toContain('aria-label="メインナビゲーション"');
+
+    const explorerHtml = renderToStaticMarkup(
+      createElement(InteractiveRankingExplorer, {
+        channel: 'missha',
+        items: [
+          {
+            rank: 1,
+            rank_delta: null,
+            source_product_id: 'm-1',
+            product_url: 'https://www.mynunc.com/product/goods/view-goods?goodsId=BO1',
+            image_url: 'https://example.com/1.jpg',
+            currency: 'KRW',
+            price: 20000,
+            sale_price: 11000,
+            brand: { ko: '미샤', en: 'MISSHA', ja: 'ミシャ', 'zh-CN': '谜尚', 'zh-TW': 'MISSHA' },
+            name: {
+              ko: '비비 크림',
+              en: 'BB Cream',
+              ja: 'BBクリーム',
+              'zh-CN': 'BB霜',
+              'zh-TW': 'BB霜',
+            },
+            category: 'makeup',
+            editorial_summary: { ko: '', en: '', ja: '', 'zh-CN': '', 'zh-TW': '' },
+          },
+        ],
+        locale: 'ja',
+        exchangeRates: { KRW: 1, USD: 0.00072, JPY: 0.11, CNY: 0.0052, TWD: 0.023 },
+      })
+    );
+    expect(explorerHtml).toContain('min-h-[24px]');
+    expect(explorerHtml).toContain('aria-label="商品を並び替え"');
   });
 });

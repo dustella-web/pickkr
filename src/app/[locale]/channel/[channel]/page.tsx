@@ -17,7 +17,7 @@ import {
   getGuideCoverImage,
   getLocalizedCategory,
 } from '@/lib/content/guides';
-import { buildBreadcrumbJsonLd, buildChannelItemListJsonLd, buildPageMetadata, buildUnsplashSrcSet } from '@/lib/seo/metadata';
+import { buildBreadcrumbJsonLd, buildChannelItemListJsonLd, buildPageMetadata, buildUnsplashSrcSet, safeJsonLdStringify } from '@/lib/seo/metadata';
 import { PublicShell } from '@/components/ranking-view';
 import { InteractiveRankingExplorer } from '@/components/interactive-ranking';
 
@@ -108,11 +108,11 @@ export default async function ChannelTop20Page({
     <PublicShell locale={locale} activeChannel={ch}>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: safeJsonLdStringify(itemListJsonLd) }}
       />
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: safeJsonLdStringify(breadcrumbJsonLd) }}
       />
       <div className="mb-8 flex flex-wrap items-end justify-between gap-4 border-b border-[#dee3e9] pb-6">
         <div className="max-w-3xl">

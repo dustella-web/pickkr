@@ -33,7 +33,7 @@ export function ProductImage({
         aria-label={alt}
         className="flex h-full w-full items-center justify-center bg-gradient-to-br from-[#f1f4f7] to-[#e4e9ef] p-2 text-center"
       >
-        <span className="line-clamp-2 text-[11px] font-bold tracking-tight text-[#5d6c7b]">
+        <span className="line-clamp-2 text-[11px] font-bold tracking-tight text-[#4b4c4f]">
           {fallbackLabel}
         </span>
       </div>

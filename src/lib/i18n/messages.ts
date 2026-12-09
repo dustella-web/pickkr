@@ -36,6 +36,9 @@ export interface UiMessages {
   editorialGuidesBadge: string;
   legalContactHeading: string;
   exchangeRateNotice: string;
+  primaryNavLabel: string;
+  legalNavLabel: string;
+  selectLanguageLabel: string;
   channels: Record<ChannelId, string>;
 }
 
@@ -60,6 +63,9 @@ const MESSAGES: Record<Locale, UiMessages> = {
     editorialGuidesBadge: '에디토리얼 가이드',
     legalContactHeading: '정책 및 문의',
     exchangeRateNotice: 'KRW/USD 기준 참고 환산 가격(1일 2회 업데이트)이며, 실제 결제 금액과 다를 수 있습니다.',
+    primaryNavLabel: '주요 내비게이션',
+    legalNavLabel: '정책 내비게이션',
+    selectLanguageLabel: '언어 선택',
     channels: {
       lottedfs: '롯데면세점 뷰티',
       missha: '미샤 (MISSHA)',
@@ -86,6 +92,9 @@ const MESSAGES: Record<Locale, UiMessages> = {
     editorialGuidesBadge: 'Editorial Guides',
     legalContactHeading: 'Legal & Contact',
     exchangeRateNotice: 'Estimated prices converted from KRW/USD (updated twice daily). Actual checkout totals may vary.',
+    primaryNavLabel: 'Primary navigation',
+    legalNavLabel: 'Legal navigation',
+    selectLanguageLabel: 'Select language',
     channels: {
       lottedfs: 'Lotte Duty Free Beauty',
       missha: 'MISSHA',
@@ -112,6 +121,9 @@ const MESSAGES: Record<Locale, UiMessages> = {
     editorialGuidesBadge: 'ショッピングガイド',
     legalContactHeading: '規約・お問い合わせ',
     exchangeRateNotice: 'KRW/USD基準の参考換算価格（1日2回更新）です。実際の決済金額と異なる場合があります。',
+    primaryNavLabel: 'メインナビゲーション',
+    legalNavLabel: '法務・ポリシーナビゲーション',
+    selectLanguageLabel: '言語を選択',
     channels: {
       lottedfs: 'ロッテ免税店 ビューティー',
       missha: 'ミシャ (MISSHA)',
@@ -138,6 +150,9 @@ const MESSAGES: Record<Locale, UiMessages> = {
     editorialGuidesBadge: '购物攻略专栏',
     legalContactHeading: '条款与联系',
     exchangeRateNotice: '按 KRW/USD 汇率换算的参考价格（每日更新2次），实际结算金额可能有所差异。',
+    primaryNavLabel: '主导航',
+    legalNavLabel: '政策与条款导航',
+    selectLanguageLabel: '选择语言',
     channels: {
       lottedfs: '乐天免税店 美妆',
       missha: '谜尚 MISSHA',
@@ -164,6 +179,9 @@ const MESSAGES: Record<Locale, UiMessages> = {
     editorialGuidesBadge: '購物攻略專欄',
     legalContactHeading: '條款與聯絡',
     exchangeRateNotice: '依 KRW/USD 匯率換算的參考價格（每日更新2次），實際結帳金額可能有所差異。',
+    primaryNavLabel: '主導覽',
+    legalNavLabel: '政策與條款導覽',
+    selectLanguageLabel: '選擇語言',
     channels: {
       lottedfs: '樂天免稅店 美妝',
       missha: 'MISSHA 謎尚',
