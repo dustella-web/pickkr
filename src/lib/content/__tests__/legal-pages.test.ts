@@ -10,7 +10,7 @@ describe('legal pages content and metadata', () => {
         const page = getLegalPage(slug, locale);
         expect(page.title.trim().length).toBeGreaterThan(2);
         expect(page.lastUpdated).toMatch(/^\d{4}-\d{2}-\d{2}$/);
-        expect(page.paragraphs.length).toBeGreaterThanOrEqual(4);
+        expect(page.paragraphs.length).toBeGreaterThanOrEqual(slug === 'about' ? 5 : 4);
         expect(page.sectionHeadings).toHaveLength(page.paragraphs.length);
         for (const heading of page.sectionHeadings) {
           expect(heading.trim().length).toBeGreaterThan(2);

@@ -22,7 +22,7 @@ interface RawLegalPageContent {
 }
 
 const LEGAL_LAST_UPDATED: Record<LegalSlug, string> = {
-  about: '2026-11-18',
+  about: '2026-12-10',
   contact: '2026-11-01',
   privacy: '2026-11-18',
   terms: '2026-11-01',
@@ -30,6 +30,7 @@ const LEGAL_LAST_UPDATED: Record<LegalSlug, string> = {
 };
 
 export const RANKING_SOURCES_SECTION = 'ranking-sources';
+export const EDITORIAL_STANDARDS_SECTION = 'editorial-standards';
 
 export const RANKING_SOURCES_LABEL: Record<PublicLocale, string> = {
   en: 'How we collect and interpret rankings',
@@ -88,6 +89,7 @@ const CONTENT: Record<LegalSlug, Record<PublicLocale, RawLegalPageContent>> = {
         'PickKR collects up to 20 entries per channel. Lotte Duty Free uses the position shown in its beauty listing. MISSHA follows the order returned by the Korean skincare catalog. For DAISO Mall, we take the first distinct products from the beauty collection in the order they are returned. A higher position for MISSHA or DAISO shows where an item appeared in that retailer’s listing. Public data does not give us unit sales for those lists. Rank changes compare the same product in two published snapshots from the same retailer. Compare prices only after checking the size, shade, or number of units in each set.',
         'Rather than copying raw storefront feeds, PickKR pairs localized product rankings with practical editorial travel guides covering airport duty-free pickup logistics, instant road-shop tax refunds, Korean cosmetic label reading, and seasonal ingredient breakdowns in English, Japanese, Simplified Chinese, and Traditional Chinese.',
         'Our editorial selection process remains independent from brand sponsorships. Prices and ranking positions reflect periodic snapshots collected for reference so visitors can plan smarter itineraries, compare USD duty-free sets against KRW street pricing, and shop confidently in Seoul.',
+        'Field Verification & Editorial Desk Standards: Every shopping guide and interactive VAT calculation schedule is reviewed by PickKR Seoul Desk (Minji Seo, Lead Retail Analyst) against official Lotte Duty Free, MISSHA Korea, DAISO Korea, Incheon Airport, and VisitKorea notices. When product copy or tax limits change, guides record explicit updated dates and source URLs.',
       ],
     },
     ja: {
@@ -98,6 +100,7 @@ const CONTENT: Record<LegalSlug, Record<PublicLocale, RawLegalPageContent>> = {
         'PickKRは各チャネルから最大20商品を収集します。ロッテ免税店は美容カテゴリーに表示された順位、MISSHAは韓国公式スキンケア一覧の掲載順、ダイソーモールは美容特集データの取得順を採用し、ダイソーの重複商品は除きます。MISSHAとダイソーの順位は掲載順を示し、両店の販売個数は公開データでは確認できません。順位の変動は、同じ店舗の公開スナップショット2回分で同一商品を比較した結果です。価格を比べる際は容量、色番号、セットの個数もご確認ください。',
         '単なる商品リンク集にとどまらず、空港免税品の受け取り動線、パスポート提示による路面店の即時免税ルール、韓国語パッケージの日付・成分表記の読み方、エリア別ショッピング比較まで編集記事として体系的に提供します。',
         'PickKRのランキング解説やガイド記事は特定のメーカーから広告費や掲載料を受け取って順位を操作するものではありません。旅行前の買い物リスト作成や現地での価格比較にお役立ていただけるよう、正確で実用的な情報更新を心がけています。',
+        '編集基準と現地検証プロセス：すべての記事および即時還付シミュレーターの税率区分は、ソウル現地編集部（リード分析担当: ソ・ミンジ）が各公式ショップ・仁川国際空港・韓国観光公社の公開基準と定期的に照合し、更新日と出典リンクを明記しています。',
       ],
     },
     'zh-CN': {
@@ -108,6 +111,7 @@ const CONTENT: Record<LegalSlug, Record<PublicLocale, RawLegalPageContent>> = {
         'PickKR 每个渠道最多收录 20 款商品。乐天免税店沿用美妆页面显示的名次，谜尚沿用韩国官网护肤目录返回的顺序，大创则按美妆专题返回的顺序收录，重复商品仅计一次。谜尚和大创的名次反映商品在各自页面中的位置，公开数据没有提供这两份列表的实际销量。名次变化来自同一渠道两次已发布快照中同一商品的对比。比价时请同时确认容量、色号和套装件数。',
         '除了榜单索引之外，PickKR 编辑团队还持续编写涵盖仁川机场免税提货动线、明洞及弘大路面店即时退税、韩文化妆品标签识别与成分解析的深度攻略，支持英文、日文、简体中文与繁体中文阅读。',
         '我们的内容坚持独立整理原则，不接受品牌付费干预排名顺位。所有榜单快照与消费建议旨在帮助旅客行前合理分配预算，区分免税双支装与平价便携好物的选购场景，明确机场随身液体限制与退税金额门槛，让赴韩美妆采购更加从容准确。',
+        '内容核验与编辑准则：PickKR 所有购物指南、单品点评与退税计算工具均由首尔采编组（首席分析编辑：Minji Seo）依据乐天免税店、MISSHA、大创官网及韩国观光公社、仁川机场官方公告交叉复核，并在正文中标明最新修订日期与一手参考链接。',
       ],
     },
     'zh-TW': {
@@ -118,6 +122,7 @@ const CONTENT: Record<LegalSlug, Record<PublicLocale, RawLegalPageContent>> = {
         'PickKR 每個通路最多收錄 20 款商品。樂天免稅店沿用美妝頁面顯示的名次，MISSHA 沿用韓國官網保養品目錄傳回的順序，大創則按美妝專題傳回的順序收錄，重複商品只計一次。MISSHA 與大創的名次反映商品在各自清單中的位置，公開資料並未提供這兩份清單的實際銷量。名次變動是同一通路兩次已發布快照中同一商品的比較結果。比價時請一併確認容量、色號與套組件數。',
         '除了每週排行榜，PickKR 編輯團隊亦定期製作機場免稅取貨動線、街邊門市即時退稅門檻、韓文美妝標籤辨識以及首爾逛街區域比較等實戰指南，支援英文、日文、簡體中文與繁體中文瀏覽。',
         '本站選品說明與專欄內容維持編輯獨立性，不受品牌贊助影響排名次序。所有榜單快照與採購建議皆為旅客提供行前參考，協助您比較美元免稅優惠與韓元門市價差，同時避開登機液體容量限制與熱門缺貨時段，輕鬆規劃高效率的韓國購物清單。',
+        '內容審校與編輯標準：本站所有購物指南與即時退稅試算表均由首爾採編組（首席分析編輯 Minji Seo）參照各品牌官網、仁川國際機場及韓國觀光公社公告定期核對，並清楚標記最新編修日期與官方資料來源。',
       ],
     },
   },
@@ -306,24 +311,28 @@ const SECTION_HEADINGS: Record<LegalSlug, Record<PublicLocale, string[]>> = {
       '2. Ranking Sources and Method',
       '3. Localized Rankings Paired With Travel Guides',
       '4. Editorial Independence & Reference Pricing',
+      '5. Editorial Standards & Field Verification',
     ],
     ja: [
       '1. 旅行者向けの独立した韓国コスメガイド',
       '2. ランキングの収集元と集計方法',
       '3. ランキングと実践的な旅行攻略の統合',
       '4. 編集の独立性と参考価格の位置づけ',
+      '5. 編集基準と公式情報の照合プロセス',
     ],
     'zh-CN': [
       '1. 面向赴韩旅客的独立美妆精选平台',
       '2. 榜单来源与收录方式',
       '3. 榜单索引与深度购物攻略结合',
       '4. 编辑独立原则与行前预算参考',
+      '5. 内容核验标准与首尔编辑职责',
     ],
     'zh-TW': [
       '1. 專為訪韓旅客打造的獨立美妝指南',
       '2. 排行榜來源與整理方式',
       '3. 排行快照結合首爾採購實戰攻略',
       '4. 編輯獨立性與幣別比價參考說明',
+      '5. 內容審校規範與首爾採編基準',
     ],
   },
   contact: {

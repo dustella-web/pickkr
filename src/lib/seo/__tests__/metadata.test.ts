@@ -498,6 +498,11 @@ describe('seo metadata helpers', () => {
       '@type': 'WebPage',
       '@id': `${baseUrl}/en/guides/sample-guide`,
     });
+    expect(articleSchema.author).toEqual({
+      '@type': 'Organization',
+      name: 'PickKR Editorial Team',
+      url: `${baseUrl}/en/legal/about#editorial-standards`,
+    });
   });
 
   it('builds responsive Unsplash srcSet strings and leaves non-Unsplash URLs undefined', () => {

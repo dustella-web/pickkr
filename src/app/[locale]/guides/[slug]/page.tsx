@@ -11,6 +11,8 @@ import {
   getRelatedGuides,
 } from '@/lib/content/guides';
 import { buildBreadcrumbJsonLd, buildGuideArticleJsonLd, buildPageMetadata, buildUnsplashSrcSet, formatSeoTitle, safeJsonLdStringify } from '@/lib/seo/metadata';
+import { EDITORIAL_STANDARDS_SECTION, getEditorialProfile } from '@/lib/content/editorial-team';
+import { GuideVisualChart } from '@/components/guide-visual-chart';
 import { PublicShell } from '@/components/ranking-view';
 
 export function generateStaticParams() {
@@ -90,6 +92,7 @@ export default async function GuideDetailPage({
   }
 
   const t = getUiMessages(locale);
+  const profile = getEditorialProfile(locale);
   const coverImage = getGuideCoverImage(slug);
   const relatedGuides = getRelatedGuides(slug, 3);
   const jsonLd = buildGuideArticleJsonLd({
@@ -165,8 +168,28 @@ export default async function GuideDetailPage({
           </p>
 
           <div className="mt-6 rounded-[20px] border border-[#dee3e9] bg-[#f1f4f7] px-5 py-4 text-xs leading-5 text-[#4b4c4f]">
-            <p className="font-bold text-[#0a1317]">{EDITORIAL_BYLINE[locale].authorLabel}</p>
+            <p className="font-bold text-[#0a1317]">
+              {EDITORIAL_BYLINE[locale].authorLabel} · {profile.reviewerName}
+            </p>
+            <p className="mt-1 text-[#4b4c4f]">{profile.reviewerRole} — {profile.fieldCoverage}</p>
+            <p className="mt-1 text-[#5d6c7b]">{profile.standardsSummary}</p>
+            <div className="mt-2.5 flex flex-wrap gap-3">
+              <Link
+                href={`/${locale}/legal/about#${EDITORIAL_STANDARDS_SECTION}`}
+                className="font-bold text-[#0064e0] underline underline-offset-4 hover:text-[#0457cb]"
+              >
+                {profile.standardsLinkLabel} →
+              </Link>
+              <Link
+                href={`/${locale}/tools/tax-refund-calculator`}
+                className="font-bold text-[#0a1317] underline underline-offset-4 hover:text-[#0064e0]"
+              >
+                {profile.calculatorCtaLabel} →
+              </Link>
+            </div>
           </div>
+
+          <GuideVisualChart slug={article.slug} category={article.category} locale={locale} />
 
           {article.keyTakeaways && article.keyTakeaways[locale].length > 0 && (
             <section className="mt-6 rounded-[24px] border border-[#dee3e9] bg-[#f1f4f7] p-5 md:p-6">

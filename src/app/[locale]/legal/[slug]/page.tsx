@@ -2,7 +2,7 @@ import Link from 'next/link';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { PUBLIC_LOCALES, getUiMessages, isPublicLocale, type PublicLocale } from '@/lib/i18n/messages';
-import { LEGAL_LABELS, LEGAL_SLUGS, RANKING_SOURCES_SECTION, getLegalPage, isLegalSlug } from '@/lib/content/legal-pages';
+import { EDITORIAL_STANDARDS_SECTION, LEGAL_LABELS, LEGAL_SLUGS, RANKING_SOURCES_SECTION, getLegalPage, isLegalSlug } from '@/lib/content/legal-pages';
 import { buildBreadcrumbJsonLd, buildLegalPageJsonLd, buildPageMetadata, safeJsonLdStringify } from '@/lib/seo/metadata';
 import { PublicShell } from '@/components/ranking-view';
 
@@ -99,7 +99,13 @@ export default async function LegalPage({
           {page.paragraphs.map((text, idx) => (
             <section
               key={idx}
-              id={slug === 'about' && idx === 1 ? RANKING_SOURCES_SECTION : undefined}
+              id={
+                slug === 'about' && idx === 1
+                  ? RANKING_SOURCES_SECTION
+                  : slug === 'about' && idx === 4
+                    ? EDITORIAL_STANDARDS_SECTION
+                    : undefined
+              }
               className="scroll-mt-24"
             >
               <h2 className="text-lg font-bold text-[#0a1317]">{page.sectionHeadings[idx]}</h2>

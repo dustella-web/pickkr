@@ -303,7 +303,7 @@ export function buildGuideArticleJsonLd({
     author: {
       '@type': 'Organization',
       name: 'PickKR Editorial Team',
-      url: `${baseUrl}/${locale}/legal/about`,
+      url: `${baseUrl}/${locale}/legal/about#editorial-standards`,
     },
     publisher: {
       '@type': 'Organization',
