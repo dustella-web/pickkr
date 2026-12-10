@@ -16,6 +16,10 @@ describe('TaxRefundCalculator component', () => {
 
     expect(html).toContain('<label for="tax-purchase-krw"');
     expect(html).toContain('<label for="tax-prior-stay-krw"');
+    expect(html).toContain('max="100000000"');
+    expect(html).toContain('aria-live="polite"');
+    expect(html).toContain('border-[#768492]');
+    expect(html).not.toContain('border-[#ced0d4]');
     expect(html).toContain('focus-visible:ring-2');
     expect(html).toContain('role="img"');
     expect(html).toContain('<svg');

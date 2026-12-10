@@ -1,9 +1,7 @@
-import {
-  TAX_REFUND_IMMEDIATE_MAX_KRW,
-  TAX_REFUND_THRESHOLD_KRW,
-} from './tax-refund-estimator';
-
+export const TAX_REFUND_THRESHOLD_KRW = 15_000;
+export const TAX_REFUND_IMMEDIATE_MAX_KRW = 1_000_000;
 export const TAX_REFUND_STAY_CAP_KRW = 5_000_000;
+export const MAX_CALCULATOR_INPUT_KRW = 100_000_000;
 
 export interface VatRefundBracket {
   minKrw: number;
@@ -53,7 +51,7 @@ function clampNonNegativeFinite(value: number | undefined): number {
   if (typeof value !== 'number' || !Number.isFinite(value) || value < 0) {
     return 0;
   }
-  return Math.round(value);
+  return Math.min(MAX_CALCULATOR_INPUT_KRW, Math.round(value));
 }
 
 function lookupRefundKrw(amountKrw: number): number {

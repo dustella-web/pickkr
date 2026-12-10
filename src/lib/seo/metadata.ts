@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { PUBLIC_LOCALES, type PublicLocale } from '@/lib/i18n/messages';
 import { cleanDisplayProductName } from '@/lib/content/product-editorial';
+import { EDITORIAL_STANDARDS_SECTION } from '@/lib/content/legal-pages';
 
 const DEFAULT_BASE_URL = 'https://pickkr.vercel.app';
 
@@ -303,7 +304,7 @@ export function buildGuideArticleJsonLd({
     author: {
       '@type': 'Organization',
       name: 'PickKR Editorial Team',
-      url: `${baseUrl}/${locale}/legal/about#editorial-standards`,
+      url: `${baseUrl}/${locale}/legal/about#${EDITORIAL_STANDARDS_SECTION}`,
     },
     publisher: {
       '@type': 'Organization',

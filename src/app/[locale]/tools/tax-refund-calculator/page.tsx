@@ -4,7 +4,7 @@ import { notFound } from 'next/navigation';
 import { PUBLIC_LOCALES, getUiMessages, isPublicLocale, type PublicLocale } from '@/lib/i18n/messages';
 import { getExchangeRates } from '@/lib/i18n/exchange-rates';
 import { formatByCurrency } from '@/lib/i18n/format-price';
-import { KOREA_VAT_REFUND_BRACKETS } from '@/lib/content/tax-refund-calculator';
+import { KOREA_VAT_REFUND_BRACKETS, TAX_REFUND_IMMEDIATE_MAX_KRW } from '@/lib/content/tax-refund-calculator';
 import {
   INCHEON_DUTY_FREE_SOURCE,
   INCHEON_TAX_REFUND_SOURCE,
@@ -40,7 +40,7 @@ const PAGE_COPY: Record<PublicLocale, ToolPageCopy> = {
   en: {
     metaTitle: 'Korea Tax Refund & Duty-Free Calculator (2026) | PickKR',
     metaDescription:
-      'Estimate Korea instant VAT tax refunds (15,000–999,999 KRW), track your 5,000,000 KRW trip cap, and compare Olive Young or MISSHA road-shop net prices against Lotte Duty Free.',
+      'Estimate Korea instant VAT tax refunds (15,000–999,999 KRW), check your 5M KRW trip cap, and compare road-shop net prices vs. Lotte Duty Free.',
     badge: 'Interactive Travel Utility',
     h1: 'Korea Beauty Tax Refund & Duty-Free Break-Even Calculator',
     intro:
@@ -235,6 +235,11 @@ export default async function TaxRefundCalculatorPage({
     inLanguage: locale,
     applicationCategory: 'FinanceApplication',
     operatingSystem: 'All',
+    offers: {
+      '@type': 'Offer',
+      price: '0',
+      priceCurrency: 'USD',
+    },
     publisher: { '@id': `${baseUrl}/#organization` },
   };
 
@@ -296,7 +301,7 @@ export default async function TaxRefundCalculatorPage({
                 ))}
                 <tr>
                   <td className="py-2.5 pr-4 font-bold tabular-nums text-[#0a1317]">
-                    {formatByCurrency(1_000_000, 'KRW')}+
+                    {formatByCurrency(TAX_REFUND_IMMEDIATE_MAX_KRW, 'KRW')}+
                   </td>
                   <td className="py-2.5 pr-4 font-bold tabular-nums text-[#0064e0]">~7% net</td>
                   <td className="py-2.5 text-[#4b4c4f]">{methodLabels.airport}</td>
@@ -333,7 +338,7 @@ export default async function TaxRefundCalculatorPage({
                     href={src.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="font-semibold text-[#0064e0] underline underline-offset-4 hover:text-[#0457cb]"
+                    className="font-semibold text-[#0064e0] underline underline-offset-4 hover:text-[#0457cb] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0a1317]"
                   >
                     {src.label[locale]}
                   </a>
@@ -349,7 +354,7 @@ export default async function TaxRefundCalculatorPage({
                 <li key={item.slug}>
                   <Link
                     href={`/${locale}/guides/${item.slug}`}
-                    className="font-semibold text-[#0a1317] underline underline-offset-4 hover:text-[#0064e0]"
+                    className="font-semibold text-[#0a1317] underline underline-offset-4 hover:text-[#0064e0] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0a1317]"
                   >
                     {item.label} →
                   </Link>

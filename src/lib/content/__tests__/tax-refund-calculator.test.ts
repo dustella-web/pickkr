@@ -78,5 +78,12 @@ describe('calculateKoreaTaxRefund', () => {
     expect(safeNegative.priorStaySpentKrw).toBe(0);
     expect(safeNegative.dutyFreeDiscountPct).toBeLessThanOrEqual(50);
     expect(KOREA_VAT_REFUND_BRACKETS.length).toBeGreaterThanOrEqual(8);
+
+    const cappedHuge = calculateKoreaTaxRefund({
+      purchaseKrw: 1e12,
+      priorStaySpentKrw: 1e12,
+    });
+    expect(cappedHuge.purchaseKrw).toBe(100_000_000);
+    expect(cappedHuge.priorStaySpentKrw).toBe(100_000_000);
   });
 });

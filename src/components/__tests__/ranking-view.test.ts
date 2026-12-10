@@ -158,10 +158,13 @@ describe('RankingGrid DOM IDs & URL hygiene', () => {
     const jaShellHtml = renderToStaticMarkup(
       createElement(PublicShell, {
         locale: 'ja',
+        activeSection: 'guides',
         children: createElement('div', null, 'Body'),
       })
     );
     expect(jaShellHtml).toContain('aria-label="メインナビゲーション"');
+    expect(jaShellHtml).toContain('aria-current="page"');
+    expect(jaShellHtml).not.toContain('border-[#ced0d4] bg-white text-[#1c1e21]');
 
     const explorerHtml = renderToStaticMarkup(
       createElement(InteractiveRankingExplorer, {

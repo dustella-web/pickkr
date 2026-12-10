@@ -217,7 +217,7 @@ export function GuideVisualChart({
       <svg
         role="img"
         aria-label={data.title}
-        viewBox="0 0 640 165"
+        viewBox="0 0 700 165"
         className="mt-3 h-auto w-full"
       >
         <title>{data.title}</title>
@@ -230,7 +230,7 @@ export function GuideVisualChart({
                 {bar.label}
               </text>
               <rect
-                x="195"
+                x="225"
                 y={y}
                 width={bar.width}
                 height="20"
@@ -238,7 +238,7 @@ export function GuideVisualChart({
                 fill={bar.color}
               />
               <text
-                x={205 + bar.width}
+                x={235 + bar.width}
                 y={y + 14}
                 fill="#4b4c4f"
                 fontSize="11.5"

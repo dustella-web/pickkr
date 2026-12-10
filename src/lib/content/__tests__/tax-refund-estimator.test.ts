@@ -50,7 +50,8 @@ describe('buildTaxRefundNotice', () => {
       });
       expect(notice).toMatch(/participating|eligible store|対象店舗|参与门店|合作門市/i);
       expect(notice).toMatch(/passport|パスポート|护照|護照/i);
-      expect(notice).toContain('6%');
+      expect(notice).toContain('2,000');
+      expect(notice).toContain('6.7%');
     }
   });
 

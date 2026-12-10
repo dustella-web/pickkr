@@ -5,6 +5,7 @@ import { LOCALE_CURRENCY, type ExchangeRateMap } from '@/lib/i18n/currency';
 import { convertPrice, formatByCurrency } from '@/lib/i18n/format-price';
 import type { PublicLocale } from '@/lib/i18n/messages';
 import {
+  MAX_CALCULATOR_INPUT_KRW,
   TAX_REFUND_STAY_CAP_KRW,
   calculateKoreaTaxRefund,
 } from '@/lib/content/tax-refund-calculator';
@@ -240,7 +241,7 @@ export function TaxRefundCalculator({
                 className={`inline-flex min-h-[32px] items-center rounded-full border px-3.5 py-1.5 text-xs font-bold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0064e0] ${
                   active
                     ? 'border-[#0a1317] bg-[#0a1317] text-white'
-                    : 'border-[#ced0d4] bg-[#f8fafc] text-[#1c1e21] hover:border-[#0a1317]'
+                    : 'border-[#768492] bg-[#f8fafc] text-[#1c1e21] hover:border-[#0a1317]'
                 }`}
               >
                 {preset.label}
@@ -260,10 +261,11 @@ export function TaxRefundCalculator({
             id="tax-purchase-krw"
             type="number"
             min={0}
+            max={MAX_CALCULATOR_INPUT_KRW}
             step={1000}
             value={purchaseInput}
             onChange={(e) => setPurchaseInput(e.target.value)}
-            className="mt-1.5 w-full rounded-xl border border-[#ced0d4] bg-white px-3.5 py-2.5 text-sm font-bold tabular-nums text-[#0a1317] focus-visible:border-[#0064e0] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0064e0]"
+            className="mt-1.5 w-full rounded-xl border border-[#768492] bg-white px-3.5 py-2.5 text-sm font-bold tabular-nums text-[#0a1317] focus-visible:border-[#0064e0] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0064e0]"
           />
         </div>
 
@@ -275,10 +277,11 @@ export function TaxRefundCalculator({
             id="tax-prior-stay-krw"
             type="number"
             min={0}
+            max={MAX_CALCULATOR_INPUT_KRW}
             step={10000}
             value={priorStayInput}
             onChange={(e) => setPriorStayInput(e.target.value)}
-            className="mt-1.5 w-full rounded-xl border border-[#ced0d4] bg-white px-3.5 py-2.5 text-sm font-bold tabular-nums text-[#0a1317] focus-visible:border-[#0064e0] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0064e0]"
+            className="mt-1.5 w-full rounded-xl border border-[#768492] bg-white px-3.5 py-2.5 text-sm font-bold tabular-nums text-[#0a1317] focus-visible:border-[#0064e0] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0064e0]"
           />
           <p className="mt-1 text-[11px] text-[#5d6c7b]">{copy.priorStayHint}</p>
         </div>
@@ -306,7 +309,11 @@ export function TaxRefundCalculator({
       </div>
 
       {/* Live Output Summary */}
-      <div className="mt-6 rounded-[20px] border border-[#dee3e9] bg-[#f8fafc] p-5">
+      <div
+        aria-live="polite"
+        aria-atomic="false"
+        className="mt-6 rounded-[20px] border border-[#dee3e9] bg-[#f8fafc] p-5"
+      >
         <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#dee3e9] pb-3">
           <span
             className={`rounded-full px-3 py-1 text-xs font-bold ${
@@ -379,37 +386,29 @@ export function TaxRefundCalculator({
           <svg
             role="img"
             aria-label={copy.chartTitle}
-            viewBox="0 0 560 120"
-            className="mt-2 h-auto w-full max-w-[560px]"
+            viewBox="0 0 600 120"
+            className="mt-2 h-auto w-full max-w-[600px]"
           >
             <title>{copy.chartTitle}</title>
             <desc>{copy.chartDesc}</desc>
-            {/* Row 1: Sticker */}
-            <text x="0" y="24" fill="#4b4c4f" fontSize="12" fontWeight="700">
-              {copy.chartSticker}
-            </text>
-            <rect x="130" y="10" width={Math.max(4, stickerWidth)} height="18" rx="6" fill="#5d6c7b" />
-            <text x="440" y="24" fill="#0a1317" fontSize="12" fontWeight="700">
-              {formatByCurrency(result.purchaseKrw, 'KRW')}
-            </text>
-
-            {/* Row 2: Road-Shop Net */}
-            <text x="0" y="60" fill="#4b4c4f" fontSize="12" fontWeight="700">
-              {copy.chartRoadNet}
-            </text>
-            <rect x="130" y="46" width={Math.max(4, roadNetWidth)} height="18" rx="6" fill="#0a1317" />
-            <text x="440" y="60" fill="#0a1317" fontSize="12" fontWeight="700">
-              {formatByCurrency(result.netStoreKrw, 'KRW')}
-            </text>
-
-            {/* Row 3: Duty-Free Net */}
-            <text x="0" y="96" fill="#4b4c4f" fontSize="12" fontWeight="700">
-              {copy.chartDfsNet}
-            </text>
-            <rect x="130" y="82" width={Math.max(4, dfsNetWidth)} height="18" rx="6" fill="#0064e0" />
-            <text x="440" y="96" fill="#0064e0" fontSize="12" fontWeight="700">
-              {formatByCurrency(result.estimatedDutyFreeKrw, 'KRW')}
-            </text>
+            {[
+              { label: copy.chartSticker, width: stickerWidth, value: result.purchaseKrw, fill: '#5d6c7b', valueFill: '#0a1317' },
+              { label: copy.chartRoadNet, width: roadNetWidth, value: result.netStoreKrw, fill: '#0a1317', valueFill: '#0a1317' },
+              { label: copy.chartDfsNet, width: dfsNetWidth, value: result.estimatedDutyFreeKrw, fill: '#0064e0', valueFill: '#0064e0' },
+            ].map((row, idx) => {
+              const barY = 10 + idx * 36;
+              return (
+                <g key={row.label}>
+                  <text x="0" y={barY + 14} fill="#4b4c4f" fontSize="12" fontWeight="700">
+                    {row.label}
+                  </text>
+                  <rect x="130" y={barY} width={Math.max(4, row.width)} height="18" rx="6" fill={row.fill} />
+                  <text x="445" y={barY + 14} fill={row.valueFill} fontSize="12" fontWeight="700">
+                    {formatByCurrency(row.value, 'KRW')}
+                  </text>
+                </g>
+              );
+            })}
           </svg>
         </div>
       </div>

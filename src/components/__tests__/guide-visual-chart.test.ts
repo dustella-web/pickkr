@@ -37,6 +37,8 @@ describe('GuideVisualChart', () => {
           })
         );
         expect(html).toContain('<svg');
+        expect(html).toContain('viewBox="0 0 700 165"');
+        expect(html).toContain('x="225"');
         expect(html).toContain('role="img"');
         expect(html).toContain('<title>');
         expect(html).toContain('<desc>');

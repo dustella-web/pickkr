@@ -47,7 +47,7 @@ export function PublicShell({
         <span className="mx-2 text-[#8595a4]">·</span>
         <Link
           href={`/${locale}/guides`}
-          className="inline-block py-1 underline decoration-white/50 underline-offset-4 hover:decoration-white"
+          className="inline-block py-1 underline decoration-white/50 underline-offset-4 hover:decoration-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
         >
           {t.readGuide}
         </Link>
@@ -71,10 +71,11 @@ export function PublicShell({
             >
               <Link
                 href={`/${locale}`}
+                aria-current={!activeChannel && !activeSection ? 'page' : undefined}
                 className={`shrink-0 rounded-full border px-4 py-2 text-sm font-bold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0a1317] ${
                   !activeChannel && !activeSection
                     ? 'border-[#0a1317] bg-[#0a1317] text-white'
-                    : 'border-[#ced0d4] bg-white text-[#1c1e21] hover:border-[#0a1317] hover:bg-[#f1f4f7]'
+                    : 'border-[#768492] bg-white text-[#1c1e21] hover:border-[#0a1317] hover:bg-[#f1f4f7]'
                 }`}
               >
                 {t.allSummary}
@@ -83,10 +84,11 @@ export function PublicShell({
                 <Link
                   key={ch}
                   href={`/${locale}/channel/${ch}`}
+                  aria-current={activeChannel === ch ? 'page' : undefined}
                   className={`shrink-0 rounded-full border px-4 py-2 text-sm font-bold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0a1317] ${
                     activeChannel === ch
                       ? 'border-[#0a1317] bg-[#0a1317] text-white'
-                      : 'border-[#ced0d4] bg-white text-[#1c1e21] hover:border-[#0a1317] hover:bg-[#f1f4f7]'
+                      : 'border-[#768492] bg-white text-[#1c1e21] hover:border-[#0a1317] hover:bg-[#f1f4f7]'
                   }`}
                 >
                   {t.channels[ch]}
@@ -94,20 +96,22 @@ export function PublicShell({
               ))}
               <Link
                 href={`/${locale}/guides`}
+                aria-current={activeSection === 'guides' ? 'page' : undefined}
                 className={`shrink-0 rounded-full border px-4 py-2 text-sm font-bold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0a1317] ${
                   activeSection === 'guides'
                     ? 'border-[#0a1317] bg-[#0a1317] text-white'
-                    : 'border-[#ced0d4] bg-white text-[#1c1e21] hover:border-[#0a1317] hover:bg-[#f1f4f7]'
+                    : 'border-[#768492] bg-white text-[#1c1e21] hover:border-[#0a1317] hover:bg-[#f1f4f7]'
                 }`}
               >
                 {t.guidesTitle}
               </Link>
               <Link
                 href={`/${locale}/tools/tax-refund-calculator`}
+                aria-current={activeSection === 'tools' ? 'page' : undefined}
                 className={`shrink-0 rounded-full border px-4 py-2 text-sm font-bold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0a1317] ${
                   activeSection === 'tools'
                     ? 'border-[#0a1317] bg-[#0a1317] text-white'
-                    : 'border-[#ced0d4] bg-white text-[#1c1e21] hover:border-[#0a1317] hover:bg-[#f1f4f7]'
+                    : 'border-[#768492] bg-white text-[#1c1e21] hover:border-[#0a1317] hover:bg-[#f1f4f7]'
                 }`}
               >
                 {t.toolsNavLabel}

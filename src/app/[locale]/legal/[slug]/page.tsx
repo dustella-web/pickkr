@@ -78,8 +78,8 @@ export default async function LegalPage({
                 aria-current={isActive ? 'page' : undefined}
                 className={
                   isActive
-                    ? 'rounded-full bg-[#0a1317] px-3.5 py-1.5 text-xs font-bold text-white'
-                    : 'rounded-full bg-[#f1f4f7] px-3.5 py-1.5 text-xs font-bold text-[#4b4c4f] transition-colors hover:bg-[#dee3e9] hover:text-[#0a1317]'
+                    ? 'rounded-full bg-[#0a1317] px-3.5 py-1.5 text-xs font-bold text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0a1317]'
+                    : 'rounded-full bg-[#f1f4f7] px-3.5 py-1.5 text-xs font-bold text-[#4b4c4f] transition-colors hover:bg-[#dee3e9] hover:text-[#0a1317] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0a1317]'
                 }
               >
                 {LEGAL_LABELS[locale][legalSlug]}
@@ -118,7 +118,7 @@ export default async function LegalPage({
                         href={link.href}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="font-semibold underline underline-offset-4 hover:text-(--color-charcoal)"
+                        className="font-semibold underline underline-offset-4 hover:text-(--color-charcoal) focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0a1317]"
                       >
                         {link.label}
                       </a>

@@ -1,6 +1,5 @@
 import type { PublicLocale } from '@/lib/i18n/messages';
-
-export const EDITORIAL_STANDARDS_SECTION = 'editorial-standards';
+export { EDITORIAL_STANDARDS_SECTION } from './legal-pages';
 
 export interface EditorialProfile {
   reviewerName: string;
