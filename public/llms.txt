@@ -42,6 +42,10 @@ PickKR tracks weekly best-selling Korean beauty and skincare products across maj
 - [Best Korean Sunscreens to Buy in Korea](https://pickkr.vercel.app/en/guides/best-korean-sunscreens-to-buy-in-korea): MFDS chemical, mineral, and sun-stick SPF50+ PA++++ guide
 - [VT Reedle Shot Guide (DAISO vs. Olive Young)](https://pickkr.vercel.app/en/guides/vt-reedle-shot-daiso-vs-olive-young): Comparing 3,000 KRW DAISO 6-stick packs vs. 50ml bottles and 100/300/700 strengths
 
+## Interactive Tools
+
+- [Korea Tax Refund & Duty-Free Calculator (EN)](https://pickkr.vercel.app/en/tools/tax-refund-calculator): Real-time 15,000-999,999 KRW VAT refund bracket estimator and duty-free comparison ([JA](https://pickkr.vercel.app/ja/tools/tax-refund-calculator), [zh-CN](https://pickkr.vercel.app/zh-CN/tools/tax-refund-calculator), [zh-TW](https://pickkr.vercel.app/zh-TW/tools/tax-refund-calculator))
+
 ## Methodology, Sitemaps & Policies
 
 - [Ranking Sources & Methodology](https://pickkr.vercel.app/en/legal/about#ranking-sources): Editorial methodology and official ranking sources

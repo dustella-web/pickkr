@@ -38,6 +38,7 @@ describe('public/llms.txt', () => {
     for (const guide of GUIDE_ARTICLES) {
       expect(content).toContain(`https://pickkr.vercel.app/en/guides/${guide.slug}`);
     }
+    expect(content).toContain('https://pickkr.vercel.app/en/tools/tax-refund-calculator');
     expect(content).toContain('https://pickkr.vercel.app/en/legal/about#ranking-sources');
     expect(content).toContain('https://pickkr.vercel.app/sitemap.xml');
     expect(content).toContain('https://pickkr.vercel.app/robots.txt');

@@ -33,6 +33,7 @@ import { BrandLogo } from '@/components/brand-logo';
 import { ProductImage } from '@/components/product-image';
 import { PublicShell, RankingGrid } from '@/components/ranking-view';
 import { CrossChannelFinder } from '@/components/cross-channel-finder';
+import { TaxRefundCalculator } from '@/components/tax-refund-calculator';
 
 const CHANNELS: ChannelId[] = ['lottedfs', 'missha', 'daisomall'];
 
@@ -212,6 +213,8 @@ export default async function LocaleHomePage({
             </div>
           </div>
         </section>
+
+        <TaxRefundCalculator locale={locale} exchangeRates={exchangeRates} />
 
         <CrossChannelFinder
           pool={crossChannelPool}

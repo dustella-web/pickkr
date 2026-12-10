@@ -17,9 +17,10 @@ describe('sitemap XML safety', () => {
     );
   });
 
-  it('emits 124 sitemap entries with zero unescaped ampersands in image URLs', async () => {
+  it('emits 128 sitemap entries including tools/tax-refund-calculator with zero unescaped ampersands in image URLs', async () => {
     const entries = await sitemap();
-    expect(entries).toHaveLength(124);
+    expect(entries).toHaveLength(128);
+    expect(entries.some((e) => e.url.endsWith('/en/tools/tax-refund-calculator'))).toBe(true);
 
     const imageEntries = entries.flatMap((entry) => entry.images ?? []);
     expect(imageEntries.length).toBeGreaterThan(0);

@@ -39,6 +39,7 @@ export interface UiMessages {
   primaryNavLabel: string;
   legalNavLabel: string;
   selectLanguageLabel: string;
+  toolsNavLabel: string;
   channels: Record<ChannelId, string>;
 }
 
@@ -66,6 +67,7 @@ const MESSAGES: Record<Locale, UiMessages> = {
     primaryNavLabel: '주요 내비게이션',
     legalNavLabel: '정책 내비게이션',
     selectLanguageLabel: '언어 선택',
+    toolsNavLabel: '환급 계산기',
     channels: {
       lottedfs: '롯데면세점 뷰티',
       missha: '미샤 (MISSHA)',
@@ -95,6 +97,7 @@ const MESSAGES: Record<Locale, UiMessages> = {
     primaryNavLabel: 'Primary navigation',
     legalNavLabel: 'Legal navigation',
     selectLanguageLabel: 'Select language',
+    toolsNavLabel: 'Tax Calculator',
     channels: {
       lottedfs: 'Lotte Duty Free Beauty',
       missha: 'MISSHA',
@@ -124,6 +127,7 @@ const MESSAGES: Record<Locale, UiMessages> = {
     primaryNavLabel: 'メインナビゲーション',
     legalNavLabel: '法務・ポリシーナビゲーション',
     selectLanguageLabel: '言語を選択',
+    toolsNavLabel: '免税計算機',
     channels: {
       lottedfs: 'ロッテ免税店 ビューティー',
       missha: 'ミシャ (MISSHA)',
@@ -153,6 +157,7 @@ const MESSAGES: Record<Locale, UiMessages> = {
     primaryNavLabel: '主导航',
     legalNavLabel: '政策与条款导航',
     selectLanguageLabel: '选择语言',
+    toolsNavLabel: '退税计算器',
     channels: {
       lottedfs: '乐天免税店 美妆',
       missha: '谜尚 MISSHA',
@@ -182,6 +187,7 @@ const MESSAGES: Record<Locale, UiMessages> = {
     primaryNavLabel: '主導覽',
     legalNavLabel: '政策與條款導覽',
     selectLanguageLabel: '選擇語言',
+    toolsNavLabel: '退稅計算機',
     channels: {
       lottedfs: '樂天免稅店 美妝',
       missha: 'MISSHA 謎尚',

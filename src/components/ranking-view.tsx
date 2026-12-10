@@ -32,7 +32,7 @@ export function PublicShell({
 }: {
   locale: PublicLocale;
   activeChannel?: ChannelId;
-  activeSection?: 'guides' | 'legal';
+  activeSection?: 'guides' | 'legal' | 'tools';
   subPath?: string;
   children: React.ReactNode;
 }) {
@@ -102,6 +102,16 @@ export function PublicShell({
               >
                 {t.guidesTitle}
               </Link>
+              <Link
+                href={`/${locale}/tools/tax-refund-calculator`}
+                className={`shrink-0 rounded-full border px-4 py-2 text-sm font-bold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0a1317] ${
+                  activeSection === 'tools'
+                    ? 'border-[#0a1317] bg-[#0a1317] text-white'
+                    : 'border-[#ced0d4] bg-white text-[#1c1e21] hover:border-[#0a1317] hover:bg-[#f1f4f7]'
+                }`}
+              >
+                {t.toolsNavLabel}
+              </Link>
             </nav>
             <div
               aria-hidden="true"
@@ -151,6 +161,14 @@ export function PublicShell({
                     className="transition hover:text-[#0a1317] hover:underline"
                   >
                     {t.guidesTitle}
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href={`/${locale}/tools/tax-refund-calculator`}
+                    className="transition hover:text-[#0a1317] hover:underline"
+                  >
+                    {t.toolsNavLabel}
                   </Link>
                 </li>
               </ul>

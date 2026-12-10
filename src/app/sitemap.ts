@@ -72,6 +72,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     }
 
     entries.push(buildSitemapEntry(locale, '/guides', latestGuideDate, 'weekly', 0.8));
+    entries.push(
+      buildSitemapEntry(locale, '/tools/tax-refund-calculator', latestHomeDate, 'monthly', 0.85)
+    );
 
     for (const guide of GUIDE_ARTICLES) {
       entries.push(
