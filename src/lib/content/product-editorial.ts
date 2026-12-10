@@ -446,6 +446,11 @@ export function getProductEditorialNote(
   locale: PublicLocale,
   variant: 'full' | 'compact' = 'full'
 ): string {
+  const custom = item.editorial_summary?.[locale]?.trim();
+  if (custom) {
+    return custom;
+  }
+
   const kind = detectProductKind(item);
   const ingredient = detectIngredientFocus(item);
   const sizeBadge = formatSizeBadge(extractSizeToken(item), locale);
@@ -453,11 +458,6 @@ export function getProductEditorialNote(
   if (variant === 'compact') {
     const note = ingredient ? INGREDIENT_NOTES[ingredient][locale] : COMPACT_KIND_NOTES[kind][locale];
     return `${formatCompactLead(item, locale)}${sizeBadge} ${note}`;
-  }
-
-  const custom = item.editorial_summary?.[locale]?.trim();
-  if (custom) {
-    return custom;
   }
 
   const { cue, discountPct } = detectChannelCue(item);

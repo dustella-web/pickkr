@@ -59,6 +59,9 @@ describe('product editorial notes', () => {
       expect(getProductEditorialNote(itemWithCustom, locale)).toBe(
         itemWithCustom.editorial_summary[locale]
       );
+      expect(getProductEditorialNote(itemWithCustom, locale, 'compact')).toBe(
+        itemWithCustom.editorial_summary[locale]
+      );
     }
   });
 
@@ -325,5 +328,29 @@ describe('product editorial notes', () => {
       },
     };
     expect(extractMultiBuyBadge(leadingPromoItem, 'en')).toBe('2+ Multi-buy');
+  });
+
+  it('requires unique non-empty 4-locale custom editorial_summary on all 60 published items', () => {
+    for (const channel of ['lottedfs', 'missha', 'daisomall'] as const) {
+      const snapshotPath = path.join(process.cwd(), 'data', 'published', `${channel}.json`);
+      const snapshot = JSON.parse(fs.readFileSync(snapshotPath, 'utf8')) as ChannelSnapshot;
+      expect(snapshot.items.length).toBeGreaterThanOrEqual(20);
+
+      for (const locale of PUBLIC_LOCALES) {
+        const seen = new Set<string>();
+        for (const item of snapshot.items.slice(0, 20)) {
+          const text = item.editorial_summary?.[locale]?.trim() ?? '';
+          const minLen = locale === 'en' ? 35 : 18;
+          expect(text.length, `${channel} rank ${item.rank} (${locale})`).toBeGreaterThanOrEqual(
+            minLen
+          );
+          if (locale === 'zh-CN') {
+            expect(text).not.toContain('貨');
+          }
+          expect(seen.has(text), `Duplicate ${channel} ${locale} summary: ${text}`).toBe(false);
+          seen.add(text);
+        }
+      }
+    }
   });
 });
