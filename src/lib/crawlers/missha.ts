@@ -1,6 +1,6 @@
 import type { LocalizedText, RankingItem } from '@/types/ranking';
-import { cleanDisplayProductName } from '@/lib/content/product-editorial';
-import { sanitizeExternalUrl } from '@/lib/seo/metadata';
+import { cleanDisplayProductName } from '../content/product-editorial.ts';
+import { sanitizeExternalUrl } from '../seo/metadata.ts';
 
 export interface MisshaRawProduct {
   prdmCd?: string;

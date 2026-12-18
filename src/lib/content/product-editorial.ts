@@ -1,5 +1,5 @@
 import type { PublicLocale } from '@/lib/i18n/messages';
-import { calculateDiscountPct } from '@/lib/i18n/format-price';
+import { calculateDiscountPct } from '../i18n/format-price.ts';
 import type { RankingItem } from '@/types/ranking';
 
 type ProductKind =

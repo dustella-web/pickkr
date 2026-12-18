@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
-import { PUBLIC_LOCALES, type PublicLocale } from '@/lib/i18n/messages';
-import { cleanDisplayProductName } from '@/lib/content/product-editorial';
-import { EDITORIAL_STANDARDS_SECTION } from '@/lib/content/legal-pages';
+import { PUBLIC_LOCALES, type PublicLocale } from '../i18n/messages.ts';
+import { cleanDisplayProductName } from '../content/product-editorial.ts';
+import { EDITORIAL_STANDARDS_SECTION } from '../content/legal-pages.ts';
 
 const DEFAULT_BASE_URL = 'https://pickkr.vercel.app';
 

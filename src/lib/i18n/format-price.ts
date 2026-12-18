@@ -3,7 +3,7 @@ import {
   LOCALE_CURRENCY,
   type ExchangeRateMap,
   type SupportedCurrency,
-} from './currency';
+} from './currency.ts';
 
 const CHECK_PRICE_LABELS: Record<Locale, string> = {
   ko: '가격 확인',
