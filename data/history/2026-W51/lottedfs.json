@@ -1,0 +1,649 @@
+{
+  "snapshot_id": "2026-W51",
+  "channel": "lottedfs",
+  "status": "PUBLISHED",
+  "collected_at": "2026-12-18T22:58:08.297Z",
+  "published_at": "2026-12-18T23:00:45.474Z",
+  "items": [
+    {
+      "rank": 1,
+      "rank_delta": 0,
+      "source_product_id": "20000959645",
+      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000959645&prdOptNo=20001278569",
+      "image_url": "https://static.lottedfs.com/prod/prd-img/69/85/27/01/00/02/20001278569_2.jpg/dims/resize/400x400",
+      "currency": "USD",
+      "price": 2,
+      "sale_price": 1.11,
+      "brand": {
+        "ko": "프레티",
+        "en": "PRRETI",
+        "ja": "プレティ",
+        "zh-CN": "PRRETI 普莱蒂",
+        "zh-TW": "PRRETI 普萊蒂"
+      },
+      "name": {
+        "ko": "[2개 이상 47%] 프레티 입술 허니앤베리 립 슬리핑 마스크 15g",
+        "en": "[47% Off 2+] PRRETI Honey & Berry Lip Sleeping Mask 15g",
+        "ja": "[2点以上47%OFF] プレティ ハニー＆ベリー リップスリーピングマスク 15g",
+        "zh-CN": "[2件以上47折] PRRETI 蜂蜜浆果睡眠唇膜 15g",
+        "zh-TW": "[2件以上47折] PRRETI 蜂蜜莓果晚安唇膜 15g"
+      },
+      "category": "beauty",
+      "editorial_summary": {
+        "ko": "꿀·베리 보습막이 밤사이 입술 각질을 잠재우는 15g 립 슬리핑 마스크로, 2개 이상 구매 시 면세 특가 가성비가 뛰어납니다.",
+        "en": "Honey and berry overnight lip mask (15g) that softens dry lips while offering standout duty-free multi-buy value.",
+        "ja": "ハチミツとベリーの保湿膜で寝ている間に唇をケアする15gリップマスク。複数買いの免税特価が魅力です。",
+        "zh-CN": "蜂蜜浆果夜间修护唇膜（15g），睡前厚敷即可软化唇部角质，2件以上免税折扣性价比极高。",
+        "zh-TW": "蜂蜜莓果晚安修護唇膜（15g），睡前厚敷能溫和柔嫩雙唇，兩件以上免稅特惠CP值極高。"
+      }
+    },
+    {
+      "rank": 2,
+      "rank_delta": 0,
+      "source_product_id": "20000946008",
+      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000946008&prdOptNo=20001256135",
+      "image_url": "https://static.lottedfs.com/prod/prd-img/35/61/25/01/00/02/20001256135_3.jpg/dims/resize/400x400",
+      "currency": "USD",
+      "price": 37,
+      "sale_price": 29.6,
+      "brand": {
+        "ko": "에스트라",
+        "en": "AESTURA",
+        "ja": "エストラ",
+        "zh-CN": "AESTURA 瑷丝特兰",
+        "zh-TW": "AESTURA 靄絲特蘭"
+      },
+      "name": {
+        "ko": "아토베리어365 크림 듀오 기획세트",
+        "en": "AESTURA Atobarrier365 Cream Duo Set",
+        "ja": "エストラ アトバリア365 クリーム デュオ企画セット",
+        "zh-CN": "AESTURA 每日保湿修护霜双支装礼盒",
+        "zh-TW": "AESTURA 每日保濕修護霜雙入組"
+      },
+      "category": "beauty",
+      "editorial_summary": {
+        "ko": "세라마이드 캡슐이 피부 장벽을 채워주는 에스트라 대표 보습 크림 듀오 세트로, 건조한 기내와 환절기 선물용으로 인기가 높습니다.",
+        "en": "AESTURA signature ceramide-capsule barrier cream in a travel-friendly duo set, ideal for dry flights and winter care.",
+        "ja": "セラミドカプセルが肌のバリアを守るAESTURA定番保湿クリームのデュオセット。乾燥対策のお土産に最適です。",
+        "zh-CN": "AESTURA 招牌神经酰胺胶囊修护霜双支装，专为干燥机舱与换季屏障受损肌打造，送礼囤货首选。",
+        "zh-TW": "AESTURA 經典神經醯胺膠囊修護霜雙入組，乾燥機艙與換季敏弱肌必備，送禮自用兩相宜。"
+      }
+    },
+    {
+      "rank": 3,
+      "rank_delta": 0,
+      "source_product_id": "20000959649",
+      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000959649&prdOptNo=20001278573",
+      "image_url": "https://static.lottedfs.com/prod/prd-img/73/85/27/01/00/02/20001278573_2.jpg/dims/resize/400x400",
+      "currency": "USD",
+      "price": 2,
+      "sale_price": 1.11,
+      "brand": {
+        "ko": "프레티",
+        "en": "PRRETI",
+        "ja": "プレティ",
+        "zh-CN": "PRRETI 普莱蒂",
+        "zh-TW": "PRRETI 普萊蒂"
+      },
+      "name": {
+        "ko": "[2개 이상 47%] 프레티 바이옴 콜라겐 아이크림 30ml",
+        "en": "[47% Off 2+] PRRETI Biome Collagen Eye Cream 30ml",
+        "ja": "[2点以上47%OFF] プレティ バイオーム コラーゲン アイクリーム 30ml",
+        "zh-CN": "[2件以上47折] PRRETI 益生菌胶原蛋白眼霜 30ml",
+        "zh-TW": "[2件以上47折] PRRETI 益生菌膠原蛋白眼霜 30ml"
+      },
+      "category": "beauty",
+      "editorial_summary": {
+        "ko": "바이옴과 콜라겐을 결합해 눈가 탄력을 케어하는 30ml 가성비 아이크림으로, 가벼운 발림성 덕분에 데일리 사용에 적합합니다.",
+        "en": "Lightweight 30ml biome-collagen eye cream delivering daily elasticity care at an accessible duty-free bundle price.",
+        "ja": "バイオームとコラーゲン配合で目元のハリをケアする30mlアイクリーム。軽い使用感で毎日のケアに人気です。",
+        "zh-CN": "融合益生菌与胶原蛋白的 30ml 轻盈眼霜，主打日常淡纹紧致，免税多件组合入手非常划算。",
+        "zh-TW": "結合益生菌與膠原蛋白的 30ml 輕盈眼霜，適合日常眼周彈力保養，免稅組合價相當划算。"
+      }
+    },
+    {
+      "rank": 4,
+      "rank_delta": 5,
+      "source_product_id": "20000938136",
+      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000938136&prdOptNo=20001241717",
+      "image_url": "https://static.lottedfs.com/prod/prd-img/17/17/24/01/00/02/20001241717_2.jpg/dims/resize/400x400",
+      "currency": "USD",
+      "price": 1,
+      "sale_price": 0.56,
+      "brand": {
+        "ko": "프레티",
+        "en": "PRRETI",
+        "ja": "プレティ",
+        "zh-CN": "PRRETI 普莱蒂",
+        "zh-TW": "PRRETI 普萊蒂"
+      },
+      "name": {
+        "ko": "프레티 퍼펙트 클린 데일리 클렌징 티슈(30매)",
+        "en": "PRRETI Perfect Clean Daily Cleansing Tissue (30 Sheets)",
+        "ja": "プレティ パーフェクトクリーン デイリー クレンジングティッシュ（30枚）",
+        "zh-CN": "PRRETI 净澈每日卸妆湿巾 (30片)",
+        "zh-TW": "PRRETI 淨澈每日卸妝濕巾 (30片)"
+      },
+      "category": "beauty",
+      "editorial_summary": {
+        "ko": "1달러 미만($0.56)에 30매입 클렌징 티슈를 챙길 수 있는 초저가 면세 어메니티로, 장바구니 금액 맞춤이나 여행 중 메이크업 수정에 좋습니다.",
+        "en": "Pocket-friendly 30-sheet daily cleansing wipe pouch ($0.56 USD), handy for quick cabin touch-ups or topping up duty-free cart tiers.",
+        "ja": "1ドル未満（$0.56）で買える30枚入りクレンジングシート。フライト前後のメイク落としや免税カートの金額調整に便利な実用品です。",
+        "zh-CN": "不到 1 美元（0.56 美元）的 30 片便携洁面湿巾，轻松清除彩妆与灰尘，适合机舱清洁或作为免税凑单小物。",
+        "zh-TW": "不到 1 美元（0.56 美元）的 30 抽清爽卸妝濕巾，適合機上快速潔面補妝，也是免稅訂單湊額度的小巧首選。"
+      }
+    },
+    {
+      "rank": 5,
+      "rank_delta": -1,
+      "source_product_id": "20000394541",
+      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000394541&prdOptNo=20000409926",
+      "image_url": "https://static.lottedfs.com/prod/prd-img/26/99/40/00/00/02/20000409926_5.jpg/dims/resize/400x400",
+      "currency": "USD",
+      "price": 26,
+      "sale_price": 13.26,
+      "brand": {
+        "ko": "듀이셀",
+        "en": "DEWYCEL",
+        "ja": "デュイセル",
+        "zh-CN": "DEWYCEL 蒂唯希",
+        "zh-TW": "DEWYCEL 蒂唯希"
+      },
+      "name": {
+        "ko": "[2개 이상 51%]듀이셀 프라이빗케어 마스크팩 1+1",
+        "en": "[51% Off 2+] DEWYCEL Private Care Mask Pack 1+1",
+        "ja": "[2点以上51%OFF] デュイセル プライベートケア マスクパック 1+1",
+        "zh-CN": "[2件以上51折] DEWYCEL 奢华修护面膜 1+1",
+        "zh-TW": "[2件以上51折] DEWYCEL 奢華修護面膜 1+1"
+      },
+      "category": "beauty",
+      "editorial_summary": {
+        "ko": "상·하단 분리형 시트로 밀착력을 높인 듀이셀 1+1 프리미엄 팩으로, 여행 후 집중 탄력·진정 케어에 자주 선택됩니다.",
+        "en": "Dual-zone sheet mask 1+1 set designed for snug facial fit and intensive post-travel firming and recovery.",
+        "ja": "上下セパレート型の高密着シートで集中ケアできるDEWYCEL 1+1マスク。旅後のスペシャルケアに定番です。",
+        "zh-CN": "上下分区高服帖膜布设计的 DEWYCEL 1+1 精华面膜，适合旅途疲惫后的密集紧致与修护。",
+        "zh-TW": "上下分區高服貼膜布設計的 DEWYCEL 1+1 修護面膜，適合旅途疲憊後的密集緊緻保養。"
+      }
+    },
+    {
+      "rank": 6,
+      "rank_delta": -1,
+      "source_product_id": "20000795441",
+      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000795441&prdOptNo=20001445044",
+      "image_url": "https://static.lottedfs.com/prod/prd-img/44/50/44/01/00/02/20001445044_1.webp/dims/resize/400x400",
+      "currency": "USD",
+      "price": 13,
+      "sale_price": 6.57,
+      "brand": {
+        "ko": "김정문알로에",
+        "en": "KJM Aloe",
+        "ja": "キム・ジョンムン・アロエ",
+        "zh-CN": "金正门芦荟",
+        "zh-TW": "金正門蘆薈"
+      },
+      "name": {
+        "ko": "[3개 51% 할인] 피토 그린 세럼 마스크 10매",
+        "en": "[51% Off 3] KJM Aloe Phyto Green Serum Mask (10 Sheets)",
+        "ja": "[3点51%OFF] キム・ジョンムン・アロエ フィトグリーン セラムマスク 10枚入",
+        "zh-CN": "[3件51折] 金正门芦荟植萃精华面膜 10片装",
+        "zh-TW": "[3件51折] 金正門蘆薈植萃精華面膜 10片裝"
+      },
+      "category": "beauty",
+      "editorial_summary": {
+        "ko": "제주 알로에 에센스를 담은 10매입 진정 마스크로, 3세트 묶음 할인 폭이 커서 가족·지인 선물용으로 수요가 꾸준합니다.",
+        "en": "Jeju aloe-infused soothing serum mask (10 sheets) with deep 3-pack duty-free savings for group gifting.",
+        "ja": "済州アロエエッセンス配合の10枚入り鎮静マスク。3セットまとめ買いの割引率が高くお土産に好評です。",
+        "zh-CN": "蕴含济州芦荟舒缓精华的 10 片装面膜，3 组囤货享半价以上免税折扣，非常适合伴手礼。",
+        "zh-TW": "蘊含濟州蘆薈舒緩精華的 10 片裝面膜，3 組入手享大幅免稅折扣，相當適合當作伴手禮。"
+      }
+    },
+    {
+      "rank": 7,
+      "rank_delta": 5,
+      "source_product_id": "20000993542",
+      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000993542&prdOptNo=20001342085",
+      "image_url": "https://static.lottedfs.com/prod/prd-img/85/20/34/01/00/02/20001342085_5.jpg/dims/resize/400x400",
+      "currency": "USD",
+      "price": 11,
+      "sale_price": 5.39,
+      "brand": {
+        "ko": "아리얼",
+        "en": "Ariul",
+        "ja": "アリウル",
+        "zh-CN": "Ariul 艾丽尔",
+        "zh-TW": "Ariul 艾麗爾"
+      },
+      "name": {
+        "ko": "아리얼 엑스퍼트 펩타이드 콜라겐 겔 마스크 4매입",
+        "en": "Ariul Expert Peptide Collagen Gel Mask (4 Sheets)",
+        "ja": "アリウル エキスパート ペプチド コラーゲン ゲルマスク 4枚入",
+        "zh-CN": "Ariul 胜肽胶原蛋白凝胶面膜 4片装",
+        "zh-TW": "Ariul 胜肽膠原蛋白水凝膠面膜 4片裝"
+      },
+      "category": "beauty",
+      "editorial_summary": {
+        "ko": "펩타이드·콜라겐 겔 마스크 4매입($5.39, 51% 할인)으로, 기존 부직포 시트 대비 밀착력이 높아 기내 후 탄력 관리에 적합합니다.",
+        "en": "Four-sheet Ariul peptide-collagen hydrogel pack at 51% off ($5.39 USD), hugging facial contours cleanly without dripping essence.",
+        "ja": "アリウルのペプチド＆コラーゲン配合ゲルマスク4枚組が半額以下の$5.39。液だれしにくく肌に吸い付くような密着感が特長です。",
+        "zh-CN": "Ariul 艾丽儿胜肽胶原凝胶面膜 4 片装，半价 51% OFF 仅 5.39 美元，精华贴合不滴漏，适合长途航行后急救护肤。",
+        "zh-TW": "Ariul 專業胜肽膠原水凝膠面膜 4 片盒裝（對折特價 5.39 美元），果凍質地緊密貼合不滴液，搭機後急救彈潤很有感。"
+      }
+    },
+    {
+      "rank": 8,
+      "rank_delta": -2,
+      "source_product_id": "20000503177",
+      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000503177&prdOptNo=20000569889",
+      "image_url": "https://static.lottedfs.com/prod/prd-img/89/98/56/00/00/02/20000569889_6.jpg/dims/resize/400x400",
+      "currency": "USD",
+      "price": 50,
+      "sale_price": null,
+      "brand": {
+        "ko": "라로슈포제",
+        "en": "La Roche-Posay",
+        "ja": "ラ ロッシュ ポゼ",
+        "zh-CN": "理肤泉",
+        "zh-TW": "理膚寶水"
+      },
+      "name": {
+        "ko": "시카플라스트 밤 B5 100ml 듀오",
+        "en": "La Roche-Posay Cicaplast Baume B5 100ml Duo",
+        "ja": "ラ ロッシュ ポゼ シカプラスト バーム B5 100ml デュオ",
+        "zh-CN": "理肤泉 B5 多效修复霜 100ml 双支装",
+        "zh-TW": "理膚寶水 B5+ 全面修復霜 100ml 雙入組"
+      },
+      "category": "beauty",
+      "editorial_summary": {
+        "ko": "판테놀 B5·마데카소사이드 고보습 시카플라스트 밤 100ml 2개입 듀오($50)로, 민감 피부 진정과 겨울 장벽 회복용 대용량 인기템입니다.",
+        "en": "Twin 100ml La Roche-Posay Cicaplast Baume B5 set ($50 USD) loaded with panthenol and madecassoside for windburned or post-flight skin.",
+        "ja": "パンテノールB5とマデカッソシド配合のシカリペアクリーム100ml×2本組（$50）。敏感肌や乾燥した冬のレスキュー保湿に選ばれる定番です。",
+        "zh-CN": "理肤泉 B5 修复霜 100ml 双支装免税套组（50 美元），富含泛醇 B5 与积雪草苷，是换季敏感及秋冬修护必备大容量。",
+        "zh-TW": "理膚泉 B5 全面修復霜 100ml 雙入組（50 美元），高濃度泛醇與積雪草苷能穩定泛紅乾癢，長途飛行與寒冬必備。"
+      }
+    },
+    {
+      "rank": 9,
+      "rank_delta": -1,
+      "source_product_id": "20001057697",
+      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20001057697&prdOptNo=20001462767",
+      "image_url": "https://static.lottedfs.com/prod/prd-img/67/27/46/01/00/02/20001462767_1.webp/dims/resize/400x400",
+      "currency": "USD",
+      "price": 33,
+      "sale_price": 19.68,
+      "brand": {
+        "ko": "아로셀",
+        "en": "AROCELL",
+        "ja": "アロセル",
+        "zh-CN": "AROCELL",
+        "zh-TW": "AROCELL"
+      },
+      "name": {
+        "ko": "[2개 이상 45%]슈퍼 콜라겐 마스크 2.0 ECM ACTIVE 8매입",
+        "en": "[45% Off 2+] AROCELL Super Collagen Mask 2.0 ECM Active (8 Sheets)",
+        "ja": "[2点以上45%OFF] アロセル スーパーコラーゲンマスク 2.0 ECM ACTIVE 8枚入",
+        "zh-CN": "[2件以上45折] AROCELL 超级胶原蛋白面膜 2.0 ECM 8片装",
+        "zh-TW": "[2件以上45折] AROCELL 超級膠原蛋白面膜 2.0 ECM 8片裝"
+      },
+      "category": "beauty",
+      "editorial_summary": {
+        "ko": "ECM 콜라겐을 머금은 8매입 하이드로겔 마스크가 2개 이상 구매 시 45% 할인가($19.79)로 제공되어 2026 슬리핑 팩 트렌드 핵심입니다.",
+        "en": "8-sheet ECM collagen hydrogel box dropping 45% to $19.79 USD with 2+ multi-buy duty-free savings—a flagship overnight glow mask pick.",
+        "ja": "ECMコラーゲン配合8枚入りハイドロゲルマスクが2点以上購入で45%オフ（$19.79）。寝ている間に密着ケアできる最新トレンド品です。",
+        "zh-CN": "AROCELL 超级胶原蛋白 2.0 凝胶面膜（8 片），2 件起享 55 折仅 19.79 美元，夜间敷贴至透明质感深受免税买家青睐。",
+        "zh-TW": "AROCELL 超級膠原蛋白 2.0 凍膠面膜（8 片），2 件以上免稅特價 19.79 美元（約 45% OFF），主打高貼合過夜保養。"
+      }
+    },
+    {
+      "rank": 10,
+      "rank_delta": 0,
+      "source_product_id": "20001007172",
+      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20001007172&prdOptNo=20001367893",
+      "image_url": "https://static.lottedfs.com/prod/prd-img/93/78/36/01/00/02/20001367893_5.jpg/dims/resize/400x400",
+      "currency": "USD",
+      "price": 4,
+      "sale_price": 2.23,
+      "brand": {
+        "ko": "프레티",
+        "en": "PRRETI",
+        "ja": "プレティ",
+        "zh-CN": "PRRETI 普莱蒂",
+        "zh-TW": "PRRETI 普萊蒂"
+      },
+      "name": {
+        "ko": "[2개 이상 47%] 프레티 EGF+ 리페어 인텐시브 아이크림 20ml",
+        "en": "[47% Off 2+] PRRETI EGF+ Repair Intensive Eye Cream 20ml",
+        "ja": "[2点以上47%OFF] プレティ EGF+ リペア インテンシブ アイクリーム 20ml",
+        "zh-CN": "[2件以上47折] PRRETI EGF+ 密集修护眼霜 20ml",
+        "zh-TW": "[2件以上47折] PRRETI EGF+ 密集修護眼霜 20ml"
+      },
+      "category": "beauty",
+      "editorial_summary": {
+        "ko": "EGF 복합 펩타이드가 함유된 20ml 아이크림이 2개 이상 47% 특가($2.23)로 책정되어 지인 선물용 소액 면세템 1순위입니다.",
+        "en": "Targeted 20ml EGF+ peptide eye cream plunging 47% to $2.23 USD on 2+ orders—an effortless multi-gift duty-free bargain.",
+        "ja": "EGF・ペプチド配合の20mlアイクリームが2点以上で47%オフ（$2.23）。バラマキ用の高見えプチギフトとして非常にコスパが高い逸品です。",
+        "zh-CN": "含 EGF 胜肽修护成分的 20ml 集中眼霜，多件直降 47% 后仅 2.23 美元，体积小巧堪称低预算免税伴手礼王牌。",
+        "zh-TW": "含 EGF 胜肽撫紋成分的 20ml 集中眼霜，2 件以上現折 47% 僅 2.23 美元，平價體面最適合免稅店多入打包送禮。"
+      }
+    },
+    {
+      "rank": 11,
+      "rank_delta": -4,
+      "source_product_id": "20000729163",
+      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000729163&prdOptNo=20000903400",
+      "image_url": "https://static.lottedfs.com/prod/prd-img/00/34/90/00/00/02/20000903400_2.jpg/dims/resize/400x400",
+      "currency": "USD",
+      "price": 376,
+      "sale_price": null,
+      "brand": {
+        "ko": "에스티로더",
+        "en": "Estée Lauder",
+        "ja": "エスティ ローダー",
+        "zh-CN": "雅诗兰黛",
+        "zh-TW": "雅詩蘭黛"
+      },
+      "name": {
+        "ko": "Advanced Night Repair 어드밴스드 나이트 리페어 싱크로나이즈드 멀티-리커버리 콤플렉스 듀오 100ml x 2",
+        "en": "Estée Lauder Advanced Night Repair Synchronized Multi-Recovery Complex Duo 100ml x 2",
+        "ja": "エスティ ローダー アドバンス ナイト リペア SMR コンプレックス デュオ 100ml×2",
+        "zh-CN": "雅诗兰黛 第七代小棕瓶特润修护肌透精华露双瓶装 100ml x 2",
+        "zh-TW": "雅詩蘭黛 特潤超導全方位修護露雙入組 100ml x 2"
+      },
+      "category": "beauty",
+      "editorial_summary": {
+        "ko": "에스티 로더 갈색병 세럼 100ml 대용량 2병 구성($376)으로, 100ml 용량이라 공항 STEB 수령 시 장거리 노선 액체 기준도 유리합니다.",
+        "en": "Jumbo 100ml x 2 Estée Lauder Advanced Night Repair duo ($376 USD) designed for serious luxury skincare gifting and airside pickup.",
+        "ja": "エスティ ローダーの定番「ナイトリペア」100ml×2本免税デュオ（$376）。大容量ギフトや免税ならではのまとめ買い定番として不動の人気です。",
+        "zh-CN": "雅诗兰黛第七代小棕瓶 100ml 两瓶装免税巨无霸组（376 美元），单瓶刚好 100ml 规格兼具高端送礼排面与超值毫升单价。",
+        "zh-TW": "雅詩蘭黛小棕瓶 100ml 雙瓶免稅大容量套組（376 美元），機場隔離區取貨免扛重，自用或高規格送禮皆宜。"
+      }
+    },
+    {
+      "rank": 12,
+      "rank_delta": 1,
+      "source_product_id": "20001028218",
+      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20001028218&prdOptNo=20001404966",
+      "image_url": "https://static.lottedfs.com/prod/prd-img/66/49/40/01/00/02/20001404966_3.webp/dims/resize/400x400",
+      "currency": "USD",
+      "price": 94,
+      "sale_price": 58.8,
+      "brand": {
+        "ko": "설화수",
+        "en": "Sulwhasoo",
+        "ja": "ソルファス",
+        "zh-CN": "雪花秀",
+        "zh-TW": "雪花秀"
+      },
+      "name": {
+        "ko": "에센셜 데일리 세트 (2종)",
+        "en": "Sulwhasoo Essential Daily Set (2 Items)",
+        "ja": "ソルファス エッセンシャル デイリーセット（2種）",
+        "zh-CN": "雪花秀 滋盈肌本水乳两件套",
+        "zh-TW": "雪花秀 滋陰光萃水乳組（2件）"
+      },
+      "category": "beauty",
+      "editorial_summary": {
+        "ko": "설화수 자음수·자음유액 2종 데일리 세트를 정가 $94 대비 39% 할인된 $56.93에 만날 수 있는 부모님 효도 선물 베스트입니다.",
+        "en": "Sulwhasoo 2-piece Essential Balancing Water & Emulsion gift set cut 39% to $56.93 USD—Korea's gold-standard classic present.",
+        "ja": "雪花秀の潤い化粧水・乳液2種ギフトセットが39%オフの$56.93。両親や目上の方への韓国伝統ブランド土産として定番の安心感があります。",
+        "zh-CN": "雪花秀滋盈经典水乳两件礼盒从 94 美元直降 39% 至 56.93 美元，蕴含韩方草本滋养成分，长辈赠礼首选。",
+        "zh-TW": "雪花秀滋陰水乳 2 件經典保養禮盒從 94 美元下殺 39% 至 56.93 美元，草本溫潤調理氣色，孝親送禮人氣不敗。"
+      }
+    },
+    {
+      "rank": 13,
+      "rank_delta": -2,
+      "source_product_id": "20000917094",
+      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000917094&prdOptNo=20001209208",
+      "image_url": "https://static.lottedfs.com/prod/prd-img/08/92/20/01/00/02/20001209208_2.jpg/dims/resize/400x400",
+      "currency": "USD",
+      "price": 23,
+      "sale_price": 14.9,
+      "brand": {
+        "ko": "웰라쥬",
+        "en": "WELLAGE",
+        "ja": "ウェラージュ",
+        "zh-CN": "WELLAGE 唯拉珠",
+        "zh-TW": "WELLAGE 唯拉珠"
+      },
+      "name": {
+        "ko": "웰라쥬 리얼 히알루로닉 블루 앰플리필 기획 세트",
+        "en": "WELLAGE Real Hyaluronic Blue Ampoule Refill Special Set",
+        "ja": "ウェラージュ リアルヒアルロニック ブルーアンプル リフィル企画セット",
+        "zh-CN": "WELLAGE 唯拉珠玻尿酸蓝色安瓶替换装礼盒",
+        "zh-TW": "WELLAGE 唯拉珠玻尿酸藍色安瓶補充組"
+      },
+      "category": "beauty",
+      "editorial_summary": {
+        "ko": "웰라쥬 100% 고순도 저분자 히알루론산 리필 기획 세트($11.96, 48% 할인)로, 속건조가 심한 여행자의 수분 앰플 정착템입니다.",
+        "en": "WELLAGE Real Hyaluronic Blue Ampoule Refill Kit discounted 48% to $11.96 USD—packed with pure multi-weight HA for instant plumping.",
+        "ja": "ウェラージュの高純度リアルヒアルロン酸アンプル＋リフィル特別セットが48%オフの$11.96。インナードライ肌向けの人気保湿美容液です。",
+        "zh-CN": "唯拉珠（WELLAGE）玻尿酸蓝色补水安瓶替换芯限定组，免税直降 48% 至 11.96 美元，深层补充微分子玻尿酸水分。",
+        "zh-TW": "WELLAGE 唯拉珠 100% 玻尿酸藍色安瓶補充超值組（48% OFF 僅 11.96 美元），快速替缺水乾燥肌注入飽滿光澤。"
+      }
+    },
+    {
+      "rank": 14,
+      "rank_delta": null,
+      "source_product_id": "20000969569",
+      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000969569&prdOptNo=20001297585",
+      "image_url": "https://static.lottedfs.com/prod/prd-img/85/75/29/01/00/02/20001297585_2.jpg/dims/resize/400x400",
+      "currency": "USD",
+      "price": 24,
+      "sale_price": null,
+      "brand": {
+        "ko": "라로슈포제",
+        "en": "La Roche-Posay",
+        "ja": "ラ ロッシュ ポゼ",
+        "zh-CN": "理肤泉",
+        "zh-TW": "理膚寶水"
+      },
+      "name": {
+        "ko": "유비데아 톤업 로지+ 50+ 30ml",
+        "en": "La Roche-Posay UVIDEA XL Tone-Up Rosy+ SPF50+ 30ml",
+        "ja": "ラ ロッシュ ポゼ UVイデア XL トーンアップ ローズ+ SPF50+ 30ml",
+        "zh-CN": "理肤泉 每日隔离清透防晒玫瑰提亮乳 SPF50+ 30ml",
+        "zh-TW": "理膚寶水 全護清透亮顏防曬隔離乳 瑰蜜霜 SPF50+ 30ml"
+      },
+      "category": "beauty",
+      "editorial_summary": {
+        "ko": "SPF50+ PA++++ 자외선 차단과 자연스러운 로지 톤업을 동시에 잡는 30ml 기내 반입 가능 데일리 선베이스.",
+        "en": "Cabin-friendly 30ml rosy tone-up SPF50+ sunscreen base that brightens dull travel skin without heavy foundation.",
+        "ja": "機内持ち込みOKな30mlサイズ。SPF50+のUVカットと自然な血色トーンアップを同時に叶える化粧下地です。",
+        "zh-CN": "30ml 随身登机容量，兼具 SPF50+ 防晒与自然玫瑰提亮效果，适合旅途快速打造清透伪素颜底妆。",
+        "zh-TW": "30ml 隨身登機規格，結合 SPF50+ 高係數防曬與自然玫瑰潤色效果，旅途中免粉底也能快速提亮氣色。"
+      }
+    },
+    {
+      "rank": 15,
+      "rank_delta": 2,
+      "source_product_id": "20000938137",
+      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000938137&prdOptNo=20001241718",
+      "image_url": "https://static.lottedfs.com/prod/prd-img/18/17/24/01/00/02/20001241718_2.jpg/dims/resize/400x400",
+      "currency": "USD",
+      "price": 2,
+      "sale_price": 1.11,
+      "brand": {
+        "ko": "프레티",
+        "en": "PRRETI",
+        "ja": "プレティ",
+        "zh-CN": "PRRETI 普莱蒂",
+        "zh-TW": "PRRETI 普萊蒂"
+      },
+      "name": {
+        "ko": "[2개 이상 47%] 프레티 V라인 솔루션 패치 1매입",
+        "en": "[47% Off 2+] PRRETI V-Line Solution Patch (1 Sheet)",
+        "ja": "[2点以上47%OFF] プレティ Vライン ソリューション パッチ 1枚入",
+        "zh-CN": "[2件以上47折] PRRETI V脸提拉紧致贴 1片装",
+        "zh-TW": "[2件以上47折] PRRETI V臉緊緻拉提貼 1片裝"
+      },
+      "category": "beauty",
+      "editorial_summary": {
+        "ko": "턱선 리프팅용 V라인 솔루션 패치 1매가 2개 이상 구매 시 45% 할인된 $1.11에 제공되어 소액 사은·단체 선물 채우기에 좋습니다.",
+        "en": "Contouring V-line hydrogel chin patch discounted 45% to $1.11 USD with 2+ multi-buy, ideal for lightweight bridesmaid or group gifts.",
+        "ja": "フェイスラインを引き締めるVライン専用パッチ1枚が2点以上で45%オフ（$1.11）。かさばらない1ドル台のプチ美容土産に最適です。",
+        "zh-CN": "V 脸紧致提拉挂耳下巴贴单片装，2 件起享 45% 折扣低至 1.11 美元，零重量零占袋空间，适合闺蜜小聚伴手礼。",
+        "zh-TW": "下顎線拉提 V 臉掛耳凍膠貼 1 片裝，2 件以上現省 45% 僅 1.11 美元，輕薄平價最適合大批採買分送同事朋友。"
+      }
+    },
+    {
+      "rank": 16,
+      "rank_delta": null,
+      "source_product_id": "20001041301",
+      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20001041301&prdOptNo=20001433089",
+      "image_url": "https://static.lottedfs.com/prod/prd-img/89/30/43/01/00/02/20001433089_2.webp/dims/resize/400x400",
+      "currency": "USD",
+      "price": 11,
+      "sale_price": 5.39,
+      "brand": {
+        "ko": "아리얼",
+        "en": "Ariul",
+        "ja": "アリウル",
+        "zh-CN": "Ariul 艾丽尔",
+        "zh-TW": "Ariul"
+      },
+      "name": {
+        "ko": "아리얼 엑스퍼트 히알 PDRN 콜라겐 하이드로겔 마스크_4매입",
+        "en": "Ariul Expert Hyal PDRN Collagen Hydrogel Mask (4 Sheets)",
+        "ja": "アリウル エキスパート ヒアルPDRN コラーゲン ハイドロゲルマスク 4枚入",
+        "zh-CN": "Ariul 玻尿酸 PDRN 胶原蛋白水凝胶面膜 4片装",
+        "zh-TW": "Ariul 玻尿酸 PDRN 膠原蛋白水凝膠面膜 4入"
+      },
+      "category": "beauty",
+      "editorial_summary": {
+        "ko": "히알루론산·PDRN·콜라겐을 결합한 4매입 하이드로겔 팩으로, 면세 할인 시 장당 부담 없이 야간 탄력 케어에 적합.",
+        "en": "4-sheet hydrogel mask combining hyaluronic acid, PDRN, and collagen—deeply discounted duty-free pick for overnight bounce.",
+        "ja": "ヒアルロン酸・PDRN・コラーゲン配合の4枚入ハイドロゲルマスク。免税セール時は夜の集中弾力ケアに高コスパです。",
+        "zh-CN": "融合玻尿酸、PDRN 与胶原蛋白的 4 片装水凝胶面膜，免税折后性价比高，适合长途飞行后夜间密集修护。",
+        "zh-TW": "結合玻尿酸、PDRN 與膠原蛋白的 4 入水凝膠面膜，免稅折後高 CP 值，適合長途搭機後的夜間密集修護。"
+      }
+    },
+    {
+      "rank": 17,
+      "rank_delta": 2,
+      "source_product_id": "20001067907",
+      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20001067907&prdOptNo=20001482676",
+      "image_url": "https://static.lottedfs.com/prod/prd-img/76/26/48/01/00/02/20001482676_1.webp/dims/resize/400x400",
+      "currency": "USD",
+      "price": 53,
+      "sale_price": null,
+      "brand": {
+        "ko": "헤라",
+        "en": "HERA",
+        "ja": "ヘラ",
+        "zh-CN": "赫妍 HERA",
+        "zh-TW": "HERA 赫妍"
+      },
+      "name": {
+        "ko": "UV프로텍터 톤업 피치 듀오",
+        "en": "HERA UV Protector Tone-Up Peach Duo",
+        "ja": "ヘラ UVプロテクター トーンアップ ピーチ デュオ",
+        "zh-CN": "赫妍 UV防护提亮蜜桃防晒双支装",
+        "zh-TW": "HERA 赫妍 UV防護提亮蜜桃防曬雙入組"
+      },
+      "category": "beauty",
+      "editorial_summary": {
+        "ko": "피치 톤업 보정과 자외선 차단을 동시에 챙기는 헤라 선크림 면세 듀오 세트입니다.",
+        "en": "Peach-tinted tone-up UV protector duo offering daily sun defense and natural brightening in duty-free travel packaging.",
+        "ja": "ピーチトーンアップ効果とUVケアを同時に叶えるヘラ人気日焼け止めの免税店限定デュオセット。",
+        "zh-CN": "集蜜桃润色提亮与日常防晒于一体的赫妍防晒双支装，适合免税囤货或分享。",
+        "zh-TW": "結合蜜桃潤色提亮與高倍防曬的 HERA 防曬雙入組，免稅帶回自用或分享皆適宜。"
+      }
+    },
+    {
+      "rank": 18,
+      "rank_delta": 0,
+      "source_product_id": "10001386386",
+      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=10001386386&prdOptNo=10001386386",
+      "image_url": "https://static.lottedfs.com/prod/prd-img/86/63/38/01/00/01/10001386386_1.webp/dims/resize/400x400",
+      "currency": "USD",
+      "price": 60,
+      "sale_price": null,
+      "brand": {
+        "ko": "키엘",
+        "en": "Kiehl's",
+        "ja": "キールズ",
+        "zh-CN": "科颜氏",
+        "zh-TW": "契爾氏"
+      },
+      "name": {
+        "ko": "키엘 울트라 훼이셜 크림",
+        "en": "Kiehl's Ultra Facial Cream",
+        "ja": "キールズ クリーム UFC（ウルトラフェイシャルクリーム）",
+        "zh-CN": "科颜氏 高保湿面霜",
+        "zh-TW": "契爾氏 冰河醣蛋白保濕霜"
+      },
+      "category": "beauty",
+      "editorial_summary": {
+        "ko": "빙하 당단백질과 스쿠알란을 담아 24시간 보습막을 형성하는 키엘 울트라 훼이셜 크림($60 USD) 면세 대용량 스테디셀러입니다.",
+        "en": "Iconic Kiehl's Ultra Facial Cream ($60 USD) powered by glacial glycoprotein and olive-derived squalane for dry winter skin.",
+        "ja": "キールズの不朽の名作「クリームUFC」（$60）。スクワランと氷河プロテインが24時間うるおいを守り、韓国の冬の乾燥にも負けません。",
+        "zh-CN": "科颜氏高保湿面霜经典免税大罐装（60 美元），结合冰川保护蛋白与橄榄角鲨烷，稳定锁水一整天抵御干冷寒风。",
+        "zh-TW": "契爾氏冰河醣蛋白保濕霜免稅經典罐（60 美元），清爽好吸收卻能撐住首爾零下乾冷氣候，萬年回購安心款。"
+      }
+    },
+    {
+      "rank": 19,
+      "rank_delta": null,
+      "source_product_id": "20000802999",
+      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000802999&prdOptNo=20001016778",
+      "image_url": "https://static.lottedfs.com/prod/prd-img/78/67/01/01/00/02/20001016778_3.jpg/dims/resize/400x400",
+      "currency": "USD",
+      "price": 60,
+      "sale_price": null,
+      "brand": {
+        "ko": "키엘",
+        "en": "Kiehl's",
+        "ja": "キールズ",
+        "zh-CN": "科颜氏",
+        "zh-TW": "契爾氏"
+      },
+      "name": {
+        "ko": "키엘 울트라 훼이셜 크림 리필 150ML",
+        "en": "Kiehl's Ultra Facial Cream Refill Pouch 150ml",
+        "ja": "キールズ クリーム UFC リフィルパウチ 150ml",
+        "zh-CN": "科颜氏 高保湿面霜 环保替换装 150ml",
+        "zh-TW": "契爾氏 冰河醣蛋白保濕霜 環保補充包 150ml"
+      },
+      "category": "beauty",
+      "editorial_summary": {
+        "ko": "유리병 무게를 줄인 150ml 대용량 리필 파우치로, 기존 키엘 수분크림 사용자에게 면세점 mL당 가성비가 뛰어난 품목.",
+        "en": "Lightweight 150ml refill pouch that cuts glass jar weight while delivering lower per-ml duty-free value for repeat UFC users.",
+        "ja": "重いガラス瓶を省いた150ml大容量リフィル。既存愛用者が免税店でmL単価を抑えて買い足すのに最適です。",
+        "zh-CN": "省去玻璃瓶重量的 150ml 大容量替换装，方便机场提货减轻行李负担，适合高保湿面霜老客囤货补给。",
+        "zh-TW": "減輕玻璃罐重量的 150ml 大容量補充包，免稅取貨不佔行李空間，是冰河醣蛋白保濕霜愛用者的高性價比補貨選擇。"
+      }
+    },
+    {
+      "rank": 20,
+      "rank_delta": -6,
+      "source_product_id": "20001028277",
+      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20001028277&prdOptNo=20001405091",
+      "image_url": "https://static.lottedfs.com/prod/prd-img/91/50/40/01/00/02/20001405091_1.webp/dims/resize/400x400",
+      "currency": "USD",
+      "price": 158,
+      "sale_price": 106.68,
+      "brand": {
+        "ko": "설화수",
+        "en": "Sulwhasoo",
+        "ja": "ソルファス",
+        "zh-CN": "雪花秀",
+        "zh-TW": "雪花秀"
+      },
+      "name": {
+        "ko": "윤조에센스 6세대 90ML 듀오",
+        "en": "Sulwhasoo First Care Activating Serum VI 90ml Duo",
+        "ja": "ソルファス 潤燥（ユンジョ）エッセンス 第6世代 90ml デュオ",
+        "zh-CN": "雪花秀 润致焕活肌底精华露 第6代 90ml 双瓶装",
+        "zh-TW": "雪花秀 潤燥養膚精華 第6代 90ml 雙入組"
+      },
+      "category": "beauty",
+      "editorial_summary": {
+        "ko": "설화수 6세대 윤조에센스 90ml 2병 듀오가 $103.55(34% 할인)에 판매되어 한국 면세점 부스터 세럼 대표 가성비를 자랑합니다.",
+        "en": "Dual 90ml bottle set of 6th-gen Sulwhasoo First Care Activating Serum VI ($103.55 USD, 34% off) for deep herbal barrier prep.",
+        "ja": "雪花秀の第6世代「潤燥エッセンス」90ml×2本デュオが34%オフの$103.55。洗顔後すぐの導入ブースターとして不動の人気を誇ります。",
+        "zh-CN": "雪花秀第六代润燥精华 90ml 双瓶免税组折后 103.55 美元（省 34%），洗脸后第一步强韧肌底吸收力，比专柜单瓶划算许多。",
+        "zh-TW": "雪花秀第六代潤燥養膚精華 90ml 雙瓶組享 34% 折扣至 103.55 美元，前導打底促滲透，機場領貨比市區單買更省。"
+      }
+    }
+  ]
+}

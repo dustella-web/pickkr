@@ -1,13 +1,13 @@
 {
-  "snapshot_id": "2026-W46",
+  "snapshot_id": "2026-W51",
   "channel": "daisomall",
   "status": "PUBLISHED",
-  "collected_at": "2026-11-14T03:09:08.003Z",
-  "published_at": "2026-11-14T03:18:27.558Z",
+  "collected_at": "2026-12-18T22:58:14.047Z",
+  "published_at": "2026-12-18T23:00:45.479Z",
   "items": [
     {
       "rank": 1,
-      "rank_delta": null,
+      "rank_delta": 0,
       "source_product_id": "1067917",
       "product_url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1067917",
       "image_url": "https://cdn.daisomall.co.kr/file/PD/20260413/nTHCo12xWGPWzU1UirBJ1067917_00_00nTHCo12xWGPWzU1UirBJ.jpg",
@@ -39,7 +39,7 @@
     },
     {
       "rank": 2,
-      "rank_delta": null,
+      "rank_delta": 0,
       "source_product_id": "1069059",
       "product_url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1069059",
       "image_url": "https://cdn.daisomall.co.kr/file/PD/20260211/aSQKVlt8FBtLM0cRVHoh1069059_00_00aSQKVlt8FBtLM0cRVHoh.jpg",
@@ -71,7 +71,7 @@
     },
     {
       "rank": 3,
-      "rank_delta": null,
+      "rank_delta": 0,
       "source_product_id": "1057694",
       "product_url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1057694",
       "image_url": "https://cdn.daisomall.co.kr/file/PD/20260901/mEPYUm2IAh0oE0SRFt2G1057694_00_00mEPYUm2IAh0oE0SRFt2G.jpg",
@@ -103,7 +103,7 @@
     },
     {
       "rank": 4,
-      "rank_delta": null,
+      "rank_delta": 0,
       "source_product_id": "1067851",
       "product_url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1067851",
       "image_url": "https://cdn.daisomall.co.kr/file/PD/20260122/86nK4KG9yzF3NNHFTFjz1067851_00_0086nK4KG9yzF3NNHFTFjz.jpg",
@@ -135,7 +135,7 @@
     },
     {
       "rank": 5,
-      "rank_delta": null,
+      "rank_delta": 0,
       "source_product_id": "1069054",
       "product_url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1069054",
       "image_url": "https://cdn.daisomall.co.kr/file/PD/20260121/9EVx41OltonhpSXC3Hbw1069054_00_009EVx41OltonhpSXC3Hbw.jpg",
@@ -167,263 +167,7 @@
     },
     {
       "rank": 6,
-      "rank_delta": null,
-      "source_product_id": "1073319",
-      "product_url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1073319",
-      "image_url": "https://cdn.daisomall.co.kr/file/PD/20251226/YB90zNKfWGa6ryZehgfr1073319_00_01YB90zNKfWGa6ryZehgfr.jpg",
-      "currency": "KRW",
-      "price": 5000,
-      "sale_price": null,
-      "brand": {
-        "ko": "포인트",
-        "en": "POINT",
-        "ja": "ポイント",
-        "zh-CN": "POINT",
-        "zh-TW": "POINT"
-      },
-      "name": {
-        "ko": "포인트 라이스 딥 멜팅 클렌징밤 60 g",
-        "en": "POINT Rice Deep Melting Cleansing Balm 60g",
-        "ja": "POINT ライス ディープメルティング クレンジングバーム 60g",
-        "zh-CN": "POINT 大米深层融化卸妆膏 60g",
-        "zh-TW": "POINT 米萃深層融妝潔顏霜 60g"
-      },
-      "category": "beauty",
-      "editorial_summary": {
-        "ko": "쌀겨 오일과 보습 성분이 워터프루프 메이크업까지 자극 없이 녹여내는 60g 휴대용 클렌징 밤으로 5,000원 가성비가 뛰어납니다.",
-        "en": "60g travel-size rice-oil cleansing balm (5,000 KRW) that melts away waterproof SPF and base makeup without stripping dry skin.",
-        "ja": "米由来オイルでウォータープルーフメイクも優しく落とす60g携帯用クレンジングバーム（5,000ウォン）。乾燥しがちな旅行先にも最適です。",
-        "zh-CN": "5,000 韩元 60g 便携大米卸妆膏，稻米油遇水即刻乳化溶解防水底妆与防晒，温和不拔干。",
-        "zh-TW": "5,000 韓元 60g 隨身米萃卸妝膏，遇水快速乳化溶解防水彩妝與防曬，洗後水潤不緊繃。"
-      }
-    },
-    {
-      "rank": 7,
-      "rank_delta": null,
-      "source_product_id": "1073320",
-      "product_url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1073320",
-      "image_url": "https://cdn.daisomall.co.kr/file/PD/20251226/4cRHm8tFTUMQ3y278MUr1073320_00_014cRHm8tFTUMQ3y278MUr.jpg",
-      "currency": "KRW",
-      "price": 5000,
-      "sale_price": null,
-      "brand": {
-        "ko": "포인트",
-        "en": "POINT",
-        "ja": "ポイント",
-        "zh-CN": "POINT",
-        "zh-TW": "POINT"
-      },
-      "name": {
-        "ko": "포인트 라이스 반죽광채 팩클렌저 100 g",
-        "en": "POINT Rice Glow Dough Pack Cleanser 100g",
-        "ja": "POINT ライス もちツヤ パッククレンザー 100g",
-        "zh-CN": "POINT 大米光彩面团敷面洁面乳 100g",
-        "zh-TW": "POINT 米萃光澤麻糬面膜潔顏乳 100g"
-      },
-      "category": "beauty",
-      "editorial_summary": {
-        "ko": "쫀득한 쌀 반죽 텍스처로 각질 정돈과 워시오프 팩을 한 번에 끝내는 100g 팩클렌저로, 100ml 이하 기내 반입에도 맞습니다.",
-        "en": "Whipped 100g dough-textured rice cleanser doubling as a 1-minute wash-off brightening mask while staying within 100ml/g cabin limits.",
-        "ja": "もちっとした米生地テクスチャーで洗顔と1分パックを両立する100gクレンザー。機内持ち込み100g基準にも対応しやすい容量です。",
-        "zh-CN": "Q 弹米团质地二合一洁面泥（100g），既可做短敷抛光面膜也可日常起泡洁面，轻松装入登机袋。",
-        "zh-TW": "彈潤米糰質地二合一洗卸膜（100g），可作短敷拋光泥膜或日常起泡潔顏，登機攜帶很方便。"
-      }
-    },
-    {
-      "rank": 8,
-      "rank_delta": null,
-      "source_product_id": "90204",
-      "product_url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=90204",
-      "image_url": "https://cdn.daisomall.co.kr/file/PD/20231208/2B9UWNcMrU4KpGIWxjaO90204_00_002B9UWNcMrU4KpGIWxjaO.jpg",
-      "currency": "KRW",
-      "price": 1000,
-      "sale_price": null,
-      "brand": {
-        "ko": "다이소",
-        "en": "DAISO Korea",
-        "ja": "ダイソー韓国",
-        "zh-CN": "韩国大创 DAISO",
-        "zh-TW": "韓國大創 DAISO"
-      },
-      "name": {
-        "ko": "사각형 세안 퍼프",
-        "en": "Square Facial Cleansing Puff",
-        "ja": "スクエア洗顔パフ",
-        "zh-CN": "方形洁面海绵扑",
-        "zh-TW": "方形洗臉海綿撲"
-      },
-      "category": "beauty",
-      "editorial_summary": {
-        "ko": "물만 묻혀도 부드럽게 클레이 팩과 클렌저 잔여물을 닦아내는 1,000원 사각 세안 스펀지로 다회용 위생 소분에 좋습니다.",
-        "en": "Classic 1,000 KRW flat square facial sponge that sweeps away wash-off clay masks and balm residue faster than rinsing by hand.",
-        "ja": "水で戻すだけでクレイパックや洗顔料をすっきり拭き取れる1,000ウォンのスクエア型洗顔パフ。衛生的なまとめ買いに便利です。",
-        "zh-CN": "1,000 韩元经典方形亲水洁面扑，湿水后迅速带走涂抹式泥膜与卸妆膏残留，适合低价囤货。",
-        "zh-TW": "1,000 韓元經典方形親水洗臉撲，沾水後能溫和擦淨泥膜與卸妝膏殘留，便宜好用適合多帶。"
-      }
-    },
-    {
-      "rank": 9,
-      "rank_delta": null,
-      "source_product_id": "1061881",
-      "product_url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1061881",
-      "image_url": "https://cdn.daisomall.co.kr/file/PD/20250213/AKeu7Mv094m9XRgNAbIg1061881_00_01AKeu7Mv094m9XRgNAbIg.jpg",
-      "currency": "KRW",
-      "price": 5000,
-      "sale_price": null,
-      "brand": {
-        "ko": "더페이스샵",
-        "en": "THE FACE SHOP",
-        "ja": "ザフェイスショップ",
-        "zh-CN": "菲诗小铺",
-        "zh-TW": "THE FACE SHOP 菲詩小舖"
-      },
-      "name": {
-        "ko": "더페이스샵 맑은 쌀 클렌징 튜브 밤 60 ml",
-        "en": "THE FACE SHOP Rice Water Bright Cleansing Tube Balm 60ml",
-        "ja": "ザフェイスショップ ライスウォーター ブライト クレンジングチューブバーム 60ml",
-        "zh-CN": "菲诗小铺 莹润大米管装卸妆膏 60ml",
-        "zh-TW": "THE FACE SHOP 菲詩小舖 淨透米水軟管卸妝膏 60ml"
-      },
-      "category": "beauty",
-      "editorial_summary": {
-        "ko": "미강 추출물이 들어간 60ml 튜브형 클렌징 밤이라 스패출러 없이 짜서 쓰는 깔끔함이 강점인 5,000원 로드샵 콜라보입니다.",
-        "en": "Squeeze-tube 60ml Rice Water Bright cleansing balm (5,000 KRW) offering hygienic one-handed dosing for hotel sinks without a spatula.",
-        "ja": "スパチュラ不要で衛生的かつ手軽に使えるチューブ式（60ml）の米ぬかクレンジングバーム（5,000ウォン）。ホテルの洗面台でも便利です。",
-        "zh-CN": "5,000 韩元挤压管装大米净润卸妆膏（60ml），免挖勺单手挤取设计，在酒店盥洗台使用更卫生省心。",
-        "zh-TW": "5,000 韓元軟管擠壓式稻米淨白卸妝膏（60ml），不須挖勺即可衛生取用，旅途收納不灑漏。"
-      }
-    },
-    {
-      "rank": 10,
-      "rank_delta": null,
-      "source_product_id": "1061914",
-      "product_url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1061914",
-      "image_url": "https://cdn.daisomall.co.kr/file/PD/20250220/cMxEKalGQNPrNH3an9qg1061914_00_01cMxEKalGQNPrNH3an9qg.jpg",
-      "currency": "KRW",
-      "price": 5000,
-      "sale_price": null,
-      "brand": {
-        "ko": "랩잇",
-        "en": "LAB.it by Dr.G",
-        "ja": "LAB.it by Dr.G",
-        "zh-CN": "LAB.it by Dr.G",
-        "zh-TW": "LAB.it by Dr.G"
-      },
-      "name": {
-        "ko": "랩잇 by 닥터지 포어 찰떡클렌저 50 ml",
-        "en": "LAB.it by Dr.G Pore Mochi Cleanser 50ml",
-        "ja": "LAB.it by Dr.G ポア もちクレンザー 50ml",
-        "zh-CN": "LAB.it by Dr.G 毛孔麻糬洁面乳 50ml",
-        "zh-TW": "LAB.it by Dr.G 毛孔麻糬潔顏乳 50ml"
-      },
-      "category": "beauty",
-      "editorial_summary": {
-        "ko": "닥터지 세컨드 브랜드의 50ml 모찌 거품 모공 클렌저로, T존 피지가 올라오는 여행 둘째 날 모공 세안에 알맞습니다.",
-        "en": "Dr.G sister-line 50ml bouncy mochi-foam cleanser formulated to lift excess T-zone sebum during humid city sightseeing.",
-        "ja": "Dr.Gの姉妹ラインが贈る50mlもち泡毛穴クレンザー（5,000ウォン）。観光で皮脂が気になりやすいTゾーンの集中洗顔にぴったりです。",
-        "zh-CN": "Dr.G 旗下实验室线 50ml 糯米糕弹力洁面乳，绵密吸油泡沫专注带走 T 区多余油脂与防晒残留。",
-        "zh-TW": "Dr.G 姊妹線 50ml 麻糬彈潤毛孔潔顏乳，綿密吸附泡沫專攻 T 字出油部位，50ml 好帶好收。"
-      }
-    },
-    {
-      "rank": 11,
-      "rank_delta": null,
-      "source_product_id": "1063555",
-      "product_url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1063555",
-      "image_url": "https://cdn.daisomall.co.kr/file/PD/20260421/vVHBOBPFrUIE4PoRPgdW1063555_00_00vVHBOBPFrUIE4PoRPgdW.jpg",
-      "currency": "KRW",
-      "price": 1000,
-      "sale_price": null,
-      "brand": {
-        "ko": "다이소",
-        "en": "DAISO Korea",
-        "ja": "ダイソー韓国",
-        "zh-CN": "韩国大创 DAISO",
-        "zh-TW": "韓國大創 DAISO"
-      },
-      "name": {
-        "ko": "실리콘 부착 세안 브러시",
-        "en": "Suction Silicone Facial Cleansing Brush",
-        "ja": "吸盤付きシリコン洗顔ブラシ",
-        "zh-CN": "带吸盘硅胶洁面刷",
-        "zh-TW": "吸盤式矽膠洗臉刷"
-      },
-      "category": "beauty",
-      "editorial_summary": {
-        "ko": "거울이나 타일에 흡착해 말릴 수 있는 1,000원 실리콘 세안 브러시로, 여행 중 위생적인 건조 보관이 매력적입니다.",
-        "en": "1,000 KRW silicone cleansing brush with a built-in suction backing that sticks cleanly to hotel mirrors for quick drying.",
-        "ja": "背面の吸盤でホテルの鏡やタイルに貼り付けて乾燥できる1,000ウォンの衛生的なシリコン洗顔ブラシ。旅先での保管に便利です。",
-        "zh-CN": "自带背面吸盘的 1,000 韩元硅胶洁面刷，用完直接吸附在浴室镜面沥水晾干，差旅携带干净省空间。",
-        "zh-TW": "附背面吸盤設計的 1,000 韓元矽膠洗臉刷，使用後可直接吸在飯店鏡面通風晾乾，衛生好攜帶。"
-      }
-    },
-    {
-      "rank": 12,
-      "rank_delta": null,
-      "source_product_id": "1070122",
-      "product_url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1070122",
-      "image_url": "https://cdn.daisomall.co.kr/file/PD/20250926/d8Bh58WKecFkFIGzHZ3v1070122_00_01d8Bh58WKecFkFIGzHZ3v.jpg",
-      "currency": "KRW",
-      "price": 3000,
-      "sale_price": null,
-      "brand": {
-        "ko": "미모 바이 마몽드",
-        "en": "MIMO by Mamonde",
-        "ja": "MIMO by Mamonde",
-        "zh-CN": "MIMO by 梦妆",
-        "zh-TW": "MIMO by 夢妝"
-      },
-      "name": {
-        "ko": "미모 바이 마몽드 민트-AHA 팩클렌저 4 g*6개입 (아모레퍼시픽)",
-        "en": "MIMO by Mamonde Mint-AHA Pack Cleanser 4g x 6pcs",
-        "ja": "MIMO by Mamonde ミント-AHA パッククレンザー 4g×6個入",
-        "zh-CN": "MIMO by 梦妆 薄荷果酸敷面洁面乳 4g×6袋",
-        "zh-TW": "MIMO by 夢妝 薄荷果酸面膜潔顏乳 4g×6包"
-      },
-      "category": "beauty",
-      "editorial_summary": {
-        "ko": "아모레퍼시픽 1회용 4g 포장이 6개 들어간 3,000원 민트·AHA 팩클렌저로, 1박 2일마다 뜯어 쓰기 좋은 각질 케어템입니다.",
-        "en": "Amorepacific single-use 4g x 6 pouch pack (3,000 KRW) pairing cooling mint and gentle AHA for hygienic twice-weekly exfoliation.",
-        "ja": "アモーレパシフィック製4g×6包入りの3,000ウォン使い切りミントAHAパック洗顔。旅行中の角質・毛穴リフレッシュに衛生的です。",
-        "zh-CN": "爱茉莉太平洋出品 4g×6 独立小袋装（3,000 韩元），融合薄荷清凉与温和果酸，旅途中定期去角质不占地。",
-        "zh-TW": "愛茉莉太平洋 4g×6 獨立袋裝（3,000 韓元），結合薄荷與溫和 AHA 果酸，分次開封衛生不佔液體限額。"
-      }
-    },
-    {
-      "rank": 13,
-      "rank_delta": null,
-      "source_product_id": "61627",
-      "product_url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=61627",
-      "image_url": "https://cdn.daisomall.co.kr/file/PD/20231130/116f0dQCw9oBB8M2vkVH61627_00_00116f0dQCw9oBB8M2vkVH.jpg",
-      "currency": "KRW",
-      "price": 5000,
-      "sale_price": null,
-      "brand": {
-        "ko": "다이소",
-        "en": "DAISO Korea",
-        "ja": "ダイソー韓国",
-        "zh-CN": "韩国大创 DAISO",
-        "zh-TW": "韓國大創 DAISO"
-      },
-      "name": {
-        "ko": "모공 세안 브러시",
-        "en": "Pore Cleansing Facial Brush",
-        "ja": "毛穴クレンジング洗顔ブラシ",
-        "zh-CN": "深层清洁毛孔洗脸刷",
-        "zh-TW": "深層清潔毛孔洗臉刷"
-      },
-      "category": "beauty",
-      "editorial_summary": {
-        "ko": "촘촘한 극세모가 모공 사이 피지를 부드럽게 닦아주는 5,000원 스탠드형 세안 브러시로 손 세안보다 꼼꼼한 세정이 가능합니다.",
-        "en": "Ultra-dense micro-bristle facial brush (5,000 KRW) designed to sweep deep into nose creases with softer tension than coarse scrubs.",
-        "ja": "極細毛ブラシが小鼻まわりの皮脂を優しくかき出す5,000ウォンの毛穴洗顔ブラシ。手洗いよりきめ細かい泡立ちが得られます。",
-        "zh-CN": "5,000 韩元高密度极细毛孔洁面刷，柔软刷毛轻松打起丰盈泡沫并深入鼻翼两侧带走老废角质。",
-        "zh-TW": "5,000 韓元極細密毛孔洗臉刷，柔軟刷頭比雙手更易打出綿密泡沫，溫和帶走鼻翼暗沉角質。"
-      }
-    },
-    {
-      "rank": 14,
-      "rank_delta": null,
+      "rank_delta": 8,
       "source_product_id": "1073318",
       "product_url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1073318",
       "image_url": "https://cdn.daisomall.co.kr/file/PD/20251226/KDudQlfJlWkYPQQGhZjF1073318_00_01KDudQlfJlWkYPQQGhZjF.jpg",
@@ -454,11 +198,267 @@
       }
     },
     {
+      "rank": 7,
+      "rank_delta": -1,
+      "source_product_id": "1073319",
+      "product_url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1073319",
+      "image_url": "https://cdn.daisomall.co.kr/file/PD/20251226/YB90zNKfWGa6ryZehgfr1073319_00_01YB90zNKfWGa6ryZehgfr.jpg",
+      "currency": "KRW",
+      "price": 5000,
+      "sale_price": null,
+      "brand": {
+        "ko": "포인트",
+        "en": "POINT",
+        "ja": "ポイント",
+        "zh-CN": "POINT",
+        "zh-TW": "POINT"
+      },
+      "name": {
+        "ko": "포인트 라이스 딥 멜팅 클렌징밤 60 g",
+        "en": "POINT Rice Deep Melting Cleansing Balm 60g",
+        "ja": "POINT ライス ディープメルティング クレンジングバーム 60g",
+        "zh-CN": "POINT 大米深层融化卸妆膏 60g",
+        "zh-TW": "POINT 米萃深層融妝潔顏霜 60g"
+      },
+      "category": "beauty",
+      "editorial_summary": {
+        "ko": "쌀겨 오일과 보습 성분이 워터프루프 메이크업까지 자극 없이 녹여내는 60g 휴대용 클렌징 밤으로 5,000원 가성비가 뛰어납니다.",
+        "en": "60g travel-size rice-oil cleansing balm (5,000 KRW) that melts away waterproof SPF and base makeup without stripping dry skin.",
+        "ja": "米由来オイルでウォータープルーフメイクも優しく落とす60g携帯用クレンジングバーム（5,000ウォン）。乾燥しがちな旅行先にも最適です。",
+        "zh-CN": "5,000 韩元 60g 便携大米卸妆膏，稻米油遇水即刻乳化溶解防水底妆与防晒，温和不拔干。",
+        "zh-TW": "5,000 韓元 60g 隨身米萃卸妝膏，遇水快速乳化溶解防水彩妝與防曬，洗後水潤不緊繃。"
+      }
+    },
+    {
+      "rank": 8,
+      "rank_delta": -1,
+      "source_product_id": "1073320",
+      "product_url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1073320",
+      "image_url": "https://cdn.daisomall.co.kr/file/PD/20251226/4cRHm8tFTUMQ3y278MUr1073320_00_014cRHm8tFTUMQ3y278MUr.jpg",
+      "currency": "KRW",
+      "price": 5000,
+      "sale_price": null,
+      "brand": {
+        "ko": "포인트",
+        "en": "POINT",
+        "ja": "ポイント",
+        "zh-CN": "POINT",
+        "zh-TW": "POINT"
+      },
+      "name": {
+        "ko": "포인트 라이스 반죽광채 팩클렌저 100 g",
+        "en": "POINT Rice Glow Dough Pack Cleanser 100g",
+        "ja": "POINT ライス もちツヤ パッククレンザー 100g",
+        "zh-CN": "POINT 大米光彩面团敷面洁面乳 100g",
+        "zh-TW": "POINT 米萃光澤麻糬面膜潔顏乳 100g"
+      },
+      "category": "beauty",
+      "editorial_summary": {
+        "ko": "쫀득한 쌀 반죽 텍스처로 각질 정돈과 워시오프 팩을 한 번에 끝내는 100g 팩클렌저로, 100ml 이하 기내 반입에도 맞습니다.",
+        "en": "Whipped 100g dough-textured rice cleanser doubling as a 1-minute wash-off brightening mask while staying within 100ml/g cabin limits.",
+        "ja": "もちっとした米生地テクスチャーで洗顔と1分パックを両立する100gクレンザー。機内持ち込み100g基準にも対応しやすい容量です。",
+        "zh-CN": "Q 弹米团质地二合一洁面泥（100g），既可做短敷抛光面膜也可日常起泡洁面，轻松装入登机袋。",
+        "zh-TW": "彈潤米糰質地二合一洗卸膜（100g），可作短敷拋光泥膜或日常起泡潔顏，登機攜帶很方便。"
+      }
+    },
+    {
+      "rank": 9,
+      "rank_delta": -1,
+      "source_product_id": "90204",
+      "product_url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=90204",
+      "image_url": "https://cdn.daisomall.co.kr/file/PD/20231208/2B9UWNcMrU4KpGIWxjaO90204_00_002B9UWNcMrU4KpGIWxjaO.jpg",
+      "currency": "KRW",
+      "price": 1000,
+      "sale_price": null,
+      "brand": {
+        "ko": "다이소",
+        "en": "DAISO Korea",
+        "ja": "ダイソー韓国",
+        "zh-CN": "韩国大创 DAISO",
+        "zh-TW": "韓國大創 DAISO"
+      },
+      "name": {
+        "ko": "사각형 세안 퍼프",
+        "en": "Square Facial Cleansing Puff",
+        "ja": "スクエア洗顔パフ",
+        "zh-CN": "方形洁面海绵扑",
+        "zh-TW": "方形洗臉海綿撲"
+      },
+      "category": "beauty",
+      "editorial_summary": {
+        "ko": "물만 묻혀도 부드럽게 클레이 팩과 클렌저 잔여물을 닦아내는 1,000원 사각 세안 스펀지로 다회용 위생 소분에 좋습니다.",
+        "en": "Classic 1,000 KRW flat square facial sponge that sweeps away wash-off clay masks and balm residue faster than rinsing by hand.",
+        "ja": "水で戻すだけでクレイパックや洗顔料をすっきり拭き取れる1,000ウォンのスクエア型洗顔パフ。衛生的なまとめ買いに便利です。",
+        "zh-CN": "1,000 韩元经典方形亲水洁面扑，湿水后迅速带走涂抹式泥膜与卸妆膏残留，适合低价囤货。",
+        "zh-TW": "1,000 韓元經典方形親水洗臉撲，沾水後能溫和擦淨泥膜與卸妝膏殘留，便宜好用適合多帶。"
+      }
+    },
+    {
+      "rank": 10,
+      "rank_delta": -1,
+      "source_product_id": "1061881",
+      "product_url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1061881",
+      "image_url": "https://cdn.daisomall.co.kr/file/PD/20250213/AKeu7Mv094m9XRgNAbIg1061881_00_01AKeu7Mv094m9XRgNAbIg.jpg",
+      "currency": "KRW",
+      "price": 5000,
+      "sale_price": null,
+      "brand": {
+        "ko": "더페이스샵",
+        "en": "THE FACE SHOP",
+        "ja": "ザフェイスショップ",
+        "zh-CN": "菲诗小铺",
+        "zh-TW": "THE FACE SHOP 菲詩小舖"
+      },
+      "name": {
+        "ko": "더페이스샵 맑은 쌀 클렌징 튜브 밤 60 ml",
+        "en": "THE FACE SHOP Rice Water Bright Cleansing Tube Balm 60ml",
+        "ja": "ザフェイスショップ ライスウォーター ブライト クレンジングチューブバーム 60ml",
+        "zh-CN": "菲诗小铺 莹润大米管装卸妆膏 60ml",
+        "zh-TW": "THE FACE SHOP 菲詩小舖 淨透米水軟管卸妝膏 60ml"
+      },
+      "category": "beauty",
+      "editorial_summary": {
+        "ko": "미강 추출물이 들어간 60ml 튜브형 클렌징 밤이라 스패출러 없이 짜서 쓰는 깔끔함이 강점인 5,000원 로드샵 콜라보입니다.",
+        "en": "Squeeze-tube 60ml Rice Water Bright cleansing balm (5,000 KRW) offering hygienic one-handed dosing for hotel sinks without a spatula.",
+        "ja": "スパチュラ不要で衛生的かつ手軽に使えるチューブ式（60ml）の米ぬかクレンジングバーム（5,000ウォン）。ホテルの洗面台でも便利です。",
+        "zh-CN": "5,000 韩元挤压管装大米净润卸妆膏（60ml），免挖勺单手挤取设计，在酒店盥洗台使用更卫生省心。",
+        "zh-TW": "5,000 韓元軟管擠壓式稻米淨白卸妝膏（60ml），不須挖勺即可衛生取用，旅途收納不灑漏。"
+      }
+    },
+    {
+      "rank": 11,
+      "rank_delta": -1,
+      "source_product_id": "1061914",
+      "product_url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1061914",
+      "image_url": "https://cdn.daisomall.co.kr/file/PD/20250220/cMxEKalGQNPrNH3an9qg1061914_00_01cMxEKalGQNPrNH3an9qg.jpg",
+      "currency": "KRW",
+      "price": 5000,
+      "sale_price": null,
+      "brand": {
+        "ko": "랩잇",
+        "en": "LAB.it by Dr.G",
+        "ja": "LAB.it by Dr.G",
+        "zh-CN": "LAB.it by Dr.G",
+        "zh-TW": "LAB.it by Dr.G"
+      },
+      "name": {
+        "ko": "랩잇 by 닥터지 포어 찰떡클렌저 50 ml",
+        "en": "LAB.it by Dr.G Pore Mochi Cleanser 50ml",
+        "ja": "LAB.it by Dr.G ポア もちクレンザー 50ml",
+        "zh-CN": "LAB.it by Dr.G 毛孔麻糬洁面乳 50ml",
+        "zh-TW": "LAB.it by Dr.G 毛孔麻糬潔顏乳 50ml"
+      },
+      "category": "beauty",
+      "editorial_summary": {
+        "ko": "닥터지 세컨드 브랜드의 50ml 모찌 거품 모공 클렌저로, T존 피지가 올라오는 여행 둘째 날 모공 세안에 알맞습니다.",
+        "en": "Dr.G sister-line 50ml bouncy mochi-foam cleanser formulated to lift excess T-zone sebum during humid city sightseeing.",
+        "ja": "Dr.Gの姉妹ラインが贈る50mlもち泡毛穴クレンザー（5,000ウォン）。観光で皮脂が気になりやすいTゾーンの集中洗顔にぴったりです。",
+        "zh-CN": "Dr.G 旗下实验室线 50ml 糯米糕弹力洁面乳，绵密吸油泡沫专注带走 T 区多余油脂与防晒残留。",
+        "zh-TW": "Dr.G 姊妹線 50ml 麻糬彈潤毛孔潔顏乳，綿密吸附泡沫專攻 T 字出油部位，50ml 好帶好收。"
+      }
+    },
+    {
+      "rank": 12,
+      "rank_delta": -1,
+      "source_product_id": "1063555",
+      "product_url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1063555",
+      "image_url": "https://cdn.daisomall.co.kr/file/PD/20260421/vVHBOBPFrUIE4PoRPgdW1063555_00_00vVHBOBPFrUIE4PoRPgdW.jpg",
+      "currency": "KRW",
+      "price": 1000,
+      "sale_price": null,
+      "brand": {
+        "ko": "다이소",
+        "en": "DAISO Korea",
+        "ja": "ダイソー韓国",
+        "zh-CN": "韩国大创 DAISO",
+        "zh-TW": "韓國大創 DAISO"
+      },
+      "name": {
+        "ko": "실리콘 부착 세안 브러시",
+        "en": "Suction Silicone Facial Cleansing Brush",
+        "ja": "吸盤付きシリコン洗顔ブラシ",
+        "zh-CN": "带吸盘硅胶洁面刷",
+        "zh-TW": "吸盤式矽膠洗臉刷"
+      },
+      "category": "beauty",
+      "editorial_summary": {
+        "ko": "거울이나 타일에 흡착해 말릴 수 있는 1,000원 실리콘 세안 브러시로, 여행 중 위생적인 건조 보관이 매력적입니다.",
+        "en": "1,000 KRW silicone cleansing brush with a built-in suction backing that sticks cleanly to hotel mirrors for quick drying.",
+        "ja": "背面の吸盤でホテルの鏡やタイルに貼り付けて乾燥できる1,000ウォンの衛生的なシリコン洗顔ブラシ。旅先での保管に便利です。",
+        "zh-CN": "自带背面吸盘的 1,000 韩元硅胶洁面刷，用完直接吸附在浴室镜面沥水晾干，差旅携带干净省空间。",
+        "zh-TW": "附背面吸盤設計的 1,000 韓元矽膠洗臉刷，使用後可直接吸在飯店鏡面通風晾乾，衛生好攜帶。"
+      }
+    },
+    {
+      "rank": 13,
+      "rank_delta": -1,
+      "source_product_id": "1070122",
+      "product_url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1070122",
+      "image_url": "https://cdn.daisomall.co.kr/file/PD/20250926/d8Bh58WKecFkFIGzHZ3v1070122_00_01d8Bh58WKecFkFIGzHZ3v.jpg",
+      "currency": "KRW",
+      "price": 3000,
+      "sale_price": null,
+      "brand": {
+        "ko": "미모 바이 마몽드",
+        "en": "MIMO by Mamonde",
+        "ja": "MIMO by Mamonde",
+        "zh-CN": "MIMO by 梦妆",
+        "zh-TW": "MIMO by 夢妝"
+      },
+      "name": {
+        "ko": "미모 바이 마몽드 민트-AHA 팩클렌저 4 g*6개입 (아모레퍼시픽)",
+        "en": "MIMO by Mamonde Mint-AHA Pack Cleanser 4g x 6pcs",
+        "ja": "MIMO by Mamonde ミント-AHA パッククレンザー 4g×6個入",
+        "zh-CN": "MIMO by 梦妆 薄荷果酸敷面洁面乳 4g×6袋",
+        "zh-TW": "MIMO by 夢妝 薄荷果酸面膜潔顏乳 4g×6包"
+      },
+      "category": "beauty",
+      "editorial_summary": {
+        "ko": "아모레퍼시픽 1회용 4g 포장이 6개 들어간 3,000원 민트·AHA 팩클렌저로, 1박 2일마다 뜯어 쓰기 좋은 각질 케어템입니다.",
+        "en": "Amorepacific single-use 4g x 6 pouch pack (3,000 KRW) pairing cooling mint and gentle AHA for hygienic twice-weekly exfoliation.",
+        "ja": "アモーレパシフィック製4g×6包入りの3,000ウォン使い切りミントAHAパック洗顔。旅行中の角質・毛穴リフレッシュに衛生的です。",
+        "zh-CN": "爱茉莉太平洋出品 4g×6 独立小袋装（3,000 韩元），融合薄荷清凉与温和果酸，旅途中定期去角质不占地。",
+        "zh-TW": "愛茉莉太平洋 4g×6 獨立袋裝（3,000 韓元），結合薄荷與溫和 AHA 果酸，分次開封衛生不佔液體限額。"
+      }
+    },
+    {
+      "rank": 14,
+      "rank_delta": -1,
+      "source_product_id": "61627",
+      "product_url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=61627",
+      "image_url": "https://cdn.daisomall.co.kr/file/PD/20231130/116f0dQCw9oBB8M2vkVH61627_00_00116f0dQCw9oBB8M2vkVH.jpg",
+      "currency": "KRW",
+      "price": 5000,
+      "sale_price": null,
+      "brand": {
+        "ko": "다이소",
+        "en": "DAISO Korea",
+        "ja": "ダイソー韓国",
+        "zh-CN": "韩国大创 DAISO",
+        "zh-TW": "韓國大創 DAISO"
+      },
+      "name": {
+        "ko": "모공 세안 브러시",
+        "en": "Pore Cleansing Facial Brush",
+        "ja": "毛穴クレンジング洗顔ブラシ",
+        "zh-CN": "深层清洁毛孔洗脸刷",
+        "zh-TW": "深層清潔毛孔洗臉刷"
+      },
+      "category": "beauty",
+      "editorial_summary": {
+        "ko": "촘촘한 극세모가 모공 사이 피지를 부드럽게 닦아주는 5,000원 스탠드형 세안 브러시로 손 세안보다 꼼꼼한 세정이 가능합니다.",
+        "en": "Ultra-dense micro-bristle facial brush (5,000 KRW) designed to sweep deep into nose creases with softer tension than coarse scrubs.",
+        "ja": "極細毛ブラシが小鼻まわりの皮脂を優しくかき出す5,000ウォンの毛穴洗顔ブラシ。手洗いよりきめ細かい泡立ちが得られます。",
+        "zh-CN": "5,000 韩元高密度极细毛孔洁面刷，柔软刷毛轻松打起丰盈泡沫并深入鼻翼两侧带走老废角质。",
+        "zh-TW": "5,000 韓元極細密毛孔洗臉刷，柔軟刷頭比雙手更易打出綿密泡沫，溫和帶走鼻翼暗沉角質。"
+      }
+    },
+    {
       "rank": 15,
-      "rank_delta": null,
+      "rank_delta": 0,
       "source_product_id": "61055",
       "product_url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=61055",
-      "image_url": "https://cdn.daisomall.co.kr/file/PD/20231201/PozuWCXTlmfLU9rVKX4x61055_00_00PozuWCXTlmfLU9rVKX4x.jpg",
+      "image_url": "https://cdn.daisomall.co.kr/file/PM/20261125/HDAeOGaJD4BLkuYtZnmg61055_00_00HDAeOGaJD4BLkuYtZnmg.jpg",
       "currency": "KRW",
       "price": 2000,
       "sale_price": null,
@@ -470,7 +470,7 @@
         "zh-TW": "韓國大創 DAISO"
       },
       "name": {
-        "ko": "블랙헤드제거용 실리콘 브러시",
+        "ko": "각질＆블랙헤드 세안 브러시 2개입",
         "en": "Silicone Blackhead Remover Brush",
         "ja": "小鼻用ブラックヘッド除去シリコンブラシ",
         "zh-CN": "去黑头硅胶洁面刷",
@@ -487,7 +487,7 @@
     },
     {
       "rank": 16,
-      "rank_delta": null,
+      "rank_delta": 0,
       "source_product_id": "1064411",
       "product_url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1064411",
       "image_url": "https://cdn.daisomall.co.kr/file/PD/20251231/IvQn4xlt7PutqKSTCgkB1064411_00_00IvQn4xlt7PutqKSTCgkB.jpg",
@@ -519,7 +519,7 @@
     },
     {
       "rank": 17,
-      "rank_delta": null,
+      "rank_delta": 0,
       "source_product_id": "1064412",
       "product_url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1064412",
       "image_url": "https://cdn.daisomall.co.kr/file/PD/20251231/IuFPxmGFY3V4iTT5f1oJ1064412_00_00IuFPxmGFY3V4iTT5f1oJ.jpg",
@@ -551,7 +551,7 @@
     },
     {
       "rank": 18,
-      "rank_delta": null,
+      "rank_delta": 0,
       "source_product_id": "1064414",
       "product_url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1064414",
       "image_url": "https://cdn.daisomall.co.kr/file/PD/20251231/Cn9gPXoUWEum51QIGm4V1064414_00_00Cn9gPXoUWEum51QIGm4V.jpg",
@@ -583,7 +583,7 @@
     },
     {
       "rank": 19,
-      "rank_delta": null,
+      "rank_delta": 0,
       "source_product_id": "1067495",
       "product_url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1067495",
       "image_url": "https://cdn.daisomall.co.kr/file/PD/20260908/3J2IVmbWFVgnei1tyfv71067495_00_003J2IVmbWFVgnei1tyfv7.jpg",
@@ -598,7 +598,7 @@
         "zh-TW": "VT 薇締"
       },
       "name": {
-        "ko": "[퀵 수분충전]VT PDRN 광채 토너 200 ml",
+        "ko": "[토너 1위] [퀵 수분충전]VT PDRN 광채 토너 200 ml",
         "en": "[Quick Hydration] VT PDRN Glow Toner 200ml",
         "ja": "[クイック水分チャージ] VT PDRN グロウトナー 200ml",
         "zh-CN": "[快速补水] VT PDRN 光彩爽肤水 200ml",
@@ -615,7 +615,7 @@
     },
     {
       "rank": 20,
-      "rank_delta": null,
+      "rank_delta": 0,
       "source_product_id": "1067496",
       "product_url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1067496",
       "image_url": "https://cdn.daisomall.co.kr/file/PD/20251226/cceyzI3mcdWkrllblcO41067496_00_01cceyzI3mcdWkrllblcO4.jpg",

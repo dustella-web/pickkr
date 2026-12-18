@@ -1,0 +1,649 @@
+{
+  "snapshot_id": "2026-W51",
+  "channel": "missha",
+  "status": "PUBLISHED",
+  "collected_at": "2026-12-18T22:58:08.636Z",
+  "published_at": "2026-12-18T23:00:45.478Z",
+  "items": [
+    {
+      "rank": 1,
+      "rank_delta": 0,
+      "source_product_id": "1089",
+      "product_url": "https://www.mynunc.com/product/goods/view-goods?goodsId=BO00084684",
+      "image_url": "https://missha.com/upload/product/productmanage/20261028110512a232f7db-dab0-4711-a432-efbb02d23320.png",
+      "currency": "KRW",
+      "price": 18000,
+      "sale_price": null,
+      "brand": {
+        "ko": "미샤",
+        "en": "MISSHA",
+        "ja": "ミシャ",
+        "zh-CN": "谜尚 MISSHA",
+        "zh-TW": "MISSHA 謎尚"
+      },
+      "name": {
+        "ko": "M퍼펙트 커버 비비크림 RX",
+        "en": "MISSHA M Perfect Cover BB Cream RX",
+        "ja": "ミシャ M パーフェクトカバー BBクリーム RX",
+        "zh-CN": "谜尚 大红BB霜 RX 升级版",
+        "zh-TW": "MISSHA 完美全效遮瑕 BB 霜 RX"
+      },
+      "category": "makeup",
+      "editorial_summary": {
+        "ko": "자연스러운 회빛 보정과 높은 밀착력으로 오랜 기간 사랑받는 미샤 대표 비비크림 RX 버전으로, 여행 중 간편한 베이스 메이크업에 적합합니다.",
+        "en": "MISSHA iconic M Perfect Cover BB Cream RX offering buildable natural coverage and long-wear comfort in one step.",
+        "ja": "自然なカバー力と密着力で長年愛されるミシャ定番BBクリームRX版。旅行中の時短ベースメイクに最適です。",
+        "zh-CN": "谜尚经典大红 BB 霜 RX 升级版，兼具自然遮瑕与服帖持妆力，一支即可完成通勤与旅行底妆。",
+        "zh-TW": "MISSHA 經典紅管 BB 霜 RX 升級版，兼具自然遮瑕與高服貼持妝力，旅遊快速完妝首選。"
+      }
+    },
+    {
+      "rank": 2,
+      "rank_delta": 0,
+      "source_product_id": "BO00112068",
+      "product_url": "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00112067",
+      "image_url": "https://missha.com/upload/product/productmanage/20230508162325803b81e4-6c50-4965-a280-3a79bac74688.jpg",
+      "currency": "KRW",
+      "price": 14000,
+      "sale_price": null,
+      "brand": {
+        "ko": "미샤",
+        "en": "MISSHA",
+        "ja": "ミシャ",
+        "zh-CN": "谜尚 MISSHA",
+        "zh-TW": "MISSHA 謎尚"
+      },
+      "name": {
+        "ko": "울트라 파워프루프 씬 펜 라이너",
+        "en": "MISSHA Ultra Powerproof Thin Pen Liner",
+        "ja": "ミシャ ウルトラパワープルーフ シン ペンライナー",
+        "zh-CN": "谜尚 超强防水极细眼线液笔",
+        "zh-TW": "MISSHA 超強防水極細眼線液筆"
+      },
+      "category": "makeup",
+      "editorial_summary": {
+        "ko": "유분과 땀에도 번짐이 적은 극세사 붓펜 아이라이너로, 정교한 눈꼬리 라인을 연출하기 좋아 로드샵 재구매율이 높습니다.",
+        "en": "Ultra-fine smudge-resistant liquid pen liner engineered for crisp wing precision through humid travel days.",
+        "ja": "汗や皮脂に強くにじみにくい極細リキッドアイライナー。繊細な目尻ラインが描きやすくリピート率高めです。",
+        "zh-CN": "防水防汗不易晕染的极细毛刷眼线液笔，轻松勾勒精致眼尾线条，门店复购率极高。",
+        "zh-TW": "抗汗抗油不易暈染的極細筆尖眼線液，能精準描繪俐落眼尾線條，門市回購率極高。"
+      }
+    },
+    {
+      "rank": 3,
+      "rank_delta": 0,
+      "source_product_id": "BO00079267",
+      "product_url": "https://www.mynunc.com/product/goods/view-goods?goodsId=BO00079267",
+      "image_url": "https://missha.com/upload/product/productmanage/20230508162155e1934276-4dd9-4e4b-94bb-d0b7f158a4c6.jpg",
+      "currency": "KRW",
+      "price": 8000,
+      "sale_price": null,
+      "brand": {
+        "ko": "미샤",
+        "en": "MISSHA",
+        "ja": "ミシャ",
+        "zh-CN": "谜尚 MISSHA",
+        "zh-TW": "MISSHA 謎尚"
+      },
+      "name": {
+        "ko": "듀이 글로시 아이즈",
+        "en": "MISSHA Dewy Glossy Eyes",
+        "ja": "ミシャ デューイ グロッシー アイズ",
+        "zh-CN": "谜尚 水润光泽单色眼影",
+        "zh-TW": "MISSHA 水潤光澤單色眼影"
+      },
+      "category": "makeup",
+      "editorial_summary": {
+        "ko": "맑은 펄감과 촉촉한 밀착력으로 애교살·눈두덩 포인트에 활용하기 좋은 미샤 스테디셀러 글리터 섀도우입니다.",
+        "en": "Dewy shimmer single eyeshadow delivering translucent pearl sparkle for effortless K-beauty eye highlights.",
+        "ja": "透き通るパール感としっとり密着で涙袋メイクにも使いやすいミシャのロングセラー単色シャドウです。",
+        "zh-CN": "水润细腻珠光质地的单色高光眼影，轻抹即可打造韩系清透卧蚕与立体眼妆。",
+        "zh-TW": "水潤細緻珠光質地的單色眼影，輕抹即可打造韓系清透臥蠶與立體眼神光澤。"
+      }
+    },
+    {
+      "rank": 4,
+      "rank_delta": 0,
+      "source_product_id": "BO00112495",
+      "product_url": "https://www.mynunc.com/product/goods/view-goods?goodsId=BO00112495",
+      "image_url": "https://missha.com/upload/product/productmanage/202111081744412eb8ddaf-cc89-49fa-a3a7-b679e18c2583.png",
+      "currency": "KRW",
+      "price": 25000,
+      "sale_price": null,
+      "brand": {
+        "ko": "미샤",
+        "en": "MISSHA",
+        "ja": "ミシャ",
+        "zh-CN": "谜尚 MISSHA",
+        "zh-TW": "MISSHA 謎尚"
+      },
+      "name": {
+        "ko": "스테이 쿠션",
+        "en": "MISSHA Stay Cushion",
+        "ja": "ミシャ ステイ クッション",
+        "zh-CN": "谜尚 持妆气垫粉底液",
+        "zh-TW": "MISSHA 持久無瑕氣墊粉餅"
+      },
+      "category": "makeup",
+      "editorial_summary": {
+        "ko": "얇게 밀착되면서도 모공과 잡티를 깔끔하게 커버하는 세미매트 쿠션으로, 장시간 외출이 많은 여행 일정에 잘 맞습니다.",
+        "en": "Long-lasting semi-matte cushion foundation that blurs pores lightly without caking during full sightseeing days.",
+        "ja": "薄付きながら毛穴をしっかりカバーするセミマットクッション。長時間の観光でも崩れにくい設計です。",
+        "zh-CN": "轻薄服帖且兼顾遮瑕力与持妆度的半哑光气垫，适合全天户外暴走与拍照打卡。",
+        "zh-TW": "輕薄服貼又兼具遮瑕與持妝力的半霧面氣墊，適合整天戶外行程不易脫妝暗沉。"
+      }
+    },
+    {
+      "rank": 5,
+      "rank_delta": 0,
+      "source_product_id": "BO00112433",
+      "product_url": "https://www.mynunc.com/product/goods/view-goods?goodsId=BO00112433",
+      "image_url": "https://missha.com/upload/product/productmanage/2021110113423701106f7f-473c-419b-87e7-abf3431e355c.jpg",
+      "currency": "KRW",
+      "price": 28000,
+      "sale_price": null,
+      "brand": {
+        "ko": "미샤",
+        "en": "MISSHA",
+        "ja": "ミシャ",
+        "zh-CN": "谜尚 MISSHA",
+        "zh-TW": "MISSHA 謎尚"
+      },
+      "name": {
+        "ko": "개똥쑥 진정 스팟 팩",
+        "en": "MISSHA Artemisia Calming Spot Pack",
+        "ja": "ミシャ タイムレボリューション ヨモギ鎮静スポットパック",
+        "zh-CN": "谜尚 艾草舒缓局部湿敷棉片",
+        "zh-TW": "MISSHA 艾草舒緩局部濕敷貼"
+      },
+      "category": "skincare",
+      "editorial_summary": {
+        "ko": "강화도 개똥쑥 추출물을 담아 달아오른 볼이나 고민 부위를 집중 진정시켜주는 스팟 패드·팩 제품입니다.",
+        "en": "Concentrated Korean artemisia spot pack designed to cool and calm localized redness on sensitive cheeks.",
+        "ja": "韓国産ヨモギエキス配合で頬や赤みが気になる部分をピンポイントで鎮静できる集中スポットパックです。",
+        "zh-CN": "蕴含韩国艾草精粹的局部湿敷舒缓棉片，可快速缓解两颊泛红与晒后燥热不适。",
+        "zh-TW": "蘊含韓國艾草精粹的局部濕敷舒緩棉片，能快速安撫兩頰泛紅與日曬後的燥熱不適。"
+      }
+    },
+    {
+      "rank": 6,
+      "rank_delta": 0,
+      "source_product_id": "BO00112475",
+      "product_url": "https://www.mynunc.com/product/goods/view-goods?goodsId=BO00112475&dspCateId=",
+      "image_url": "https://missha.com/upload/product/productmanage/2021092717331740f24ddd-5c6b-44f5-9d2c-c03185eb016e.jpg",
+      "currency": "KRW",
+      "price": 42000,
+      "sale_price": null,
+      "brand": {
+        "ko": "미샤",
+        "en": "MISSHA",
+        "ja": "ミシャ",
+        "zh-CN": "谜尚 MISSHA",
+        "zh-TW": "MISSHA 謎尚"
+      },
+      "name": {
+        "ko": "타임 레볼루션 프라임스템100 아이크림",
+        "en": "MISSHA Time Revolution Primestem100 Eye Cream",
+        "ja": "ミシャ タイムレボリューション プライムステム100 アイクリーム",
+        "zh-CN": "谜尚 时光焕颜 100 紧致眼霜",
+        "zh-TW": "MISSHA 時光革命 Primestem100 緊緻眼霜"
+      },
+      "category": "skincare",
+      "editorial_summary": {
+        "ko": "식물 줄기세포·펩타이드 프라임스템100 아이크림(42,000원)으로 탄력을 잃기 쉬운 눈가 주름 케어와 15,000원 이상 즉시환급에 해당합니다.",
+        "en": "MISSHA Time Revolution Primestem100 Eye Cream (42,000 KRW) pairing plant stem exosomes and peptides for firming fragile under-eyes.",
+        "ja": "植物由来ステム成分とペプチドを濃縮したミシャ最高峰ラインのアイクリーム（42,000ウォン）。店舗即時免税（1.5万ウォン以上）対象です。",
+        "zh-CN": "谜尚 Time Revolution 植萃干细胞 100 紧致眼霜（42,000 韩元），淡化眼周疲态细纹，单品即达门店 15,000 韩元退税线。",
+        "zh-TW": "MISSHA 時光革命 Primestem100 緊緻眼霜（42,000 韓元），專注撫平眼下疲憊細紋，單瓶即符合門市即時退稅門檻。"
+      }
+    },
+    {
+      "rank": 7,
+      "rank_delta": 0,
+      "source_product_id": "BO00112474",
+      "product_url": "https://www.mynunc.com/product/goods/view-goods?goodsId=BO00112474&dspCateId=",
+      "image_url": "https://missha.com/upload/product/productmanage/20210927172957faa1e8d6-0bf5-42bc-ac58-5b4d3658d916.jpg",
+      "currency": "KRW",
+      "price": 55000,
+      "sale_price": null,
+      "brand": {
+        "ko": "미샤",
+        "en": "MISSHA",
+        "ja": "ミシャ",
+        "zh-CN": "谜尚 MISSHA",
+        "zh-TW": "MISSHA 謎尚"
+      },
+      "name": {
+        "ko": "타임 레볼루션 프라임스템100 크림",
+        "en": "MISSHA Time Revolution Primestem100 Cream",
+        "ja": "ミシャ タイムレボリューション プライムステム100 クリーム",
+        "zh-CN": "谜尚 时光焕颜 100 弹润面霜",
+        "zh-TW": "MISSHA 時光革命 Primestem100 彈潤乳霜"
+      },
+      "category": "skincare",
+      "editorial_summary": {
+        "ko": "고밀도 탄성 크림 제형이 처지기 쉬운 얼굴선을 감싸는 프라임스템100 크림(55,000원)으로 어버이날·연말 고급 스킨케어 선물 1순위입니다.",
+        "en": "Rich lifting cream (55,000 KRW) in MISSHA's Time Revolution Primestem100 line offering dense elastin-like cushion for mature skin.",
+        "ja": "濃密なハリ弾力ヴェールでフェイスラインを包み込む「プライムステム100 クリーム」（55,000ウォン）。ギフト人気も高い高機能保湿です。",
+        "zh-CN": "谜尚 Time Revolution Primestem100 弹力提拉面霜（55,000 韩元），丰润丝滑乳霜质地锁紧轮廓，适合作轻熟龄送礼首选。",
+        "zh-TW": "MISSHA 時光革命 Primestem100 彈潤提拉乳霜（55,000 韓元），濃潤服貼不黏膩，針對熟齡彈性乾燥的旗艦推薦。"
+      }
+    },
+    {
+      "rank": 8,
+      "rank_delta": 0,
+      "source_product_id": "BO00112473",
+      "product_url": "https://www.mynunc.com/product/goods/view-goods?goodsId=BO00112473",
+      "image_url": "https://missha.com/upload/product/productmanage/2021110210374076079177-7279-4ba3-9bd0-227b342cb646.jpg",
+      "currency": "KRW",
+      "price": 52000,
+      "sale_price": null,
+      "brand": {
+        "ko": "미샤",
+        "en": "MISSHA",
+        "ja": "ミシャ",
+        "zh-CN": "谜尚 MISSHA",
+        "zh-TW": "MISSHA 謎尚"
+      },
+      "name": {
+        "ko": "타임 레볼루션 프라임스템100 리프팅 세럼",
+        "en": "MISSHA Time Revolution Primestem100 Lifting Serum",
+        "ja": "ミシャ タイムレボリューション プライムステム100 リフティングセラム",
+        "zh-CN": "谜尚 时光焕颜 100 提拉精华液",
+        "zh-TW": "MISSHA 時光革命 Primestem100 拉提精華"
+      },
+      "category": "skincare",
+      "editorial_summary": {
+        "ko": "흡수가 빠른 리프팅 세럼(52,000원)으로, 크림 전 단계에 쫀득한 탄력감을 더해 겨울철 건조와 탄력 저하를 동시에 관리합니다.",
+        "en": "Concentrated Time Revolution Primestem100 Lifting Serum (52,000 KRW) formulated to restore skin bounce beneath daily barrier cream.",
+        "ja": "角質層のすみずみまで潤いとハリを届ける「プライムステム100 リフティングセラム」（52,000ウォン）。乾燥小じわ対策に好評です。",
+        "zh-CN": "谜尚 Primestem100 提拉紧致精华液（52,000 韩元），精粹水油微粒迅速渗透肌底，搭同系列面霜协同抗初老更佳。",
+        "zh-TW": "MISSHA Primestem100 緊緻提拉精華液（52,000 韓元），高延展精華質地替乾燥肌膚補回彈力，在門市選購享即時退稅。"
+      }
+    },
+    {
+      "rank": 9,
+      "rank_delta": 0,
+      "source_product_id": "BO00112432",
+      "product_url": "https://www.mynunc.com/product/goods/view-goods?goodsId=BO00112432",
+      "image_url": "https://missha.com/upload/product/productmanage/20210810114201fb524947-dcac-4fe9-97eb-be0676d46082.jpg",
+      "currency": "KRW",
+      "price": 15000,
+      "sale_price": null,
+      "brand": {
+        "ko": "미샤",
+        "en": "MISSHA",
+        "ja": "ミシャ",
+        "zh-CN": "谜尚 MISSHA",
+        "zh-TW": "MISSHA 謎尚"
+      },
+      "name": {
+        "ko": "개똥쑥 팩 폼 클렌저",
+        "en": "MISSHA Artemisia Pack Foam Cleanser",
+        "ja": "ミシャ ヨモギ パック フォームクレンザー",
+        "zh-CN": "谜尚 艾草泥膜洁面乳",
+        "zh-TW": "MISSHA 艾草面膜潔顏乳"
+      },
+      "category": "cleansing",
+      "editorial_summary": {
+        "ko": "강화도산 개똥쑥과 찰진 거품이 결합된 15,000원 팩 폼 클렌저로, 1분 머드팩 겸용이라 피지·진정 관리가 동시에 가능합니다.",
+        "en": "Ganghwa Island mugwort pack-to-foam cleanser (15,000 KRW) clearing fine urban dust while calming reactive redness in one step.",
+        "ja": "江華島ヨモギエキス配合の15,000ウォン泡パック洗顔。1分パックして洗い流せばPM2.5や皮脂汚れをすっきり鎮静ケアできます。",
+        "zh-CN": "江华岛双发酵艾草二合一泡沫洁面泥（15,000 韩元），单支刚好踩线退税标准，洗卸城市粉尘同时舒缓红敏泛痘。",
+        "zh-TW": "江華島單方發酵艾草潔顏泥（15,000 韓元），可作一分鐘舒緩泥膜或起泡潔面，溫和帶走髒污同時安撫換季泛紅。"
+      }
+    },
+    {
+      "rank": 10,
+      "rank_delta": 0,
+      "source_product_id": "BO00112434",
+      "product_url": "https://www.mynunc.com/product/goods/view-goods?goodsId=BO00112434",
+      "image_url": "https://missha.com/upload/product/productmanage/202108101024462ab4e14c-08c9-46d2-be83-9b17c515d28f.jpg",
+      "currency": "KRW",
+      "price": 39000,
+      "sale_price": null,
+      "brand": {
+        "ko": "미샤",
+        "en": "MISSHA",
+        "ja": "ミシャ",
+        "zh-CN": "谜尚 MISSHA",
+        "zh-TW": "MISSHA 謎尚"
+      },
+      "name": {
+        "ko": "개똥쑥 진정 에센스",
+        "en": "MISSHA Artemisia Calming Essence",
+        "ja": "ミシャ タイムレボリューション ヨモギ鎮静エッセンス",
+        "zh-CN": "谜尚 艾草舒缓精华露",
+        "zh-TW": "MISSHA 艾草舒緩修護精華露"
+      },
+      "category": "skincare",
+      "editorial_summary": {
+        "ko": "100% 이중 자연 발효 개똥쑥 원액의 진정 퍼스트 에센스(39,000원)로 홍조와 붉은 기를 빠르게 가라앉혀 주는 미샤 대표 스테디셀러입니다.",
+        "en": "100% double-fermented Artemisia Annua first treatment essence (39,000 KRW) prized as Korea's go-to watery calming step for red skin.",
+        "ja": "二重自然発酵させた江華島ヨモギ100%の鎮静導入エッセンス（39,000ウォン）。赤みや揺らぎを落ち着かせるミシャの定番名品です。",
+        "zh-CN": "100% 江华岛双重发酵艾草修护精华水（39,000 韩元），MISSHA 口碑镇静明星单品，湿敷三分钟有效缓和泛红发热。",
+        "zh-TW": "100% 雙重自然發酵江華島艾草前導精華水（39,000 韓元），質地清爽零負擔，旅途日曬或溫差泛紅拿來濕敷極佳。"
+      }
+    },
+    {
+      "rank": 11,
+      "rank_delta": 0,
+      "source_product_id": "BO00112429",
+      "product_url": "https://www.mynunc.com/product/goods/view-goods?goodsId=BO00112429",
+      "image_url": "https://missha.com/upload/product/productmanage/20210716095158717f81f8-be2e-4258-8a55-9eba072b1afb.jpg",
+      "currency": "KRW",
+      "price": 24000,
+      "sale_price": null,
+      "brand": {
+        "ko": "미샤",
+        "en": "MISSHA",
+        "ja": "ミシャ",
+        "zh-CN": "谜尚 MISSHA",
+        "zh-TW": "MISSHA 謎尚"
+      },
+      "name": {
+        "ko": "개똥쑥 약산성 여성 청결제",
+        "en": "MISSHA Artemisia Mild Acidic Feminine Wash",
+        "ja": "ミシャ ヨモギ 弱酸性フェミニンウォッシュ",
+        "zh-CN": "谜尚 艾草弱酸性女性护理液",
+        "zh-TW": "MISSHA 艾草弱酸性私密潔淨露"
+      },
+      "category": "skincare",
+      "editorial_summary": {
+        "ko": "약산성 개똥쑥 추출물로 민감 부위를 순하게 세정하는 24,000원 여성 청결제로 여행 중 컨디션 관리용으로 현지 재구매율이 높습니다.",
+        "en": "Low-pH mugwort intimate gentle wash (24,000 KRW) engineered with mild botanical surfactants for sensitive daily hygiene while traveling.",
+        "ja": "ヨモギエキス配合の弱酸性フェミニンウォッシュ（24,000ウォン）。長旅でも肌バランスを崩さず心地よく使える低刺激処方です。",
+        "zh-CN": "弱酸性艾草植萃温和私处护理洁净液（24,000 韩元），配方清透无刺激感，深受重视旅途卫生呵护的女性顾客喜爱。",
+        "zh-TW": "弱酸性艾草植萃溫和私密潔淨露（24,000 韓元），低刺激植萃配方協助維持健康酸鹼環境，韓國藥妝回購率極高。"
+      }
+    },
+    {
+      "rank": 12,
+      "rank_delta": 0,
+      "source_product_id": "BO00112428",
+      "product_url": "https://www.mynunc.com/product/goods/view-goods?goodsId=BO00112428",
+      "image_url": "https://missha.com/upload/product/productmanage/202107160944458c496110-7505-4f87-afda-ca0a8b4bdc2c.jpg",
+      "currency": "KRW",
+      "price": 39000,
+      "sale_price": null,
+      "brand": {
+        "ko": "미샤",
+        "en": "MISSHA",
+        "ja": "ミシャ",
+        "zh-CN": "谜尚 MISSHA",
+        "zh-TW": "MISSHA 謎尚"
+      },
+      "name": {
+        "ko": "개똥쑥 진정 크림",
+        "en": "MISSHA Artemisia Calming Cream",
+        "ja": "ミシャ ヨモギ 鎮静クリーム",
+        "zh-CN": "谜尚 艾草舒缓保湿霜",
+        "zh-TW": "MISSHA 艾草舒緩保濕霜"
+      },
+      "category": "skincare",
+      "editorial_summary": {
+        "ko": "피부 열감을 식히고 유수분 밸런스를 맞춰주는 개똥쑥 진정 크림(39,000원)으로 지성·복합성 피부도 끈적임 없이 바를 수 있습니다.",
+        "en": "Cooling Artemisia soothing gel-cream (39,000 KRW) that calms flushed cheeks and hydrates oily-combination skin without pore heaviness.",
+        "ja": "ほてった肌を心地よく冷やしながら保湿する「ヨモギ鎮静クリーム」（39,000ウォン）。脂性・混合肌でも重くなりにくい処方です。",
+        "zh-CN": "谜尚艾草舒缓保湿凝霜（39,000 韩元），涂抹自带降温水润体感，油痘与混油敏感肌也能安心享受整夜水润。",
+        "zh-TW": "MISSHA 艾草舒緩凝霜（39,000 韓元），一抹降溫安撫泛紅且清爽不悶痘，是偏油肌與混合肌在韓國必收的保濕鎖水霜。"
+      }
+    },
+    {
+      "rank": 13,
+      "rank_delta": 0,
+      "source_product_id": "BO00112427",
+      "product_url": "https://www.mynunc.com/product/goods/view-goods?goodsId=BO00112427",
+      "image_url": "https://missha.com/upload/product/productmanage/202107160926541e37089b-9067-4eb1-bfef-e1a02f6fb658.jpg",
+      "currency": "KRW",
+      "price": 39000,
+      "sale_price": null,
+      "brand": {
+        "ko": "미샤",
+        "en": "MISSHA",
+        "ja": "ミシャ",
+        "zh-CN": "谜尚 MISSHA",
+        "zh-TW": "MISSHA 謎尚"
+      },
+      "name": {
+        "ko": "개똥쑥 진정 앰플",
+        "en": "MISSHA Artemisia Calming Ampoule",
+        "ja": "ミシャ ヨモギ 鎮静アンプル",
+        "zh-CN": "谜尚 艾草舒缓修护安瓶",
+        "zh-TW": "MISSHA 艾草舒緩修護安瓶"
+      },
+      "category": "skincare",
+      "editorial_summary": {
+        "ko": "진정 앰플 농축액을 담은 개똥쑥 진정 앰플(39,000원)로 환절기 뒤집어진 피부 장벽을 토너 다음 단계에서 집중 케어합니다.",
+        "en": "Concentrated double-fermented mugwort calming ampoule (39,000 KRW) targeting post-flight dehydration flare-ups and uneven redness.",
+        "ja": "高濃縮ヨモギエキスが角質層の乾燥荒れを集中的に立て直す「ヨモギ鎮静アンプル」（39,000ウォン）。エッセンスとの重ね使いに人気です。",
+        "zh-CN": "高浓缩艾草修护安瓶精华（39,000 韩元），主打快速修护换季脆弱泛红与干燥脱屑，搭配艾草水组成黄金舒缓组合。",
+        "zh-TW": "高濃縮江華島艾草修護安瓶（39,000 韓元），專為長途搭機乾燥泛紅與肌膚不穩時期設計，吸收快速不黏頭髮。"
+      }
+    },
+    {
+      "rank": 14,
+      "rank_delta": 0,
+      "source_product_id": "BO00112426",
+      "product_url": "https://www.mynunc.com/product/goods/view-goods?goodsId=BO00112426",
+      "image_url": "https://missha.com/upload/product/productmanage/202107160919075503b6a2-60ba-40eb-9a53-60e1c17a9992.jpg",
+      "currency": "KRW",
+      "price": 34000,
+      "sale_price": null,
+      "brand": {
+        "ko": "미샤",
+        "en": "MISSHA",
+        "ja": "ミシャ",
+        "zh-CN": "谜尚 MISSHA",
+        "zh-TW": "MISSHA 謎尚"
+      },
+      "name": {
+        "ko": "개똥쑥 진정 에센스 [미스트 타입]",
+        "en": "MISSHA Artemisia Calming Essence [Mist Type]",
+        "ja": "ミシャ ヨモギ 鎮静エッセンス [ミストタイプ]",
+        "zh-CN": "谜尚 艾草舒缓喷雾精华",
+        "zh-TW": "MISSHA 艾草舒緩噴霧精華"
+      },
+      "category": "skincare",
+      "editorial_summary": {
+        "ko": "미스트 분사형 개똥쑥 진정 에센스(34,000원)라 손대지 않고 기내 건조나 열감이 오를 때마다 즉각 뿌려주기 좋습니다.",
+        "en": "Fine-mist spray edition of MISSHA Artemisia Essence (34,000 KRW) made for touch-free hydration over makeup during city walks.",
+        "ja": "手を汚さずメイクの上からも均一に吹きかけられる「ヨモギ鎮静エッセンス ミストタイプ」（34,000ウォン）。乾燥した客室・機内で活躍します。",
+        "zh-CN": "喷雾版艾草舒缓精华水（34,000 韩元），绵密雾化随时随地隔空补水镇定（瓶装容量需留意机场托运规范）。",
+        "zh-TW": "微細噴霧版艾草鎮靜精華（34,000 韓元），免用手觸碰臉部即可均勻降溫補水（大瓶噴霧請隨託運行李打包）。"
+      }
+    },
+    {
+      "rank": 15,
+      "rank_delta": 0,
+      "source_product_id": "BO00112204",
+      "product_url": "https://www.mynunc.com/product/goods/view-goods?goodsId=BO00112204",
+      "image_url": "https://missha.com/upload/product/productmanage/20210607135429bc394e27-2105-451f-b0ca-fb55f5edde07.jpg",
+      "currency": "KRW",
+      "price": 40000,
+      "sale_price": null,
+      "brand": {
+        "ko": "미샤",
+        "en": "MISSHA",
+        "ja": "ミシャ",
+        "zh-CN": "谜尚 MISSHA",
+        "zh-TW": "MISSHA 謎尚"
+      },
+      "name": {
+        "ko": "초공진 설본 백옥고",
+        "en": "MISSHA Chogongjin Sulbon Brightening Cream",
+        "ja": "ミシャ チョゴンジン ソルボン 白玉膏クリーム",
+        "zh-CN": "谜尚 超拱辰 雪本白玉膏",
+        "zh-TW": "MISSHA 超拱辰 雪本白玉膏"
+      },
+      "category": "skincare",
+      "editorial_summary": {
+        "ko": "한방 보양 성분이 칙칙한 안색을 맑게 가꿔주는 초공진 설본 백옥고(40,000원)로 중장년층 선물용 톤·미백 크림으로 손꼽힙니다.",
+        "en": "MISSHA Chogongjin Sulbon Brightening Cream (40,000 KRW), a premium Korean herbal luminous cream ideal for gifting parents.",
+        "ja": "韓方由来成分がくすみを払い明るいツヤ肌に導く「チョゴンジン ソルボン美白クリーム」（40,000ウォン）。母世代への贈り物に人気です。",
+        "zh-CN": "谜尚超拱辰雪本美白焕颜面霜（40,000 韩元），传承韩方草本焕亮精粹改善暗沉倦容，送妈妈或长辈颇显高雅质感。",
+        "zh-TW": "MISSHA 超拱辰雪本淨白玉肌霜（40,000 韓元），以韓方草本精粹改善暗沉提亮氣色，絲緞膏體深受長輩與送禮客群喜愛。"
+      }
+    },
+    {
+      "rank": 16,
+      "rank_delta": 0,
+      "source_product_id": "BO00112205",
+      "product_url": "https://www.mynunc.com/product/goods/view-goods?goodsId=BO00112205",
+      "image_url": "https://missha.com/upload/product/productmanage/202106031501261052d079-8832-4e66-bd34-6dcbd3b486ea.jpg",
+      "currency": "KRW",
+      "price": 14000,
+      "sale_price": null,
+      "brand": {
+        "ko": "미샤",
+        "en": "MISSHA",
+        "ja": "ミシャ",
+        "zh-CN": "谜尚 MISSHA",
+        "zh-TW": "MISSHA 謎尚"
+      },
+      "name": {
+        "ko": "울트라 파워프루프 씬 마스카라 [컬업픽서]",
+        "en": "MISSHA Ultra Powerproof Thin Mascara [Curl Up Fixer]",
+        "ja": "ミシャ ウルトラパワープルーフ シンマスカラ [カールアップフィクサー]",
+        "zh-CN": "谜尚 超强防水纤细睫毛膏 [卷翘定型]",
+        "zh-TW": "MISSHA 超強防水極細睫毛膏 [捲翹定型]"
+      },
+      "category": "makeup",
+      "editorial_summary": {
+        "ko": "번짐 없이 하루 종일 속눈썹 컬을 짱짱하게 고정해 주는 14,000원 워터프루프 컬업 픽서로 가볍고 뭉침 없는 발림성이 강점입니다.",
+        "en": "Featherlight waterproof mascara curl-fixer (14,000 KRW) that locks straight lashes upright through humid sightseeing without smudging.",
+        "ja": "湿気や汗でもパンダ目にならず上向きカールを一日中キープする「ウルトラ パワープルーフ シン マスカラ（カールアップフィクサー）」（14,000ウォン）。",
+        "zh-CN": "14,000 韩元超防水防晕卷翘睫毛定型打底膏，轻盈纤维不结块并撑起塌垂睫毛一整天，性价比出众。",
+        "zh-TW": "14,000 韓元超防水極細捲翹睫毛打底定型膏，濕熱逛街整天也不易暈成熊貓眼，刷頭細緻不易結塊。"
+      }
+    },
+    {
+      "rank": 17,
+      "rank_delta": 0,
+      "source_product_id": "BO00112067",
+      "product_url": "https://www.mynunc.com/product/goods/view-goods?goodsId=BO00112067",
+      "image_url": "https://missha.com/upload/product/productmanage/20210603145520a9d8c605-b836-42f7-a135-8cf90e033b5d.jpg",
+      "currency": "KRW",
+      "price": 14000,
+      "sale_price": null,
+      "brand": {
+        "ko": "미샤",
+        "en": "MISSHA",
+        "ja": "ミシャ",
+        "zh-CN": "谜尚 MISSHA",
+        "zh-TW": "MISSHA 謎尚"
+      },
+      "name": {
+        "ko": "울트라 파워프루프 씬 펜 라이너",
+        "en": "MISSHA Ultra Powerproof Thin Pen Liner",
+        "ja": "ミシャ ウルトラパワープルーフ シン ペンライナー",
+        "zh-CN": "谜尚 超强防水极细眼线液笔",
+        "zh-TW": "MISSHA 超強防水極細眼線液筆"
+      },
+      "category": "makeup",
+      "editorial_summary": {
+        "ko": "초극세 브러시 팁으로 눈꼬리까지 한 번에 정교하게 그려지는 14,000원 워터프루프 아이라이너로 현지 1020대 데일리 인기템입니다.",
+        "en": "Ultra-slim 14,000 KRW waterproof pen liner engineered for hairline wing precision around the outer lash line in one fluid stroke.",
+        "ja": "極細筆で目尻のラインまでブレずに描ける「ウルトラ パワープルーフ シン ペンライナー」（14,000ウォン）。汗・涙に強い人気アイメイクです。",
+        "zh-CN": "14,000 韩元极细持久防水眼线液笔，纤细弹性笔尖精准勾勒内眼线与微挑眼尾，新手也不易手抖晕染。",
+        "zh-TW": "14,000 韓元極細防水抗暈眼線液筆，纖細彈性筆頭輕鬆勾勒內眼線與俐落眼尾，耐汗抗淚超適合戶外行程。"
+      }
+    },
+    {
+      "rank": 18,
+      "rank_delta": 0,
+      "source_product_id": "BO00112066",
+      "product_url": "https://www.mynunc.com/product/goods/view-goods?goodsId=BO00112066",
+      "image_url": "https://missha.com/upload/product/productmanage/2021060314252756a31f9a-1f0b-44e0-85c2-7573f9fefa47.jpg",
+      "currency": "KRW",
+      "price": 14000,
+      "sale_price": null,
+      "brand": {
+        "ko": "미샤",
+        "en": "MISSHA",
+        "ja": "ミシャ",
+        "zh-CN": "谜尚 MISSHA",
+        "zh-TW": "MISSHA 謎尚"
+      },
+      "name": {
+        "ko": "울트라 파워프루프 씬 마스카라",
+        "en": "MISSHA Ultra Powerproof Thin Mascara",
+        "ja": "ミシャ ウルトラパワープルーフ シンマスカラ",
+        "zh-CN": "谜尚 超强防水纤细睫毛膏",
+        "zh-TW": "MISSHA 超強防水極細睫毛膏"
+      },
+      "category": "makeup",
+      "editorial_summary": {
+        "ko": "2mm 초슬림 마스카라 브러시가 언더래시와 짧은 속눈썹까지 한 올씩 깔끔히 올려주는 14,000원 스테디셀러 워터프루프 마스카라입니다.",
+        "en": "Slim-wand waterproof mascara (14,000 KRW) coated to reach tiny lower lashes and inner corners cleanly without eyelid transfer.",
+        "ja": "スリムブラシが下まつ毛や目頭の短いまつ毛まで1本ずつセパレートする14,000ウォンのウォータープルーフマスカラです。",
+        "zh-CN": "14,000 韩元超细刷头防水防晕睫毛膏，轻松捕捉眼头与下睫毛根根分明不苍蝇腿，打造自然清透韩系眼妆。",
+        "zh-TW": "14,000 韓元超極細刷頭防水睫毛膏，能精準抓附下睫毛與眼頭細軟短毛，刷出根根分明的自然韓系電眼。"
+      }
+    },
+    {
+      "rank": 19,
+      "rank_delta": 0,
+      "source_product_id": "BO00112163",
+      "product_url": "https://www.mynunc.com/product/goods/view-goods?goodsId=BO00112163",
+      "image_url": "https://missha.com/upload/product/productmanage/202106031342162b070eb3-ebef-4b1a-9a7e-d0dca5413c01.jpg",
+      "currency": "KRW",
+      "price": 25000,
+      "sale_price": null,
+      "brand": {
+        "ko": "미샤",
+        "en": "MISSHA",
+        "ja": "ミシャ",
+        "zh-CN": "谜尚 MISSHA",
+        "zh-TW": "MISSHA 謎尚"
+      },
+      "name": {
+        "ko": "글로우 쿠션 라이트",
+        "en": "MISSHA Glow Cushion Light",
+        "ja": "ミシャ グロウ クッション ライト",
+        "zh-CN": "谜尚 水光轻盈气垫粉底",
+        "zh-TW": "MISSHA 光感輕透氣墊粉餅"
+      },
+      "category": "makeup",
+      "editorial_summary": {
+        "ko": "가볍게 밀착해 맑은 유리알 광채를 살려주는 미샤 글로우 쿠션 라이트(25,000원)로 건조한 한국 여행지에서도 들뜸이 적습니다.",
+        "en": "MISSHA Glow Cushion Light (25,000 KRW) delivering sheer glass-skin radiance that resists caking in dry hotel air-conditioning.",
+        "ja": "みずみずしい水光ツヤ肌に仕上がる「ミシャ グロウクッション ライト」（25,000ウォン）。乾燥しやすい機内後や冬の旅行先でも崩れにくいです。",
+        "zh-CN": "谜尚水光清透轻盈气垫（25,000 韩元），贴肤拍出韩剧清亮奶油玻璃肌质感，长途旅游空调房也不易卡粉暗沉。",
+        "zh-TW": "MISSHA 輕透水光氣墊粉餅（25,000 韓元），薄透貼合帶出自然韓系水光感，乾冷天氣上妝也不易卡粉脫皮。"
+      }
+    },
+    {
+      "rank": 20,
+      "rank_delta": 0,
+      "source_product_id": "1038",
+      "product_url": "https://www.mynunc.com/product/goods/view-goods?goodsId=BO00112037&recopick=4&product_type=R",
+      "image_url": "https://missha.com/upload/product/productmanage/20210602103527fad0903f-2b38-4057-8e46-807d0c853b15.jpg",
+      "currency": "KRW",
+      "price": 22000,
+      "sale_price": null,
+      "brand": {
+        "ko": "미샤",
+        "en": "MISSHA",
+        "ja": "ミシャ",
+        "zh-CN": "谜尚 MISSHA",
+        "zh-TW": "MISSHA 謎尚"
+      },
+      "name": {
+        "ko": "수퍼아쿠아 울트라 히알론 토너패드",
+        "en": "MISSHA Super Aqua Ultra Hyalron Toner Pad",
+        "ja": "ミシャ スーパーアクア ウルトラヒアルロン トナーパッド",
+        "zh-CN": "谜尚 冰河透明质酸补水爽肤棉片",
+        "zh-TW": "MISSHA 超水感玻尿酸保濕爽膚棉片"
+      },
+      "category": "skincare",
+      "editorial_summary": {
+        "ko": "저분자 히알루론산 에센스를 머금은 22,000원 대용량 토너패드로 메이크업 전 3분 수분 진정 팩처럼 쓰기 딱 좋습니다.",
+        "en": "MISSHA Super Aqua Ultra Hyalron Toner Pad (22,000 KRW) drenched in multi-weight hyaluronic acid for quick 3-minute cheek prepping.",
+        "ja": "低分子ヒアルロン酸たっぷりの「スーパーアクア ウルトラヒアルロン トナーパッド」（22,000ウォン）。朝の拭き取りと部分パックの両方に活躍します。",
+        "zh-CN": "谜尚十重低分子玻尿酸补水湿敷棉片（22,000 韩元），妆前贴敷两颊三分钟即可迅速软化角质，让底妆服帖透亮。",
+        "zh-TW": "MISSHA 超級玻尿酸十重保濕化妝水棉片（22,000 韓元），妝前濕敷雙頰三分鐘即可提亮潤澤，單盒達門市退稅門檻。"
+      }
+    }
+  ]
+}
