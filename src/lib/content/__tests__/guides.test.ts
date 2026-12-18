@@ -1,5 +1,10 @@
 import { describe, it, expect } from 'vitest';
 import {
+  DAISO_BEAUTY_SOURCE,
+  LOTTE_DFS_BEAUTY_SOURCE,
+  MISSHA_SKINCARE_SOURCE,
+} from '../guide-sources';
+import {
   GUIDE_ARTICLES,
   estimateReadingMinutes,
   formatReadingTime,
@@ -355,5 +360,22 @@ describe('GUIDE_ARTICLES', () => {
         `Incoming related links to ${article.slug}`
       ).toBeGreaterThanOrEqual(3);
     }
+  });
+
+  it('clarifies 2026 retail-only VAT refund eligibility vs ended medical clinic refunds across all 4 locales', () => {
+    const taxGuide = getGuideBySlug('korea-duty-free-and-tax-refund-tips');
+    expect(taxGuide).toBeDefined();
+    expect(taxGuide?.updatedAt).toBe('2026-12-19');
+
+    expect(taxGuide?.keyTakeaways?.en.join(' ')).toContain('December 31, 2025');
+    expect(taxGuide?.keyTakeaways?.ja.join(' ')).toContain('2025年12月31日');
+    expect(taxGuide?.keyTakeaways?.['zh-CN'].join(' ')).toContain('2025年12月31日');
+    expect(taxGuide?.keyTakeaways?.['zh-TW'].join(' ')).toContain('2025年12月31日');
+  });
+
+  it('labels Korean-language official storefront sources with (Korean) in English', () => {
+    expect(LOTTE_DFS_BEAUTY_SOURCE.label.en).toContain('(Korean)');
+    expect(MISSHA_SKINCARE_SOURCE.label.en).toContain('(Korean)');
+    expect(DAISO_BEAUTY_SOURCE.label.en).toContain('(Korean)');
   });
 });

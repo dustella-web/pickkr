@@ -58,7 +58,7 @@ export const INCHEON_TAX_REFUND_SOURCE: GuideSource = {
 export const LOTTE_DFS_BEAUTY_SOURCE: GuideSource = {
   href: 'https://kor.lottedfs.com/kr/display/category/first?dispShopNo1=10031760&treDpth=1',
   label: {
-    en: 'Lotte Duty Free official beauty category',
+    en: 'Lotte Duty Free official beauty category (Korean)',
     ja: 'ロッテ免税店 公式ビューティーカテゴリー（韓国語）',
     'zh-CN': '乐天免税店官方美妆专区（韩文）',
     'zh-TW': '樂天免稅店官方美妝專區（韓文）',
@@ -68,7 +68,7 @@ export const LOTTE_DFS_BEAUTY_SOURCE: GuideSource = {
 export const MISSHA_SKINCARE_SOURCE: GuideSource = {
   href: 'https://missha.com/kr/skincare/product_list?cate=1&depth=1',
   label: {
-    en: 'MISSHA Korea official skincare catalog',
+    en: 'MISSHA Korea official skincare catalog (Korean)',
     ja: 'MISSHA韓国公式 スキンケアカタログ（韓国語）',
     'zh-CN': '谜尚韩国官网护肤产品目录（韩文）',
     'zh-TW': 'MISSHA 韓國官網保養品目錄（韓文）',
@@ -78,10 +78,10 @@ export const MISSHA_SKINCARE_SOURCE: GuideSource = {
 export const DAISO_BEAUTY_SOURCE: GuideSource = {
   href: 'https://www.daisomall.co.kr/ds/diy2/C115',
   label: {
-    en: 'DAISO Mall Korea official beauty collection',
+    en: 'DAISO Mall Korea official beauty collection (Korean)',
     ja: 'ダイソーモール韓国 公式ビューティー特集（韓国語）',
     'zh-CN': '韩国大创商城官方美妆专区（韩文）',
-    'zh-TW': '韓國大創商城官方美妝專區（韓文）',
+    'zh-TW': '韓國大創商城美妝專區（韓文）',
   },
 };
 

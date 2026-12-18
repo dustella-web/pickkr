@@ -27,6 +27,9 @@ interface ToolPageCopy {
   badge: string;
   h1: string;
   intro: string;
+  noticeTitle: string;
+  noticeBody: string;
+  channelsHeading: string;
   tableHeading: string;
   tableColumns: [string, string, string];
   scenariosHeading: string;
@@ -45,6 +48,10 @@ const PAGE_COPY: Record<PublicLocale, ToolPageCopy> = {
     h1: 'Korea Beauty Tax Refund & Duty-Free Break-Even Calculator',
     intro:
       'Planning a skincare haul across Myeongdong, Seongsu, or Incheon Airport? Use this real-time calculator to check whether in-store instant VAT refund (~6%–7% stepped brackets) or online duty-free member discounts yield the lower checkout total.',
+    noticeTitle: '2026 Retail Tax Refund Scope Notice',
+    noticeBody:
+      'This calculator covers retail cosmetics and skincare purchases only (15,000–999,999 KRW instant deduction, up to 5,000,000 KRW per stay; typical net refund after agency fees is ~4–7%, not the full 10% VAT). Note that VAT tax refunds for medical and aesthetic clinic procedures ended on December 31, 2025.',
+    channelsHeading: 'Compare Weekly Top 20 Channel Rankings',
     tableHeading: 'Korea Tourist VAT Refund Bracket Reference Table (KRW)',
     tableColumns: ['Single Receipt Total', 'Estimated VAT Refund', 'Checkout Method'],
     scenariosHeading: 'Real Seoul Shopping Scenarios Explained',
@@ -81,6 +88,10 @@ const PAGE_COPY: Record<PublicLocale, ToolPageCopy> = {
     h1: '韓国コスメ 即時還付（タックスリファンド）＆免税店 損益分岐シミュレーター',
     intro:
       '明洞・聖水での店舗ショッピングとロッテ免税店の事前予約、どちらが実質安くなるかを金額別に即時試算できます。韓国の段階別還付テーブルと滞在累計上限（500万ウォン）も一目で確認できます。',
+    noticeTitle: '2026年 税還付の対象範囲に関するご案内',
+    noticeBody:
+      '本計算機は化粧品・スキンケアなどの小売購入のみを対象としています（1会計15,000〜999,999ウォン即時還付、滞在累計500万ウォン上限。手数料差し引き後の実質還付率は目安約4〜7%）。美容医療・皮膚科施術に対するVAT還付制度は2025年12月31日をもって終了しました。',
+    channelsHeading: '週間Top 20 チャネル別ランキングを比較',
     tableHeading: '韓国 外国人観光客 付加価値税(VAT)還付テーブル目安',
     tableColumns: ['1会計の購入金額', '想定還付額', '手続き方法'],
     scenariosHeading: '旅行シーン別の買い分けシミュレーション',
@@ -117,6 +128,10 @@ const PAGE_COPY: Record<PublicLocale, ToolPageCopy> = {
     h1: '韩国美妆退税门槛测算与免税店比价计算器',
     intro:
       '准备在明洞、圣水洞扫货，却不确定门店退税后便宜还是线上免税店直降更省？输入预算即可对比阶梯退税后实付净价，并实时检查行程内 5,000,000 韩元累计退税额度。',
+    noticeTitle: '2026 年退税适用范围提示',
+    noticeBody:
+      '本计算器仅适用于化妆品、护肤品等零售商品消费（单笔 15,000–999,999 韩元即时退税，同次停留累计上限 5,000,000 韩元；扣除退税代理手续费后实际净返还约 4%–7%，并非全额 10%）。请注意：医美与皮肤科诊疗项目的 VAT 退税已于 2025年12月31日 结束。',
+    channelsHeading: '对比每周三大渠道 Top 20 榜单',
     tableHeading: '韩国外籍旅客增值税（VAT）阶梯退税参考表',
     tableColumns: ['单笔含税消费金额', '参考退税额', '适用退税方式'],
     scenariosHeading: '三大真实首尔购物预算对照案例',
@@ -153,6 +168,10 @@ const PAGE_COPY: Record<PublicLocale, ToolPageCopy> = {
     h1: '韓國美妝現場退稅與免稅店比價試算器',
     intro:
       '不確定在明洞藥妝店現場退稅划算，還是先上樂天免稅店預購省更多？輸入預計消費韓元金額與會員折扣，即可對照韓國階梯退稅實付淨價並追蹤 5,000,000 韓元行程累計額度。',
+    noticeTitle: '2026 年退稅適用範圍提醒',
+    noticeBody:
+      '本試算器僅適用於美妝與保養品等實體零售消費（單筆 15,000–999,999 韓元現場退稅，單次訪韓累計上限 5,000,000 韓元；扣除手續費後實際淨退約 4%–7%，非全額 10%）。請注意：醫美與皮膚科療程的 VAT 退稅已於 2025年12月31日 結束。',
+    channelsHeading: '比較每週三大通路 Top 20 榜單',
     tableHeading: '韓國外籍旅客加值稅（VAT）退稅參考級距表',
     tableColumns: ['單筆消費含稅金額', '參考退稅金額', '核退辦理方式'],
     scenariosHeading: '首爾自由行三大採購金額實戰解析',
@@ -272,7 +291,30 @@ export default async function TaxRefundCalculatorPage({
           <p className="mt-3 max-w-3xl text-base leading-7 text-[#4b4c4f]">{copy.intro}</p>
         </div>
 
+        <div
+          role="note"
+          className="rounded-[20px] border border-[#f59e0b]/40 bg-[#fffbeb] p-5 text-sm leading-6 text-[#78350f]"
+        >
+          <p className="font-bold text-[#92400e]">{copy.noticeTitle}</p>
+          <p className="mt-1">{copy.noticeBody}</p>
+        </div>
+
         <TaxRefundCalculator locale={locale} exchangeRates={exchangeSnapshot.rates} />
+
+        <section className="rounded-[24px] border border-[#dee3e9] bg-[#f8fafc] p-5 md:p-6">
+          <h2 className="text-base font-bold text-[#0a1317]">{copy.channelsHeading}</h2>
+          <div className="mt-3 flex flex-wrap gap-2.5">
+            {(['lottedfs', 'missha', 'daisomall'] as const).map((ch) => (
+              <Link
+                key={ch}
+                href={`/${locale}/channel/${ch}`}
+                className="rounded-full border border-[#768492] bg-white px-4 py-2 text-xs font-bold text-[#0a1317] transition-colors hover:border-[#0a1317] hover:bg-[#f1f4f7] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0a1317]"
+              >
+                {t.channels[ch]} Top 20 →
+              </Link>
+            ))}
+          </div>
+        </section>
 
         {/* Bracket Reference Table */}
         <section className="rounded-[28px] border border-[#dee3e9] bg-white p-6 md:p-8">

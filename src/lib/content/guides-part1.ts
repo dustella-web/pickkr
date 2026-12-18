@@ -184,7 +184,7 @@ export const GUIDE_ARTICLES_PART1: GuideArticle[] = [
   {
     slug: 'korea-duty-free-and-tax-refund-tips',
     publishedAt: '2026-11-07',
-    updatedAt: '2026-12-03',
+    updatedAt: '2026-12-19',
     sources: [KOREA_TAX_REFUND_SOURCE, INCHEON_TAX_REFUND_SOURCE, INCHEON_DUTY_FREE_SOURCE, INCHEON_TRANSFER_SOURCE],
     category: 'Travel Guide',
     readingMinutes: 7,
@@ -206,24 +206,28 @@ export const GUIDE_ARTICLES_PART1: GuideArticle[] = [
         'If a single receipt reaches KRW 1,000,000 or a shop does not deduct VAT at the counter, ask for a tax-free voucher and claim at airport kiosks with unused items.',
         'Book online duty-free cosmetics using your exact passport name and departure flight details, and verify your terminal pickup desk well before boarding.',
         'If you have a connecting flight, confirm transfer liquid rules with your airline before buying large duty-free liquids, even inside sealed STEB bags.',
+        'Retail cosmetics and skincare purchases remain eligible for tourist VAT refunds in 2026, while VAT refunds for medical/aesthetic clinic procedures ended on December 31, 2025.',
       ],
       ja: [
         '対象店舗の即時還付は1回の会計が15,000ウォン以上・1,000,000ウォン未満、滞在中の合計対象購入額5,000,000ウォン以下が条件。',
         '1回の会計が1,000,000ウォン以上の場合や店頭即時還付非対応店では、還付書類を受け取って空港で手続きする（未使用品とパスポート提示が必要になる場合あり）。',
         'オンライン免税店はパスポートどおりの氏名と出発便情報を入力し、搭乗前に引換券で受取カウンターと出発ターミナルを確認する。',
         '乗り継ぎ便がある場合は、不正開封防止袋（STEB）に入っていても経由地で液体が認められないことがあるため事前に航空会社へ確認する。',
+        '2026年も化粧品・スキンケアなどの小売購入は外国人VAT還付の対象ですが、美容医療・皮膚科施術のVAT還付は2025年12月31日をもって終了しました。',
       ],
       'zh-CN': [
         '参与门店的即时退税适用于单笔满 15,000 韩元且低于 1,000,000 韩元的交易，同一次停留累计上限为 5,000,000 韩元。',
         '若单笔达到 1,000,000 韩元或门店不支持收银台直退，请索取退税凭证并在离境时按要求携未使用商品前往机场办理。',
         '线上免税店下单务必按护照和机票填写姓名及航班号，出发前确认提货凭证上注明的航站楼与柜台位置。',
         '如有中转航班，购买大容量液体免税品前请先向航司确认中转安检规定，并全程保持防拆密封袋完好不拆封。',
+        '2026 年起化妆品及护肤品零售消费仍适用旅客 VAT 退税，但医美与皮肤科诊疗项目的 VAT 退税已于 2025年12月31日 结束。',
       ],
       'zh-TW': [
         '合作門市的即時退稅適用於單筆滿 15,000 韓元且低於 1,000,000 韓元的交易，單次停留累計上限為 5,000,000 韓元。',
         '若單筆達 1,000,000 韓元或店家僅提供退稅單，請於結帳時索取憑證並保留未開封商品至機場依指示辦理退稅。',
         '預訂機場取貨免稅品時須與護照及訂位紀錄完全一致，出發前請核對取貨憑證上的航廈與取貨櫃檯。',
         '若有轉機行程，購買大容量免稅液體前請先向航空公司確認轉機安檢規定，並全程維持防拆密封袋完整不拆封。',
+        '2026 年美妝保養品零售消費仍可辦理旅客 VAT 退稅，但醫美與皮膚科療程的 VAT 退稅已於 2025年12月31日 結束。',
       ],
     },
     comparisonTable: {
