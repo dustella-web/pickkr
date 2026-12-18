@@ -11,6 +11,7 @@ import { ProductImage } from '@/components/product-image';
 interface FinderLabels {
   heading: string;
   subtitle: string;
+  searchLabel: string;
   placeholder: string;
   clear: string;
   quickDeals: string;
@@ -24,6 +25,7 @@ const FINDER_LABELS: Record<PublicLocale, FinderLabels> = {
   en: {
     heading: 'Search & Compare Across All 3 Channels',
     subtitle: 'Search 60 weekly best sellers by ingredient, brand, or budget across Lotte Duty Free, MISSHA, and DAISO.',
+    searchLabel: 'Search products across all 3 channels',
     placeholder: 'Search e.g. Collagen, Cica, BB Cream, Lip, PDRN...',
     clear: 'Reset',
     quickDeals: 'Top Discounts',
@@ -35,6 +37,7 @@ const FINDER_LABELS: Record<PublicLocale, FinderLabels> = {
   ja: {
     heading: '3チャネル横断リアルタイム検索・比較',
     subtitle: 'ロッテ免税店・MISSHA・ダイソーの週間Top 60商品を成分・ブランド・予算で横断検索できます。',
+    searchLabel: '3チャネルの商品を横断検索',
     placeholder: '成分・商品名で検索（例: Collagen, Cica, BB, Lip, PDRN）',
     clear: 'リセット',
     quickDeals: '割引率ランキング',
@@ -46,6 +49,7 @@ const FINDER_LABELS: Record<PublicLocale, FinderLabels> = {
   'zh-CN': {
     heading: '跨三大渠道实时搜索与比价',
     subtitle: '一键检索乐天免税店、谜尚、大创本周 60 款热销单品，按成分、品牌或预算快速对比。',
+    searchLabel: '搜索三大渠道热销商品',
     placeholder: '搜索成分或商品（如 Collagen, Cica, BB, Lip, PDRN）',
     clear: '重置',
     quickDeals: '折扣榜',
@@ -57,6 +61,7 @@ const FINDER_LABELS: Record<PublicLocale, FinderLabels> = {
   'zh-TW': {
     heading: '跨三大通路即時搜尋與比價',
     subtitle: '一鍵搜尋樂天免稅店、MISSHA、大創本週 60 款熱銷單品，依成分、品牌或預算快速對比。',
+    searchLabel: '搜尋三大通路熱銷商品',
     placeholder: '搜尋成分或品項（如 Collagen, Cica, BB, Lip, PDRN）',
     clear: '重設',
     quickDeals: '折扣榜',
@@ -131,7 +136,7 @@ export function CrossChannelFinder({
       <div role="search" className="mt-5 flex flex-col gap-3">
         <div className="flex flex-wrap items-center gap-2">
           <label htmlFor="cross-channel-search" className="sr-only">
-            {labels.placeholder}
+            {labels.searchLabel}
           </label>
           <input
             id="cross-channel-search"
@@ -139,7 +144,6 @@ export function CrossChannelFinder({
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder={labels.placeholder}
-            aria-label={labels.placeholder}
             className="min-w-0 w-full rounded-full border border-[#ced0d4] bg-white px-4 py-2.5 text-sm text-[#0a1317] placeholder:text-[#5d6c7b] focus-visible:border-[#0064e0] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0064e0] sm:flex-1"
           />
           {isFiltering && (
@@ -161,7 +165,7 @@ export function CrossChannelFinder({
             type="button"
             aria-pressed={preset === 'deals'}
             onClick={() => setPreset((prev) => (prev === 'deals' ? 'none' : 'deals'))}
-            className={`rounded-full px-3.5 py-1.5 text-xs font-bold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0a1317] ${
+            className={`rounded-full px-3.5 py-2 text-xs font-bold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0a1317] ${
               preset === 'deals'
                 ? 'bg-[#e11d48] text-white'
                 : 'border border-[#dee3e9] bg-white text-[#4b4c4f] hover:text-[#0a1317]'
@@ -173,7 +177,7 @@ export function CrossChannelFinder({
             type="button"
             aria-pressed={preset === 'budget'}
             onClick={() => setPreset((prev) => (prev === 'budget' ? 'none' : 'budget'))}
-            className={`rounded-full px-3.5 py-1.5 text-xs font-bold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0a1317] ${
+            className={`rounded-full px-3.5 py-2 text-xs font-bold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0a1317] ${
               preset === 'budget'
                 ? 'bg-[#0a1317] text-white'
                 : 'border border-[#dee3e9] bg-white text-[#4b4c4f] hover:text-[#0a1317]'
@@ -189,7 +193,7 @@ export function CrossChannelFinder({
                 type="button"
                 aria-pressed={active}
                 onClick={() => setQuery(active ? '' : kw)}
-                className={`rounded-full px-3.5 py-1.5 text-xs font-bold transition-colors ${
+                className={`rounded-full px-3.5 py-2 text-xs font-bold transition-colors ${
                   active
                     ? 'bg-[#0064e0] text-white'
                     : 'border border-[#dee3e9] bg-white text-[#4b4c4f] hover:text-[#0a1317]'
@@ -253,7 +257,7 @@ export function CrossChannelFinder({
                       </span>
                     )}
                   </div>
-                  <p className="mt-0.5 truncate text-xs font-bold text-[#0a1317]">
+                  <p className="mt-0.5 line-clamp-2 text-xs font-bold text-[#0a1317]">
                     {displayName}
                   </p>
                   <div className="mt-1 flex flex-wrap items-baseline gap-1.5">

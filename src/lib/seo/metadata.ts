@@ -122,7 +122,18 @@ export function formatSeoTitle(
   maxLength = 60
 ): string {
   const cleanTitle = baseTitle.trim();
-  const suffix = ` | ${siteTitle.trim()}`;
+  const cleanSiteTitle = siteTitle.trim();
+  if (cleanSiteTitle && cleanTitle.toLowerCase().includes(cleanSiteTitle.toLowerCase())) {
+    if (cleanTitle.length <= maxLength) {
+      return cleanTitle;
+    }
+    const sliced = cleanTitle.slice(0, maxLength);
+    const lastSpace = sliced.lastIndexOf(' ');
+    const boundary = lastSpace >= Math.floor(maxLength * 0.5) ? sliced.slice(0, lastSpace) : sliced;
+    return boundary.replace(/[\s:,\-–—&]+$/, '').trim() || sliced.trim();
+  }
+
+  const suffix = ` | ${cleanSiteTitle}`;
   const full = `${cleanTitle}${suffix}`;
   if (full.length <= maxLength) {
     return full;
@@ -136,6 +147,15 @@ export function formatSeoTitle(
   return `${trimmed || cleanTitle.slice(0, budget).trim()}${suffix}`;
 }
 
+function buildOrganizationLogoObject(baseUrl: string) {
+  return {
+    '@type': 'ImageObject',
+    url: `${baseUrl}/logo-512.png`,
+    width: 512,
+    height: 512,
+  };
+}
+
 export function buildOrganizationJsonLd() {
   const baseUrl = getSiteBaseUrl();
   return {
@@ -144,7 +164,7 @@ export function buildOrganizationJsonLd() {
     '@id': `${baseUrl}/#organization`,
     name: 'PickKR',
     url: baseUrl,
-    logo: `${baseUrl}/icon.svg`,
+    logo: buildOrganizationLogoObject(baseUrl),
     email: 'codenum404@gmail.com',
     description: 'Korea Travel Beauty Guide & Weekly Top 20 Best Sellers',
     publishingPrinciples: `${baseUrl}/en/legal/about`,
@@ -154,6 +174,22 @@ export function buildOrganizationJsonLd() {
       email: 'codenum404@gmail.com',
       url: `${baseUrl}/en/legal/contact`,
       availableLanguage: [...PUBLIC_LOCALES],
+    },
+  };
+}
+
+export function buildWebSiteJsonLd() {
+  const baseUrl = getSiteBaseUrl();
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    '@id': `${baseUrl}/#website`,
+    name: 'PickKR',
+    description: 'Korea Travel Beauty Guide & Weekly Top 20 Best Sellers',
+    url: baseUrl,
+    inLanguage: [...PUBLIC_LOCALES],
+    publisher: {
+      '@id': `${baseUrl}/#organization`,
     },
   };
 }
@@ -311,6 +347,7 @@ export function buildGuideArticleJsonLd({
       '@id': `${baseUrl}/#organization`,
       name: siteTitle,
       url: baseUrl,
+      logo: buildOrganizationLogoObject(baseUrl),
     },
   };
 }

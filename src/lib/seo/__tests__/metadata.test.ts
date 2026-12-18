@@ -13,6 +13,7 @@ import {
   buildPageMetadata,
   buildProductImageAlt,
   buildUnsplashSrcSet,
+  buildWebSiteJsonLd,
   DEFAULT_OG_IMAGE,
   formatSeoTitle,
   getSiteBaseUrl,
@@ -374,8 +375,10 @@ describe('seo metadata helpers', () => {
     expect(csp).toContain("base-uri 'self'");
   });
 
-  it('should format SEO titles cleanly within maxLength without cutting words', () => {
+  it('should format SEO titles cleanly within maxLength without cutting words or duplicating brand', () => {
     expect(formatSeoTitle('Short Title', 'PickKR', 60)).toBe('Short Title | PickKR');
+    expect(formatSeoTitle('About PickKR', 'PickKR', 60)).toBe('About PickKR');
+    expect(formatSeoTitle('PickKRについて', 'PickKR', 60)).toBe('PickKRについて');
     const formatted = formatSeoTitle(
       'Korean Skincare Ingredients Explained: Cica, Mugwort & Low-Molecular Hyaluronic Acid',
       'PickKR',
@@ -417,7 +420,7 @@ describe('seo metadata helpers', () => {
     }
   });
 
-  it('should build Organization JSON-LD with canonical @id, logo, publishingPrinciples, and contactPoint', () => {
+  it('should build Organization JSON-LD with canonical @id, raster ImageObject logo, publishingPrinciples, and contactPoint', () => {
     const baseUrl = getSiteBaseUrl();
     const org = buildOrganizationJsonLd();
     expect(org).toEqual({
@@ -426,7 +429,12 @@ describe('seo metadata helpers', () => {
       '@id': `${baseUrl}/#organization`,
       name: 'PickKR',
       url: baseUrl,
-      logo: `${baseUrl}/icon.svg`,
+      logo: {
+        '@type': 'ImageObject',
+        url: `${baseUrl}/logo-512.png`,
+        width: 512,
+        height: 512,
+      },
       email: 'codenum404@gmail.com',
       description: 'Korea Travel Beauty Guide & Weekly Top 20 Best Sellers',
       publishingPrinciples: `${baseUrl}/en/legal/about`,
@@ -436,6 +444,22 @@ describe('seo metadata helpers', () => {
         email: 'codenum404@gmail.com',
         url: `${baseUrl}/en/legal/contact`,
         availableLanguage: ['en', 'ja', 'zh-CN', 'zh-TW'],
+      },
+    });
+  });
+
+  it('should build multilingual WebSite JSON-LD with unified canonical @id and url', () => {
+    const baseUrl = getSiteBaseUrl();
+    expect(buildWebSiteJsonLd()).toEqual({
+      '@context': 'https://schema.org',
+      '@type': 'WebSite',
+      '@id': `${baseUrl}/#website`,
+      name: 'PickKR',
+      description: 'Korea Travel Beauty Guide & Weekly Top 20 Best Sellers',
+      url: baseUrl,
+      inLanguage: ['en', 'ja', 'zh-CN', 'zh-TW'],
+      publisher: {
+        '@id': `${baseUrl}/#organization`,
       },
     });
   });
@@ -502,6 +526,12 @@ describe('seo metadata helpers', () => {
       '@type': 'Organization',
       name: 'PickKR Editorial Team',
       url: `${baseUrl}/en/legal/about#editorial-standards`,
+    });
+    expect(articleSchema.publisher.logo).toEqual({
+      '@type': 'ImageObject',
+      url: `${baseUrl}/logo-512.png`,
+      width: 512,
+      height: 512,
     });
   });
 

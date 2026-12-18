@@ -44,6 +44,8 @@ describe('RankingGrid DOM IDs & URL hygiene', () => {
     const uniqueIds = new Set(idMatches);
     expect(idMatches.length).toBeGreaterThan(0);
     expect(uniqueIds.size).toBe(idMatches.length);
+    expect(html).toContain('text-2xl font-bold tracking-tight text-[#0a1317] md:text-3xl');
+    expect(html).toContain('mt-0.5 block line-clamp-2 text-sm font-bold text-[#0a1317]');
   });
 
   it('sanitizes outbound product href and scopes article id in InteractiveRankingExplorer', () => {
@@ -84,6 +86,9 @@ describe('RankingGrid DOM IDs & URL hygiene', () => {
 
     expect(html).toContain('2+ Multi-buy');
     expect(html).toContain('Independent editorial curation');
+    expect(html).toContain('Korean domestic storefront');
+    expect(html).toContain('title="Opens Korean domestic storefront (price reference)"');
+    expect(html).toContain('py-2 text-xs font-bold text-white');
   });
 
   it('renders multi-buy badge, cleaned Korean in-store SKU cue, and editorial disclosure in InteractiveRankingExplorer', () => {
@@ -154,6 +159,9 @@ describe('RankingGrid DOM IDs & URL hygiene', () => {
     expect(shellHtml).toContain('codenum404@gmail.com');
     expect(shellHtml).not.toContain('text-xs text-[#8595a4]">codenum404@gmail.com');
     expect(shellHtml).toContain('py-1 underline');
+    expect(shellHtml).toContain('"@type":"Organization"');
+    expect(shellHtml).toContain('#organization');
+    expect(shellHtml).not.toContain('#8595a4');
 
     const jaShellHtml = renderToStaticMarkup(
       createElement(PublicShell, {

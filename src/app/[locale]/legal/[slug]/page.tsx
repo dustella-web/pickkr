@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { PUBLIC_LOCALES, getUiMessages, isPublicLocale, type PublicLocale } from '@/lib/i18n/messages';
 import { EDITORIAL_STANDARDS_SECTION, LEGAL_LABELS, LEGAL_SLUGS, RANKING_SOURCES_SECTION, getLegalPage, isLegalSlug } from '@/lib/content/legal-pages';
-import { buildBreadcrumbJsonLd, buildLegalPageJsonLd, buildPageMetadata, safeJsonLdStringify } from '@/lib/seo/metadata';
+import { buildBreadcrumbJsonLd, buildLegalPageJsonLd, buildPageMetadata, formatSeoTitle, safeJsonLdStringify } from '@/lib/seo/metadata';
 import { PublicShell } from '@/components/ranking-view';
 
 const LAST_UPDATED_LABELS: Record<PublicLocale, string> = {
@@ -32,7 +32,7 @@ export async function generateMetadata({
   return buildPageMetadata({
     locale,
     subPath: `/legal/${slug}`,
-    title: `${page.title} | ${t.siteTitle}`,
+    title: formatSeoTitle(page.title, t.siteTitle, 60),
     description: page.paragraphs[0],
   });
 }

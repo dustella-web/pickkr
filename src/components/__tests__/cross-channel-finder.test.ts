@@ -41,9 +41,9 @@ describe('CrossChannelFinder accessibility & URL hygiene', () => {
     );
 
     expect(html).toContain('role="search"');
-    expect(html).toContain('<label for="cross-channel-search"');
+    expect(html).toContain('<label for="cross-channel-search" class="sr-only">Search products across all 3 channels</label>');
     expect(html).toContain('id="cross-channel-search"');
-    expect(html).toContain('aria-label="Search e.g. Collagen, Cica, BB Cream, Lip, PDRN..."');
+    expect(html).not.toContain('aria-label="Search e.g. Collagen, Cica, BB Cream, Lip, PDRN..."');
     expect(html).toContain('aria-pressed="false"');
     expect(html).toContain('href="https://www.mynunc.com/product/goods/view-goods?goodsId=BO00112475&amp;dspCateId="');
     expect(html).not.toContain('&amp;amp;');
@@ -51,6 +51,8 @@ describe('CrossChannelFinder accessibility & URL hygiene', () => {
     expect(html).not.toContain('min-w-[240px]');
     expect(html).toContain('min-w-0');
     expect(html).toContain('placeholder:text-[#5d6c7b]');
+    expect(html).toContain('line-clamp-2 text-xs font-bold text-[#0a1317]');
+    expect(html).toContain('py-2 text-xs font-bold');
   });
 
   it('renders localized multi-buy badge on topDeals cards when present', () => {

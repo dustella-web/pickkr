@@ -19,7 +19,7 @@ import {
   getEditorialDisclosure,
   getProductEditorialNote,
 } from '@/lib/content/product-editorial';
-import { buildProductImageAlt, sanitizeExternalUrl } from '@/lib/seo/metadata';
+import { buildOrganizationJsonLd, buildProductImageAlt, safeJsonLdStringify, sanitizeExternalUrl } from '@/lib/seo/metadata';
 
 const CHANNEL_ORDER: ChannelId[] = ['lottedfs', 'missha', 'daisomall'];
 
@@ -38,13 +38,18 @@ export function PublicShell({
 }) {
   const t = getUiMessages(locale);
   const legalLabels = LEGAL_LABELS[locale];
+  const organizationJsonLd = buildOrganizationJsonLd();
 
   return (
     <div className="flex min-h-screen flex-col bg-white text-[#1c1e21]">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: safeJsonLdStringify(organizationJsonLd) }}
+      />
       {/* Promo Banner Strip (DESIGN.md: #0a1317 full-width strip above nav) */}
       <div className="bg-[#0a1317] px-4 py-2.5 text-center text-xs font-bold text-white">
         <span>{t.siteSubtitle}</span>
-        <span className="mx-2 text-[#8595a4]">·</span>
+        <span className="mx-2 text-[#b0bec5]">·</span>
         <Link
           href={`/${locale}/guides`}
           className="inline-block py-1 underline decoration-white/50 underline-offset-4 hover:decoration-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
@@ -323,7 +328,8 @@ export function RankingGrid({
                   href={sanitizeExternalUrl(item.product_url)}
                   target="_blank"
                   rel="nofollow noopener noreferrer"
-                  className="whitespace-nowrap rounded-full bg-[#0064e0] px-3.5 py-1.5 text-xs font-bold text-white transition-colors hover:bg-[#0457cb] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0064e0]"
+                  title={t.externalStoreLinkHint}
+                  className="whitespace-nowrap rounded-full bg-[#0064e0] px-3.5 py-2 text-xs font-bold text-white transition-colors hover:bg-[#0457cb] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0064e0]"
                 >
                   {t.buyOfficial}
                 </a>
@@ -340,7 +346,7 @@ export function RankingGrid({
             {formattedUpdatedAt ? ` (${formattedUpdatedAt})` : ''}{' '}
           </>
         )}
-        {getEditorialDisclosure(locale)}
+        {getEditorialDisclosure(locale)} {t.externalStoreNotice}
       </p>
     </div>
   );

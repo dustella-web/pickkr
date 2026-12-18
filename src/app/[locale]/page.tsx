@@ -28,7 +28,7 @@ import {
 } from '@/lib/content/channel-editorial';
 import { RANKING_SOURCES_LABEL, RANKING_SOURCES_SECTION } from '@/lib/content/legal-pages';
 import { cleanDisplayProductName } from '@/lib/content/product-editorial';
-import { buildOrganizationJsonLd, buildPageMetadata, buildProductImageAlt, buildUnsplashSrcSet, getSiteBaseUrl, safeJsonLdStringify } from '@/lib/seo/metadata';
+import { buildPageMetadata, buildProductImageAlt, buildUnsplashSrcSet, buildWebSiteJsonLd, safeJsonLdStringify } from '@/lib/seo/metadata';
 import { BrandLogo } from '@/components/brand-logo';
 import { ProductImage } from '@/components/product-image';
 import { PublicShell, RankingGrid } from '@/components/ranking-view';
@@ -95,34 +95,17 @@ export default async function LocaleHomePage({
   const faqHeading = getFaqSectionHeading(locale);
   const faqJsonLd = buildFaqJsonLd(locale);
 
-  const baseUrl = getSiteBaseUrl();
-  const organizationJsonLd = buildOrganizationJsonLd();
-  const websiteJsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'WebSite',
-    '@id': `${baseUrl}/#website`,
-    name: t.siteTitle,
-    description: t.siteSubtitle,
-    url: `${baseUrl}/${locale}`,
-    inLanguage: locale,
-    publisher: {
-      '@id': `${baseUrl}/#organization`,
-    },
-  };
+  const websiteJsonLd = buildWebSiteJsonLd();
 
   return (
     <PublicShell locale={locale}>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: safeJsonLdStringify(organizationJsonLd) }}
-      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: safeJsonLdStringify(websiteJsonLd) }}
       />
       <div className="space-y-16 md:space-y-20">
         {/* Asymmetric Split Hero (unslop: text left + real #1 product highlights right) */}
-        <section className="rounded-[32px] border border-[#dee3e9] bg-[#f1f4f7] p-6 md:p-12">
+        <section className="rounded-[32px] border border-[#dee3e9] bg-[#f1f4f7] p-4 md:p-12">
           <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-12">
             <div className="lg:col-span-7">
               <span className="inline-block rounded-full bg-[#0a1317] px-3.5 py-1 text-xs font-bold text-white">
@@ -131,7 +114,7 @@ export default async function LocaleHomePage({
               <div className="mt-5">
                 <BrandLogo size="lg" />
               </div>
-              <h1 className="mt-4 max-w-xl text-xl font-bold tracking-tight text-[#0a1317] md:text-2xl">
+              <h1 className="mt-4 max-w-xl text-2xl font-bold tracking-tight text-[#0a1317] md:text-3xl">
                 <span className="sr-only">{t.siteTitle} — </span>
                 {t.siteSubtitle}
               </h1>
@@ -155,7 +138,7 @@ export default async function LocaleHomePage({
             </div>
 
             <div className="lg:col-span-5">
-              <div className="rounded-[24px] border border-[#dee3e9] bg-white p-5">
+              <div className="rounded-[24px] border border-[#dee3e9] bg-white p-4 md:p-5">
                 <h2 className="text-xs font-bold text-[#5d6c7b]">{t.heroHighlightTitle}</h2>
                 <div className="mt-3 divide-y divide-[#dee3e9]">
                   {snapshots.map(({ channel, snapshot }, idx) => {
@@ -184,7 +167,7 @@ export default async function LocaleHomePage({
                           <span className="block truncate text-xs font-bold text-[#5d6c7b]">
                             {t.channels[channel]}
                           </span>
-                          <span className="mt-0.5 block truncate text-sm font-bold text-[#0a1317]">
+                          <span className="mt-0.5 block line-clamp-2 text-sm font-bold text-[#0a1317]">
                             {itemName}
                           </span>
                         </div>

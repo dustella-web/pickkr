@@ -36,6 +36,8 @@ export interface UiMessages {
   editorialGuidesBadge: string;
   legalContactHeading: string;
   exchangeRateNotice: string;
+  externalStoreNotice: string;
+  externalStoreLinkHint: string;
   primaryNavLabel: string;
   legalNavLabel: string;
   selectLanguageLabel: string;
@@ -64,6 +66,8 @@ const MESSAGES: Record<Locale, UiMessages> = {
     editorialGuidesBadge: '에디토리얼 가이드',
     legalContactHeading: '정책 및 문의',
     exchangeRateNotice: 'KRW/USD 기준 참고 환산 가격(1일 2회 업데이트)이며, 실제 결제 금액과 다를 수 있습니다.',
+    externalStoreNotice: '외부 공식몰 링크는 한국어 내수 스토어 기준으로 열리며, 방한 여행객의 매장 가격 참고용입니다.',
+    externalStoreLinkHint: '한국어 공식 스토어(가격 참고용)로 이동',
     primaryNavLabel: '주요 내비게이션',
     legalNavLabel: '정책 내비게이션',
     selectLanguageLabel: '언어 선택',
@@ -94,6 +98,8 @@ const MESSAGES: Record<Locale, UiMessages> = {
     editorialGuidesBadge: 'Editorial Guides',
     legalContactHeading: 'Legal & Contact',
     exchangeRateNotice: 'Estimated prices converted from KRW/USD (updated twice daily). Actual checkout totals may vary.',
+    externalStoreNotice: 'External store links open Korean domestic storefront pages for price reference before visiting stores in Korea.',
+    externalStoreLinkHint: 'Opens Korean domestic storefront (price reference)',
     primaryNavLabel: 'Primary navigation',
     legalNavLabel: 'Legal navigation',
     selectLanguageLabel: 'Select language',
@@ -124,6 +130,8 @@ const MESSAGES: Record<Locale, UiMessages> = {
     editorialGuidesBadge: 'ショッピングガイド',
     legalContactHeading: '規約・お問い合わせ',
     exchangeRateNotice: 'KRW/USD基準の参考換算価格（1日2回更新）です。実際の決済金額と異なる場合があります。',
+    externalStoreNotice: '公式ストアのリンクは韓国語サイトへ遷移します（現地店舗での購入前の価格参考用）。',
+    externalStoreLinkHint: '韓国語の公式ストアへ移動（価格参考用）',
     primaryNavLabel: 'メインナビゲーション',
     legalNavLabel: '法務・ポリシーナビゲーション',
     selectLanguageLabel: '言語を選択',
@@ -154,6 +162,8 @@ const MESSAGES: Record<Locale, UiMessages> = {
     editorialGuidesBadge: '购物攻略专栏',
     legalContactHeading: '条款与联系',
     exchangeRateNotice: '按 KRW/USD 汇率换算的参考价格（每日更新2次），实际结算金额可能有所差异。',
+    externalStoreNotice: '外部官方商城链接将跳转至韩文页面，供赴韩旅行线下选购前参考价格使用。',
+    externalStoreLinkHint: '跳转至韩文官方商城（价格参考）',
     primaryNavLabel: '主导航',
     legalNavLabel: '政策与条款导航',
     selectLanguageLabel: '选择语言',
@@ -184,6 +194,8 @@ const MESSAGES: Record<Locale, UiMessages> = {
     editorialGuidesBadge: '購物攻略專欄',
     legalContactHeading: '條款與聯絡',
     exchangeRateNotice: '依 KRW/USD 匯率換算的參考價格（每日更新2次），實際結帳金額可能有所差異。',
+    externalStoreNotice: '外部官方商城連結將導向韓文網站，供訪韓旅客前往門市前參考價格使用。',
+    externalStoreLinkHint: '前往韓文官方商城（價格參考）',
     primaryNavLabel: '主導覽',
     legalNavLabel: '政策與條款導覽',
     selectLanguageLabel: '選擇語言',
