@@ -1,6 +1,6 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
-import type { ChannelId, ChannelSnapshot, RankingItem } from '@/types/ranking';
+import type { ChannelId, ChannelSnapshot, LocalizedText, RankingItem } from '@/types/ranking';
 
 export type SnapshotStage = 'staging' | 'published';
 
@@ -33,6 +33,43 @@ export function applyRankDeltas(
     return {
       ...item,
       rank_delta: rankDelta,
+    };
+  });
+}
+
+function mergeLocalizedText(current: LocalizedText, previous: LocalizedText): LocalizedText {
+  return {
+    ko: current.ko.trim() ? current.ko : previous.ko,
+    en: current.en.trim() ? current.en : previous.en,
+    ja: current.ja.trim() ? current.ja : previous.ja,
+    'zh-CN': current['zh-CN'].trim() ? current['zh-CN'] : previous['zh-CN'],
+    'zh-TW': current['zh-TW'].trim() ? current['zh-TW'] : previous['zh-TW'],
+  };
+}
+
+/**
+ * Carries over non-empty localized brand, name, and editorial_summary values from previousItems
+ * for matching source_product_id entries without overwriting fresh crawl fields.
+ */
+export function carryOverLocalizedFields(
+  currentItems: RankingItem[],
+  previousItems: RankingItem[]
+): RankingItem[] {
+  const previousById = new Map<string, RankingItem>();
+  for (const item of previousItems) {
+    previousById.set(item.source_product_id, item);
+  }
+
+  return currentItems.map((item) => {
+    const prev = previousById.get(item.source_product_id);
+    if (!prev) {
+      return item;
+    }
+    return {
+      ...item,
+      brand: mergeLocalizedText(item.brand, prev.brand),
+      name: mergeLocalizedText(item.name, prev.name),
+      editorial_summary: mergeLocalizedText(item.editorial_summary, prev.editorial_summary),
     };
   });
 }

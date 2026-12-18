@@ -6,6 +6,7 @@ import { SUPPORTED_LOCALES, type ChannelSnapshot, type RankingItem } from '@/typ
 import { PUBLIC_LOCALES } from '@/lib/i18n/messages';
 import {
   applyRankDeltas,
+  carryOverLocalizedFields,
   readChannelSnapshot,
   writeChannelSnapshot,
 } from '../json-store';
@@ -47,6 +48,59 @@ describe('json-store', () => {
     expect(updated.find((i) => i.source_product_id === 'B')?.rank_delta).toBe(3);
     expect(updated.find((i) => i.source_product_id === 'A')?.rank_delta).toBe(-2);
     expect(updated.find((i) => i.source_product_id === 'C')?.rank_delta).toBeNull();
+  });
+
+  it('should carry over missing localized brand, name, and editorial_summary from previous items while preserving fresh fields', () => {
+    const previous: RankingItem[] = [
+      {
+        ...makeItem(5, 'A'),
+        price: 15,
+        brand: { ko: '구 브랜드', en: 'Old Brand', ja: '旧ブランド', 'zh-CN': '旧品牌', 'zh-TW': '舊品牌' },
+        name: { ko: '구 상품명', en: 'Product A', ja: '商品A', 'zh-CN': '商品A', 'zh-TW': '商品A' },
+        editorial_summary: { ko: '요약A', en: 'Summary A', ja: '要約A', 'zh-CN': '摘要A', 'zh-TW': '摘要A' },
+      },
+    ];
+    const current: RankingItem[] = [
+      {
+        ...makeItem(2, 'A'),
+        price: 25,
+        rank_delta: 3,
+        brand: { ko: '신 브랜드', en: 'New Brand', ja: '', 'zh-CN': '', 'zh-TW': '' },
+        name: { ko: '신 상품명', en: '', ja: '', 'zh-CN': '', 'zh-TW': '' },
+        editorial_summary: { ko: '', en: '', ja: '', 'zh-CN': '', 'zh-TW': '' },
+      },
+      makeItem(1, 'NEW'),
+    ];
+
+    const merged = carryOverLocalizedFields(current, previous);
+    const itemA = merged.find((i) => i.source_product_id === 'A');
+    const itemNew = merged.find((i) => i.source_product_id === 'NEW');
+
+    expect(itemA?.rank).toBe(2);
+    expect(itemA?.price).toBe(25);
+    expect(itemA?.rank_delta).toBe(3);
+    expect(itemA?.brand).toEqual({
+      ko: '신 브랜드',
+      en: 'New Brand',
+      ja: '旧ブランド',
+      'zh-CN': '旧品牌',
+      'zh-TW': '舊品牌',
+    });
+    expect(itemA?.name).toEqual({
+      ko: '신 상품명',
+      en: 'Product A',
+      ja: '商品A',
+      'zh-CN': '商品A',
+      'zh-TW': '商品A',
+    });
+    expect(itemA?.editorial_summary).toEqual({
+      ko: '요약A',
+      en: 'Summary A',
+      ja: '要約A',
+      'zh-CN': '摘要A',
+      'zh-TW': '摘要A',
+    });
+    expect(itemNew).toEqual(current[1]);
   });
 
   it('should write and read a ChannelSnapshot JSON file by stage and channel', async () => {

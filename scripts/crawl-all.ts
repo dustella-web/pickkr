@@ -3,6 +3,7 @@ import { crawlMissha } from '../src/lib/crawlers/missha.ts';
 import { crawlDaisomall } from '../src/lib/crawlers/daisomall.ts';
 import {
   applyRankDeltas,
+  carryOverLocalizedFields,
   readChannelSnapshot,
   writeChannelSnapshot,
 } from '../src/lib/storage/json-store.ts';
@@ -44,10 +45,13 @@ async function main() {
       const itemsWithDelta = previousPublished
         ? applyRankDeltas(rawItems, previousPublished.items)
         : rawItems;
+      const itemsWithCarryOver = previousPublished
+        ? carryOverLocalizedFields(itemsWithDelta, previousPublished.items)
+        : itemsWithDelta;
 
       const finalItems = process.env.GEMINI_API_KEY
-        ? await translateRankingItems(itemsWithDelta, geminiTranslateProvider)
-        : itemsWithDelta;
+        ? await translateRankingItems(itemsWithCarryOver, geminiTranslateProvider)
+        : itemsWithCarryOver;
 
       const snapshot: ChannelSnapshot = {
         snapshot_id: snapshotId,
