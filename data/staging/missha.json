@@ -1,9 +1,9 @@
 {
-  "snapshot_id": "2026-W51",
+  "snapshot_id": "2026-W52",
   "channel": "missha",
-  "status": "PUBLISHED",
-  "collected_at": "2026-12-18T22:58:08.636Z",
-  "published_at": "2026-12-18T23:00:45.478Z",
+  "status": "PENDING_REVIEW",
+  "collected_at": "2026-12-20T21:02:12.171Z",
+  "published_at": null,
   "items": [
     {
       "rank": 1,
