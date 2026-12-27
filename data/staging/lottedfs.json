@@ -1,8 +1,8 @@
 {
-  "snapshot_id": "2026-W52",
+  "snapshot_id": "2026-W53",
   "channel": "lottedfs",
   "status": "PENDING_REVIEW",
-  "collected_at": "2026-12-20T21:02:11.186Z",
+  "collected_at": "2026-12-27T21:50:50.936Z",
   "published_at": null,
   "items": [
     {
@@ -173,7 +173,7 @@
       "image_url": "https://static.lottedfs.com/prod/prd-img/44/50/44/01/00/02/20001445044_1.webp/dims/resize/400x400",
       "currency": "USD",
       "price": 13,
-      "sale_price": 6.57,
+      "sale_price": 7.15,
       "brand": {
         "ko": "김정문알로에",
         "en": "KJM Aloe",
@@ -263,39 +263,7 @@
     },
     {
       "rank": 9,
-      "rank_delta": 0,
-      "source_product_id": "20001057697",
-      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20001057697&prdOptNo=20001462767",
-      "image_url": "https://static.lottedfs.com/prod/prd-img/67/27/46/01/00/02/20001462767_1.webp/dims/resize/400x400",
-      "currency": "USD",
-      "price": 33,
-      "sale_price": 19.68,
-      "brand": {
-        "ko": "아로셀",
-        "en": "AROCELL",
-        "ja": "アロセル",
-        "zh-CN": "AROCELL",
-        "zh-TW": "AROCELL"
-      },
-      "name": {
-        "ko": "[2개 이상 45%]슈퍼 콜라겐 마스크 2.0 ECM ACTIVE 8매입",
-        "en": "[45% Off 2+] AROCELL Super Collagen Mask 2.0 ECM Active (8 Sheets)",
-        "ja": "[2点以上45%OFF] アロセル スーパーコラーゲンマスク 2.0 ECM ACTIVE 8枚入",
-        "zh-CN": "[2件以上45折] AROCELL 超级胶原蛋白面膜 2.0 ECM 8片装",
-        "zh-TW": "[2件以上45折] AROCELL 超級膠原蛋白面膜 2.0 ECM 8片裝"
-      },
-      "category": "beauty",
-      "editorial_summary": {
-        "ko": "ECM 콜라겐을 머금은 8매입 하이드로겔 마스크가 2개 이상 구매 시 45% 할인가($19.79)로 제공되어 2026 슬리핑 팩 트렌드 핵심입니다.",
-        "en": "8-sheet ECM collagen hydrogel box dropping 45% to $19.79 USD with 2+ multi-buy duty-free savings—a flagship overnight glow mask pick.",
-        "ja": "ECMコラーゲン配合8枚入りハイドロゲルマスクが2点以上購入で45%オフ（$19.79）。寝ている間に密着ケアできる最新トレンド品です。",
-        "zh-CN": "AROCELL 超级胶原蛋白 2.0 凝胶面膜（8 片），2 件起享 55 折仅 19.79 美元，夜间敷贴至透明质感深受免税买家青睐。",
-        "zh-TW": "AROCELL 超級膠原蛋白 2.0 凍膠面膜（8 片），2 件以上免稅特價 19.79 美元（約 45% OFF），主打高貼合過夜保養。"
-      }
-    },
-    {
-      "rank": 10,
-      "rank_delta": 0,
+      "rank_delta": 1,
       "source_product_id": "20001007172",
       "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20001007172&prdOptNo=20001367893",
       "image_url": "https://static.lottedfs.com/prod/prd-img/93/78/36/01/00/02/20001367893_5.jpg/dims/resize/400x400",
@@ -326,8 +294,8 @@
       }
     },
     {
-      "rank": 11,
-      "rank_delta": 0,
+      "rank": 10,
+      "rank_delta": 1,
       "source_product_id": "20000729163",
       "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000729163&prdOptNo=20000903400",
       "image_url": "https://static.lottedfs.com/prod/prd-img/00/34/90/00/00/02/20000903400_2.jpg/dims/resize/400x400",
@@ -355,6 +323,38 @@
         "ja": "エスティ ローダーの定番「ナイトリペア」100ml×2本免税デュオ（$376）。大容量ギフトや免税ならではのまとめ買い定番として不動の人気です。",
         "zh-CN": "雅诗兰黛第七代小棕瓶 100ml 两瓶装免税巨无霸组（376 美元），单瓶刚好 100ml 规格兼具高端送礼排面与超值毫升单价。",
         "zh-TW": "雅詩蘭黛小棕瓶 100ml 雙瓶免稅大容量套組（376 美元），機場隔離區取貨免扛重，自用或高規格送禮皆宜。"
+      }
+    },
+    {
+      "rank": 11,
+      "rank_delta": -2,
+      "source_product_id": "20001057697",
+      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20001057697&prdOptNo=20001462767",
+      "image_url": "https://static.lottedfs.com/prod/prd-img/67/27/46/01/00/02/20001462767_1.webp/dims/resize/400x400",
+      "currency": "USD",
+      "price": 33,
+      "sale_price": 19.68,
+      "brand": {
+        "ko": "아로셀",
+        "en": "AROCELL",
+        "ja": "アロセル",
+        "zh-CN": "AROCELL",
+        "zh-TW": "AROCELL"
+      },
+      "name": {
+        "ko": "[2개 이상 45%]슈퍼 콜라겐 마스크 2.0 ECM ACTIVE 8매입",
+        "en": "[45% Off 2+] AROCELL Super Collagen Mask 2.0 ECM Active (8 Sheets)",
+        "ja": "[2点以上45%OFF] アロセル スーパーコラーゲンマスク 2.0 ECM ACTIVE 8枚入",
+        "zh-CN": "[2件以上45折] AROCELL 超级胶原蛋白面膜 2.0 ECM 8片装",
+        "zh-TW": "[2件以上45折] AROCELL 超級膠原蛋白面膜 2.0 ECM 8片裝"
+      },
+      "category": "beauty",
+      "editorial_summary": {
+        "ko": "ECM 콜라겐을 머금은 8매입 하이드로겔 마스크가 2개 이상 구매 시 45% 할인가($19.79)로 제공되어 2026 슬리핑 팩 트렌드 핵심입니다.",
+        "en": "8-sheet ECM collagen hydrogel box dropping 45% to $19.79 USD with 2+ multi-buy duty-free savings—a flagship overnight glow mask pick.",
+        "ja": "ECMコラーゲン配合8枚入りハイドロゲルマスクが2点以上購入で45%オフ（$19.79）。寝ている間に密着ケアできる最新トレンド品です。",
+        "zh-CN": "AROCELL 超级胶原蛋白 2.0 凝胶面膜（8 片），2 件起享 55 折仅 19.79 美元，夜间敷贴至透明质感深受免税买家青睐。",
+        "zh-TW": "AROCELL 超級膠原蛋白 2.0 凍膠面膜（8 片），2 件以上免稅特價 19.79 美元（約 45% OFF），主打高貼合過夜保養。"
       }
     },
     {
@@ -391,39 +391,7 @@
     },
     {
       "rank": 13,
-      "rank_delta": 1,
-      "source_product_id": "20000969569",
-      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000969569&prdOptNo=20001297585",
-      "image_url": "https://static.lottedfs.com/prod/prd-img/85/75/29/01/00/02/20001297585_2.jpg/dims/resize/400x400",
-      "currency": "USD",
-      "price": 24,
-      "sale_price": null,
-      "brand": {
-        "ko": "라로슈포제",
-        "en": "La Roche-Posay",
-        "ja": "ラ ロッシュ ポゼ",
-        "zh-CN": "理肤泉",
-        "zh-TW": "理膚寶水"
-      },
-      "name": {
-        "ko": "유비데아 톤업 로지+ 50+ 30ml",
-        "en": "La Roche-Posay UVIDEA XL Tone-Up Rosy+ SPF50+ 30ml",
-        "ja": "ラ ロッシュ ポゼ UVイデア XL トーンアップ ローズ+ SPF50+ 30ml",
-        "zh-CN": "理肤泉 每日隔离清透防晒玫瑰提亮乳 SPF50+ 30ml",
-        "zh-TW": "理膚寶水 全護清透亮顏防曬隔離乳 瑰蜜霜 SPF50+ 30ml"
-      },
-      "category": "beauty",
-      "editorial_summary": {
-        "ko": "SPF50+ PA++++ 자외선 차단과 자연스러운 로지 톤업을 동시에 잡는 30ml 기내 반입 가능 데일리 선베이스.",
-        "en": "Cabin-friendly 30ml rosy tone-up SPF50+ sunscreen base that brightens dull travel skin without heavy foundation.",
-        "ja": "機内持ち込みOKな30mlサイズ。SPF50+のUVカットと自然な血色トーンアップを同時に叶える化粧下地です。",
-        "zh-CN": "30ml 随身登机容量，兼具 SPF50+ 防晒与自然玫瑰提亮效果，适合旅途快速打造清透伪素颜底妆。",
-        "zh-TW": "30ml 隨身登機規格，結合 SPF50+ 高係數防曬與自然玫瑰潤色效果，旅途中免粉底也能快速提亮氣色。"
-      }
-    },
-    {
-      "rank": 14,
-      "rank_delta": 1,
+      "rank_delta": 2,
       "source_product_id": "20000938137",
       "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000938137&prdOptNo=20001241718",
       "image_url": "https://static.lottedfs.com/prod/prd-img/18/17/24/01/00/02/20001241718_2.jpg/dims/resize/400x400",
@@ -454,35 +422,67 @@
       }
     },
     {
-      "rank": 15,
-      "rank_delta": -2,
-      "source_product_id": "20000917094",
-      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000917094&prdOptNo=20001209208",
-      "image_url": "https://static.lottedfs.com/prod/prd-img/08/92/20/01/00/02/20001209208_2.jpg/dims/resize/400x400",
+      "rank": 14,
+      "rank_delta": 0,
+      "source_product_id": "20000969569",
+      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000969569&prdOptNo=20001297585",
+      "image_url": "https://static.lottedfs.com/prod/prd-img/85/75/29/01/00/02/20001297585_2.jpg/dims/resize/400x400",
       "currency": "USD",
-      "price": 23,
-      "sale_price": 14.9,
+      "price": 24,
+      "sale_price": null,
       "brand": {
-        "ko": "웰라쥬",
-        "en": "WELLAGE",
-        "ja": "ウェラージュ",
-        "zh-CN": "WELLAGE 唯拉珠",
-        "zh-TW": "WELLAGE 唯拉珠"
+        "ko": "라로슈포제",
+        "en": "La Roche-Posay",
+        "ja": "ラ ロッシュ ポゼ",
+        "zh-CN": "理肤泉",
+        "zh-TW": "理膚寶水"
       },
       "name": {
-        "ko": "웰라쥬 리얼 히알루로닉 블루 앰플리필 기획 세트",
-        "en": "WELLAGE Real Hyaluronic Blue Ampoule Refill Special Set",
-        "ja": "ウェラージュ リアルヒアルロニック ブルーアンプル リフィル企画セット",
-        "zh-CN": "WELLAGE 唯拉珠玻尿酸蓝色安瓶替换装礼盒",
-        "zh-TW": "WELLAGE 唯拉珠玻尿酸藍色安瓶補充組"
+        "ko": "유비데아 톤업 로지+ 50+ 30ml",
+        "en": "La Roche-Posay UVIDEA XL Tone-Up Rosy+ SPF50+ 30ml",
+        "ja": "ラ ロッシュ ポゼ UVイデア XL トーンアップ ローズ+ SPF50+ 30ml",
+        "zh-CN": "理肤泉 每日隔离清透防晒玫瑰提亮乳 SPF50+ 30ml",
+        "zh-TW": "理膚寶水 全護清透亮顏防曬隔離乳 瑰蜜霜 SPF50+ 30ml"
       },
       "category": "beauty",
       "editorial_summary": {
-        "ko": "웰라쥬 100% 고순도 저분자 히알루론산 리필 기획 세트($11.96, 48% 할인)로, 속건조가 심한 여행자의 수분 앰플 정착템입니다.",
-        "en": "WELLAGE Real Hyaluronic Blue Ampoule Refill Kit discounted 48% to $11.96 USD—packed with pure multi-weight HA for instant plumping.",
-        "ja": "ウェラージュの高純度リアルヒアルロン酸アンプル＋リフィル特別セットが48%オフの$11.96。インナードライ肌向けの人気保湿美容液です。",
-        "zh-CN": "唯拉珠（WELLAGE）玻尿酸蓝色补水安瓶替换芯限定组，免税直降 48% 至 11.96 美元，深层补充微分子玻尿酸水分。",
-        "zh-TW": "WELLAGE 唯拉珠 100% 玻尿酸藍色安瓶補充超值組（48% OFF 僅 11.96 美元），快速替缺水乾燥肌注入飽滿光澤。"
+        "ko": "SPF50+ PA++++ 자외선 차단과 자연스러운 로지 톤업을 동시에 잡는 30ml 기내 반입 가능 데일리 선베이스.",
+        "en": "Cabin-friendly 30ml rosy tone-up SPF50+ sunscreen base that brightens dull travel skin without heavy foundation.",
+        "ja": "機内持ち込みOKな30mlサイズ。SPF50+のUVカットと自然な血色トーンアップを同時に叶える化粧下地です。",
+        "zh-CN": "30ml 随身登机容量，兼具 SPF50+ 防晒与自然玫瑰提亮效果，适合旅途快速打造清透伪素颜底妆。",
+        "zh-TW": "30ml 隨身登機規格，結合 SPF50+ 高係數防曬與自然玫瑰潤色效果，旅途中免粉底也能快速提亮氣色。"
+      }
+    },
+    {
+      "rank": 15,
+      "rank_delta": 1,
+      "source_product_id": "20001041301",
+      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20001041301&prdOptNo=20001433089",
+      "image_url": "https://static.lottedfs.com/prod/prd-img/89/30/43/01/00/02/20001433089_2.webp/dims/resize/400x400",
+      "currency": "USD",
+      "price": 11,
+      "sale_price": 5.39,
+      "brand": {
+        "ko": "아리얼",
+        "en": "Ariul",
+        "ja": "アリウル",
+        "zh-CN": "Ariul 艾丽尔",
+        "zh-TW": "Ariul"
+      },
+      "name": {
+        "ko": "아리얼 엑스퍼트 히알 PDRN 콜라겐 하이드로겔 마스크_4매입",
+        "en": "Ariul Expert Hyal PDRN Collagen Hydrogel Mask (4 Sheets)",
+        "ja": "アリウル エキスパート ヒアルPDRN コラーゲン ハイドロゲルマスク 4枚入",
+        "zh-CN": "Ariul 玻尿酸 PDRN 胶原蛋白水凝胶面膜 4片装",
+        "zh-TW": "Ariul 玻尿酸 PDRN 膠原蛋白水凝膠面膜 4入"
+      },
+      "category": "beauty",
+      "editorial_summary": {
+        "ko": "히알루론산·PDRN·콜라겐을 결합한 4매입 하이드로겔 팩으로, 면세 할인 시 장당 부담 없이 야간 탄력 케어에 적합.",
+        "en": "4-sheet hydrogel mask combining hyaluronic acid, PDRN, and collagen—deeply discounted duty-free pick for overnight bounce.",
+        "ja": "ヒアルロン酸・PDRN・コラーゲン配合の4枚入ハイドロゲルマスク。免税セール時は夜の集中弾力ケアに高コスパです。",
+        "zh-CN": "融合玻尿酸、PDRN 与胶原蛋白的 4 片装水凝胶面膜，免税折后性价比高，适合长途飞行后夜间密集修护。",
+        "zh-TW": "結合玻尿酸、PDRN 與膠原蛋白的 4 入水凝膠面膜，免稅折後高 CP 值，適合長途搭機後的夜間密集修護。"
       }
     },
     {
@@ -519,34 +519,34 @@
     },
     {
       "rank": 17,
-      "rank_delta": -1,
-      "source_product_id": "20001041301",
-      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20001041301&prdOptNo=20001433089",
-      "image_url": "https://static.lottedfs.com/prod/prd-img/89/30/43/01/00/02/20001433089_2.webp/dims/resize/400x400",
+      "rank_delta": 2,
+      "source_product_id": "20000802999",
+      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000802999&prdOptNo=20001016778",
+      "image_url": "https://static.lottedfs.com/prod/prd-img/78/67/01/01/00/02/20001016778_3.jpg/dims/resize/400x400",
       "currency": "USD",
-      "price": 11,
-      "sale_price": 5.39,
+      "price": 60,
+      "sale_price": null,
       "brand": {
-        "ko": "아리얼",
-        "en": "Ariul",
-        "ja": "アリウル",
-        "zh-CN": "Ariul 艾丽尔",
-        "zh-TW": "Ariul"
+        "ko": "키엘",
+        "en": "Kiehl's",
+        "ja": "キールズ",
+        "zh-CN": "科颜氏",
+        "zh-TW": "契爾氏"
       },
       "name": {
-        "ko": "아리얼 엑스퍼트 히알 PDRN 콜라겐 하이드로겔 마스크_4매입",
-        "en": "Ariul Expert Hyal PDRN Collagen Hydrogel Mask (4 Sheets)",
-        "ja": "アリウル エキスパート ヒアルPDRN コラーゲン ハイドロゲルマスク 4枚入",
-        "zh-CN": "Ariul 玻尿酸 PDRN 胶原蛋白水凝胶面膜 4片装",
-        "zh-TW": "Ariul 玻尿酸 PDRN 膠原蛋白水凝膠面膜 4入"
+        "ko": "키엘 울트라 훼이셜 크림 리필 150ML",
+        "en": "Kiehl's Ultra Facial Cream Refill Pouch 150ml",
+        "ja": "キールズ クリーム UFC リフィルパウチ 150ml",
+        "zh-CN": "科颜氏 高保湿面霜 环保替换装 150ml",
+        "zh-TW": "契爾氏 冰河醣蛋白保濕霜 環保補充包 150ml"
       },
       "category": "beauty",
       "editorial_summary": {
-        "ko": "히알루론산·PDRN·콜라겐을 결합한 4매입 하이드로겔 팩으로, 면세 할인 시 장당 부담 없이 야간 탄력 케어에 적합.",
-        "en": "4-sheet hydrogel mask combining hyaluronic acid, PDRN, and collagen—deeply discounted duty-free pick for overnight bounce.",
-        "ja": "ヒアルロン酸・PDRN・コラーゲン配合の4枚入ハイドロゲルマスク。免税セール時は夜の集中弾力ケアに高コスパです。",
-        "zh-CN": "融合玻尿酸、PDRN 与胶原蛋白的 4 片装水凝胶面膜，免税折后性价比高，适合长途飞行后夜间密集修护。",
-        "zh-TW": "結合玻尿酸、PDRN 與膠原蛋白的 4 入水凝膠面膜，免稅折後高 CP 值，適合長途搭機後的夜間密集修護。"
+        "ko": "유리병 무게를 줄인 150ml 대용량 리필 파우치로, 기존 키엘 수분크림 사용자에게 면세점 mL당 가성비가 뛰어난 품목.",
+        "en": "Lightweight 150ml refill pouch that cuts glass jar weight while delivering lower per-ml duty-free value for repeat UFC users.",
+        "ja": "重いガラス瓶を省いた150ml大容量リフィル。既存愛用者が免税店でmL単価を抑えて買い足すのに最適です。",
+        "zh-CN": "省去玻璃瓶重量的 150ml 大容量替换装，方便机场提货减轻行李负担，适合高保湿面霜老客囤货补给。",
+        "zh-TW": "減輕玻璃罐重量的 150ml 大容量補充包，免稅取貨不佔行李空間，是冰河醣蛋白保濕霜愛用者的高性價比補貨選擇。"
       }
     },
     {
@@ -583,66 +583,66 @@
     },
     {
       "rank": 19,
-      "rank_delta": 0,
-      "source_product_id": "20000802999",
-      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000802999&prdOptNo=20001016778",
-      "image_url": "https://static.lottedfs.com/prod/prd-img/78/67/01/01/00/02/20001016778_3.jpg/dims/resize/400x400",
+      "rank_delta": -6,
+      "source_product_id": "20000917094",
+      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000917094&prdOptNo=20001209208",
+      "image_url": "https://static.lottedfs.com/prod/prd-img/08/92/20/01/00/02/20001209208_2.jpg/dims/resize/400x400",
       "currency": "USD",
-      "price": 60,
-      "sale_price": null,
+      "price": 23,
+      "sale_price": 14.9,
       "brand": {
-        "ko": "키엘",
-        "en": "Kiehl's",
-        "ja": "キールズ",
-        "zh-CN": "科颜氏",
-        "zh-TW": "契爾氏"
+        "ko": "웰라쥬",
+        "en": "WELLAGE",
+        "ja": "ウェラージュ",
+        "zh-CN": "WELLAGE 唯拉珠",
+        "zh-TW": "WELLAGE 唯拉珠"
       },
       "name": {
-        "ko": "키엘 울트라 훼이셜 크림 리필 150ML",
-        "en": "Kiehl's Ultra Facial Cream Refill Pouch 150ml",
-        "ja": "キールズ クリーム UFC リフィルパウチ 150ml",
-        "zh-CN": "科颜氏 高保湿面霜 环保替换装 150ml",
-        "zh-TW": "契爾氏 冰河醣蛋白保濕霜 環保補充包 150ml"
+        "ko": "웰라쥬 리얼 히알루로닉 블루 앰플리필 기획 세트",
+        "en": "WELLAGE Real Hyaluronic Blue Ampoule Refill Special Set",
+        "ja": "ウェラージュ リアルヒアルロニック ブルーアンプル リフィル企画セット",
+        "zh-CN": "WELLAGE 唯拉珠玻尿酸蓝色安瓶替换装礼盒",
+        "zh-TW": "WELLAGE 唯拉珠玻尿酸藍色安瓶補充組"
       },
       "category": "beauty",
       "editorial_summary": {
-        "ko": "유리병 무게를 줄인 150ml 대용량 리필 파우치로, 기존 키엘 수분크림 사용자에게 면세점 mL당 가성비가 뛰어난 품목.",
-        "en": "Lightweight 150ml refill pouch that cuts glass jar weight while delivering lower per-ml duty-free value for repeat UFC users.",
-        "ja": "重いガラス瓶を省いた150ml大容量リフィル。既存愛用者が免税店でmL単価を抑えて買い足すのに最適です。",
-        "zh-CN": "省去玻璃瓶重量的 150ml 大容量替换装，方便机场提货减轻行李负担，适合高保湿面霜老客囤货补给。",
-        "zh-TW": "減輕玻璃罐重量的 150ml 大容量補充包，免稅取貨不佔行李空間，是冰河醣蛋白保濕霜愛用者的高性價比補貨選擇。"
+        "ko": "웰라쥬 100% 고순도 저분자 히알루론산 리필 기획 세트($11.96, 48% 할인)로, 속건조가 심한 여행자의 수분 앰플 정착템입니다.",
+        "en": "WELLAGE Real Hyaluronic Blue Ampoule Refill Kit discounted 48% to $11.96 USD—packed with pure multi-weight HA for instant plumping.",
+        "ja": "ウェラージュの高純度リアルヒアルロン酸アンプル＋リフィル特別セットが48%オフの$11.96。インナードライ肌向けの人気保湿美容液です。",
+        "zh-CN": "唯拉珠（WELLAGE）玻尿酸蓝色补水安瓶替换芯限定组，免税直降 48% 至 11.96 美元，深层补充微分子玻尿酸水分。",
+        "zh-TW": "WELLAGE 唯拉珠 100% 玻尿酸藍色安瓶補充超值組（48% OFF 僅 11.96 美元），快速替缺水乾燥肌注入飽滿光澤。"
       }
     },
     {
       "rank": 20,
-      "rank_delta": 0,
-      "source_product_id": "20001028277",
-      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20001028277&prdOptNo=20001405091",
-      "image_url": "https://static.lottedfs.com/prod/prd-img/91/50/40/01/00/02/20001405091_1.webp/dims/resize/400x400",
+      "rank_delta": null,
+      "source_product_id": "20000986003",
+      "product_url": "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000986003&prdOptNo=20001330032",
+      "image_url": "https://static.lottedfs.com/prod/prd-img/32/00/33/01/00/02/20001330032_3.jpg/dims/resize/400x400",
       "currency": "USD",
-      "price": 158,
-      "sale_price": 106.68,
+      "price": 1,
+      "sale_price": 0.55,
       "brand": {
-        "ko": "설화수",
-        "en": "Sulwhasoo",
-        "ja": "ソルファス",
-        "zh-CN": "雪花秀",
-        "zh-TW": "雪花秀"
+        "ko": "프레티",
+        "en": "",
+        "ja": "",
+        "zh-CN": "",
+        "zh-TW": ""
       },
       "name": {
-        "ko": "윤조에센스 6세대 90ML 듀오",
-        "en": "Sulwhasoo First Care Activating Serum VI 90ml Duo",
-        "ja": "ソルファス 潤燥（ユンジョ）エッセンス 第6世代 90ml デュオ",
-        "zh-CN": "雪花秀 润致焕活肌底精华露 第6代 90ml 双瓶装",
-        "zh-TW": "雪花秀 潤燥養膚精華 第6代 90ml 雙入組"
+        "ko": "[2개 이상 47%] 프레티 리얼비타 아이존 패치 30매입",
+        "en": "",
+        "ja": "",
+        "zh-CN": "",
+        "zh-TW": ""
       },
       "category": "beauty",
       "editorial_summary": {
-        "ko": "설화수 6세대 윤조에센스 90ml 2병 듀오가 $103.55(34% 할인)에 판매되어 한국 면세점 부스터 세럼 대표 가성비를 자랑합니다.",
-        "en": "Dual 90ml bottle set of 6th-gen Sulwhasoo First Care Activating Serum VI ($103.55 USD, 34% off) for deep herbal barrier prep.",
-        "ja": "雪花秀の第6世代「潤燥エッセンス」90ml×2本デュオが34%オフの$103.55。洗顔後すぐの導入ブースターとして不動の人気を誇ります。",
-        "zh-CN": "雪花秀第六代润燥精华 90ml 双瓶免税组折后 103.55 美元（省 34%），洗脸后第一步强韧肌底吸收力，比专柜单瓶划算许多。",
-        "zh-TW": "雪花秀第六代潤燥養膚精華 90ml 雙瓶組享 34% 折扣至 103.55 美元，前導打底促滲透，機場領貨比市區單買更省。"
+        "ko": "",
+        "en": "",
+        "ja": "",
+        "zh-CN": "",
+        "zh-TW": ""
       }
     }
   ]
